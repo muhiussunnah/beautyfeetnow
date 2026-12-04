@@ -1,0 +1,19 @@
+# Files that stay in the repo but are not served on the live site
+.git
+.github
+.gitignore
+.assetsignore
+wrangler.jsonc
+node_modules
+__pycache__
+src
+*.py
+*.pyc
+/*.js
+/site.json
+/schedule_manifest.json
+/topical_map_100_diamond_keywords.json
+/test_diag.html
+/pages_dev_index.html
+*.zip
+*.md
