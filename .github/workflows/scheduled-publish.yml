@@ -1,0 +1,50 @@
+# Publishes scheduled articles (3 a day, times in schedule_manifest.json).
+# Every hour it runs publish_scheduler.py; when a post is due it commits and pushes,
+# Cloudflare Workers Builds deploys the push, then IndexNow is pinged.
+name: Scheduled publishing
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scheduled-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Release due articles
+        run: python publish_scheduler.py --urls-out "$RUNNER_TEMP/published.txt"
+
+      - name: Commit and push
+        id: push
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No article due this hour."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish scheduled article(s) $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Ping IndexNow after Cloudflare deploys
+        if: steps.push.outputs.pushed == 'true'
+        run: |
+          sleep 240
+          python publish_scheduler.py --ping-file "$RUNNER_TEMP/published.txt"

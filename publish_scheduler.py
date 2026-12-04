@@ -1,16 +1,26 @@
 # -*- coding: utf-8 -*-
-import json, datetime, os, sys, urllib.request, urllib.parse
+# Scheduled publisher. Runs hourly from .github/workflows/scheduled-publish.yml:
+# releases every manifest item whose scheduled_publish_utc has passed AND that has a
+# full master draft, links it from its category hub, the home page and feed.xml,
+# then the workflow commits and pushes (Cloudflare Workers Builds deploys the push).
+#
+#   python publish_scheduler.py                       publish due posts + ping IndexNow
+#   python publish_scheduler.py --urls-out FILE       publish due posts, write URLs, no ping
+#   python publish_scheduler.py --ping-file FILE      only ping IndexNow for URLs in FILE
+import json, datetime, os, re, sys, html as html_lib, urllib.request, urllib.parse
 sys.stdout.reconfigure(encoding='utf-8')
 
 BASE_URL = "https://beautyfeetnow.com"
+HOME_CARD_LIMIT = None  # set a number to cap the home "Latest" list
 
-# Import master content hub
+# Import master content hub. Without it nothing is published: the fallback template
+# in generate_article_html would otherwise ship thin placeholder pages.
 try:
     from master_content_hub import get_all_drafts
     MASTER_DRAFTS = get_all_drafts()
 except Exception as e:
-    print(f"Warning: could not import master_content_hub: {e}")
-    MASTER_DRAFTS = {}
+    print(f"ERROR: could not import master_content_hub: {e}")
+    MASTER_DRAFTS = None
 
 def load_data():
     with open('schedule_manifest.json', 'r', encoding='utf-8') as f:
@@ -67,7 +77,8 @@ def update_sitemap(new_slugs):
 def generate_article_html(item, meta):
     """Generates complete, medical-grade, semantically structured article HTML."""
     slug = item['slug']
-    title = item['title']
+    # The written draft's title matches its content; the manifest title is keyword Title Case.
+    title = (MASTER_DRAFTS or {}).get(slug, {}).get('title') or item['title']
     cat_slug = item['category_slug']
     cat_name = item['macro_context']
     today_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00")
@@ -207,6 +218,7 @@ def generate_article_html(item, meta):
   window.dataLayer = window.dataLayer || [];
   function gtag(){{dataLayer.push(arguments);}}
   gtag('js', new Date());
+  gtag('config', 'GTM-WM5WJX4Z');
   gtag('config', 'G-P46YK8P571');
 </script>
 
@@ -406,30 +418,126 @@ document.getElementById('navToggle').addEventListener('click', function() {{
         f.write(html)
     print(f"  [PUBLISHED] Generated {slug}/index.html ({len(html.split())} words)")
 
-def main():
+def _short(text, limit=170):
+    text = re.sub(r'<[^>]+>', '', text or '').strip()
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(' ', 1)[0].rstrip(',.;:') + '…'
+
+def _card_html(item, heading_tag, img_size, now):
+    draft = MASTER_DRAFTS.get(item['slug'], {})
+    title = html_lib.escape(draft.get('title') or item['title'])
+    desc = html_lib.escape(_short(draft.get('direct_answer', '')))
+    img = (draft.get('pbox') or {}).get('img') or '/assets/images/products/own-harmony-cr900.webp'
+    tag = html_lib.escape(item.get('archetype') or item.get('macro_context') or 'Clinical Guide')
+    return f"""
+        <li>
+          <article class="card">
+            <span class="card-pic">
+              <img src="{img}" alt="{title}" width="{img_size}" height="{img_size}" loading="lazy" decoding="async" style="border-radius:6px;object-fit:cover;">
+            </span>
+            <div class="card-body">
+              <span class="tag">{tag}</span>
+              <{heading_tag}><a href="/{item['slug']}/">{title}</a></{heading_tag}>
+              <p>{desc}</p>
+              <time datetime="{now.strftime('%Y-%m-%d')}">Updated {now.strftime('%B')} {now.day}, {now.year}</time>
+            </div>
+          </article>
+        </li>
+"""
+
+def add_card(page_path, item, heading_tag, img_size, now, limit=None):
+    """Prepends a card for item to the first <ul class="cards"> list of page_path."""
+    if not os.path.exists(page_path):
+        print(f"  [WARN] {page_path} not found, card not added")
+        return
+    with open(page_path, 'r', encoding='utf-8') as f:
+        page = f.read()
+    start = page.find('<ul class="cards">')
+    if start == -1:
+        print(f"  [WARN] no card list in {page_path}")
+        return
+    end = page.find('</ul>', start)
+    block = page[start:end]
+    if f'href="/{item["slug"]}/"' in block:
+        return
+    head = '<ul class="cards">'
+    block = head + _card_html(item, heading_tag, img_size, now) + block[len(head):]
+    if limit:
+        items = re.findall(r'\s*<li>.*?</li>\s*', block, flags=re.DOTALL)
+        while len(items) > limit:
+            block = block.replace(items[-1], '\n', 1)
+            items.pop()
+    page = page[:start] + block + page[end:]
+    with open(page_path, 'w', encoding='utf-8') as f:
+        f.write(page)
+
+def add_feed_item(item, now):
+    if not os.path.exists('feed.xml'):
+        return
+    with open('feed.xml', 'r', encoding='utf-8') as f:
+        feed = f.read()
+    url = f"{BASE_URL}/{item['slug']}/"
+    if url in feed:
+        return
+    draft = MASTER_DRAFTS.get(item['slug'], {})
+    entry = f"""    <item>
+      <title>{html_lib.escape(draft.get('title') or item['title'])}</title>
+      <link>{url}</link>
+      <description>{html_lib.escape(_short(draft.get('direct_answer', ''), 300))}</description>
+      <pubDate>{now.strftime('%a, %d %b %Y %H:%M:%S GMT')}</pubDate>
+    </item>
+"""
+    feed = feed.replace('    <item>', entry + '    <item>', 1) if '    <item>' in feed else feed.replace('  </channel>', entry + '  </channel>', 1)
+    with open('feed.xml', 'w', encoding='utf-8') as f:
+        f.write(feed)
+
+def main(urls_out=None, ping=True):
     print(f"[{datetime.datetime.now(datetime.timezone.utc).isoformat()}] Running Autonomous Content Publisher...")
+    if not MASTER_DRAFTS:
+        sys.exit("No master drafts loaded; refusing to publish placeholder pages.")
     manifest, topical_dict = load_data()
     now = datetime.datetime.now(datetime.timezone.utc)
-    
+
     published_now = []
     for item in manifest:
-        if item['status'] == 'scheduled':
-            scheduled_dt = datetime.datetime.fromisoformat(item['scheduled_publish_utc'].replace("Z", "+00:00"))
-            if scheduled_dt <= now:
-                meta = topical_dict[item['id']]
-                generate_article_html(item, meta)
-                item['status'] = 'published'
-                item['published_at_utc'] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
-                published_now.append(item['slug'])
-    
+        if item['status'] != 'scheduled':
+            continue
+        if item['slug'] not in MASTER_DRAFTS:
+            print(f"  [SKIP] {item['slug']}: no full draft yet")
+            continue
+        scheduled_dt = datetime.datetime.fromisoformat(item['scheduled_publish_utc'].replace("Z", "+00:00"))
+        if scheduled_dt <= now:
+            meta = topical_dict[item['id']]
+            generate_article_html(item, meta)
+            add_card(f"{item['category_slug']}/index.html", item, 'h2', 120, now)
+            add_card('index.html', item, 'h3', 88, now, limit=HOME_CARD_LIMIT)
+            add_feed_item(item, now)
+            item['status'] = 'published'
+            item['published_at_utc'] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+            published_now.append(item['slug'])
+
+    urls = [f"{BASE_URL}/{slug}/" for slug in published_now]
     if published_now:
         with open('schedule_manifest.json', 'w', encoding='utf-8') as f:
             json.dump(manifest, f, indent=2, ensure_ascii=False)
         update_sitemap(published_now)
-        ping_indexnow([f"{BASE_URL}/{slug}/" for slug in published_now])
+        if ping:
+            ping_indexnow(urls)
         print(f"Successfully released {len(published_now)} scheduled articles!")
     else:
         print("No articles currently due for release.")
+    if urls_out:
+        with open(urls_out, 'w', encoding='utf-8') as f:
+            f.write('\n'.join(urls))
 
 if __name__ == "__main__":
-    main()
+    args = sys.argv[1:]
+    if '--ping-file' in args:
+        path = args[args.index('--ping-file') + 1]
+        with open(path, encoding='utf-8') as f:
+            ping_indexnow([u.strip() for u in f if u.strip()])
+    elif '--urls-out' in args:
+        main(urls_out=args[args.index('--urls-out') + 1], ping=False)
+    else:
+        main()
