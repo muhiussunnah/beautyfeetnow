@@ -56,7 +56,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "3-Way Material Comparison",
     "scheduled_publish_utc": "2026-12-05T18:25:43Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-05T22:19:23Z"
   },
   {
     "id": 69,
@@ -67,7 +68,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-05T20:41:07Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-05T22:19:23Z"
   },
   {
     "id": 12,
