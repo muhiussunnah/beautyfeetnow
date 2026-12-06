@@ -1,0 +1,74 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/why-do-foot-calluses-keep-coming-back-infographic.webp",
+ "slug": "why-do-foot-calluses-keep-coming-back",
+ "kicker": "Recurring calluses",
+ "title": "Why foot calluses keep coming back",
+ "subtitle": "A callus is skin's response to pressure or rubbing. File it off and keep the pressure, and it tends to return.",
+ "hero": {
+  "value": "26%",
+  "label": "Drop in peak pressure under forefoot calluses after specialists removed them, in 17 people with diabetes",
+  "note": "Young et al., Diabetic Medicine, 1992"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The callus cycle",
+   "icon": "layers",
+   "items": [
+    {"title": "Pressure or rubbing", "text": "Tight shoes, foot shape or how you walk load one spot.", "icon": "alert"},
+    {"title": "Thick skin forms", "text": "The skin builds a callus where the pressure lands.", "icon": "shield"},
+    {"title": "You file it down", "text": "The thick skin goes, but the pressure stays.", "icon": "tool"},
+    {"title": "It comes back", "text": "Calluses can return any time the cause remains.", "icon": "clock"}
+   ],
+   "note": "NHS, AAD and Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "Filing alone vs fixing the cause",
+   "icon": "check",
+   "left": {
+    "title": "Filing alone",
+    "icon": "tool",
+    "tone": "amber",
+    "points": [
+     "Smooth skin for a while",
+     "Same shoes, same pressure",
+     "Risk of taking off too much"
+    ]
+   },
+   "right": {
+    "title": "Fix the cause too",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Shoes that fit, worn with socks",
+     "Cushioned insoles or pads",
+     "Daily moisturizer"
+    ]
+   },
+   "note": "Cleveland Clinic, NHS and AAD. Most calluses fade once the pressure stops (AAD)."
+  },
+  {
+   "type": "fact",
+   "icon": "drop",
+   "tone": "blue",
+   "title": "Moisturize every day",
+   "text": "The AAD suggests a moisturizer with urea, salicylic acid or ammonium lactate to gradually soften hard calluses."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a clinician if",
+   "text": "You have diabetes or poor circulation, it bleeds or has pus, the pain is severe, or it is no better after 3 weeks of home care (NHS, Cleveland Clinic)."
+  }
+ ],
+ "sources": [
+  "Young MJ et al., Diabetic Medicine, 1992",
+  "Cleveland Clinic: Corns and Calluses",
+  "NHS: Corns and calluses",
+  "American Academy of Dermatology",
+  "Freeman DB, American Family Physician, 2002"
+ ]
+}

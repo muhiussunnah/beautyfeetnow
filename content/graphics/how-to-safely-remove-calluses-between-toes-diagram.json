@@ -1,0 +1,52 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-safely-remove-calluses-between-toes-diagram.webp",
+ "slug": "how-to-safely-remove-calluses-between-toes",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Between the toes",
+ "title": "Soft corn or athlete's foot?",
+ "subtitle": "Both can leave soft, white skin between the toes, but the care is different",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Soft corn",
+    "Athlete's foot"
+   ],
+   "rows": [
+    [
+     "What it is",
+     "Thick skin from pressure, softened by sweat",
+     "A fungal infection"
+    ],
+    [
+     "Main sign",
+     "A painful, soft, moist bump",
+     "Itchy white patches between toes"
+    ],
+    [
+     "First step",
+     "Ease pressure: toe spacer, lamb's wool",
+     "Pharmacy treatment; keep toes dry"
+    ],
+    [
+     "Filing?",
+     "Gently, only on unbroken skin",
+     "No. Do not file a rash"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes or poor circulation?",
+   "text": "Do not treat corns yourself. See a podiatrist or other clinician (Cleveland Clinic, NHS).",
+   "tone": "bad"
+  }
+ ],
+ "source": "AAFP review (Freeman 2002), NHS, AAD, Cleveland Clinic. Filing row: our advice"
+}

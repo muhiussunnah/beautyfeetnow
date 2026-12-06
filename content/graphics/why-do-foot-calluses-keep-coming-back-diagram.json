@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/why-do-foot-calluses-keep-coming-back-diagram.webp",
+ "slug": "why-do-foot-calluses-keep-coming-back",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Recurring calluses",
+ "title": "Calluses come back when the cause stays",
+ "subtitle": "Common causes of corns and calluses, and what may help",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "Examples", "What may help"],
+   "rows": [
+    ["Shoes", "Too narrow or tight; high heels", "Well-fitting shoes, low heel, roomy toe box"],
+    ["Socks", "No socks; socks that slip and bunch", "Socks with shoes; thick, cushioned socks"],
+    ["Foot shape", "Bunions, hammertoes, bony bumps", "Pads and cushioned insoles"],
+    ["How you walk", "Weight on the inner or outer edge", "Gait check; custom insoles"],
+    ["Ball of foot", "Pressure under the metatarsal heads", "Metatarsal pads, soft insoles"]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Filing alone:",
+   "text": "It removes thick skin, not the cause. Calluses can return any time the cause remains (Cleveland Clinic).",
+   "tone": "warn"
+  }
+ ],
+ "source": "Cleveland Clinic, NHS, AAFP review (Freeman 2002)"
+}

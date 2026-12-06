@@ -1,0 +1,87 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-use-electric-callus-remover-safely-infographic.webp",
+ "slug": "how-to-use-electric-callus-remover-safely",
+ "kicker": "Electric callus remover",
+ "title": "How to use an electric callus remover safely",
+ "subtitle": "Light pressure, short passes and a quick check of the skin. Follow your own model's manual first.",
+ "hero": {
+  "value": "3‑4",
+  "label": "Seconds at most on one spot, in Amopé's directions for its Pedi Perfect file",
+  "note": "Amopé Pedi Perfect fact sheet (maker)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Step by step",
+   "icon": "tool",
+   "items": [
+    {"title": "Check your feet", "text": "Do not file cuts, cracks, blisters or sore skin.", "icon": "eye"},
+    {"title": "Clean and dry", "text": "Use dry feet unless your model is made for wet use.", "icon": "drop"},
+    {"title": "Light passes", "text": "Light to medium pressure, 3 to 4 seconds at most per spot.", "icon": "clock"},
+    {"title": "Finish", "text": "Wipe with a damp cloth, dry well and apply a foot moisturizer.", "icon": "check"}
+   ],
+   "note": "Steps 2 to 4: Amopé Pedi Perfect fact sheet. Step 1: LONDONTOWN foot file guide."
+  },
+  {
+   "type": "table",
+   "title": "Three popular models (maker specs)",
+   "icon": "layers",
+   "columns": ["", "Speeds", "Water rating"],
+   "rows": [
+    ["Amope Wet & Dry", "1,800 / 2,200 RPM", "IPX7"],
+    ["Own Harmony CR900", "2,000 RPM", "Splash resistant"],
+    ["PRITECH 3-Roller", "1,900 / 2,200 RPM", "IPX7"]
+   ],
+   "note": "Maker specs. Rinse or use it wet only if your manual allows it."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "check",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Keep the roller moving",
+     "Turn it off now and then to check",
+     "Use your own roller head"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Press too hard",
+     "Take off too much skin",
+     "Cut or shave a callus"
+    ]
+   },
+   "note": "Amopé, Dr. Scholl's, AAD and Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, numbness or poor circulation?",
+   "text": "CDC advises people with diabetes not to remove corns or calluses themselves. Nerve damage can hide a cut or blister. See a podiatrist or other clinician."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "After filing",
+   "text": "The AAD suggests a daily moisturizer with urea, salicylic acid or ammonium lactate to keep hard skin soft."
+  }
+ ],
+ "sources": [
+  "Amopé Pedi Perfect fact sheet",
+  "Dr. Scholl's Pedi Perfect product page",
+  "American Academy of Dermatology",
+  "CDC: Diabetes and your feet",
+  "Cleveland Clinic: Corns and Calluses",
+  "LONDONTOWN: How to use a foot file"
+ ]
+}

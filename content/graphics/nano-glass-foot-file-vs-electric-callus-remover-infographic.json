@@ -1,0 +1,89 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/nano-glass-foot-file-vs-electric-callus-remover-infographic.webp",
+ "slug": "nano-glass-foot-file-vs-electric-callus-remover",
+ "kicker": "Nano glass vs electric",
+ "title": "Nano glass file or electric callus remover?",
+ "subtitle": "A glass file gives you slow, hands-on control. An electric file does more of the work. Both need a light touch.",
+ "hero": {
+  "value": "1‑2",
+  "label": "Times a week at most for foot filing, in the LONDONTOWN foot file guide",
+  "note": "LONDONTOWN: How to use a foot file"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Beauty Feet Now scores",
+   "icon": "percent",
+   "unit": "",
+   "max": 10,
+   "items": [
+    {"label": "Amope Wet & Dry (electric)", "value": 9.8, "text": "9.8", "tone": "blue"},
+    {"label": "Own Harmony CR900 (electric)", "value": 9.6, "text": "9.6", "tone": "blue"},
+    {"label": "PRITECH 3-Roller (electric)", "value": 9.4, "text": "9.4", "tone": "blue"},
+    {"label": "Bona Fide Nano Glass (manual)", "value": 9.0, "text": "9.0", "tone": "cyan"}
+   ],
+   "note": "Beauty Feet Now score, from maker specs and listings (not lab tests)."
+  },
+  {
+   "type": "compare",
+   "title": "Which fits you?",
+   "icon": "layers",
+   "left": {
+    "title": "Nano glass file",
+    "icon": "drop",
+    "tone": "cyan",
+    "points": [
+     "Small areas and touch-ups",
+     "No charging or rollers",
+     "You want full hand control"
+    ]
+   },
+   "right": {
+    "title": "Electric remover",
+    "icon": "spark",
+    "tone": "blue",
+    "points": [
+     "Larger areas of thick skin",
+     "Less effort from your hand",
+     "Fine with charging and rollers"
+    ]
+   },
+   "note": "Our view, based on maker specs and the LONDONTOWN guide."
+  },
+  {
+   "type": "steps",
+   "title": "Using either tool",
+   "icon": "tool",
+   "items": [
+    {"title": "Check the skin", "text": "Never file cuts, blisters or wounds.", "icon": "eye"},
+    {"title": "Light pressure", "text": "Electric: 3 to 4 seconds at most per spot (Amopé).", "icon": "clock"},
+    {"title": "Stop early", "text": "Don't take off too much skin.", "icon": "alert"},
+    {"title": "Clean the tool", "text": "Warm water and mild soap, then air-dry.", "icon": "drop"}
+   ],
+   "note": "LONDONTOWN, Amopé Pedi Perfect fact sheet, AAD."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, numbness or poor circulation?",
+   "text": "Skip home filing with either tool. Cleveland Clinic and CDC advise against treating corns or calluses yourself. See a podiatrist."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Glass can break",
+   "text": "A glass file has no batteries or rollers to replace, but it can chip or break if dropped on a hard floor."
+  }
+ ],
+ "sources": [
+  "Maker specs: Bona Fide, Amope, Own Harmony, PRITECH",
+  "LONDONTOWN: How to use a foot file",
+  "Amopé Pedi Perfect fact sheet",
+  "American Academy of Dermatology",
+  "Cleveland Clinic: Corns and Calluses",
+  "CDC: Diabetes and your feet"
+ ]
+}

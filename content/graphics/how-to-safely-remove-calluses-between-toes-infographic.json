@@ -1,0 +1,88 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-safely-remove-calluses-between-toes-infographic.webp",
+ "slug": "how-to-safely-remove-calluses-between-toes",
+ "kicker": "Between the toes",
+ "title": "Calluses and soft corns between the toes",
+ "subtitle": "Ease the pressure first, keep the skin dry, and file only gently. Some people should see a clinician instead.",
+ "hero": {
+  "value": "4‑5",
+  "label": "Soft corns most often form between the 4th and 5th toes",
+  "note": "AAFP review, Freeman 2002"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Gentle home care",
+   "icon": "check",
+   "items": [
+    {"title": "Wash and dry", "text": "Dab the skin between your toes dry after washing.", "icon": "drop"},
+    {"title": "Ease the pressure", "text": "A toe spacer or a little lamb's wool between the toes.", "icon": "layers"},
+    {"title": "Roomy shoes", "text": "Avoid shoes that are too narrow or pointed.", "icon": "shield"},
+    {"title": "File gently", "text": "Only thick, unbroken skin. Do not take off too much.", "icon": "tool"}
+   ],
+   "note": "NHS, AAFP review, Cleveland Clinic and AAD."
+  },
+  {
+   "type": "table",
+   "title": "Which tool between the toes?",
+   "icon": "tool",
+   "columns": ["Tool", "Our take"],
+   "rows": [
+    ["Emery board", "Narrow; Cleveland Clinic lists it for corns"],
+    ["Nano glass file", "Gentle, precise filing (LONDONTOWN)"],
+    ["Electric roller", "Hard to control in a narrow gap"],
+    ["Razor or blade", "Never (Cleveland Clinic)"]
+   ],
+   "note": "Our view, based on the sources named in each row."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a clinician?",
+   "icon": "alert",
+   "left": {
+    "title": "Try at home",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Mild thick skin, no broken skin",
+     "No diabetes or circulation problems",
+     "Getting better with care"
+    ]
+   },
+   "right": {
+    "title": "See a clinician",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes or poor circulation",
+     "Bleeding, pus or severe pain",
+     "No better after 3 weeks"
+    ]
+   },
+   "note": "NHS and Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Acid corn plasters",
+   "text": "US label rules say not to use them on irritated, infected or reddened skin, or if you have diabetes or poor blood circulation (21 CFR 358.550)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Itchy white patches between the toes?",
+   "text": "That is a main sign of athlete's foot, a fungal infection (NHS). Do not file it. Ask a pharmacist or doctor."
+  }
+ ],
+ "sources": [
+  "Freeman DB, American Family Physician, 2002",
+  "NHS: Corns and calluses; Athlete's foot",
+  "Cleveland Clinic: Corns and Calluses",
+  "American Academy of Dermatology",
+  "21 CFR 358.550 (Cornell LII)",
+  "LONDONTOWN: How to use a foot file"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-use-electric-callus-remover-safely-diagram.webp",
+ "slug": "how-to-use-electric-callus-remover-safely",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Electric callus remover",
+ "title": "Five careful steps with an electric callus remover",
+ "subtitle": "Light passes, short time on each spot, and stop before you take off too much skin",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Check",
+     "text": "Skip cuts, cracks, blisters or sore skin."
+    },
+    {
+     "title": "Prepare",
+     "text": "Clean, dry feet, unless your model is made for wet use."
+    },
+    {
+     "title": "Glide",
+     "text": "Keep it moving: 3 to 4 seconds at most per spot."
+    },
+    {
+     "title": "Look",
+     "text": "Turn it off now and then to check the skin."
+    },
+    {
+     "title": "Finish",
+     "text": "Wipe, dry and apply a foot moisturizer."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Any foot file:",
+   "text": "Don't take off too much skin. It can cause bleeding and infection (AAD).",
+   "tone": "gray"
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes, numbness or poor circulation?",
+   "text": "Do not remove calluses yourself. See a podiatrist or other clinician (CDC, Cleveland Clinic).",
+   "tone": "bad"
+  }
+ ],
+ "source": "Amopé Pedi Perfect fact sheet (maker), Dr. Scholl's, AAD, CDC, Cleveland Clinic, LONDONTOWN"
+}

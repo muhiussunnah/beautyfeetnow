@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/nano-glass-foot-file-vs-electric-callus-remover-diagram.webp",
+ "slug": "nano-glass-foot-file-vs-electric-callus-remover",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Nano glass vs electric",
+ "title": "Nano glass file vs electric callus remover",
+ "subtitle": "Maker specs for our picks, plus published guidance",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["", "Nano glass file", "Electric callus remover"],
+   "rows": [
+    ["Power", "Manual, no batteries", "Rechargeable, 45 to 120 min listed"],
+    ["Speed", "Your own hand", "1,800 to 2,200 RPM listed"],
+    ["Surface", "Etched tempered glass", "Replaceable mineral rollers"],
+    ["Wet or dry", "Wet or dry", "Depends on model: IPX7 or splash only"],
+    ["Upkeep", "Rinse; maker says it does not dull", "Charge it; replace rollers"]
+   ],
+   "highlight": []
+  },
+  {
+   "type": "callout",
+   "label": "Either tool:",
+   "text": "File gently and don't take off too much skin (AAD). Diabetes or poor circulation? See a clinician first.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Maker specs (Bona Fide, Amope, Own Harmony, PRITECH), LONDONTOWN, AAD, Cleveland Clinic"
+}
