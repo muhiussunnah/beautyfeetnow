@@ -1,0 +1,118 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-often-should-you-use-a-foot-massager-infographic.webp",
+ "slug": "how-often-should-you-use-a-foot-massager",
+ "kicker": "How often to use a foot massager",
+ "title": "How often should you use a foot massager?",
+ "subtitle": "Maker manuals set the limits. Here is what they say, a simple routine, and when to skip a session.",
+ "hero": {
+  "value": "2",
+  "label": "Sessions a day at most in the RENPHO manual (once or twice), at 15 or 30 minutes each",
+  "note": "RENPHO RF-FM059 user manual"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "The numbers in the manuals",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "15",
+     "label": "Most minutes at a time on the HoMedics Air Pro",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "30",
+     "label": "Most minutes at any one time on the RENPHO",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "Low",
+     "label": "Where both units start air and kneading",
+     "icon": "layers",
+     "tone": "navy"
+    }
+   ],
+   "note": "HoMedics FMS-350H and RENPHO RF-FM059 manuals. Neither sets a weekly limit."
+  },
+  {
+   "type": "steps",
+   "title": "A simple session",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Sit down, socks on",
+     "text": "Both manuals say to use it only while seated.",
+     "icon": "check"
+    },
+    {
+     "title": "Start on low",
+     "text": "Both units start air and kneading at the low setting.",
+     "icon": "layers"
+    },
+    {
+     "title": "Heat only if you can feel it",
+     "text": "Makers warn against heat over numb skin or poor circulation.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Let the timer end it",
+     "text": "HoMedics shuts off at 15 minutes. RENPHO offers 15 or 30.",
+     "icon": "clock"
+    }
+   ],
+   "note": "HoMedics and RENPHO instruction manuals."
+  },
+  {
+   "type": "compare",
+   "title": "Use it or skip it?",
+   "icon": "shield",
+   "left": {
+    "title": "Fine to use",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Tired or achy feet",
+     "Seated, with socks on",
+     "Within the timer limit",
+     "Well before bedtime"
+    ]
+   },
+   "right": {
+    "title": "Skip it",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Swollen or inflamed areas",
+     "Rash, soreness or pain",
+     "In bed or unattended",
+     "One leg swollen and painful"
+    ]
+   },
+   "note": "HoMedics and RENPHO manuals; NHS (DVT)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Heel pain? A massager is an extra",
+   "text": "For plantar fasciitis, American Family Physician says treatment should start with stretching, ice massage and anti-inflammatory medicine. Cleveland Clinic suggests ice for 10 to 15 minutes, twice a day."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Ask a clinician first",
+   "text": "See your clinician before using a foot massager if you have diabetes, poor circulation or numbness, are pregnant, or have had a blood clot. HoMedics does not recommend its massager for people with diabetes."
+  }
+ ],
+ "sources": [
+  "HoMedics FMS-350H manual",
+  "RENPHO RF-FM059 manual",
+  "American Family Physician (2019): Plantar fasciitis",
+  "Cleveland Clinic: Plantar fasciitis",
+  "NHS: Deep vein thrombosis"
+ ]
+}

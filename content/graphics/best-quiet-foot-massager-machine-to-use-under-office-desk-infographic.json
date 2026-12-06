@@ -1,0 +1,117 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/best-quiet-foot-massager-machine-to-use-under-office-desk-infographic.webp",
+ "slug": "best-quiet-foot-massager-machine-to-use-under-office-desk",
+ "kicker": "Under-desk foot massagers",
+ "title": "Using a foot massager under your desk",
+ "subtitle": "What to check before you buy one for your desk, how to use it safely at work, and why getting up and moving still matters.",
+ "hero": {
+  "value": "1",
+  "label": "Hour or so: how often to get up and move around when you sit for long periods",
+  "note": "NHS: Deep vein thrombosis (DVT)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Before you buy one for work",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Measure under your desk",
+     "text": "Makers here don't list unit height. Compare with the listing.",
+     "icon": "layers"
+    },
+    {
+     "title": "Look for a remote",
+     "text": "Miko lists 2 wireless remotes. RENPHO lists a handheld remote.",
+     "icon": "check"
+    },
+    {
+     "title": "Check the auto shut-off",
+     "text": "HoMedics stops at 15 minutes. RENPHO offers 15 or 30.",
+     "icon": "clock"
+    },
+    {
+     "title": "Read reviews for noise",
+     "text": "None of the five makers here lists a noise level.",
+     "icon": "info"
+    }
+   ],
+   "note": "Maker specs and the HoMedics and RENPHO manuals."
+  },
+  {
+   "type": "stats",
+   "title": "What the makers list",
+   "icon": "info",
+   "items": [
+    {
+     "value": "15",
+     "label": "Minutes at most per use on the HoMedics Air Pro",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "30",
+     "label": "Minutes at most per use on the RENPHO",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "30W",
+     "label": "Rated power of the RENPHO RF-FM059",
+     "icon": "spark",
+     "tone": "navy"
+    }
+   ],
+   "note": "HoMedics FMS-350H and RENPHO RF-FM059 manuals."
+  },
+  {
+   "type": "compare",
+   "title": "At your desk: do and don't",
+   "icon": "alert",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Stay seated while you use it",
+     "Wear socks",
+     "Let the timer end the session",
+     "Unplug it when you step away"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Stand on it",
+     "Leave it on while unattended",
+     "Block its air openings",
+     "Cover it with a blanket"
+    ]
+   },
+   "note": "HoMedics and RENPHO manuals."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "One leg swollen and painful?",
+   "text": "Swelling and throbbing pain in one leg, with red or darker skin, can be signs of a blood clot (DVT). Don't massage it. Get urgent medical help, and call 911 for chest pain or trouble breathing."
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Ask first if this is you",
+   "text": "With diabetes, poor circulation or numbness, see your clinician before using a foot massager. HoMedics does not recommend its massager for people with diabetes."
+  }
+ ],
+ "sources": [
+  "NHS: Deep vein thrombosis (DVT)",
+  "HoMedics FMS-350H manual",
+  "RENPHO RF-FM059 manual",
+  "Maker specs as listed"
+ ]
+}

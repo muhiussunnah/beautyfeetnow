@@ -1,0 +1,62 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/why-do-feet-burn-at-night-causes-and-relief-diagram.webp",
+ "slug": "why-do-feet-burn-at-night-causes-and-relief",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Burning feet at night",
+ "title": "Burning feet at night: possible causes and next steps",
+ "subtitle": "From Cleveland Clinic, NIDDK and NHS guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Possible cause",
+    "Clues",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Diabetes nerve damage",
+     "Burning, tingling, numbness",
+     "Foot exam by a doctor (NIDDK)"
+    ],
+    [
+     "Low vitamin B12",
+     "Can cause nerve damage",
+     "Blood test (NIDDK, NHS)"
+    ],
+    [
+     "Underactive thyroid",
+     "Weight gain, dry skin, fatigue",
+     "Blood test (NIDDK, CC)"
+    ],
+    [
+     "Athlete's foot",
+     "Itchy, flaky skin between toes",
+     "Pharmacy antifungal (NHS)"
+    ],
+    [
+     "Erythromelalgia (rare)",
+     "Red, hot skin; night flares",
+     "Cool, not ice; see a doctor (CC)"
+    ],
+    [
+     "Tarsal tunnel syndrome",
+     "A pressed nerve at the ankle",
+     "See a podiatrist (CC)"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "See a doctor:",
+   "text": "if burning lasts, gets worse or home care doesn't help (Cleveland Clinic). Get urgent care if symptoms start suddenly or a foot wound won't heal (NHS).",
+   "tone": "warn"
+  }
+ ],
+ "source": "Cleveland Clinic (burning feet syndrome; erythromelalgia), NIDDK (peripheral neuropathy), NHS (peripheral neuropathy; athlete's foot)"
+}

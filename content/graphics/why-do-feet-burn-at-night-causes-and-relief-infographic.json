@@ -1,0 +1,96 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/why-do-feet-burn-at-night-causes-and-relief-infographic.webp",
+ "slug": "why-do-feet-burn-at-night-causes-and-relief",
+ "kicker": "Burning feet at night",
+ "title": "Why do feet burn at night?",
+ "subtitle": "Nerve damage from diabetes is a common cause, but there are others. Here is what may help tonight, and when to see a doctor.",
+ "hero": {
+  "value": "1/2",
+  "label": "Up to half of people with diabetes have peripheral neuropathy, and its symptoms are often worse at night",
+  "note": "NIDDK: Peripheral neuropathy"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "What may help tonight",
+   "icon": "moon",
+   "items": [
+    {
+     "title": "Soak in cool water",
+     "text": "At least 15 minutes. Cold water isn't recommended.",
+     "icon": "drop"
+    },
+    {
+     "title": "Keep heat away",
+     "text": "No heating pads or hot water bottles on your feet.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Raise your feet",
+     "text": "Prop up your legs and feet while you rest.",
+     "icon": "layers"
+    },
+    {
+     "title": "Cool the bedroom",
+     "text": "A fan by the bed may ease erythromelalgia flares.",
+     "icon": "moon"
+    },
+    {
+     "title": "Skip massager heat",
+     "text": "HoMedics says not to use heat on skin that can't feel it.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Cleveland Clinic (burning feet; erythromelalgia), NIDDK, HoMedics manual."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {
+     "value": "15+",
+     "label": "Minutes of cool soaking for short-term relief",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "1x",
+     "label": "Foot exam a year, at least, if you have diabetes",
+     "icon": "eye",
+     "tone": "cyan"
+    },
+    {
+     "value": "Daily",
+     "label": "Foot checks for problems if you have diabetes",
+     "icon": "check",
+     "tone": "navy"
+    }
+   ],
+   "note": "Cleveland Clinic (burning feet syndrome); NIDDK."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Get urgent help",
+   "text": "The NHS says to get urgent care if nerve symptoms start suddenly, or if a foot wound is not healing, has pus, or has hot, swollen or red skin around it."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "See a doctor if it lasts",
+   "text": "Cleveland Clinic says to see a podiatrist or neurologist if the burning lasts, gets worse or home care does not help. Untreated diabetes can damage your nerves for good."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Burning feet syndrome",
+  "Cleveland Clinic: Erythromelalgia",
+  "NIDDK: Peripheral neuropathy",
+  "NIDDK: Diabetes and foot problems",
+  "NHS: Peripheral neuropathy",
+  "HoMedics FMS-350H manual"
+ ]
+}

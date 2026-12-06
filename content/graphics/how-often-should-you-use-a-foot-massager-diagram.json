@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-often-should-you-use-a-foot-massager-diagram.webp",
+ "slug": "how-often-should-you-use-a-foot-massager",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "How often to use a foot massager",
+ "title": "How long and how often: what two maker manuals say",
+ "subtitle": "HoMedics Shiatsu Air Pro (FMS-350H) and RENPHO RF-FM059 instruction manuals",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Manual says", "HoMedics Air Pro", "RENPHO RF-FM059"],
+   "rows": [
+    ["Most minutes at a time", "15", "30"],
+    ["Auto shut-off", "15 minutes", "15 or 30 minutes"],
+    ["Sessions a day", "Not listed", "One or two"],
+    ["Days a week", "Not listed", "Not listed"],
+    ["Starting setting", "Low", "Low"],
+    ["Before bed", "Don't use it", "Not listed"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Skip it or ask first:",
+   "text": "Never use it on swollen or inflamed areas. Stop if it hurts. Diabetes, poor circulation or numbness? See your clinician first.",
+   "tone": "warn"
+  }
+ ],
+ "source": "HoMedics FMS-350H instruction manual; RENPHO RF-FM059 user manual"
+}

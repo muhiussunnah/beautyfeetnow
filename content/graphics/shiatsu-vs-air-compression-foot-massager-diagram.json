@@ -1,0 +1,42 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/shiatsu-vs-air-compression-foot-massager-diagram.webp",
+ "slug": "shiatsu-vs-air-compression-foot-massager",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Shiatsu vs air compression",
+ "title": "Kneading nodes vs squeezing air bags",
+ "subtitle": "How each works and how you control it, from the HoMedics and RENPHO manuals and maker specs",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Shiatsu (kneading nodes)",
+    "tone": "ok",
+    "points": [
+     "Rotating nodes knead the soles",
+     "Low, medium and high settings",
+     "Can run without air on both units",
+     "Firm nodes can feel sharp on tender heels"
+    ]
+   },
+   "right": {
+    "title": "Air compression (air bags)",
+    "tone": "ok",
+    "points": [
+     "Air pressure squeezes the feet",
+     "Low, medium and high settings",
+     "Can run without kneading on both units",
+     "Air level sets how firmly it squeezes"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "No clear winner:",
+   "text": "We found no study showing one type is better for foot pain or swelling. Many machines combine both. With diabetes, poor circulation or numbness, see your clinician before using either type.",
+   "tone": "warn"
+  }
+ ],
+ "source": "HoMedics FMS-350H manual; RENPHO RF-FM059 manual; maker specs as listed (TISSCARE)"
+}

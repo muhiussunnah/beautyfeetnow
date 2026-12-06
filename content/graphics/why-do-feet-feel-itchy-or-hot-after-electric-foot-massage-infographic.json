@@ -1,0 +1,105 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/why-do-feet-feel-itchy-or-hot-after-electric-foot-massage-infographic.webp",
+ "slug": "why-do-feet-feel-itchy-or-hot-after-electric-foot-massage",
+ "kicker": "Itchy or hot feet after a massage",
+ "title": "Feet itchy or hot after a foot massage?",
+ "subtitle": "Warmth often comes from the heat setting. Itching has many common causes. Here is what to try, and when to see a doctor.",
+ "hero": {
+  "value": "15+",
+  "label": "Minutes to soak burning feet in cool, not cold, water",
+  "note": "Cleveland Clinic: Burning feet syndrome"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "If your feet itch or burn afterward",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Turn the heat off",
+     "text": "Both units let you run the massage without heat.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Cool them gently",
+     "text": "Soak in cool water. Cold water isn't recommended.",
+     "icon": "drop"
+    },
+    {
+     "title": "Try not to scratch",
+     "text": "Dermatologists advise against scratching an itch.",
+     "icon": "alert"
+    },
+    {
+     "title": "Moisturize dry skin",
+     "text": "Use generous amounts of moisturizer.",
+     "icon": "check"
+    },
+    {
+     "title": "Check between your toes",
+     "text": "Itchy white patches there can mean athlete's foot.",
+     "icon": "eye"
+    }
+   ],
+   "note": "Cleveland Clinic, AAD, NHS, HoMedics and RENPHO manuals."
+  },
+  {
+   "type": "compare",
+   "title": "Try at home or see a doctor?",
+   "icon": "shield",
+   "left": {
+    "title": "Try at home first",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Warmth while the heat is on",
+     "Mild itch from dry skin",
+     "Itchy toes: pharmacy antifungal",
+     "Wear clean cotton socks"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Burning that lasts or gets worse",
+     "Symptoms that appear suddenly",
+     "Foot or leg hot, painful and red",
+     "Athlete's foot and diabetes"
+    ]
+   },
+   "note": "Cleveland Clinic (burning feet); NHS (athlete's foot; peripheral neuropathy)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Rash, soreness or pain? Stop",
+   "text": "HoMedics says to stop using its massager and consult your physician if soreness, rash or pain occurs. It also says never to use it on swollen or inflamed areas or skin eruptions."
+  },
+  {
+   "type": "fact",
+   "icon": "thermo",
+   "tone": "blue",
+   "title": "Red, burning, hot feet? Skip the ice",
+   "text": "Erythromelalgia is a rare condition that causes burning, red, hot skin, often in the feet. Cleveland Clinic says ice baths can make it worse. Heat and warm rooms can trigger flares."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Numb feet can't warn you",
+   "text": "NIDDK says nerve damage from diabetes can let you burn your feet without knowing. With diabetes, poor circulation or numbness, see your clinician before using a heated massager."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Burning feet syndrome",
+  "Cleveland Clinic: Erythromelalgia",
+  "NHS: Athlete's foot; Peripheral neuropathy",
+  "AAD: Itchy skin",
+  "NIDDK: Diabetes and foot problems",
+  "HoMedics FMS-350H and RENPHO RF-FM059 manuals"
+ ]
+}

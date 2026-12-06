@@ -1,0 +1,92 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/shiatsu-vs-air-compression-foot-massager-infographic.webp",
+ "slug": "shiatsu-vs-air-compression-foot-massager",
+ "kicker": "Shiatsu vs air compression",
+ "title": "Shiatsu or air compression foot massager?",
+ "subtitle": "One kneads with rotating nodes, the other squeezes with air bags. Many machines do both. Here is how to choose.",
+ "hero": {
+  "value": "3/6",
+  "label": "Electric foot massagers in our guides whose makers list both kneading nodes and air compression",
+  "note": "Our count from maker specs: Miko, RENPHO and HoMedics list both"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "How they differ",
+   "icon": "layers",
+   "left": {
+    "title": "Shiatsu nodes",
+    "icon": "check",
+    "tone": "blue",
+    "points": [
+     "Rotating nodes knead the soles",
+     "Kneading level sets the pressure",
+     "Firm nodes can feel sharp",
+     "Low, medium, high settings"
+    ]
+   },
+   "right": {
+    "title": "Air compression",
+    "icon": "check",
+    "tone": "cyan",
+    "points": [
+     "Air bags squeeze the foot",
+     "Air level sets the squeeze",
+     "Can run with kneading off",
+     "Low, medium, high settings"
+    ]
+   },
+   "note": "HoMedics FMS-350H and RENPHO RF-FM059 manuals; TISSCARE listing."
+  },
+  {
+   "type": "steps",
+   "title": "How to choose",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Want to switch between them?",
+     "text": "HoMedics runs air only, kneading only or both.",
+     "icon": "layers"
+    },
+    {
+     "title": "Sensitive heels?",
+     "text": "Start on low. Firm nodes can feel sharp at first.",
+     "icon": "alert"
+    },
+    {
+     "title": "Want heat?",
+     "text": "On both units, heat runs only with air or kneading on.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Check the timer",
+     "text": "HoMedics stops at 15 minutes. RENPHO offers 15 or 30.",
+     "icon": "clock"
+    }
+   ],
+   "note": "HoMedics and RENPHO manuals; maker listings."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "No study picks a winner",
+   "text": "We found no study comparing shiatsu and air compression home foot massagers for pain or swelling. For plantar fasciitis, American Family Physician lists stretching, ice massage and anti-inflammatory medicine first."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes or numb feet? Ask first",
+   "text": "HoMedics does not recommend its air and kneading massager for people with diabetes. NIDDK says nerve damage can hide blisters and burns. See your clinician before using either type."
+  }
+ ],
+ "sources": [
+  "HoMedics FMS-350H manual",
+  "RENPHO RF-FM059 manual",
+  "Maker specs as listed",
+  "American Family Physician (2019): Plantar fasciitis",
+  "NIDDK: Diabetes and foot problems"
+ ]
+}

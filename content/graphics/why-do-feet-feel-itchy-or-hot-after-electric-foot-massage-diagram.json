@@ -1,0 +1,62 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/why-do-feet-feel-itchy-or-hot-after-electric-foot-massage-diagram.webp",
+ "slug": "why-do-feet-feel-itchy-or-hot-after-electric-foot-massage",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Itchy or hot feet after a massage",
+ "title": "Warm, itchy or burning feet: causes and a first step",
+ "subtitle": "Possible causes from published guidance and maker manuals, not a diagnosis",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Possible cause",
+    "Clues",
+    "First step"
+   ],
+   "rows": [
+    [
+     "The heat setting",
+     "Warmth while heat is on",
+     "Turn the heat off (manuals)"
+    ],
+    [
+     "Dry skin",
+     "Itchy, dry skin",
+     "Moisturize, don't scratch (AAD)"
+    ],
+    [
+     "Athlete's foot",
+     "Itchy white patches between toes",
+     "Pharmacy antifungal (NHS)"
+    ],
+    [
+     "Contact dermatitis",
+     "Itchy, dry, cracked skin",
+     "Avoid the trigger (NHS)"
+    ],
+    [
+     "Nerve damage",
+     "Burning, tingling, numbness",
+     "See a doctor (NHS)"
+    ],
+    [
+     "Erythromelalgia (rare)",
+     "Burning, red, hot skin",
+     "Cool, not ice; see a doctor (CC)"
+    ]
+   ],
+   "highlight": [
+    4
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "See a doctor:",
+   "text": "if burning or tingling lasts, gets worse or home care doesn't help. Diabetes, poor circulation or numbness? See your clinician first.",
+   "tone": "warn"
+  }
+ ],
+ "source": "Cleveland Clinic (burning feet; erythromelalgia), NHS (athlete's foot; contact dermatitis; neuropathy), AAD, HoMedics and RENPHO manuals"
+}

@@ -1,0 +1,69 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/best-quiet-foot-massager-machine-to-use-under-office-desk-diagram.webp",
+ "slug": "best-quiet-foot-massager-machine-to-use-under-office-desk",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Under-desk foot massagers",
+ "title": "Five massagers for under a desk, by maker specs",
+ "subtitle": "Controls and format as each maker lists them. No maker here lists a noise level.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Massager",
+    "Controls",
+    "Format",
+    "Noise (dB)",
+    "Our score"
+   ],
+   "rows": [
+    [
+     "Miko",
+     "2 wireless remotes",
+     "Enclosed, fits US men's 13",
+     "Not listed",
+     "9.8"
+    ],
+    [
+     "RENPHO",
+     "Touch panel + remote",
+     "Enclosed, fits US men's 12",
+     "Not listed",
+     "9.6"
+    ],
+    [
+     "Cloud Massage",
+     "Not listed",
+     "Open cradle, tilting bar",
+     "Not listed",
+     "9.5"
+    ],
+    [
+     "HoMedics Air Pro",
+     "Buttons on the unit",
+     "Mesh footwell",
+     "Not listed",
+     "9.3"
+    ],
+    [
+     "TISSCARE",
+     "LED touch panel",
+     "360° kickstand",
+     "Not listed",
+     "9.1"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Sitting all day?",
+   "text": "The NHS says to get up and move around every hour or so. A massager doesn't replace moving. Diabetes, poor circulation or numbness? See your clinician before using one.",
+   "tone": "warn"
+  }
+ ],
+ "source": "Maker specs as listed; HoMedics FMS-350H manual; NHS (DVT); Beauty Feet Now score, from maker specs and listings (not lab tests)"
+}
