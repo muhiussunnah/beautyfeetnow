@@ -1,0 +1,132 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/best-organic-natural-foot-balm-without-synthetic-urea-infographic.webp",
+ "slug": "best-organic-natural-foot-balm-without-synthetic-urea",
+ "kicker": "Urea-free foot balms",
+ "title": "How to pick a natural foot balm without urea",
+ "subtitle": "Natural balms can moisturize dry feet, but labels like organic say little about safety. Check what each ingredient does and test the balm first.",
+ "hero": {
+  "value": "10",
+  "label": "Days, at most, to patch-test a new balm twice a day on a small spot before using it on your feet (AAD says 7 to 10)",
+  "note": "American Academy of Dermatology"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Pick a urea-free balm in five steps",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Find a humectant",
+     "text": "Glycerin draws water into the skin. It is the most effective humectant.",
+     "icon": "drop"
+    },
+    {
+     "title": "Find a sealing layer",
+     "text": "An occlusive such as lanolin holds water in the skin.",
+     "icon": "shield"
+    },
+    {
+     "title": "Add a gentle softener",
+     "text": "For rough heels, AAD lists creams with an alpha hydroxy acid or salicylic acid.",
+     "icon": "layers"
+    },
+    {
+     "title": "Check for fragrance",
+     "text": "Plant-based products may still contain fragrance ingredients.",
+     "icon": "eye"
+    },
+    {
+     "title": "Patch test first",
+     "text": "Twice a day for 7 to 10 days on the inner arm or elbow bend.",
+     "icon": "clock"
+    }
+   ],
+   "note": "Humectant and occlusive: Sethi et al. 2016. Other steps: American Academy of Dermatology."
+  },
+  {
+   "type": "bars",
+   "title": "How much water loss each occlusive blocks",
+   "icon": "drop",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Petrolatum",
+     "value": 98,
+     "text": ">98%",
+     "tone": "navy"
+    },
+    {
+     "label": "Lanolin, mineral oil, silicones",
+     "value": 25,
+     "text": "20-30%",
+     "tone": "green"
+    }
+   ],
+   "note": "Sethi et al. 2016. The 20-30% bar is drawn at its 25% midpoint (our arithmetic)."
+  },
+  {
+   "type": "table",
+   "title": "What the label claims mean",
+   "icon": "eye",
+   "columns": [
+    "On the label",
+    "What it tells you"
+   ],
+   "rows": [
+    [
+     "Organic",
+     "Not defined by FDA; USDA certifies farm ingredients"
+    ],
+    [
+     "Botanical",
+     "May still contain fragrance ingredients"
+    ],
+    [
+     "With aloe",
+     "Evidence for it as a moisturizer is lacking"
+    ],
+    [
+     "Urea-free",
+     "Urea is also part of the skin's own moisturizing factor"
+    ]
+   ],
+   "note": "FDA (organic cosmetics), AAD, Sethi et al. 2016, Piquero-Casals et al. 2021."
+  },
+  {
+   "type": "stats",
+   "title": "What you give up without urea",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "10%",
+     "label": "Urea at about this level acts as a humectant, like glycerin",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "30%+",
+     "label": "Urea strength used mainly to break down thick calluses",
+     "icon": "layers",
+     "tone": "amber"
+    }
+   ],
+   "note": "Sethi et al. 2016; Piquero-Casals et al. 2021."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Natural is not the same as safe",
+   "text": "FDA says an ingredient's source does not determine its safety. Stop a balm that causes redness or itching. If you have diabetes, poor circulation or numb feet, see a clinician about cracked heels."
+  }
+ ],
+ "sources": [
+  "AAD: How to test skin care products",
+  "AAD: Dry, cracked heels",
+  "Sethi et al., Indian J Dermatol 2016",
+  "FDA: Organic cosmetics",
+  "Piquero-Casals et al. 2021"
+ ]
+}

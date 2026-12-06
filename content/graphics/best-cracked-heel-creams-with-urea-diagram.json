@@ -1,0 +1,122 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/best-cracked-heel-creams-with-urea-diagram.webp",
+ "slug": "best-cracked-heel-creams-with-urea",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Cracked heel creams with urea",
+ "title": "How our 8 cracked heel cream picks score",
+ "subtitle": "Beauty Feet Now score, from maker specs and listings (not lab tests), with each cream's main actives",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "bars",
+     "unit": "",
+     "max": 10,
+     "items": [
+      {
+       "label": "PurOrganica",
+       "value": 9.8,
+       "text": "9.8",
+       "tone": "ok"
+      },
+      {
+       "label": "Ebanel",
+       "value": 9.7,
+       "text": "9.7",
+       "tone": "teal"
+      },
+      {
+       "label": "Grocerism",
+       "value": 9.5,
+       "text": "9.5",
+       "tone": "teal"
+      },
+      {
+       "label": "O'Keeffe's",
+       "value": 9.4,
+       "text": "9.4",
+       "tone": "teal"
+      },
+      {
+       "label": "CeraVe SA",
+       "value": 9.3,
+       "text": "9.3",
+       "tone": "teal"
+      },
+      {
+       "label": "AmLactin",
+       "value": 9.2,
+       "text": "9.2",
+       "tone": "teal"
+      },
+      {
+       "label": "Flexitol",
+       "value": 9.1,
+       "text": "9.1",
+       "tone": "teal"
+      },
+      {
+       "label": "Urea 40 Plus",
+       "value": 9.0,
+       "text": "9.0",
+       "tone": "teal"
+      }
+     ],
+     "title": "Beauty Feet Now score"
+    },
+    {
+     "type": "table",
+     "title": "Main actives, maker specs (SA = salicylic acid)",
+     "columns": [
+      "Cream",
+      "Actives"
+     ],
+     "rows": [
+      [
+       "PurOrganica",
+       "40% urea"
+      ],
+      [
+       "Ebanel",
+       "40% urea, 2% SA"
+      ],
+      [
+       "Grocerism",
+       "40% urea, 2% SA"
+      ],
+      [
+       "O'Keeffe's",
+       "Glycerin, urea"
+      ],
+      [
+       "CeraVe SA",
+       "SA, ammonium lactate"
+      ],
+      [
+       "AmLactin",
+       "15% lactic acid"
+      ],
+      [
+       "Flexitol",
+       "25% urea"
+      ],
+      [
+       "Urea 40 Plus",
+       "40% urea, 2% SA"
+      ]
+     ],
+     "highlight": [
+      0
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  }
+ ],
+ "source": "Beauty Feet Now scores, from maker specs and listings (not lab tests); actives from maker specs"
+}

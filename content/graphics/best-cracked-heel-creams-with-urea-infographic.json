@@ -1,0 +1,169 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/best-cracked-heel-creams-with-urea-infographic.webp",
+ "slug": "best-cracked-heel-creams-with-urea",
+ "kicker": "Cracked heel creams with urea",
+ "title": "How to choose a urea cream for cracked heels",
+ "subtitle": "Urea softens thick, dry heel skin. Pick the strength for the job, use it the right way and give it time to work.",
+ "hero": {
+  "value": "2",
+  "label": "Weeks: about how long regular use of an OTC urea cream takes to show a response",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Pick a cream in four steps",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Match the strength to the job",
+     "text": "10% to 30% urea moisturizes and softens. 30% to 50% targets thick calluses.",
+     "icon": "percent"
+    },
+    {
+     "title": "Start in the AAD range",
+     "text": "For dry, cracked heels, dermatologists suggest 10% to 25% urea.",
+     "icon": "shield"
+    },
+    {
+     "title": "Check the other actives",
+     "text": "Salicylic acid or an alpha hydroxy acid such as lactic acid also softens rough skin.",
+     "icon": "layers"
+    },
+    {
+     "title": "Plan a bedtime routine",
+     "text": "Cream first, then petroleum jelly on top and cotton socks to bed.",
+     "icon": "moon"
+    }
+   ],
+   "note": "Strength ranges: Piquero-Casals et al. 2021. Other steps: American Academy of Dermatology."
+  },
+  {
+   "type": "stats",
+   "title": "What our 8 picks contain",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "4",
+     "label": "Picks that list 40% urea",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "3",
+     "label": "Picks that pair 40% urea with 2% salicylic acid",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "25%",
+     "label": "Urea in Flexitol Heel Balm",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "15%",
+     "label": "Lactic acid in AmLactin Rapid Relief",
+     "icon": "drop",
+     "tone": "navy"
+    }
+   ],
+   "note": "Maker specs. Counts are our arithmetic from those specs."
+  },
+  {
+   "type": "table",
+   "title": "Actives and size, pick by pick",
+   "icon": "layers",
+   "columns": [
+    "Cream",
+    "Main actives",
+    "Size"
+   ],
+   "rows": [
+    [
+     "PurOrganica",
+     "40% urea, tea tree oil",
+     "4.0 fl oz"
+    ],
+    [
+     "Ebanel",
+     "40% urea, 2% salicylic acid",
+     "4.6 oz"
+    ],
+    [
+     "Grocerism",
+     "40% urea, 2% salicylic acid",
+     "5.29 oz"
+    ],
+    [
+     "O'Keeffe's",
+     "Glycerin, urea",
+     "3.2 oz"
+    ],
+    [
+     "CeraVe SA",
+     "Salicylic acid, ammonium lactate",
+     "3.0 oz"
+    ],
+    [
+     "AmLactin",
+     "15% lactic acid",
+     "3.0 oz"
+    ],
+    [
+     "Flexitol",
+     "25% urea",
+     "4.0 oz"
+    ],
+    [
+     "Urea 40 Plus Gel",
+     "40% urea, 2% salicylic acid",
+     "4.0 oz"
+    ]
+   ],
+   "note": "Maker specs."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "info",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Keep baths to 5 to 10 minutes",
+     "Moisturize within 5 minutes of bathing",
+     "Wear shoes that cover the heel"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Soak your feet for a long time",
+     "File over inflamed or sore skin",
+     "Wear flip-flops or slingbacks"
+    ]
+   },
+   "note": "AAD and Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Strong urea can sting",
+   "text": "A 40% urea cream label lists stinging, burning, itching or irritation. Stop if redness starts. If you have diabetes, poor circulation or numb feet, see a clinician before treating cracked heels."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Cracked heels",
+  "AAD: Dry, cracked heels",
+  "AAD: Diabetes skin care",
+  "Piquero-Casals et al. 2021",
+  "DailyMed: Urea 40% cream label",
+  "Maker specs"
+ ]
+}

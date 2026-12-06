@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/best-organic-natural-foot-balm-without-synthetic-urea-diagram.webp",
+ "slug": "best-organic-natural-foot-balm-without-synthetic-urea",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Urea-free foot balms",
+ "title": "A urea-free balm still has to pull water in and seal it",
+ "subtitle": "The jobs a foot balm does, the urea-free ingredients that do them, and what the evidence says",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Job",
+    "Urea-free options",
+    "What the sources say"
+   ],
+   "rows": [
+    [
+     "Draw water in",
+     "Glycerin, lactic acid",
+     "Glycerol is the most effective humectant"
+    ],
+    [
+     "Seal water in",
+     "Lanolin (from wool)",
+     "Cuts water loss 20-30%; petrolatum over 98%"
+    ],
+    [
+     "Replace skin fats",
+     "Coconut or palm oil fatty acids",
+     "They influence skin barrier function"
+    ],
+    [
+     "Soften rough skin",
+     "Lactic acid (an AHA) or salicylic acid",
+     "AAD lists AHA and salicylic acid creams"
+    ],
+    [
+     "Herbal extras",
+     "Aloe and other botanicals",
+     "Often added without controlled studies"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "FDA:",
+   "text": "\"Organic\" is not defined in FDA cosmetic law, and an ingredient's source does not determine its safety.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Sethi et al. 2016; American Academy of Dermatology; FDA (organic cosmetics)"
+}

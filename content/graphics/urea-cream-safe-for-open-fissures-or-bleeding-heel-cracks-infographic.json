@@ -1,0 +1,141 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/urea-cream-safe-for-open-fissures-or-bleeding-heel-cracks-infographic.webp",
+ "slug": "urea-cream-safe-for-open-fissures-or-bleeding-heel-cracks",
+ "kicker": "Urea on open heel cracks",
+ "title": "Cracked heel that bleeds? Cover it before you reach for urea",
+ "subtitle": "Urea creams soften thick heel skin, but strong ones can sting. Cover open cracks, use a moderate strength and know when a crack needs a clinician.",
+ "hero": {
+  "value": "25%",
+  "label": "The most urea AAD dermatologists suggest in a cream for dry, cracked heels (10% to 25%)",
+  "note": "American Academy of Dermatology"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Care for a cracked heel, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Keep baths short",
+     "text": "Limit baths and showers to 5 to 10 minutes. Long soaks dry the skin.",
+     "icon": "clock"
+    },
+    {
+     "title": "Cover the cracks",
+     "text": "A liquid bandage over the cracks makes a protective barrier.",
+     "icon": "shield"
+    },
+    {
+     "title": "Moisturize within 5 minutes",
+     "text": "Use a cream with 10% to 25% urea right after bathing.",
+     "icon": "drop"
+    },
+    {
+     "title": "Seal it at bedtime",
+     "text": "Add plain petroleum jelly and wear cotton socks to bed.",
+     "icon": "moon"
+    },
+    {
+     "title": "Skip open-heeled shoes",
+     "text": "Flip-flops and slingbacks leave the heel exposed.",
+     "icon": "check"
+    }
+   ],
+   "note": "Steps from the American Academy of Dermatology (dry heels and diabetes skin care pages)."
+  },
+  {
+   "type": "table",
+   "title": "What each urea strength is for",
+   "icon": "layers",
+   "columns": [
+    "Strength",
+    "Main job",
+    "Typical use"
+   ],
+   "rows": [
+    [
+     "Low, 2-10%",
+     "Moisturize",
+     "Dry skin, upkeep"
+    ],
+    [
+     "Medium, 10-30%",
+     "Moisturize, soften",
+     "Rough, dry skin"
+    ],
+    [
+     "High, 30-50%",
+     "Break down keratin",
+     "Calluses, thick skin"
+    ]
+   ],
+   "note": "Piquero-Casals et al., Dermatology and Therapy, 2021."
+  },
+  {
+   "type": "stats",
+   "title": "What the labels and doctors say",
+   "icon": "info",
+   "items": [
+    {
+     "value": "Sting",
+     "label": "A 40% urea label warns of stinging and burning",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "Stop",
+     "label": "Redness or irritation? Stop and ask a doctor",
+     "icon": "shield",
+     "tone": "red"
+    },
+    {
+     "value": "2 wk",
+     "label": "Regular use before OTC urea creams show results",
+     "icon": "clock",
+     "tone": "blue"
+    }
+   ],
+   "note": "Sting and stop: DailyMed urea 40% cream label. Two weeks: Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "Treat it at home or get it checked?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Dry, rough crack that does not bleed",
+     "No diabetes, good circulation",
+     "Getting better with daily care"
+    ]
+   },
+   "right": {
+    "title": "See a clinician",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes, poor circulation or numbness",
+     "Pus, fluid or honey-colored crusts",
+     "Severe, or not better with home care"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Deep cracks can let infection in",
+   "text": "Deep heel cracks can bleed and raise the risk of a serious infection. If you have diabetes, poor circulation or numb feet, see a clinician before treating them yourself."
+  }
+ ],
+ "sources": [
+  "AAD: Dry, cracked heels",
+  "AAD: Diabetes skin care",
+  "Piquero-Casals et al. 2021",
+  "DailyMed: Urea 40% cream label",
+  "Cleveland Clinic: Cracked heels"
+ ]
+}

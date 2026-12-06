@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/cerave-sa-renewing-foot-cream-vs-ebanel-urea-40-plus-diagram.webp",
+ "slug": "cerave-sa-renewing-foot-cream-vs-ebanel-urea-40-plus",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "CeraVe SA vs Ebanel 40",
+ "title": "CeraVe SA lists no urea; Ebanel lists 40% urea",
+ "subtitle": "Maker specs side by side, with what each strength of urea is generally used for",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "CeraVe SA Renewing Foot Cream",
+    "Ebanel 40% Urea + 2% SA"
+   ],
+   "rows": [
+    [
+     "Exfoliants",
+     "Salicylic acid, ammonium lactate",
+     "40% urea, 2% salicylic acid"
+    ],
+    [
+     "Urea",
+     "None listed",
+     "40%, a high strength"
+    ],
+    [
+     "Barrier and soothing",
+     "3 ceramides, hyaluronic acid",
+     "Tea tree oil, coconut oil"
+    ],
+    [
+     "Format and size",
+     "MVE cream, 88 ml (3 oz) tube",
+     "4.6 oz jar with applicator brush"
+    ],
+    [
+     "Beauty Feet Now score",
+     "9.3",
+     "9.7"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Context:",
+   "text": "AAD suggests 10% to 25% urea, or a salicylic or alpha hydroxy acid cream, for cracked heels. 30% to 50% urea mainly targets calluses.",
+   "tone": "gray"
+  }
+ ],
+ "source": "CeraVe and maker specs; AAD; Piquero-Casals et al. 2021. Scores: Beauty Feet Now, from specs and listings (not lab tests)"
+}

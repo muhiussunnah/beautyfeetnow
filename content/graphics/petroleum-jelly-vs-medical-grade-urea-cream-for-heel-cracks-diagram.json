@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/petroleum-jelly-vs-medical-grade-urea-cream-for-heel-cracks-diagram.webp",
+ "slug": "petroleum-jelly-vs-medical-grade-urea-cream-for-heel-cracks",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Petroleum jelly vs urea cream",
+ "title": "Petroleum jelly seals water in; urea softens thick skin",
+ "subtitle": "They do different jobs, so dermatologists pair them for cracked heels",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Petroleum jelly",
+    "Urea cream"
+   ],
+   "rows": [
+    [
+     "Type",
+     "Occlusive",
+     "Humectant; keratolytic when strong"
+    ],
+    [
+     "Main action",
+     "Cuts water loss by more than 98%",
+     "Draws water in; breaks keratin bonds at 20-30% and up"
+    ],
+    [
+     "FDA skin protectant",
+     "Yes, at 30-100%",
+     "Not on the protectant list"
+    ],
+    [
+     "On cracked skin",
+     "Labeled to protect cracked skin",
+     "A 40% label lists stinging, burning"
+    ],
+    [
+     "Skip or stop if",
+     "Deep or puncture wounds",
+     "Redness or irritation starts"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "AAD bedtime routine:",
+   "text": "10% to 25% urea cream first, petroleum jelly on top, then white cotton socks.",
+   "tone": "ok"
+  }
+ ],
+ "source": "Sethi et al. 2016; 21 CFR 347.10 and 347.50; DailyMed urea 40% label; AAD"
+}

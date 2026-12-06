@@ -1,0 +1,136 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/cerave-sa-renewing-foot-cream-vs-ebanel-urea-40-plus-infographic.webp",
+ "slug": "cerave-sa-renewing-foot-cream-vs-ebanel-urea-40-plus",
+ "kicker": "CeraVe SA vs Ebanel 40",
+ "title": "CeraVe SA or Ebanel 40% urea: which fits your feet?",
+ "subtitle": "One is a ceramide cream with salicylic acid and ammonium lactate. The other is a high-strength urea cream for thick skin. Here is how they differ.",
+ "hero": {
+  "value": "40%",
+  "label": "Urea in Ebanel, in the 30% to 50% range used mainly to break down calluses. CeraVe SA lists no urea.",
+  "note": "Maker specs; Piquero-Casals et al. 2021; CeraVe ingredient list"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two different jobs",
+   "icon": "layers",
+   "left": {
+    "title": "CeraVe SA Renewing",
+    "icon": "drop",
+    "tone": "blue",
+    "value": "0%",
+    "points": [
+     "Urea: none listed",
+     "Salicylic acid and ammonium lactate",
+     "3 ceramides and hyaluronic acid",
+     "Fragrance free, 88 ml tube"
+    ]
+   },
+   "right": {
+    "title": "Ebanel 40% + 2% SA",
+    "icon": "layers",
+    "tone": "amber",
+    "value": "40%",
+    "points": [
+     "Urea: 40%, a high strength",
+     "Plus 2% salicylic acid",
+     "Tea tree oil and coconut oil",
+     "4.6 oz jar with a brush"
+    ]
+   },
+   "note": "Big number: urea content. CeraVe: maker product page. Ebanel: maker specs."
+  },
+  {
+   "type": "table",
+   "title": "Which one fits the job?",
+   "icon": "check",
+   "columns": [
+    "Your feet",
+    "Closer fit",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Rough, dry skin",
+     "CeraVe SA",
+     "Exfoliates and moisturizes"
+    ],
+    [
+     "Thick heel callus",
+     "Ebanel",
+     "30-50% urea targets calluses"
+    ],
+    [
+     "Dry, cracked heels",
+     "CeraVe SA",
+     "AAD lists SA or AHA creams"
+    ],
+    [
+     "Open or bleeding crack",
+     "Neither yet",
+     "Cover it, see a clinician"
+    ]
+   ],
+   "note": "Our guidance, based on the CeraVe product page, Piquero-Casals et al. 2021 and the AAD."
+  },
+  {
+   "type": "stats",
+   "title": "Our scores",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "9.3",
+     "label": "CeraVe SA Renewing Foot Cream",
+     "icon": "drop",
+     "tone": "blue"
+    },
+    {
+     "value": "9.7",
+     "label": "Ebanel 40% Urea + 2% Salicylic Acid",
+     "icon": "layers",
+     "tone": "amber"
+    }
+   ],
+   "note": "Beauty Feet Now score, from maker specs and listings (not lab tests)."
+  },
+  {
+   "type": "steps",
+   "title": "Use either one the safe way",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Keep baths short",
+     "text": "5 to 10 minutes, then moisturize within 5 minutes.",
+     "icon": "clock"
+    },
+    {
+     "title": "Seal at bedtime",
+     "text": "Petroleum jelly on top and cotton socks to bed.",
+     "icon": "moon"
+    },
+    {
+     "title": "Watch for stinging",
+     "text": "A 40% urea label lists stinging and burning. Stop if redness starts.",
+     "icon": "alert"
+    }
+   ],
+   "note": "AAD; DailyMed urea 40% cream label."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Check with a clinician first",
+   "text": "If you have diabetes, poor circulation or numb feet, ask a clinician before using an exfoliating foot cream. Deep cracks can bleed and raise the risk of a serious infection (AAD)."
+  }
+ ],
+ "sources": [
+  "CeraVe: SA Renewing Foot Cream",
+  "Maker specs",
+  "AAD: Dry, cracked heels",
+  "AAD: Diabetes skin care",
+  "Piquero-Casals et al. 2021",
+  "DailyMed: Urea 40% cream label"
+ ]
+}

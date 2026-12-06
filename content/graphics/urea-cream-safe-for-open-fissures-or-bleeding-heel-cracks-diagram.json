@@ -1,0 +1,82 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/urea-cream-safe-for-open-fissures-or-bleeding-heel-cracks-diagram.webp",
+ "slug": "urea-cream-safe-for-open-fissures-or-bleeding-heel-cracks",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Urea on open heel cracks",
+ "title": "Dermatologists suggest 10% to 25% urea for cracked heels",
+ "subtitle": "What each urea strength is for, and when a cracked heel needs a clinician instead of cream",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "ranges",
+     "title": "Urea strength and its main job",
+     "unit": "%",
+     "min": 0,
+     "max": 50,
+     "items": [
+      {
+       "label": "Low: moisturize",
+       "lo": 2,
+       "hi": 10,
+       "tone": "gray"
+      },
+      {
+       "label": "Medium: soften",
+       "lo": 10,
+       "hi": 30,
+       "tone": "teal"
+      },
+      {
+       "label": "High: thick callus",
+       "lo": 30,
+       "hi": 50,
+       "tone": "warn"
+      },
+      {
+       "label": "AAD: cracked heels",
+       "lo": 10,
+       "hi": 25,
+       "tone": "ok"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "OK at home",
+      "tone": "ok",
+      "points": [
+       "Dry crack, no bleeding",
+       "Liquid bandage on cracks",
+       "Petroleum jelly at bedtime"
+      ]
+     },
+     "right": {
+      "title": "See a clinician",
+      "tone": "bad",
+      "points": [
+       "Diabetes or poor circulation",
+       "Numbness in the feet",
+       "Pus or honey-colored crusts",
+       "Severe or not improving"
+      ]
+     }
+    }
+   ],
+   "widths": [
+    5,
+    6
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "40% urea label:",
+   "text": "Stinging, burning or irritation can occur. If redness or irritation starts, stop and ask a doctor.",
+   "tone": "warn"
+  }
+ ],
+ "source": "AAD (dry heels; diabetes skin care), Piquero-Casals et al. 2021, DailyMed urea 40% label"
+}

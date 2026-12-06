@@ -1,0 +1,133 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/petroleum-jelly-vs-medical-grade-urea-cream-for-heel-cracks-infographic.webp",
+ "slug": "petroleum-jelly-vs-medical-grade-urea-cream-for-heel-cracks",
+ "kicker": "Petroleum jelly vs urea cream",
+ "title": "Petroleum jelly or urea cream for heel cracks? Use them together",
+ "subtitle": "Petroleum jelly locks water into the skin. Urea pulls water in and, at higher strengths, breaks down thick skin. Dermatologists layer them at bedtime.",
+ "hero": {
+  "value": "98%",
+  "label": "Cut in water loss through the skin from petrolatum, the strongest common occlusive",
+  "note": "Sethi et al., Indian Journal of Dermatology, 2016 (petrolatum at 5% or more)"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "How much water loss each occlusive blocks",
+   "icon": "drop",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Petrolatum",
+     "value": 98,
+     "text": ">98%",
+     "tone": "blue"
+    },
+    {
+     "label": "Lanolin, mineral oil, silicones",
+     "value": 25,
+     "text": "20-30%",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Sethi et al. 2016. The 20-30% bar is drawn at its 25% midpoint (our arithmetic)."
+  },
+  {
+   "type": "steps",
+   "title": "The AAD bedtime routine for cracked heels",
+   "icon": "moon",
+   "items": [
+    {
+     "title": "Urea cream first",
+     "text": "Apply a cream with 10% to 25% urea to your heels.",
+     "icon": "drop"
+    },
+    {
+     "title": "Petroleum jelly on top",
+     "text": "Add a layer of thick ointment such as petroleum jelly.",
+     "icon": "layers"
+    },
+    {
+     "title": "White cotton socks",
+     "text": "Wear them to bed to help lock in moisture.",
+     "icon": "moon"
+    },
+    {
+     "title": "Repeat daily",
+     "text": "Do it every day until your skin heals.",
+     "icon": "check"
+    }
+   ],
+   "note": "American Academy of Dermatology (diabetes skin care page)."
+  },
+  {
+   "type": "compare",
+   "title": "What each one does",
+   "icon": "layers",
+   "left": {
+    "title": "Petroleum jelly",
+    "icon": "shield",
+    "tone": "blue",
+    "points": [
+     "Occlusive: seals water in",
+     "FDA skin protectant at 30% to 100%",
+     "Labeled to protect cracked skin"
+    ]
+   },
+   "right": {
+    "title": "Urea cream",
+    "icon": "drop",
+    "tone": "amber",
+    "points": [
+     "Humectant at about 10%",
+     "Keratolytic at 20% to 30%",
+     "A 40% label lists stinging and burning"
+    ]
+   },
+   "note": "Sethi et al. 2016; 21 CFR 347.10 and 347.50; DailyMed urea 40% label."
+  },
+  {
+   "type": "table",
+   "title": "Which to reach for",
+   "icon": "check",
+   "columns": [
+    "Your heels",
+    "Reach for"
+   ],
+   "rows": [
+    [
+     "Dry and rough",
+     "10-25% urea cream, jelly on top"
+    ],
+    [
+     "Thick callus",
+     "Stronger urea (30-50%)"
+    ],
+    [
+     "Small crack, no bleeding",
+     "Petroleum jelly or liquid bandage"
+    ],
+    [
+     "Deep or bleeding crack",
+     "A clinician"
+    ]
+   ],
+   "note": "Our guidance, based on the AAD, Piquero-Casals et al. 2021 and 21 CFR 347.50."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Know when to stop",
+   "text": "Skin protectant labels say not to use them on deep or puncture wounds, and to ask a doctor if the skin worsens or symptoms last more than 7 days. With diabetes, poor circulation or numb feet, see a clinician first."
+  }
+ ],
+ "sources": [
+  "Sethi et al., Indian J Dermatol 2016",
+  "AAD: Diabetes skin care",
+  "21 CFR 347.10 and 347.50",
+  "DailyMed: Urea 40% cream label",
+  "Piquero-Casals et al. 2021"
+ ]
+}
