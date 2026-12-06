@@ -1,0 +1,40 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/electric-foot-file-friction-burns-causes-and-immediate-treatment-diagram.webp",
+ "slug": "electric-foot-file-friction-burns-causes-and-immediate-treatment",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Foot file friction burn",
+ "title": "First aid for a minor friction burn on the foot",
+ "subtitle": "Stop filing, cool the skin, then protect it while it heals",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Cool it",
+     "text": "Cool tap water or a cool, wet compress for about 10 minutes"
+    },
+    {
+     "title": "Protect it",
+     "text": "Petroleum jelly 2 to 3 times a day"
+    },
+    {
+     "title": "Cover it",
+     "text": "A nonstick, sterile bandage"
+    },
+    {
+     "title": "Leave blisters",
+     "text": "Do not pop them; keep them covered"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Get care:",
+   "text": "The burn is large or deep, the person is an infant or older adult, or you have diabetes or poor circulation.",
+   "tone": "bad"
+  }
+ ],
+ "source": "American Academy of Dermatology (minor burns), NHS (burns and scalds)"
+}

@@ -599,5 +599,28 @@ def main(slugs=None):
         print('rendered', s)
 
 
+def check(slugs, out_dir=None):
+    """Render without touching the site: for scheduled drafts, a written page would go live
+    with the next push. Prints figure and product box counts; --preview DIR writes copies there."""
+    P = load_products()
+    A = load_articles()
+    for s in slugs:
+        h = render(A[s], P, A)
+        figs = h.count('<figure class="bf-fig')
+        boxes = h.count('class="bf-pbox"')
+        print(f'ok {s}: {len(h)} bytes, {figs} figures, {boxes} product boxes')
+        if out_dir:
+            d = os.path.join(out_dir, s)
+            os.makedirs(d, exist_ok=True)
+            with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8') as f:
+                f.write(h)
+
+
 if __name__ == '__main__':
-    main(sys.argv[1:] or None)
+    args = sys.argv[1:]
+    if args[:1] == ['--check']:
+        check(args[1:])
+    elif args[:1] == ['--preview']:
+        check(args[2:], out_dir=args[1])
+    else:
+        main(args or None)

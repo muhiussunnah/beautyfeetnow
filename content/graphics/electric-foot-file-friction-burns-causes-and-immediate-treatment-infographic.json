@@ -1,0 +1,108 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/electric-foot-file-friction-burns-causes-and-immediate-treatment-infographic.webp",
+ "slug": "electric-foot-file-friction-burns-causes-and-immediate-treatment",
+ "kicker": "Foot file friction burn",
+ "title": "Burned your foot with an electric file? Do this",
+ "subtitle": "A roller held in one spot can heat and scrape the skin. Cool it fast, protect it, and know when it needs a doctor.",
+ "hero": {
+  "value": "20",
+  "label": "Minutes to hold a burn under cool running water",
+  "note": "NHS first aid. AAD advises about 10 minutes or until the pain eases."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Right after the burn",
+   "icon": "alert",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Stop filing right away",
+     "Cool it under running water",
+     "Take acetaminophen or ibuprofen if it hurts"
+    ]
+   },
+   "right": {
+    "title": "Do not",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Put creams, oils or butter on it",
+     "Use sticky plasters on the burn",
+     "Burst any blisters"
+    ]
+   },
+   "note": "NHS: Burns and scalds; AAD: minor burns."
+  },
+  {
+   "type": "steps",
+   "title": "Care while it heals",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Petroleum jelly",
+     "text": "Apply two to three times a day.",
+     "icon": "drop"
+    },
+    {
+     "title": "Nonstick bandage",
+     "text": "Cover the burn with a nonstick, sterile bandage.",
+     "icon": "shield"
+    },
+    {
+     "title": "Leave blisters alone",
+     "text": "Let them heal on their own under the cover.",
+     "icon": "check"
+    },
+    {
+     "title": "No filing",
+     "text": "Do not file or exfoliate the area until the skin has healed.",
+     "icon": "tool"
+    }
+   ],
+   "note": "First three steps: American Academy of Dermatology. Last step: general guidance."
+  },
+  {
+   "type": "table",
+   "title": "When to get medical help",
+   "icon": "alert",
+   "columns": [
+    "Situation",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Burn is very large or deep",
+     "Go to an emergency room"
+    ],
+    [
+     "Infant or older adult burned",
+     "Go to an emergency room"
+    ],
+    [
+     "Diabetes, poor circulation or numb feet",
+     "See your clinician"
+    ],
+    [
+     "Not sure how bad it is",
+     "Call your doctor"
+    ]
+   ],
+   "note": "AAD and NHS. Diabetes row: general foot-care guidance."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Avoid the next one",
+   "text": "Keep the roller moving with light pressure, and stop as soon as the skin feels warm or sore. Follow the maker's time limits."
+  }
+ ],
+ "sources": [
+  "NHS: Burns and scalds",
+  "American Academy of Dermatology: How to treat a minor burn"
+ ]
+}
