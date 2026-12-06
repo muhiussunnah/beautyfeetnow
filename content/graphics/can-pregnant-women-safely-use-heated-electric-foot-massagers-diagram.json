@@ -1,0 +1,42 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/can-pregnant-women-safely-use-heated-electric-foot-massagers-diagram.webp",
+ "slug": "can-pregnant-women-safely-use-heated-electric-foot-massagers",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Foot massagers in pregnancy",
+ "title": "Swollen feet in pregnancy: ease them or get help now?",
+ "subtitle": "Ask your own midwife or doctor before you use a heated foot massager while pregnant",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Gradual swelling: try these first",
+    "tone": "ok",
+    "points": [
+     "Rest with your feet up",
+     "Wear comfortable shoes, nothing tight",
+     "Take regular walks, do foot exercises",
+     "Avoid standing for long periods"
+    ]
+   },
+   "right": {
+    "title": "Call your midwife or doctor now",
+    "tone": "bad",
+    "points": [
+     "Sudden swelling of face, hands or feet",
+     "Very bad headache or vision problems",
+     "Severe pain just below the ribs",
+     "One leg swollen, painful or red"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Before any massager:",
+   "text": "HoMedics and RENPHO both tell pregnant users to check with a doctor first. Get one swollen, painful leg checked before any massage. Diabetes, poor circulation or numbness? See your clinician.",
+   "tone": "warn"
+  }
+ ],
+ "source": "NHS (swollen ankles in pregnancy; DVT), CDC (blood clots and pregnancy), HoMedics and RENPHO manuals"
+}

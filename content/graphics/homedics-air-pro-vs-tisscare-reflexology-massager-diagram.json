@@ -1,0 +1,62 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/homedics-air-pro-vs-tisscare-reflexology-massager-diagram.webp",
+ "slug": "homedics-air-pro-vs-tisscare-reflexology-massager",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "HoMedics vs TISSCARE",
+ "title": "HoMedics Air Pro vs TISSCARE: what each maker lists",
+ "subtitle": "HoMedics details from its FMS-350H manual. TISSCARE details are maker specs as listed.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "HoMedics Shiatsu Air Pro",
+    "TISSCARE Reflexology"
+   ],
+   "rows": [
+    [
+     "Massage",
+     "Air squeeze and kneading, or either alone",
+     "Reflexology rolling drums"
+    ],
+    [
+     "Settings",
+     "3 air and 3 kneading levels",
+     "LED touch panel"
+    ],
+    [
+     "Heat",
+     "Heat button, on or off",
+     "Carbon fiber heating"
+    ],
+    [
+     "Position",
+     "On the floor, seated use only",
+     "360° metal kickstand"
+    ],
+    [
+     "Timer",
+     "15-minute auto shut-off",
+     "Check the listing"
+    ],
+    [
+     "Our score",
+     "9.3",
+     "9.1"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "HoMedics manual:",
+   "text": "Not recommended for people with diabetes. No heat over numb skin or with poor circulation. Pregnant? Ask your doctor first.",
+   "tone": "bad"
+  }
+ ],
+ "source": "HoMedics FMS-350H manual; TISSCARE maker specs as listed; Beauty Feet Now score from maker specs and listings, not lab tests"
+}

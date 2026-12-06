@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/can-over-the-counter-insoles-cure-posterior-tibial-tendon-dysfunction-diagram.webp",
+ "slug": "can-over-the-counter-insoles-cure-posterior-tibial-tendon-dysfunction",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "PTTD stages",
+ "title": "PTTD has 4 stages, from sore tendon to shifted ankle",
+ "subtitle": "What happens at each stage of posterior tibial tendon dysfunction",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Stage", "What happens"],
+   "rows": [
+    ["Stage 1", "Mild tendonitis. You can still raise your heel, though it may hurt."],
+    ["Stage 2", "You can't raise your heel. The arch has collapsed but is still flexible."],
+    ["Stage 3", "The collapsed arch has become rigid. Signs of subtalar arthritis appear."],
+    ["Stage 4", "The talus and deltoid ligament shift out of place. Ankle arthritis is possible."]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Where insoles fit:",
+   "text": "Orthotics with a deep heel cup and medial posting suit less severe cases. More severe cases need custom ankle-foot bracing.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (posterior tibial tendon dysfunction); MSD Manual Professional (tibialis posterior tendinosis)"
+}

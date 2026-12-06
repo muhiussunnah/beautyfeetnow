@@ -1,0 +1,113 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-clean-and-disinfect-electric-callus-remover-roller-heads-infographic.webp",
+ "slug": "how-to-clean-and-disinfect-electric-callus-remover-roller-heads",
+ "kicker": "Roller head hygiene",
+ "title": "How to clean and disinfect a callus remover roller head",
+ "subtitle": "A roller collects skin dust every time you use it. Clean it first, disinfect it second, and keep one head per person.",
+ "hero": {
+  "value": "90%",
+  "label": "Top of the alcohol range CDC calls best for killing bacteria (60% to 90% in water). 99% is outside it.",
+  "note": "CDC Guideline for Disinfection and Sterilization"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "After every session",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Remove and brush",
+     "text": "Switch off, pop the roller out and brush loose skin into the bin.",
+     "icon": "tool"
+    },
+    {
+     "title": "Wash with soap",
+     "text": "Scrub in warm soapy water and rinse. Leftover residue gets in the way of disinfectants.",
+     "icon": "drop"
+    },
+    {
+     "title": "Immerse in alcohol",
+     "text": "Use 60-90% alcohol if your manual allows it. A quick wipe evaporates too fast.",
+     "icon": "shield"
+    },
+    {
+     "title": "Air-dry fully",
+     "text": "Let the head dry before you refit or store it.",
+     "icon": "sun"
+    }
+   ],
+   "note": "Cleaning and alcohol points: CDC. Check your maker's manual first."
+  },
+  {
+   "type": "table",
+   "title": "What CDC says about common disinfectants",
+   "icon": "info",
+   "columns": [
+    "Product",
+    "CDC note"
+   ],
+   "rows": [
+    [
+     "Alcohol, 60-90%",
+     "Best range for bacteria; does not kill spores"
+    ],
+    [
+     "Alcohol, under 50%",
+     "Germ-killing power drops sharply"
+    ],
+    [
+     "3% hydrogen peroxide",
+     "Stable, effective disinfectant on surfaces"
+    ],
+    [
+     "Bleach",
+     "Corrodes metal at high strength (over 500 ppm)"
+    ],
+    [
+     "Quaternary ammonium",
+     "Generally weak on non-enveloped viruses"
+    ]
+   ],
+   "note": "CDC also notes that long, repeated alcohol use can swell and harden rubber and some plastics."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "check",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Clean off skin dust before you disinfect",
+     "Give each person their own roller head",
+     "Wash your hands after cleaning the roller"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Rely on a quick alcohol wipe",
+     "Run the roller over a wart",
+     "Submerge the motor handle"
+    ]
+   },
+   "note": "CDC (cleaning, alcohol) and AAD (warts, personal items). Hand and handle points: general guidance; follow your manual."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, poor circulation or numb feet?",
+   "text": "Talk to a clinician before using any callus file. Cleveland Clinic advises people with diabetes or poor circulation not to treat calluses themselves."
+  }
+ ],
+ "sources": [
+  "CDC: Guideline for Disinfection and Sterilization in Healthcare Facilities (2008)",
+  "American Academy of Dermatology: warts",
+  "Cleveland Clinic: Corns and Calluses"
+ ]
+}

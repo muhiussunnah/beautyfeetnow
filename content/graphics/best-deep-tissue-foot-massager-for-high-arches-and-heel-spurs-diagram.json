@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/best-deep-tissue-foot-massager-for-high-arches-and-heel-spurs-diagram.webp",
+ "slug": "best-deep-tissue-foot-massager-for-high-arches-and-heel-spurs",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "High arches and heel spurs",
+ "title": "The five massagers in this guide, side by side",
+ "subtitle": "Massage type and a key feature from maker specs, with our score (from maker specs and listings, not lab tests)",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Massager",
+    "Massage type",
+    "Key maker spec",
+    "Our score"
+   ],
+   "rows": [
+    [
+     "TISSCARE",
+     "Reflexology rolling drums",
+     "360° metal kickstand",
+     "9.1"
+    ],
+    [
+     "Cloud Massage",
+     "Kneading, 3 speeds, 2 directions",
+     "Open cradle reaches Achilles, calves",
+     "9.5"
+    ],
+    [
+     "Miko",
+     "Shiatsu nodes, rolling, air",
+     "112°F infrared heat, 5 pressure levels",
+     "9.8"
+    ],
+    [
+     "RENPHO",
+     "Rotary nodes, air squeeze",
+     "Full-sole heat, fits US men's 12",
+     "9.6"
+    ],
+    [
+     "HoMedics Air Pro",
+     "Air squeeze and kneading",
+     "3 air and 3 kneading levels",
+     "9.3"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Heel spur?",
+   "text": "About 15% of people have one and most feel no pain from it. Never run a massager on a swollen or inflamed heel. Diabetes, poor circulation or numbness? See your clinician first.",
+   "tone": "warn"
+  }
+ ],
+ "source": "Maker specs as listed; HoMedics FMS-350H manual; Cleveland Clinic (heel spurs); Beauty Feet Now score, not lab tests"
+}

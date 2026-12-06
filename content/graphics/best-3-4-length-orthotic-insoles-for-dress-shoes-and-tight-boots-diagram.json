@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/best-3-4-length-orthotic-insoles-for-dress-shoes-and-tight-boots-diagram.webp",
+ "slug": "best-3-4-length-orthotic-insoles-for-dress-shoes-and-tight-boots",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "3/4 insoles for dress shoes",
+ "title": "Check the shoe before you add an insole",
+ "subtitle": "Five checks from NHS podiatry advice for fitting an insole into a dress shoe or boot",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Check", "What to look for", "Why it matters"],
+   "rows": [
+    ["Liner", "Removable, or glued in?", "A glued liner needs a deeper shoe"],
+    ["Toe room", "About 1 cm past your longest toe", "Toes touching the end: too short"],
+    ["Toe box depth", "No pressure on the tops of toes", "Pressure there can cause corns"],
+    ["Fastening", "Laces, strap or Velcro", "Holds the shoe at the arch"],
+    ["Heel height", "Under 4 cm (1.5 in)", "Lower heels ease foot pain"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Why 3/4 length:",
+   "text": "It stops short of the toes, so a shoe with a glued liner keeps its toe room. Your toes must not be squashed.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Guy's and St Thomas' NHS Foundation Trust (choosing shoes to reduce foot pain)"
+}

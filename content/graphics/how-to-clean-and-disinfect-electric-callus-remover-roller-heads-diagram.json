@@ -1,0 +1,65 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-clean-and-disinfect-electric-callus-remover-roller-heads-diagram.webp",
+ "slug": "how-to-clean-and-disinfect-electric-callus-remover-roller-heads",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Roller head hygiene",
+ "title": "Clean the roller first, then disinfect it",
+ "subtitle": "Skin dust left on a roller gets in the way of a disinfectant, so the order matters",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Remove the head",
+     "text": "Switch off and pop the roller out of the handle."
+    },
+    {
+     "title": "Brush off dust",
+     "text": "Use a dry brush over a bin to clear loose skin."
+    },
+    {
+     "title": "Wash",
+     "text": "Scrub with soap and warm water, then rinse."
+    },
+    {
+     "title": "Disinfect",
+     "text": "Immerse it in 60-90% alcohol, if your manual allows it."
+    },
+    {
+     "title": "Dry fully",
+     "text": "Air-dry before you put it back or store it."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "What CDC says about alcohol",
+   "items": [
+    {
+     "value": "60-90%",
+     "label": "Best range in water for killing bacteria",
+     "tone": "teal"
+    },
+    {
+     "value": "<50%",
+     "label": "Germ-killing power drops sharply",
+     "tone": "warn"
+    },
+    {
+     "value": "Fast",
+     "label": "It evaporates, so immerse rather than wipe",
+     "tone": "gray"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Wart on your foot?",
+   "text": "Keep the roller off it. AAD warns that a file used on a wart can spread the virus to other skin.",
+   "tone": "bad"
+  }
+ ],
+ "source": "CDC Guideline for Disinfection and Sterilization (cleaning, chemical disinfectants); American Academy of Dermatology (warts)"
+}

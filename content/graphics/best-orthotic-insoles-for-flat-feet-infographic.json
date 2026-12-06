@@ -1,0 +1,69 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/best-orthotic-insoles-for-flat-feet-infographic.webp",
+ "slug": "best-orthotic-insoles-for-flat-feet",
+ "kicker": "Insoles for flat feet",
+ "title": "How to choose an insole for flat feet",
+ "subtitle": "Flat feet are common and often harmless. When they ache, a firm arch insole that fits your shoe is the usual first step.",
+ "hero": {
+  "value": "10",
+  "label": "Age by which children with flat feet usually develop arches",
+  "note": "Cleveland Clinic: Flat feet (pes planus)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Pick one in four steps",
+   "icon": "check",
+   "items": [
+    {"title": "Choose a firm arch", "text": "Pick an insert with a firm arch that does not easily give.", "icon": "shield"},
+    {"title": "Match the shoe", "text": "Full-length insoles suit shoes with a removable liner.", "icon": "layers"},
+    {"title": "Check your toes", "text": "Leave about 1 cm past your longest toe, with no squashing.", "icon": "eye"},
+    {"title": "Break it in", "text": "Your feet can take up to a month to adjust.", "icon": "clock"}
+   ],
+   "note": "Steps 1 and 4: Cleveland Clinic. Steps 2 and 3: NHS (Guy's and St Thomas')."
+  },
+  {
+   "type": "stats",
+   "title": "From the makers and our scores",
+   "icon": "layers",
+   "items": [
+    {"value": "9.8", "label": "Our top score, Superfeet GREEN (out of 10)", "icon": "check", "tone": "blue"},
+    {"value": "220+", "label": "Pounds Easyfeet Heavy Duty is built for", "icon": "shield", "tone": "cyan"},
+    {"value": "7°", "label": "Arch contour WalkHero lists for its TPU arch", "icon": "layers", "tone": "navy"}
+   ],
+   "note": "Score: Beauty Feet Now score, from maker specs and listings (not lab tests). Pounds and degrees: maker specs."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Flat feet that appear in adulthood need a check",
+   "text": "Tendon problems (posterior tibial tendon dysfunction) are the most common cause, and this type can get worse. See a podiatrist if you have diabetes, poor circulation or numbness."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "info",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Take out a removable liner first", "Build up wear time slowly", "Pair insoles with stretching"]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["Expect an insole to build an arch", "Squash your toes in a tight shoe", "Ignore pain that keeps getting worse"]
+   },
+   "note": "Cleveland Clinic: orthotics manage symptoms rather than treat the condition. NHS (Guy's and St Thomas'): shoe fit."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Flat feet (pes planus)",
+  "Cleveland Clinic: Orthotics",
+  "Guy's and St Thomas' NHS: Choosing shoes",
+  "Maker specs"
+ ]
+}

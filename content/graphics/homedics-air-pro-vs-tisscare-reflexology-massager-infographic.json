@@ -1,0 +1,137 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/homedics-air-pro-vs-tisscare-reflexology-massager-infographic.webp",
+ "slug": "homedics-air-pro-vs-tisscare-reflexology-massager",
+ "kicker": "HoMedics vs TISSCARE",
+ "title": "HoMedics Air Pro or TISSCARE? Pick by how you want to use it",
+ "subtitle": "One squeezes and kneads on the floor. The other rolls reflexology drums and tilts on a kickstand. Here is what each maker lists, and how to use either safely.",
+ "hero": {
+  "value": "15",
+  "label": "Minutes at a time: the HoMedics Air Pro limit",
+  "note": "HoMedics FMS-350H manual. The unit also shuts off at 15 minutes."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Which one fits you?",
+   "icon": "layers",
+   "left": {
+    "title": "HoMedics Air Pro",
+    "icon": "check",
+    "tone": "blue",
+    "points": [
+     "You want air squeeze plus kneading",
+     "You like simple low, medium, high levels",
+     "You want a heat on/off button",
+     "You want a 15-minute auto shut-off"
+    ]
+   },
+   "right": {
+    "title": "TISSCARE Reflexology",
+    "icon": "check",
+    "tone": "cyan",
+    "points": [
+     "You want reflexology rolling drums",
+     "You want to tilt it on a kickstand",
+     "You like an LED touch panel",
+     "You want carbon fiber heating"
+    ]
+   },
+   "note": "HoMedics: FMS-350H instruction manual. TISSCARE: maker specs as listed."
+  },
+  {
+   "type": "bars",
+   "title": "Our scores",
+   "icon": "percent",
+   "unit": "",
+   "max": 10,
+   "items": [
+    {
+     "label": "HoMedics Air Pro",
+     "value": 9.3,
+     "text": "9.3",
+     "tone": "blue"
+    },
+    {
+     "label": "TISSCARE Reflexology",
+     "value": 9.1,
+     "text": "9.1",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Beauty Feet Now score, from maker specs and listings (not lab tests)."
+  },
+  {
+   "type": "steps",
+   "title": "Use either one safely",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Sit down first",
+     "text": "Never stand on or in a foot massager.",
+     "icon": "check"
+    },
+    {
+     "title": "Wear socks",
+     "text": "HoMedics highly recommends socks and no shoes.",
+     "icon": "layers"
+    },
+    {
+     "title": "Start on low",
+     "text": "The Air Pro starts air and kneading at low intensity.",
+     "icon": "tool"
+    },
+    {
+     "title": "Stop if it hurts",
+     "text": "Soreness, rash or pain means stop and check with your doctor.",
+     "icon": "alert"
+    }
+   ],
+   "note": "HoMedics FMS-350H instruction manual."
+  },
+  {
+   "type": "table",
+   "title": "What the HoMedics manual warns",
+   "icon": "shield",
+   "columns": [
+    "If you",
+    "The manual says"
+   ],
+   "rows": [
+    [
+     "Are pregnant",
+     "Consult your doctor first"
+    ],
+    [
+     "Have a pacemaker",
+     "Consult your doctor first"
+    ],
+    [
+     "Have diabetes",
+     "Not recommended"
+    ],
+    [
+     "Have poor circulation",
+     "Do not use heat"
+    ],
+    [
+     "Have a swollen or inflamed area",
+     "Never use on it"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Numb feet can't feel a burn",
+   "text": "NIDDK warns that nerve damage from diabetes can let you burn your feet without knowing. If you have diabetes, poor circulation or numbness, see your clinician before using either massager."
+  }
+ ],
+ "sources": [
+  "HoMedics FMS-350H manual",
+  "TISSCARE maker specs as listed",
+  "NIDDK: Diabetes and foot problems",
+  "Beauty Feet Now score"
+ ]
+}

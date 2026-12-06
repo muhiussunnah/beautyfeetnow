@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/dr-scholls-custom-fit-sizing-kiosk-vs-online-podiatrist-orthotics-diagram.webp",
+ "slug": "dr-scholls-custom-fit-sizing-kiosk-vs-online-podiatrist-orthotics",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Kiosk vs custom orthotics",
+ "title": "A kiosk picks an insert; a podiatrist prescribes one",
+ "subtitle": "How a Dr. Scholl's Custom Fit kiosk insert differs from a prescription orthotic",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["", "Custom Fit kiosk", "Prescription orthotic"],
+   "rows": [
+    ["How it is chosen", "Picks 1 of 38 ready-made inserts", "Podiatrist exam of feet, ankles, legs"],
+    ["Foot capture", "Standing pressure map, 2,200 sensors", "3D image, plaster mold or foam box"],
+    ["Made for your foot?", "No, chosen from a set range", "Yes, crafted for you only"],
+    ["Expected life", "6 months to a year", "Many years with proper care"],
+    ["Insurance", "Not mentioned by maker", "Often helps pay"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "APMA rule of thumb:",
+   "text": "Unless a doctor prescribed it and it was crafted for your foot, it is a shoe insert, not a custom orthotic.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Dr. Scholl's Custom Fit FAQ (maker); APMA (orthotics); Cleveland Clinic (orthotics)"
+}

@@ -1,0 +1,121 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-many-minutes-per-day-should-you-use-a-shiatsu-foot-massager-infographic.webp",
+ "slug": "how-many-minutes-per-day-should-you-use-a-shiatsu-foot-massager",
+ "kicker": "Shiatsu foot massager time",
+ "title": "How long to use a shiatsu foot massager",
+ "subtitle": "Maker manuals set the limits: about 15 minutes a session, and never more than the timer allows. Here is a simple routine.",
+ "hero": {
+  "value": "15",
+  "label": "Minutes: the HoMedics limit and the RENPHO default timer",
+  "note": "HoMedics FMS-350H and RENPHO RF-FM059 manuals"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "One session, step by step",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Sit down, socks on",
+     "text": "Both manuals say to use it only while seated.",
+     "icon": "check"
+    },
+    {
+     "title": "Start on low",
+     "text": "Both units start air and kneading at the low setting.",
+     "icon": "layers"
+    },
+    {
+     "title": "Add heat only if you can feel it",
+     "text": "Makers warn against heat over numb skin or poor circulation.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Let the timer stop it",
+     "text": "HoMedics shuts off at 15 minutes. RENPHO defaults to 15.",
+     "icon": "clock"
+    },
+    {
+     "title": "Stop early if it hurts",
+     "text": "RENPHO notes that longer sessions may cause mild pain.",
+     "icon": "alert"
+    }
+   ],
+   "note": "HoMedics FMS-350H and RENPHO RF-FM059 instruction manuals."
+  },
+  {
+   "type": "stats",
+   "title": "What the manuals say",
+   "icon": "info",
+   "items": [
+    {
+     "value": "15",
+     "label": "Most minutes at a time on the HoMedics Air Pro",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "30",
+     "label": "Most minutes at any one time on the RENPHO",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "1-2x",
+     "label": "Sessions a day RENPHO describes",
+     "icon": "sun",
+     "tone": "navy"
+    }
+   ],
+   "note": "HoMedics FMS-350H and RENPHO RF-FM059 manuals."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "alert",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Use it in a chair",
+     "Wear socks",
+     "Unplug it when you finish",
+     "Diabetes? Check your feet daily"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Use it in bed or just before sleep",
+     "Leave it running unattended",
+     "Cover it with a blanket or pillow",
+     "Use it on swollen or inflamed areas"
+    ]
+   },
+   "note": "HoMedics and RENPHO manuals. Daily foot checks: NIDDK."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Who should ask first",
+   "text": "RENPHO tells anyone who is pregnant or recently gave birth, has diabetes or less feeling in the feet, a heart condition, past blood clots, or an injury to ask a medical professional before use."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Numb feet can't warn you",
+   "text": "NIDDK says nerve damage can let you burn your feet without knowing. If you have diabetes, poor circulation or numbness, see your clinician before using a massager."
+  }
+ ],
+ "sources": [
+  "HoMedics FMS-350H manual",
+  "RENPHO RF-FM059 manual",
+  "NIDDK: Diabetes and foot problems"
+ ]
+}

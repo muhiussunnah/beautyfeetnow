@@ -1,0 +1,113 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/dr-scholls-custom-fit-sizing-kiosk-vs-online-podiatrist-orthotics-infographic.webp",
+ "slug": "dr-scholls-custom-fit-sizing-kiosk-vs-online-podiatrist-orthotics",
+ "kicker": "Kiosk vs custom orthotics",
+ "title": "Dr. Scholl's kiosk or a prescription orthotic?",
+ "subtitle": "The Custom Fit kiosk matches your foot to a ready-made insert in about a minute and a half. A prescription orthotic starts with a podiatrist's exam and is made for your foot only.",
+ "hero": {
+  "value": "38",
+  "label": "Ready-made Custom Fit inserts the kiosk chooses from",
+  "note": "Dr. Scholl's Custom Fit FAQ (maker)"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "The kiosk by the numbers",
+   "icon": "info",
+   "items": [
+    {
+     "value": "2,200",
+     "label": "Pressure sensors that build your foot map",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "90 s",
+     "label": "Time to a recommendation, as little as",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "6-12",
+     "label": "Months the maker expects inserts to last in normal use",
+     "icon": "clock",
+     "tone": "navy"
+    },
+    {
+     "value": "70-400",
+     "label": "Pounds: adult weight range for the kiosk",
+     "icon": "info",
+     "tone": "amber"
+    }
+   ],
+   "note": "Dr. Scholl's Custom Fit page and FAQ (maker)."
+  },
+  {
+   "type": "compare",
+   "title": "What you get",
+   "icon": "layers",
+   "left": {
+    "title": "Kiosk insert",
+    "icon": "check",
+    "tone": "blue",
+    "points": [
+     "Matched to arch, length and pressure",
+     "Chosen from a set range of 38",
+     "Replace every 6 to 12 months"
+    ]
+   },
+   "right": {
+    "title": "Prescription orthotic",
+    "icon": "shield",
+    "tone": "navy",
+    "points": [
+     "Exam of feet, ankles and legs first",
+     "3D image or mold of each foot",
+     "Lasts many years with care"
+    ]
+   },
+   "note": "Left: Dr. Scholl's (maker). Right: APMA and Cleveland Clinic."
+  },
+  {
+   "type": "steps",
+   "title": "Which route fits you",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Mild symptoms",
+     "text": "Try a store-bought insert with a firm arch that does not easily give.",
+     "icon": "check"
+    },
+    {
+     "title": "Pain persists or worsens",
+     "text": "See a podiatrist. They may prescribe custom orthotics.",
+     "icon": "alert"
+    },
+    {
+     "title": "Ordering custom online?",
+     "text": "It is only a custom orthotic if a doctor prescribes it for your foot.",
+     "icon": "info"
+    },
+    {
+     "title": "Check your insurance",
+     "text": "Insurance often helps pay for prescription orthotics.",
+     "icon": "dollar"
+    }
+   ],
+   "note": "Steps 1 and 2: Cleveland Clinic. Steps 3 and 4: APMA."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Not for everyone",
+   "text": "The maker does not recommend the kiosk for children. If you have diabetes, poor circulation or numbness in your feet, see a clinician before choosing any insert."
+  }
+ ],
+ "sources": [
+  "Dr. Scholl's Custom Fit (maker)",
+  "APMA: Orthotics",
+  "Cleveland Clinic: Orthotics"
+ ]
+}

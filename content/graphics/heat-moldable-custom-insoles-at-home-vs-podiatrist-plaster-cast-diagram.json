@@ -1,0 +1,40 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/heat-moldable-custom-insoles-at-home-vs-podiatrist-plaster-cast-diagram.webp",
+ "slug": "heat-moldable-custom-insoles-at-home-vs-podiatrist-plaster-cast",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Heat molding at home",
+ "title": "Heat molding at home takes about 4 minutes",
+ "subtitle": "The maker's method for SOLE footbeds: 2 minutes in the oven, then 2 minutes standing in your shoes",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Preheat",
+     "text": "Conventional oven 200°F (90°C). Fan oven: start at 175°F (80°C)."
+    },
+    {
+     "title": "Bake 2 minutes",
+     "text": "On a baking sheet, until the heat indicator turns black (3 min max)."
+    },
+    {
+     "title": "Shoes on",
+     "text": "Footbeds flat in the shoes, heels to the back, lace up."
+    },
+    {
+     "title": "Stand still",
+     "text": "Stand up straight for 2 minutes while they mold."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Never:",
+   "text": "Use a microwave or air fryer, or heat longer than stated. Overheating can melt or crack a footbed.",
+   "tone": "bad"
+  }
+ ],
+ "source": "SOLE footbed fitting instructions and heat-molding guide (maker). Our arithmetic: 2 + 2 minutes."
+}

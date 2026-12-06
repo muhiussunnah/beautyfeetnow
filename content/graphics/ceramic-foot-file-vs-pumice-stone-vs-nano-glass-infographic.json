@@ -1,0 +1,121 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ceramic-foot-file-vs-pumice-stone-vs-nano-glass-infographic.webp",
+ "slug": "ceramic-foot-file-vs-pumice-stone-vs-nano-glass",
+ "kicker": "Pumice vs ceramic vs glass",
+ "title": "Pumice, ceramic or nano glass: how to file feet safely",
+ "subtitle": "All three thin hard skin by hand. The material changes how it feels and how you use it. The safety rules stay the same.",
+ "hero": {
+  "value": "5‑10",
+  "label": "Minutes to soak feet in warm water before you file, whichever tool you use",
+  "note": "AAD and Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Three files side by side",
+   "icon": "layers",
+   "columns": [
+    "",
+    "Pumice",
+    "Ceramic",
+    "Nano glass"
+   ],
+   "rows": [
+    [
+     "Made of",
+     "Volcanic rock",
+     "Fired ceramic",
+     "Tempered glass"
+    ],
+    [
+     "Feel",
+     "Rough, porous",
+     "Light exfoliation",
+     "Gentle, precise"
+    ],
+    [
+     "Use it",
+     "Wet first",
+     "Wet or dry",
+     "Wet or dry"
+    ]
+   ],
+   "note": "USGS (pumice), AAD (wet pumice), LONDONTOWN glass file maker guide (ceramic, glass)."
+  },
+  {
+   "type": "steps",
+   "title": "How to file, step by step",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Soak",
+     "text": "Warm water for 5 to 10 minutes, until the skin softens.",
+     "icon": "drop"
+    },
+    {
+     "title": "File gently",
+     "text": "Light strokes on the rough spots. Stop before you take off too much skin.",
+     "icon": "tool"
+    },
+    {
+     "title": "Moisturize daily",
+     "text": "Look for urea, salicylic acid or ammonium lactate.",
+     "icon": "drop"
+    },
+    {
+     "title": "Clean the file",
+     "text": "Warm water and mild soap, then let it air-dry fully.",
+     "icon": "check"
+    }
+   ],
+   "note": "Steps 1 to 3: AAD and Cleveland Clinic. Step 4: LONDONTOWN maker guide."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "check",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "File once or twice a week at most",
+     "Use a separate, disposable file on a wart",
+     "See a dermatologist if it hurts a lot"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "File cuts, blisters or wounds",
+     "Take off too much skin",
+     "Cut or shave a callus with a sharp object"
+    ]
+   },
+   "note": "AAD, Cleveland Clinic and the LONDONTOWN maker guide."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Why pumice is so light",
+   "text": "Pumice is volcanic rock packed with trapped gas bubbles. Because of all those bubbles, it often floats on water (USGS)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, poor circulation or numb feet?",
+   "text": "Do not file calluses yourself. Cleveland Clinic advises people with diabetes or poor circulation to see a healthcare provider instead."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology",
+  "Cleveland Clinic: Corns and Calluses",
+  "USGS: Volcanoes of the United States glossary",
+  "LONDONTOWN: How to use a foot file"
+ ]
+}

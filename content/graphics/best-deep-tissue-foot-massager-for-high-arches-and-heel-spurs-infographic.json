@@ -1,0 +1,124 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/best-deep-tissue-foot-massager-for-high-arches-and-heel-spurs-infographic.webp",
+ "slug": "best-deep-tissue-foot-massager-for-high-arches-and-heel-spurs",
+ "kicker": "High arches and heel spurs",
+ "title": "Deep-tissue foot massage with high arches or a heel spur",
+ "subtitle": "High arches load the ball and heel. A heel spur often causes no pain at all. Know which problem you have, then massage gently around it.",
+ "hero": {
+  "value": "15%",
+  "label": "of people have a heel spur. Most feel no pain from it.",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "High arches vs heel spur",
+   "icon": "layers",
+   "left": {
+    "title": "High arches",
+    "icon": "info",
+    "tone": "blue",
+    "points": [
+     "Arch never flattens, even under weight",
+     "Loads the ball, heel and outer toes",
+     "Can cause pain in the ball or heel",
+     "Helped by shoe inserts, bracing or physical therapy"
+    ]
+   },
+   "right": {
+    "title": "Heel spur",
+    "icon": "info",
+    "tone": "cyan",
+    "points": [
+     "Forms from strain on ligaments, tendons",
+     "Can form along with plantar fasciitis",
+     "High arches are a risk factor",
+     "Eased by ice, rest and arch-support shoes"
+    ]
+   },
+   "note": "Cleveland Clinic: High arch feet (pes cavus) and Heel spurs."
+  },
+  {
+   "type": "stats",
+   "title": "Heel pain by the numbers",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "1 in 10",
+     "label": "People who get plantar fasciitis at some point in life",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "80%",
+     "label": "Patients who improve within 12 months with proper treatment",
+     "icon": "check",
+     "tone": "cyan"
+    },
+    {
+     "value": "10-15",
+     "label": "Minutes to ice your foot, twice a day",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "American Family Physician (2019), which also lists high arch (pes cavus) as a risk factor, and Cleveland Clinic."
+  },
+  {
+   "type": "steps",
+   "title": "Massage around a sore heel, not into it",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Sit down and wear socks",
+     "text": "Never stand on or in a foot massager.",
+     "icon": "check"
+    },
+    {
+     "title": "Start on the lowest level",
+     "text": "The HoMedics and RENPHO units both start on low.",
+     "icon": "layers"
+    },
+    {
+     "title": "Skip a swollen or inflamed heel",
+     "text": "HoMedics says never use it on swollen or inflamed areas.",
+     "icon": "alert"
+    },
+    {
+     "title": "Let the timer end it",
+     "text": "HoMedics caps a session at 15 minutes.",
+     "icon": "clock"
+    },
+    {
+     "title": "Stop if it hurts",
+     "text": "Pain or soreness means stop and see your doctor.",
+     "icon": "alert"
+    }
+   ],
+   "note": "HoMedics FMS-350H and RENPHO RF-FM059 instruction manuals."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "A massager won't remove a spur",
+   "text": "Cleveland Clinic says heel spurs can't be cured, so care aims to ease symptoms. See a provider if heel pain doesn't get better with treatment."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, poor circulation or numbness? Ask first",
+   "text": "Numb feet may not feel too much pressure or heat. HoMedics does not recommend its massager for diabetes. See your clinician first."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Heel Spurs",
+  "Cleveland Clinic: High Arch Feet (Pes Cavus)",
+  "Cleveland Clinic: Plantar Fasciitis",
+  "American Family Physician 2019;99(12):744",
+  "HoMedics FMS-350H manual",
+  "RENPHO RF-FM059 manual"
+ ]
+}

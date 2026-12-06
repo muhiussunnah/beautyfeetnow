@@ -1,0 +1,62 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/electric-callus-remover-vs-chemical-foot-peel-diagram.webp",
+ "slug": "electric-callus-remover-vs-chemical-foot-peel",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Electric file vs foot peel",
+ "title": "A file works in one session. A peel takes days.",
+ "subtitle": "How each removes hard skin, how long it takes and who should skip it. Peel times: Baby Foot maker FAQ.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Electric callus remover",
+    "Chemical foot peel"
+   ],
+   "rows": [
+    [
+     "How it works",
+     "A spinning abrasive roller files hard skin",
+     "Acids in the booties loosen dead skin"
+    ],
+    [
+     "Where it acts",
+     "Only where you aim it",
+     "The whole foot inside the bootie"
+    ],
+    [
+     "Treatment",
+     "One filing session",
+     "1-hour soak in the booties"
+    ],
+    [
+     "Results",
+     "Smoother skin right away",
+     "Peeling starts in 5 to 7 days, up to 14"
+    ],
+    [
+     "Main caution",
+     "Filing off too much can bleed and get infected",
+     "AHA peels raise sun sensitivity"
+    ],
+    [
+     "Skip or ask first",
+     "Diabetes or poor circulation",
+     "Pregnant, nursing or open cuts; diabetes: ask a doctor"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes or poor circulation?",
+   "text": "Ask a clinician before either one. Cleveland Clinic advises not treating calluses yourself.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Baby Foot FAQ (maker), FDA (alpha hydroxy acids), AAD, Cleveland Clinic"
+}

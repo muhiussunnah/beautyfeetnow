@@ -1,0 +1,128 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/best-3-4-length-orthotic-insoles-for-dress-shoes-and-tight-boots-infographic.webp",
+ "slug": "best-3-4-length-orthotic-insoles-for-dress-shoes-and-tight-boots",
+ "kicker": "3/4 insoles for dress shoes",
+ "title": "How to fit a 3/4 insole into a dress shoe",
+ "subtitle": "A 3/4 length insole supports the heel and arch and stops before the toes. That makes it a fit for shoes and boots with a glued-in liner.",
+ "hero": {
+  "value": "1.5",
+  "label": "Inches (4 cm): the highest heel NHS foot advice suggests if you want less foot pain",
+  "note": "Guy's and St Thomas' NHS Foundation Trust"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Fit it in four steps",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Check the liner",
+     "text": "A removable liner is ideal. A glued one needs a deeper shoe.",
+     "icon": "layers"
+    },
+    {
+     "title": "Follow the maker",
+     "text": "Some 3/4 insoles go under the shoe's own insole, others on top.",
+     "icon": "info"
+    },
+    {
+     "title": "Stand and test the toes",
+     "text": "Leave about 1 cm past your longest toe. Toes must not be squashed.",
+     "icon": "eye"
+    },
+    {
+     "title": "Break it in",
+     "text": "Your feet can take up to a month to adjust to orthotics.",
+     "icon": "clock"
+    }
+   ],
+   "note": "Steps 1 and 3: NHS (Guy's and St Thomas'). Step 4: Cleveland Clinic."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1 cm",
+     "label": "Space between your longest toe and the end of the shoe",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "3/4",
+     "label": "Share of daily walking to do in sensible shoes, not fashion shoes",
+     "icon": "percent",
+     "tone": "cyan"
+    },
+    {
+     "value": "1 mo",
+     "label": "Time it can take your feet to adjust to orthotics",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "NHS (Guy's and St Thomas') and Cleveland Clinic."
+  },
+  {
+   "type": "table",
+   "title": "Example: Samurai Insoles Ninjas",
+   "icon": "layers",
+   "columns": [
+    "Feature",
+    "Maker specs"
+   ],
+   "rows": [
+    [
+     "Shell",
+     "Ultra-slim, low-profile"
+    ],
+    [
+     "Core",
+     "Spring-like polymer"
+    ],
+    [
+     "Fit",
+     "Slides under the factory insole"
+    ],
+    [
+     "Origin",
+     "Designed by podiatrists, USA"
+    ]
+   ],
+   "note": "Maker specs as listed in our product data. Not lab tested."
+  },
+  {
+   "type": "compare",
+   "title": "Try it at home or see a clinician?",
+   "icon": "alert",
+   "left": {
+    "title": "Fine to try at home",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Mild arch or heel ache",
+     "Shoe fits with room for toes",
+     "No diabetes or numbness"
+    ]
+   },
+   "right": {
+    "title": "See a clinician first",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes, poor circulation or numbness",
+     "Pain that persists or gets worse",
+     "Sores, corns or uneven shoe wear"
+    ]
+   },
+   "note": "Signs from Cleveland Clinic (orthotics). Our general guidance, not a diagnosis."
+  }
+ ],
+ "sources": [
+  "Guy's and St Thomas' NHS: Choosing shoes to reduce foot pain",
+  "Cleveland Clinic: Orthotics",
+  "Samurai Insoles maker specs"
+ ]
+}

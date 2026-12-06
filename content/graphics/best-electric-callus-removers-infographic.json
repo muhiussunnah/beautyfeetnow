@@ -1,0 +1,119 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/best-electric-callus-removers-infographic.webp",
+ "slug": "best-electric-callus-removers",
+ "kicker": "Electric callus removers",
+ "title": "How to pick an electric callus remover, and use it safely",
+ "subtitle": "A roller file thins hard skin fast. Pick the right specs, use a light touch, and know when the job belongs to a clinician.",
+ "hero": {
+  "value": "26%",
+  "label": "Drop in peak forefoot pressure after foot specialists removed calluses in 17 people with diabetes",
+  "note": "Young et al., Diabetic Medicine 1992. Clinic care, not a home device."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How to choose",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Match the roller to the callus",
+     "text": "Coarse rollers suit thick heel skin. Fine rollers suit touch-ups.",
+     "icon": "layers"
+    },
+    {
+     "title": "Decide wet or dry",
+     "text": "Only units the maker lists as waterproof (IPX7) are made for wet use.",
+     "icon": "drop"
+    },
+    {
+     "title": "Check the power",
+     "text": "Rechargeable units skip batteries. AA units are easy to power anywhere.",
+     "icon": "spark"
+    },
+    {
+     "title": "Look for a pressure stop",
+     "text": "Some motors stop if you press too hard, which helps prevent over-filing.",
+     "icon": "shield"
+    },
+    {
+     "title": "Price the refills",
+     "text": "Roller heads wear out, so check refill cost before you buy.",
+     "icon": "dollar"
+    }
+   ],
+   "note": "Our buying guidance, built on maker specs."
+  },
+  {
+   "type": "stats",
+   "title": "Maker specs at a glance",
+   "icon": "spark",
+   "items": [
+    {
+     "value": "120 min",
+     "label": "Longest listed runtime (PRITECH 3-Roller)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "2,400",
+     "label": "Highest listed RPM (Care me)",
+     "icon": "spark",
+     "tone": "cyan"
+    },
+    {
+     "value": "IPX7",
+     "label": "Waterproof rating the makers list for Amope and PRITECH",
+     "icon": "drop",
+     "tone": "navy"
+    },
+    {
+     "value": "3",
+     "label": "Roller heads included in the Own Harmony and PRITECH kits",
+     "icon": "layers",
+     "tone": "amber"
+    }
+   ],
+   "note": "Maker specs, as listed. Not tested by Beauty Feet Now."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "check",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Glide lightly and keep the roller moving",
+     "Moisturize daily with urea, salicylic acid or ammonium lactate",
+     "See a dermatologist if it is very painful or you are unsure what it is"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Take off too much skin; it can bleed and get infected",
+     "Cut or shave a callus with a sharp object",
+     "Run a roller over a wart"
+    ]
+   },
+   "note": "AAD and Cleveland Clinic guidance. Wart point: general guidance."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, poor circulation or numb feet?",
+   "text": "See a clinician first. Cleveland Clinic advises people with diabetes or poor circulation not to treat calluses themselves, because healing is harder."
+  }
+ ],
+ "sources": [
+  "Young et al., Diabetic Medicine 1992;9(1):55-7",
+  "Cleveland Clinic: Corns and Calluses",
+  "American Academy of Dermatology",
+  "Maker specs (products as listed)"
+ ]
+}

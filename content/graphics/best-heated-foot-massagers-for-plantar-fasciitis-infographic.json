@@ -1,0 +1,119 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/best-heated-foot-massagers-for-plantar-fasciitis-infographic.webp",
+ "slug": "best-heated-foot-massagers-for-plantar-fasciitis",
+ "kicker": "Heated foot massagers",
+ "title": "Choosing a heated foot massager for plantar fasciitis",
+ "subtitle": "A heated massager can make sore feet feel better, but doctors start with stretching and ice. Here is how to pick one and use it safely.",
+ "hero": {
+  "value": "80%",
+  "label": "of people with plantar fasciitis improve within 12 months with proper treatment",
+  "note": "American Family Physician, 2019"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Plantar fasciitis by the numbers",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1 in 10",
+     "label": "People who get plantar fasciitis at some point in life",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "2M+",
+     "label": "People in the US treated for it each year",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "10-15",
+     "label": "Minutes to ice your foot, twice a day",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "American Family Physician (2019) and Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Heat is a comfort add-on, not first-line care",
+   "text": "AAFP lists plantar fascia stretching, ice massage and anti-inflammatory pain relievers as the first treatments. Cleveland Clinic adds rest, cushioned shoes and arch-support inserts."
+  },
+  {
+   "type": "steps",
+   "title": "How to choose one",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Heat you can switch off",
+     "text": "Look for a heat button, so you can run air or kneading alone.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Settings you can turn down",
+     "text": "Low, medium and high levels let you start gently.",
+     "icon": "layers"
+    },
+    {
+     "title": "A timer that ends the session",
+     "text": "HoMedics shuts off at 15 minutes. RENPHO offers 15 or 30.",
+     "icon": "clock"
+    },
+    {
+     "title": "A chamber that fits your feet",
+     "text": "Miko lists up to US men's 13 and RENPHO up to US men's 12.",
+     "icon": "check"
+    }
+   ],
+   "note": "Features from the HoMedics FMS-350H and RENPHO RF-FM059 manuals. Fit sizes are maker specs."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "alert",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Sit down while you use it",
+     "Wear socks",
+     "Start on the lowest setting",
+     "Stop if it hurts"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Stand on it or in it",
+     "Use heat over numb skin",
+     "Use it on swollen or inflamed areas",
+     "Use it in bed or under a blanket"
+    ]
+   },
+   "note": "From the HoMedics FMS-350H and RENPHO RF-FM059 instruction manuals."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, poor circulation or numbness? Ask first",
+   "text": "HoMedics does not recommend its massager for people with diabetes. NIDDK says nerve damage can hide burns, so keep heating pads off your feet. See your clinician first."
+  }
+ ],
+ "sources": [
+  "American Family Physician 2019;99(12):744",
+  "Cleveland Clinic: Plantar Fasciitis",
+  "NIDDK: Diabetes and foot problems",
+  "HoMedics FMS-350H manual",
+  "RENPHO RF-FM059 manual",
+  "Maker specs as listed"
+ ]
+}

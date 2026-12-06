@@ -1,0 +1,106 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/can-over-the-counter-insoles-cure-posterior-tibial-tendon-dysfunction-infographic.webp",
+ "slug": "can-over-the-counter-insoles-cure-posterior-tibial-tendon-dysfunction",
+ "kicker": "Insoles and PTTD",
+ "title": "Can insoles fix posterior tibial tendon dysfunction?",
+ "subtitle": "Orthotics take stress off the tendon and are part of early treatment. They do not repair a torn tendon or replace a brace in severe cases.",
+ "hero": {
+  "value": "4",
+  "label": "Months, at most, that full recovery from early PTTD may take with conservative care (3 to 4 months)",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "What an insole can and can't do",
+   "icon": "shield",
+   "left": {
+    "title": "Can help",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Take stress off the tendon as you walk",
+     "Deep heel cup, posting: milder cases",
+     "Work with rest, ice and therapy"
+    ]
+   },
+   "right": {
+    "title": "Can't do",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Repair a fully torn tendon",
+     "Replace custom bracing in severe cases",
+     "Stand in for a checkup if pain lasts"
+    ]
+   },
+   "note": "Cleveland Clinic and MSD Manual. A complete tendon rupture needs surgery if normal function is the goal (MSD)."
+  },
+  {
+   "type": "steps",
+   "title": "Signs to get checked",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Inner ankle pain",
+     "text": "Pain along the tendon during or after walking, running or stairs.",
+     "icon": "alert"
+    },
+    {
+     "title": "Swelling",
+     "text": "Swelling along the tendon, especially at the inner ankle.",
+     "icon": "drop"
+    },
+    {
+     "title": "Weak push-off",
+     "text": "Weakness in the foot or ankle when you push off, or a heel raise you can't do.",
+     "icon": "info"
+    },
+    {
+     "title": "Changing foot shape",
+     "text": "The arch flattens, the ankle rolls in, the heel or toes turn out.",
+     "icon": "layers"
+    }
+   ],
+   "note": "Symptoms from Cleveland Clinic."
+  },
+  {
+   "type": "stats",
+   "title": "Treatment timeline",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "Weeks",
+     "label": "A cast or boot may be needed for a few weeks",
+     "icon": "shield",
+     "tone": "blue"
+    },
+    {
+     "value": "Months",
+     "label": "Surgery is considered if several months of care don't help",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "2-4",
+     "label": "More months of rehab after surgery",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a clinician first",
+   "text": "If symptoms continue, see a healthcare provider. If you have diabetes, poor circulation or numbness in your feet, get foot pain checked before you rely on insoles."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Posterior Tibial Tendon Dysfunction",
+  "MSD Manual Professional: Tibialis Posterior Tendinosis"
+ ]
+}

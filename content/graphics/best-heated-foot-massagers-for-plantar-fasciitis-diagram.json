@@ -1,0 +1,105 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/best-heated-foot-massagers-for-plantar-fasciitis-diagram.webp",
+ "slug": "best-heated-foot-massagers-for-plantar-fasciitis",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Heated foot massagers",
+ "title": "How our 7 heated foot massager picks score",
+ "subtitle": "Beauty Feet Now score out of 10, from maker specs and listings (not lab tests)",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "bars",
+     "unit": "",
+     "max": 10,
+     "items": [
+      {
+       "label": "Miko Shiatsu",
+       "value": 9.8,
+       "text": "9.8",
+       "tone": "teal"
+      },
+      {
+       "label": "RENPHO Heated",
+       "value": 9.6,
+       "text": "9.6",
+       "tone": "teal"
+      },
+      {
+       "label": "Cloud Massage",
+       "value": 9.5,
+       "text": "9.5",
+       "tone": "teal"
+      },
+      {
+       "label": "HoMedics Air Pro",
+       "value": 9.3,
+       "text": "9.3",
+       "tone": "teal"
+      },
+      {
+       "label": "Best Choice",
+       "value": 9.2,
+       "text": "9.2",
+       "tone": "teal"
+      },
+      {
+       "label": "TISSCARE",
+       "value": 9.1,
+       "text": "9.1",
+       "tone": "teal"
+      },
+      {
+       "label": "Foot Cure Spa",
+       "value": 9.0,
+       "text": "9.0",
+       "tone": "teal"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Key maker specs",
+     "columns": [
+      "Pick",
+      "Maker spec"
+     ],
+     "rows": [
+      [
+       "Miko",
+       "112°F infrared heat, fits US men's 13"
+      ],
+      [
+       "RENPHO",
+       "Full-sole heat, fits US men's 12"
+      ],
+      [
+       "Cloud Massage",
+       "Open cradle, bar tilts for calves"
+      ],
+      [
+       "Foot Cure",
+       "Water thermostat, 95 to 118°F"
+      ]
+     ],
+     "highlight": [
+      0
+     ]
+    }
+   ],
+   "widths": [
+    3,
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Ask first:",
+   "text": "Diabetes, poor circulation or numbness? See your clinician before using foot heat or massage.",
+   "tone": "warn"
+  }
+ ],
+ "source": "Beauty Feet Now score from maker specs and listings, not lab tests; maker specs as listed; NIDDK; HoMedics manual"
+}

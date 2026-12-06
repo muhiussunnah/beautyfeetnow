@@ -1,0 +1,35 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/best-orthotic-insoles-for-flat-feet-diagram.webp",
+ "slug": "best-orthotic-insoles-for-flat-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Insoles for flat feet",
+ "title": "Superfeet GREEN leads our 8 flat-feet picks",
+ "subtitle": "Beauty Feet Now score out of 10, from maker specs and listings (not lab tests)",
+ "blocks": [
+  {"row": [
+   {"title": "Our score, out of 10", "type": "bars", "unit": "", "max": 10, "items": [
+    {"label": "Superfeet GREEN", "value": 9.8, "text": "9.8", "tone": "teal"},
+    {"label": "Powerstep Pinnacle", "value": 9.7, "text": "9.7", "tone": "teal"},
+    {"label": "WalkHero", "value": 9.4, "text": "9.4", "tone": "teal"},
+    {"label": "Samurai Ninjas", "value": 9.3, "text": "9.3", "tone": "teal"},
+    {"label": "Easyfeet Heavy Duty", "value": 9.2, "text": "9.2", "tone": "teal"},
+    {"label": "Dr. Scholl's PF", "value": 9.0, "text": "9.0", "tone": "teal"},
+    {"label": "SOLE Active Thick", "value": 8.9, "text": "8.9", "tone": "teal"},
+    {"label": "Physix Gear Sport", "value": 8.8, "text": "8.8", "tone": "teal"}
+   ]},
+   {"title": "Key maker specs", "type": "table",
+    "columns": ["Pick", "Maker spec"],
+    "rows": [
+     ["Superfeet GREEN", "Rigid stabilizer cap"],
+     ["Powerstep", "Semi-rigid shell"],
+     ["WalkHero", "TPU arch"],
+     ["Samurai", "Slides under insole"],
+     ["Easyfeet", "For 220+ lbs"],
+     ["SOLE", "Heat-moldable"]
+    ], "highlight": [0]}
+  ], "widths": [3, 2]}
+ ],
+ "source": "Beauty Feet Now score from maker specs and listings (not lab tests); maker specs"
+}

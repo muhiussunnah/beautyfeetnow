@@ -1,0 +1,102 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/heat-moldable-custom-insoles-at-home-vs-podiatrist-plaster-cast-infographic.webp",
+ "slug": "heat-moldable-custom-insoles-at-home-vs-podiatrist-plaster-cast",
+ "kicker": "Heat-moldable vs plaster cast",
+ "title": "Heat-moldable insoles vs a podiatrist's custom orthotic",
+ "subtitle": "A heat-moldable insole is shaped in your oven and your own shoes. A prescription orthotic starts with a podiatrist's exam and a mold or scan.",
+ "hero": {
+  "value": "200°F",
+  "label": "Oven setting SOLE gives for heat molding its footbeds (90°C), for 2 minutes",
+  "note": "SOLE fitting instructions (maker)"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two ways to a shaped insole",
+   "icon": "layers",
+   "left": {
+    "title": "Heat-moldable at home",
+    "icon": "thermo",
+    "tone": "blue",
+    "points": [
+     "Bought off the shelf",
+     "Molded as you stand in your shoes",
+     "Break in over 3 to 7 days"
+    ]
+   },
+   "right": {
+    "title": "Podiatrist custom orthotic",
+    "icon": "shield",
+    "tone": "navy",
+    "points": [
+     "Exam of feet, ankles and legs",
+     "Plaster mold, foam box or 3D scan",
+     "Lasts many years with care"
+    ]
+   },
+   "note": "Left: SOLE (maker). Right: APMA and Cleveland Clinic."
+  },
+  {
+   "type": "stats",
+   "title": "Molding numbers from the maker",
+   "icon": "thermo",
+   "items": [
+    {
+     "value": "175°F",
+     "label": "Where to start in a fan-assisted oven (80°C)",
+     "icon": "thermo",
+     "tone": "blue"
+    },
+    {
+     "value": "3 min",
+     "label": "Most time in the oven if the indicator is not black",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "3-7",
+     "label": "Days to break in footbeds slowly instead of molding",
+     "icon": "check",
+     "tone": "navy"
+    }
+   ],
+   "note": "SOLE fitting instructions (maker)."
+  },
+  {
+   "type": "steps",
+   "title": "Which one do you need?",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Mild symptoms",
+     "text": "Start with a store-bought insert that has a firm arch.",
+     "icon": "check"
+    },
+    {
+     "title": "Symptoms persist or worsen",
+     "text": "A podiatrist may prescribe custom orthotics.",
+     "icon": "alert"
+    },
+    {
+     "title": "Ask about cost",
+     "text": "Custom orthotics cost more, but insurance often helps pay.",
+     "icon": "dollar"
+    }
+   ],
+   "note": "Cleveland Clinic and APMA."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Check with a clinician first",
+   "text": "SOLE warns that people with diabetes, poor circulation or lack of feeling in their feet should ask a health care professional before using heat-molded footbeds. Never use a microwave or air fryer."
+  }
+ ],
+ "sources": [
+  "SOLE fitting instructions (maker)",
+  "APMA: Orthotics",
+  "Cleveland Clinic: Orthotics"
+ ]
+}

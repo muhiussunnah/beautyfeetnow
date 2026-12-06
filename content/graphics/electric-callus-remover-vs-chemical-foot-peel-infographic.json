@@ -1,0 +1,118 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/electric-callus-remover-vs-chemical-foot-peel-infographic.webp",
+ "slug": "electric-callus-remover-vs-chemical-foot-peel",
+ "kicker": "Electric file vs foot peel",
+ "title": "Electric callus remover or chemical foot peel?",
+ "subtitle": "A roller file thins the spots you aim at, today. A peel treats the whole foot, but the shedding comes days later.",
+ "hero": {
+  "value": "5‑7",
+  "label": "Days after a 1-hour foot peel before peeling usually starts. It can take up to 14.",
+  "note": "Baby Foot FAQ (maker)"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "How they differ",
+   "icon": "layers",
+   "left": {
+    "title": "Electric file",
+    "icon": "tool",
+    "tone": "blue",
+    "points": [
+     "Files only the spots you aim it at",
+     "Smoother skin in one session",
+     "Risk: filing off too much skin"
+    ]
+   },
+   "right": {
+    "title": "Foot peel",
+    "icon": "drop",
+    "tone": "amber",
+    "points": [
+     "Treats the whole foot at once",
+     "Hands-off, then days of shedding",
+     "Risk: AHAs raise sun sensitivity"
+    ]
+   },
+   "note": "AAD (filing), Baby Foot FAQ and FDA (peels)."
+  },
+  {
+   "type": "stats",
+   "title": "A foot peel by the maker's numbers",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "1 hour",
+     "label": "Time the booties stay on",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "14 days",
+     "label": "Longest wait before peeling starts",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "2 weeks",
+     "label": "Earliest time to repeat the original peel",
+     "icon": "check",
+     "tone": "cyan"
+    },
+    {
+     "value": "3-4 mo",
+     "label": "Suggested gap for maintenance peels",
+     "icon": "moon",
+     "tone": "navy"
+    }
+   ],
+   "note": "Baby Foot FAQ (maker). Other brands may differ; follow your label."
+  },
+  {
+   "type": "stats",
+   "title": "If your peel lists AHAs (glycolic or lactic acid)",
+   "icon": "sun",
+   "items": [
+    {
+     "value": "10%",
+     "label": "Highest AHA level a safety panel found OK for consumer products",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "pH 3.5",
+     "label": "Lowest pH in that same safety finding",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "1 week",
+     "label": "Keep using sun protection after you stop an AHA product",
+     "icon": "sun",
+     "tone": "amber"
+    },
+    {
+     "value": "18%",
+     "label": "Rise in UV skin reddening after 4 weeks of AHA cream",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ],
+   "note": "FDA, citing the Cosmetic Ingredient Review panel and an FDA-sponsored study. The effect fades after you stop."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Skip both, or ask first",
+   "text": "With diabetes, poor circulation or numb feet, see a clinician before either one (Cleveland Clinic). Baby Foot says pregnant or nursing mothers and anyone with open cuts or sores should not use its peel."
+  }
+ ],
+ "sources": [
+  "Baby Foot FAQ (maker)",
+  "FDA: Alpha Hydroxy Acids",
+  "Cleveland Clinic: Corns and Calluses",
+  "American Academy of Dermatology"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/can-pregnant-women-safely-use-heated-electric-foot-massagers-infographic.webp",
+ "slug": "can-pregnant-women-safely-use-heated-electric-foot-massagers",
+ "kicker": "Foot massagers in pregnancy",
+ "title": "Heated foot massagers in pregnancy: ask first",
+ "subtitle": "Swollen feet are common in pregnancy. Before you use a heated massager, ask your own midwife or doctor, and know the signs that need help right away.",
+ "hero": {
+  "value": "5x",
+  "label": "Pregnancy raises the risk of a blood clot about fivefold",
+  "note": "CDC. The risk stays high for 3 months after delivery."
+ },
+ "sections": [
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "navy",
+   "title": "Ask your own clinician first",
+   "text": "HoMedics tells pregnant users to consult a doctor before using its massager. RENPHO says the same for anyone pregnant or who recently gave birth. Your midwife or doctor can say what is safe for you."
+  },
+  {
+   "type": "steps",
+   "title": "Gentle ways to ease swollen feet",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest with your feet up",
+     "text": "As often as you can.",
+     "icon": "moon"
+    },
+    {
+     "title": "Wear comfortable shoes and socks",
+     "text": "Skip tight straps that pinch as your feet swell.",
+     "icon": "check"
+    },
+    {
+     "title": "Keep moving",
+     "text": "Take regular walks and avoid standing for long periods.",
+     "icon": "sun"
+    },
+    {
+     "title": "Do simple foot exercises",
+     "text": "Bend each foot up and down 30 times, then circle it 8 times each way.",
+     "icon": "spark"
+    }
+   ],
+   "note": "NHS: Swollen ankles, feet and fingers in pregnancy."
+  },
+  {
+   "type": "compare",
+   "title": "Normal swelling or a warning sign?",
+   "icon": "eye",
+   "left": {
+    "title": "Usually normal",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Builds up gradually",
+     "Often worse at the end of the day",
+     "Often worse later in pregnancy"
+    ]
+   },
+   "right": {
+    "title": "Call your care team now",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Sudden swelling of face, hands or feet",
+     "A very bad headache",
+     "Blurred vision or flashing lights",
+     "Severe pain just below the ribs"
+    ]
+   },
+   "note": "NHS. Call right away if you notice any sign on the right."
+  },
+  {
+   "type": "steps",
+   "title": "Know the signs of a leg clot",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Swelling in one leg",
+     "text": "Rarely both legs.",
+     "icon": "alert"
+    },
+    {
+     "title": "Throbbing pain or tenderness",
+     "text": "Usually in the calf or thigh, not from an injury.",
+     "icon": "alert"
+    },
+    {
+     "title": "Warm, red or darker skin",
+     "text": "Around the painful area.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Chest pain or short of breath?",
+     "text": "Call 911 or go to the ER now.",
+     "icon": "alert"
+    }
+   ],
+   "note": "NHS and CDC. With any of these signs, alert your doctor as soon as possible (CDC) and skip the massager."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, poor circulation or numbness?",
+   "text": "Both maker manuals warn against heat over numb skin or with poor circulation. See your clinician before using a heated foot massager."
+  }
+ ],
+ "sources": [
+  "CDC: Blood clots and pregnancy",
+  "NHS: Swollen ankles, feet and fingers in pregnancy",
+  "NHS: Deep vein thrombosis",
+  "HoMedics FMS-350H manual",
+  "RENPHO RF-FM059 manual"
+ ]
+}

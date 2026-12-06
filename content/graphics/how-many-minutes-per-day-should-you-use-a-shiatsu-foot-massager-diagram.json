@@ -1,0 +1,75 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-many-minutes-per-day-should-you-use-a-shiatsu-foot-massager-diagram.webp",
+ "slug": "how-many-minutes-per-day-should-you-use-a-shiatsu-foot-massager",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Shiatsu foot massager time",
+ "title": "Two maker manuals: 15 minutes by default, 30 at most",
+ "subtitle": "Session limits in the HoMedics Air Pro (FMS-350H) and RENPHO (RF-FM059) manuals",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "bars",
+     "title": "Minutes per session",
+     "unit": " min",
+     "max": 30,
+     "items": [
+      {
+       "label": "HoMedics: most per use",
+       "value": 15,
+       "text": "15 min",
+       "tone": "teal"
+      },
+      {
+       "label": "HoMedics: auto shut-off",
+       "value": 15,
+       "text": "15 min",
+       "tone": "teal"
+      },
+      {
+       "label": "RENPHO: default timer",
+       "value": 15,
+       "text": "15 min",
+       "tone": "ok"
+      },
+      {
+       "label": "RENPHO: most per use",
+       "value": 30,
+       "text": "30 min",
+       "tone": "warn"
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "title": "Also in the manuals",
+     "items": [
+      {
+       "value": "1-2x",
+       "label": "Sessions a day RENPHO describes",
+       "tone": "ok"
+      },
+      {
+       "value": "Low",
+       "label": "Both units start air and kneading on low",
+       "tone": "teal"
+      }
+     ]
+    }
+   ],
+   "widths": [
+    3,
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Both manuals:",
+   "text": "Use it only while seated, never under a blanket, and stop if it hurts. Diabetes, poor circulation or numbness? See your clinician first.",
+   "tone": "warn"
+  }
+ ],
+ "source": "HoMedics FMS-350H instruction manual; RENPHO RF-FM059 user manual"
+}

@@ -1,0 +1,110 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/cork-orthotics-vs-eva-foam-vs-polyurethane-insole-durability-infographic.webp",
+ "slug": "cork-orthotics-vs-eva-foam-vs-polyurethane-insole-durability",
+ "kicker": "Cork vs EVA vs polyurethane",
+ "title": "Cork, EVA or polyurethane: what each insole material does",
+ "subtitle": "No single material wins on everything. Polyurethane cushions, firm EVA controls motion, cork footbeds can be molded, and care sets how long they last.",
+ "hero": {
+  "value": "15",
+  "label": "Orthotic materials one 2007 study ranked; PORON polyurethane foams cushioned best",
+  "note": "Paton et al., Foot & Ankle International, 2007"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Cushioning or control?",
+   "icon": "layers",
+   "left": {
+    "title": "Polyurethane (PORON)",
+    "icon": "drop",
+    "tone": "blue",
+    "points": [
+     "Most desirable for dampening",
+     "PORON 96 and 4000 (6 mm) led",
+     "Common as a top or heel layer"
+    ]
+   },
+   "right": {
+    "title": "High-density EVA",
+    "icon": "shield",
+    "tone": "navy",
+    "points": [
+     "Best suited to motion control",
+     "Algeo and Lunacell Nora EVA led",
+     "Common in shells and footbeds"
+    ]
+   },
+   "note": "Results: Paton et al. 2007, which tested 15 materials for density, resilience, stiffness, grip, durability and compression set. Where each is used: general description."
+  },
+  {
+   "type": "steps",
+   "title": "What sets how long an insole lasts",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Material",
+     "text": "Orthotics made of a rigid material like plastic may last longer.",
+     "icon": "layers"
+    },
+    {
+     "title": "Activity",
+     "text": "Very active use can break orthotics down faster.",
+     "icon": "spark"
+    },
+    {
+     "title": "Weight changes",
+     "text": "A big change in weight can mean replacing them sooner.",
+     "icon": "info"
+    },
+    {
+     "title": "Care",
+     "text": "Clean them often. Keep them away from extreme heat or cold.",
+     "icon": "thermo"
+    }
+   ],
+   "note": "Cleveland Clinic: Orthotics."
+  },
+  {
+   "type": "table",
+   "title": "What the makers list",
+   "icon": "tool",
+   "columns": [
+    "Insole",
+    "Materials (maker specs)"
+   ],
+   "rows": [
+    [
+     "SOLE Active Thick",
+     "Recycled cork / EVA mix"
+    ],
+    [
+     "Powerstep Pinnacle",
+     "EVA and PORON foam"
+    ],
+    [
+     "Superfeet GREEN",
+     "Closed-cell foam, rigid cap"
+    ],
+    [
+     "Easyfeet Heavy Duty",
+     "TPU shell, gel heel, PU foam"
+    ]
+   ],
+   "note": "Maker specs. Not lab tested by us."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Heat molding a cork or EVA footbed?",
+   "text": "Use only the maker's time and temperature, because overheating can melt or crack a footbed. If you have diabetes, poor circulation or numbness, ask a clinician first."
+  }
+ ],
+ "sources": [
+  "Paton et al., Foot & Ankle International 2007",
+  "Cleveland Clinic: Orthotics",
+  "SOLE fitting instructions",
+  "Maker specs"
+ ]
+}

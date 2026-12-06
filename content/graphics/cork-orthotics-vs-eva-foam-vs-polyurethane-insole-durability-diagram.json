@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/cork-orthotics-vs-eva-foam-vs-polyurethane-insole-durability-diagram.webp",
+ "slug": "cork-orthotics-vs-eva-foam-vs-polyurethane-insole-durability",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Cork vs EVA vs polyurethane",
+ "title": "Each insole material does a different job",
+ "subtitle": "What published work and makers say about the common insole materials",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Material", "Where you find it", "What the sources say"],
+   "rows": [
+    ["Polyurethane (PORON)", "Cushioning layers", "Best cushioning of 15 materials tested"],
+    ["High-density EVA", "Shells and footbeds", "Best for motion control in that test"],
+    ["Cork (cork/EVA mix)", "Moldable footbeds", "Heat-moldable like EVA footbeds"],
+    ["Rigid plastic", "Functional orthotics", "May last longer than softer materials"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Lifespan:",
+   "text": "How long any insole lasts depends on its material, your activity, weight changes and how you care for it.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Paton et al., Foot & Ankle International 2007 (15 materials); SOLE maker instructions; Cleveland Clinic (orthotics)"
+}

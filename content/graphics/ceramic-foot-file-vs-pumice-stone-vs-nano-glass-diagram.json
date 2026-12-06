@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ceramic-foot-file-vs-pumice-stone-vs-nano-glass-diagram.webp",
+ "slug": "ceramic-foot-file-vs-pumice-stone-vs-nano-glass",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Pumice vs ceramic vs glass",
+ "title": "Three manual foot files, side by side",
+ "subtitle": "What each one is made of, how it files and how to use it",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Pumice stone",
+    "Ceramic file",
+    "Nano glass file"
+   ],
+   "rows": [
+    [
+     "Made of",
+     "Volcanic rock full of gas bubbles",
+     "Fired ceramic surface",
+     "Tempered glass with an etched surface"
+    ],
+    [
+     "How it files",
+     "Rough, porous rock",
+     "Light exfoliation",
+     "Gentle and precise"
+    ],
+    [
+     "Wet or dry",
+     "Wet: dip it in warm water first",
+     "Wet or dry",
+     "Wet or dry"
+    ],
+    [
+     "After use",
+     "Wash, then air-dry fully",
+     "Wash, then air-dry fully",
+     "Wash, then air-dry fully"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Any file:",
+   "text": "Soak feet 5 to 10 minutes, file gently and stop before you take off too much skin.",
+   "tone": "gray"
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes or poor circulation?",
+   "text": "Skip home filing and see a clinician (Cleveland Clinic).",
+   "tone": "bad"
+  }
+ ],
+ "source": "USGS (pumice), LONDONTOWN glass file maker guide, AAD, Cleveland Clinic"
+}
