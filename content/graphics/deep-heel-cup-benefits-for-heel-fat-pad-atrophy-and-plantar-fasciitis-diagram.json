@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/deep-heel-cup-benefits-for-heel-fat-pad-atrophy-and-plantar-fasciitis-diagram.webp",
+ "slug": "deep-heel-cup-benefits-for-heel-fat-pad-atrophy-and-plantar-fasciitis",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Heel pain clues",
+ "title": "Thin heel fat pad or plantar fasciitis?",
+ "subtitle": "Where and when it hurts can point to the cause. A clinician makes the diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Clue", "Heel fat pad thinning", "Plantar fasciitis"],
+   "rows": [
+    ["Where it hurts", "Center of the heel", "Near the inner heel and arch"],
+    ["Worst when", "Standing or walking long, barefoot on hard floors", "First steps after sleep or rest"],
+    ["How it feels", "Deep or bruise-like ache", "Often eases as you start moving"],
+    ["Other clues", "More often both feet; can hurt at rest or night", "Worse again after long standing or walking"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Where heel cups fit:",
+   "text": "Heel cups, inserts and cushioned socks are first-line care for a thinning fat pad. They add cushioning; they do not regrow the pad.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (heel fat pad syndrome); NHS (plantar fasciitis)"
+}

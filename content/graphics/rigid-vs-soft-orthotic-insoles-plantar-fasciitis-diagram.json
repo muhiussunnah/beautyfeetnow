@@ -1,0 +1,52 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/rigid-vs-soft-orthotic-insoles-plantar-fasciitis-diagram.webp",
+ "slug": "rigid-vs-soft-orthotic-insoles-plantar-fasciitis",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Plantar fasciitis",
+ "title": "Firm arch or soft cushioning: what guidance says",
+ "subtitle": "The NHS pairs both: shoes with cushioned heels and good arch support.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Your situation",
+    "Lean toward",
+    "What the guidance says"
+   ],
+   "rows": [
+    [
+     "Mild heel or arch pain",
+     "Firm arch support",
+     "Pick an insert with a firm arch that doesn't easily give"
+    ],
+    [
+     "Sore heel on hard floors",
+     "Cushioned heel",
+     "Use cushioned heels, insoles or heel pads"
+    ],
+    [
+     "Deep, bruise-like pain mid-heel",
+     "Heel cup and cushioning",
+     "May be heel fat pad syndrome; ask a doctor"
+    ],
+    [
+     "Diabetic foot ulcers or calluses",
+     "Soft, accommodative",
+     "Prescribed by a podiatrist after an exam"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes, numbness or poor circulation?",
+   "text": "See a podiatrist before you use any insert.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (orthotics; heel fat pad syndrome); NHS (plantar fasciitis); APMA (orthotics)"
+}

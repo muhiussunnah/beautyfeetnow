@@ -1,0 +1,107 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/deep-heel-cup-benefits-for-heel-fat-pad-atrophy-and-plantar-fasciitis-infographic.webp",
+ "slug": "deep-heel-cup-benefits-for-heel-fat-pad-atrophy-and-plantar-fasciitis",
+ "kicker": "Heel cups and heel pain",
+ "title": "Deep heel cups for a thin fat pad and plantar fasciitis",
+ "subtitle": "A heel cup cushions the heel. It is one part of home care, not a cure.",
+ "hero": {
+  "value": "80%",
+  "label": "of people with plantar fasciitis improve within 12 months with proper treatment",
+  "note": "AAFP, American Family Physician (2019)"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Heel pad facts",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1-2",
+     "label": "Centimeters: normal heel fat pad thickness",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "#2",
+     "label": "Fat pad thinning is the 2nd leading cause of heel pain",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "12",
+     "label": "Weeks orthoses may ease heel pain",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "Cleveland Clinic (heel fat pad syndrome). AAFP 2019: orthoses may reduce heel pain for up to 12 weeks."
+  },
+  {
+   "type": "steps",
+   "title": "Home care that can help",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Cushion the heel",
+     "text": "Wear shoes with cushioned heels and arch support. Add insoles, heel pads or heel cups.",
+     "icon": "shield"
+    },
+    {
+     "title": "Ice it",
+     "text": "Wrap an ice pack in a towel and hold it on the sore spot for up to 20 minutes.",
+     "icon": "drop"
+    },
+    {
+     "title": "Stretch",
+     "text": "Do gentle stretches for the sole of your foot, your heel and your calf.",
+     "icon": "spark"
+    },
+    {
+     "title": "Skip bare floors",
+     "text": "Try not to walk barefoot on hard surfaces. Avoid high heels and flip-flops.",
+     "icon": "alert"
+    }
+   ],
+   "note": "NHS (plantar fasciitis); Cleveland Clinic (heel fat pad syndrome)."
+  },
+  {
+   "type": "compare",
+   "title": "What a heel cup can and can't do",
+   "icon": "shield",
+   "left": {
+    "title": "Can",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Add cushioning under the heel",
+     "Ease pain alongside rest and ice",
+     "Be bought at pharmacies or online"
+    ]
+   },
+   "right": {
+    "title": "Can't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Regrow a thinned fat pad",
+     "Cure fat pad thinning for good",
+     "Replace a checkup if pain lasts"
+    ]
+   },
+   "note": "Cleveland Clinic says there is no absolute long-term cure for heel fat pad syndrome. Treatment aims to ease pain and prevent more damage."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "Pain lasts past 2 weeks of home care, you have tingling or numbness, or you have diabetes and foot pain (NHS). Repeated steroid shots in the heel can raise the risk of fat pad breakdown (Cleveland Clinic)."
+  }
+ ],
+ "sources": [
+  "AAFP: Plantar Fasciitis (American Family Physician, 2019)",
+  "Cleveland Clinic: Heel Fat Pad Syndrome",
+  "NHS: Plantar fasciitis"
+ ]
+}

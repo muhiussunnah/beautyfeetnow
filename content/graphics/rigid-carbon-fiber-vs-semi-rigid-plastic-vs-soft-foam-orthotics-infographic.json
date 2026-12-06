@@ -1,0 +1,108 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/rigid-carbon-fiber-vs-semi-rigid-plastic-vs-soft-foam-orthotics-infographic.webp",
+ "slug": "rigid-carbon-fiber-vs-semi-rigid-plastic-vs-soft-foam-orthotics",
+ "kicker": "Orthotic materials",
+ "title": "Carbon fiber, plastic or soft foam orthotics?",
+ "subtitle": "Firm orthotics control motion. Soft ones cushion and mold to the foot.",
+ "hero": {
+  "value": "1",
+  "label": "Month: how long it can take your feet to adjust to new orthotics",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Firm vs soft",
+   "icon": "layers",
+   "left": {
+    "title": "Functional (firmer)",
+    "icon": "shield",
+    "tone": "blue",
+    "points": [
+     "Graphite, carbon fiber or plastic",
+     "Controls how the foot moves",
+     "Rigid plastic may last longer"
+    ]
+   },
+   "right": {
+    "title": "Accommodative (softer)",
+    "icon": "drop",
+    "tone": "green",
+    "points": [
+     "Flexible, soft materials",
+     "Cushions and molds to the foot",
+     "Used for diabetic foot ulcers"
+    ]
+   },
+   "note": "Cleveland Clinic and APMA. Cleveland Clinic calls functional orthotics semi-rigid."
+  },
+  {
+   "type": "stats",
+   "title": "A lab study of 15 materials",
+   "icon": "info",
+   "items": [
+    {
+     "value": "15",
+     "label": "Orthotic materials in a 2007 lab study",
+     "icon": "layers",
+     "tone": "navy"
+    },
+    {
+     "value": "PORON",
+     "label": "Rated the most desirable for cushioning",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "EVA",
+     "label": "High-density EVA rated best for motion control",
+     "icon": "shield",
+     "tone": "blue"
+    }
+   ],
+   "note": "Paton and colleagues, Foot & Ankle International, 2007. The materials were tested in a lab, not on people."
+  },
+  {
+   "type": "steps",
+   "title": "Which way to start",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Mild pain",
+     "text": "Try a store-bought insert with a firm arch that doesn't easily give.",
+     "icon": "check"
+    },
+    {
+     "title": "Just want cushioning",
+     "text": "An over-the-counter insert is a fine first step.",
+     "icon": "drop"
+    },
+    {
+     "title": "Serious pain",
+     "text": "See a podiatrist. Custom orthotics follow an exam.",
+     "icon": "alert"
+    },
+    {
+     "title": "Diabetes or poor circulation",
+     "text": "Ask a podiatrist before you buy. An OTC insert may not be your best bet.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Cleveland Clinic and APMA."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Custom is not always better",
+   "text": "For plantar fasciitis heel pain, off-the-shelf orthoses did about as well as custom ones in studies. The benefit was not consistent after 12 weeks (AAFP, 2019)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Orthotics",
+  "APMA: Orthotics",
+  "Paton et al. 2007, Foot & Ankle International",
+  "AAFP: Plantar Fasciitis (2019)"
+ ]
+}

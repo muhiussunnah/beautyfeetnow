@@ -1,0 +1,47 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-tell-if-you-have-flat-feet-or-high-arches-diagram.webp",
+ "slug": "how-to-tell-if-you-have-flat-feet-or-high-arches",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Arch type at home",
+ "title": "Read your wet footprint and your old shoes",
+ "subtitle": "Wet your feet, step onto cardboard or a paper bag, then look at the print.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "The print shows",
+    "Likely arch type",
+    "Old shoes often wear on"
+   ],
+   "rows": [
+    [
+     "The whole outline of the foot",
+     "Flat feet",
+     "Inside edges of heel and ball"
+    ],
+    [
+     "Heel, ball and a bit of instep",
+     "Neutral arch",
+     "Middle of the heel and ball"
+    ],
+    [
+     "Only the heel and the ball",
+     "High arch",
+     "Outside edges of heel and ball"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "A clue, not a diagnosis",
+   "text": "Wear patterns can take weeks or months to show. If your feet hurt, see a podiatrist.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Henry Ford Health (wet test); Ohio State Wexner Medical Center (shoe wear); Cleveland Clinic"
+}

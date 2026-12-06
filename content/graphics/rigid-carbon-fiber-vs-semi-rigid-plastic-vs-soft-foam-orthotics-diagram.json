@@ -1,0 +1,51 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/rigid-carbon-fiber-vs-semi-rigid-plastic-vs-soft-foam-orthotics-diagram.webp",
+ "slug": "rigid-carbon-fiber-vs-semi-rigid-plastic-vs-soft-foam-orthotics",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Orthotic types",
+ "title": "Firm control or soft cushioning: what each type is for",
+ "subtitle": "Prescription orthotics come in two main types. Store-bought insoles can be soft or firm.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Type",
+    "Made of",
+    "Main job",
+    "Often used for"
+   ],
+   "rows": [
+    [
+     "Functional, semi-rigid",
+     "Graphite, carbon fiber or plastic",
+     "Controls how the foot moves",
+     "Shin splints, tendinitis, foot pain"
+    ],
+    [
+     "Accommodative, soft",
+     "Flexible, soft materials",
+     "Cushions, supports, molds to foot",
+     "Diabetic foot ulcers, painful calluses"
+    ],
+    [
+     "Store-bought insole",
+     "Soft or firm",
+     "Extra cushioning and support",
+     "Minor pain (choose a firm arch)"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes or poor circulation?",
+   "text": "An over-the-counter insert may not be your best choice. See a podiatrist first.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (orthotics); APMA (orthotics)"
+}

@@ -1,0 +1,91 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-tell-if-you-have-flat-feet-or-high-arches-infographic.webp",
+ "slug": "how-to-tell-if-you-have-flat-feet-or-high-arches",
+ "kicker": "Arch type",
+ "title": "Flat feet or high arches? 4 home checks",
+ "subtitle": "Quick clues you can check at home before you buy insoles.",
+ "hero": {
+  "value": "10",
+  "label": "Age: by about then, kids with flat feet usually get arches",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Four checks to try",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Wet footprint",
+     "text": "Wet your feet and step onto cardboard or a paper bag.",
+     "icon": "drop"
+    },
+    {
+     "title": "Stand and look",
+     "text": "Check the inner sides of your feet while standing.",
+     "icon": "eye"
+    },
+    {
+     "title": "Sit, then stand",
+     "text": "An arch that shows sitting but vanishes standing is flexible flat feet.",
+     "icon": "layers"
+    },
+    {
+     "title": "Old shoes",
+     "text": "Look at which edges of the soles wear down most.",
+     "icon": "tool"
+    }
+   ],
+   "note": "Henry Ford Health, NHS, Cleveland Clinic and Ohio State."
+  },
+  {
+   "type": "compare",
+   "title": "What the clues mean",
+   "icon": "layers",
+   "left": {
+    "title": "Flat feet",
+    "icon": "layers",
+    "tone": "blue",
+    "points": [
+     "The print shows the whole outline",
+     "Inner foot is flat on the ground",
+     "Shoes wear on the inside edges"
+    ]
+   },
+   "right": {
+    "title": "High arches",
+    "icon": "sun",
+    "tone": "amber",
+    "points": [
+     "Only the heel and ball show",
+     "The instep looks hollow standing",
+     "Shoes wear on the outside edges"
+    ]
+   },
+   "note": "Henry Ford Health, NHS, MedlinePlus and Ohio State."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "green",
+   "title": "What insoles can and can't do",
+   "text": "Insoles, good shoes and stretches can ease pain or stiffness, but they will not change the shape of your feet (NHS). Firmer orthotics can help feet that roll in. Extra cushioning can help high arches absorb shock (Ohio State)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a GP or podiatrist if",
+   "text": "Your feet are painful, stiff, weak or numb, you often hurt your feet or ankles, you have balance problems, the flat foot is new or only 1 foot is affected (NHS). With diabetes, see a podiatrist before using any insert."
+  }
+ ],
+ "sources": [
+  "Henry Ford Health",
+  "NHS: Flat feet",
+  "Cleveland Clinic",
+  "MedlinePlus: High arch",
+  "Ohio State Wexner Medical Center",
+  "APMA"
+ ]
+}

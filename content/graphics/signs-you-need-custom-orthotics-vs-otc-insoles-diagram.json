@@ -1,0 +1,51 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/signs-you-need-custom-orthotics-vs-otc-insoles-diagram.webp",
+ "slug": "signs-you-need-custom-orthotics-vs-otc-insoles",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Custom or store-bought?",
+ "title": "Store-bought insoles first, or see a podiatrist?",
+ "subtitle": "What Cleveland Clinic and the American Podiatric Medical Association advise",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Your situation",
+    "Where to start"
+   ],
+   "rows": [
+    [
+     "Mild symptoms",
+     "Try an over-the-counter insert"
+    ],
+    [
+     "You only want extra cushioning or support",
+     "Try an over-the-counter insert first"
+    ],
+    [
+     "Symptoms persist or get worse",
+     "Ask a specialist about custom orthotics"
+    ],
+    [
+     "Severe or serious foot pain",
+     "See a podiatrist or foot and ankle specialist"
+    ],
+    [
+     "Diabetes or poor circulation",
+     "See a podiatrist; an OTC insert may not be your best bet"
+    ]
+   ],
+   "highlight": [
+    4
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Custom is not always better:",
+   "text": "For plantar fasciitis heel pain, off-the-shelf orthoses did about as well as custom ones (AAFP, 2019).",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (orthotics); APMA (orthotics); AAFP (plantar fasciitis, 2019)"
+}

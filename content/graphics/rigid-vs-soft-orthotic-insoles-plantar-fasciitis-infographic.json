@@ -1,0 +1,109 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/rigid-vs-soft-orthotic-insoles-plantar-fasciitis-infographic.webp",
+ "slug": "rigid-vs-soft-orthotic-insoles-plantar-fasciitis",
+ "kicker": "Plantar fasciitis",
+ "title": "Rigid or soft insoles for plantar fasciitis?",
+ "subtitle": "The NHS advises cushioned heels and good arch support together.",
+ "hero": {
+  "value": "12",
+  "label": "Weeks: orthoses may reduce heel pain for up to this long",
+  "note": "AAFP, 2019"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Firm support vs soft cushioning",
+   "icon": "layers",
+   "left": {
+    "title": "Firm arch support",
+    "icon": "shield",
+    "tone": "blue",
+    "points": [
+     "Supports the arch, can reduce pronation",
+     "Pick an arch that doesn't easily give",
+     "Rigid plastic may last longer"
+    ]
+   },
+   "right": {
+    "title": "Soft cushioning",
+    "icon": "drop",
+    "tone": "green",
+    "points": [
+     "Cushions and molds to the foot",
+     "Used for diabetic foot ulcers",
+     "Heel pads are part of home care"
+    ]
+   },
+   "note": "AAFP, Cleveland Clinic, APMA and NHS."
+  },
+  {
+   "type": "stats",
+   "title": "What the studies found",
+   "icon": "info",
+   "items": [
+    {
+     "value": "135",
+     "label": "Patients in a 2006 trial of sham, store-bought and custom orthoses",
+     "icon": "info",
+     "tone": "navy"
+    },
+    {
+     "value": "3",
+     "label": "Months: store-bought and custom orthoses both eased pain",
+     "icon": "clock",
+     "tone": "green"
+    },
+    {
+     "value": "80%",
+     "label": "Of patients improve within 12 months without surgery",
+     "icon": "percent",
+     "tone": "cyan"
+    }
+   ],
+   "note": "AAFP, 2019. Pain did not differ between the store-bought and custom groups."
+  },
+  {
+   "type": "steps",
+   "title": "Home care that goes with any insole",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest and ice",
+     "text": "Ice for up to 20 minutes every 2 to 3 hours.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Stretch",
+     "text": "Plantar fascia and calf stretches can help.",
+     "icon": "spark"
+    },
+    {
+     "title": "Supportive shoes",
+     "text": "Skip flip-flops and flat shoes with no arch support.",
+     "icon": "shield"
+    },
+    {
+     "title": "Give it time",
+     "text": "Feet can take up to a month to adjust to orthotics.",
+     "icon": "clock"
+    }
+   ],
+   "note": "NHS, AAFP and Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor first if",
+   "text": "You have diabetes, numbness, tingling or poor circulation, or heel pain has not improved after 2 weeks of home care. Get urgent help for sudden sharp pain or a popping sound."
+  }
+ ],
+ "sources": [
+  "AAFP: Plantar Fasciitis (2019)",
+  "Cleveland Clinic: Orthotics",
+  "NHS: Plantar fasciitis",
+  "NHS: Heel pain",
+  "APMA: Orthotics"
+ ]
+}

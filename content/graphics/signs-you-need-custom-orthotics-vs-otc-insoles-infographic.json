@@ -1,0 +1,123 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/signs-you-need-custom-orthotics-vs-otc-insoles-infographic.webp",
+ "slug": "signs-you-need-custom-orthotics-vs-otc-insoles",
+ "kicker": "Custom vs store-bought",
+ "title": "Signs you may need orthotics, and when custom makes sense",
+ "subtitle": "Mild symptoms: try a store-bought insert. Severe pain: see a specialist.",
+ "hero": {
+  "value": "7",
+  "label": "signs that you may need orthotics, listed by Cleveland Clinic",
+  "note": "Cleveland Clinic. Count of the signs on its orthotics page."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The 7 signs",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Everyday foot pain",
+     "text": "Pain and swelling during and after walking and standing.",
+     "icon": "alert"
+    },
+    {
+     "title": "Morning heel pain",
+     "text": "Sharp heel pain first thing in the morning.",
+     "icon": "sun"
+    },
+    {
+     "title": "Flat feet or high arches",
+     "text": "Arches that cause pain or make your foot roll inward.",
+     "icon": "layers"
+    },
+    {
+     "title": "Balance problems",
+     "text": "Balance issues or falls from collapsed arches.",
+     "icon": "info"
+    },
+    {
+     "title": "Uneven shoe wear",
+     "text": "The soles of your shoes wear down unevenly.",
+     "icon": "eye"
+    },
+    {
+     "title": "A recent leg injury",
+     "text": "An injury that changed the way you walk.",
+     "icon": "tool"
+    },
+    {
+     "title": "Diabetes",
+     "text": "Foot complications from diabetes.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Cleveland Clinic (orthotics)."
+  },
+  {
+   "type": "compare",
+   "title": "Store-bought vs custom",
+   "icon": "layers",
+   "left": {
+    "title": "Store-bought",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Costs less",
+     "Good first step for mild symptoms",
+     "Did about as well for heel pain"
+    ]
+   },
+   "right": {
+    "title": "Custom",
+    "icon": "shield",
+    "tone": "blue",
+    "points": [
+     "Made after a podiatrist exam",
+     "Costs more but lasts much longer",
+     "Insurance often helps pay"
+    ]
+   },
+   "note": "Cleveland Clinic and APMA. Heel pain comparison: AAFP 2019, plantar fasciitis."
+  },
+  {
+   "type": "stats",
+   "title": "Medicare and diabetes",
+   "icon": "dollar",
+   "items": [
+    {
+     "value": "1",
+     "label": "Pair of custom shoes or inserts, or extra-depth shoes, a year",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "2-3",
+     "label": "More pairs of inserts a year, by shoe type",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "20%",
+     "label": "Of the approved amount you pay, after the deductible",
+     "icon": "dollar",
+     "tone": "amber"
+    }
+   ],
+   "note": "Medicare.gov. Only for diabetes with severe diabetes-related foot disease. A doctor must certify and order them."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes or poor circulation?",
+   "text": "These raise the risk of foot ulcers and infections. An over-the-counter insert may not be your best bet. See a podiatrist first (APMA)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Orthotics",
+  "APMA: Orthotics",
+  "AAFP: Plantar Fasciitis (2019)",
+  "Medicare.gov: Therapeutic shoes or inserts"
+ ]
+}
