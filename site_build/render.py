@@ -470,10 +470,10 @@ def build_body(a, P):
         about = a.get('about') or (f'Our look at {esc(a["topic"])} draws on maker specs, Amazon listing details and '
                                    f'published foot-care guidance. See <a href="/how-we-test/">how we research</a>.')
         parts.append(f"""<div class="bf-about"><p><strong>About this guide:</strong> {about}</p></div>
-<p>Every pick first passed our buyer-rating check. The score then weighs specs and features against what you're shopping for.</p>
+<p>Scores are our own. They weigh listed specs and features against what you're shopping for; they are not lab tests.</p>
 <div class="bf-howpicked">
   <p class="bf-howpicked-h">How we picked</p>
-  <p>We searched Amazon for this topic, screened listings for fit and available buyer signals, and compared the {n} picks shown here using listed specifications and features.</p>
+  <p>We looked at Amazon listings for this topic and compared the {n} picks shown here using listed specifications and features.</p>
   <p>We did not test them ourselves.</p>
   <p class="bf-muted">Last checked {fmt_date(a.get('last_checked') or a['date_modified'])}</p>
 </div>""")
