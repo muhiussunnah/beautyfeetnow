@@ -1737,3 +1737,8 @@ aside.pbox .btn-amazon-cta:hover {
 .btn-table-amazon:hover {
   background: #095447 !important;
 }
+
+/* FAQ: questions as h3, answers as p (no accordion) */
+.faq .faq-item { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 16px 18px 6px; margin: 0 0 12px; }
+.faq .faq-item h3 { font-size: 1.1rem; line-height: 1.35; margin: 0 0 6px; }
+.faq .faq-item p { margin: 0 0 10px; }

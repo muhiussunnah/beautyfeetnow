@@ -140,12 +140,10 @@
 .bf-fig figcaption { font-size: .84rem; color: var(--bf-muted); margin-top: 8px; line-height: 1.5; }
 
 /* faq, about, sources */
-.bf-faqs { display: flex; flex-direction: column; gap: 8px; }
-.bf-faq { border: 1px solid var(--bf-line); border-radius: 8px; background: #fff; }
-.bf-faq summary { cursor: pointer; font-weight: 700; padding: 12px 14px; list-style-position: outside; margin-left: 18px; font-size: 1rem; }
-.bf-faq[open] summary { border-bottom: 1px solid var(--bf-line); }
-.bf-faq-a { padding: 10px 14px 4px 32px; }
-.bf-faq-a p { font-size: .97rem; }
+.bf-faqs { display: flex; flex-direction: column; gap: 10px; }
+.bf-faq { border: 1px solid var(--bf-line); border-radius: 8px; background: #fff; padding: 14px 16px 4px; }
+.bf-faq h3 { font-size: 1.05rem !important; line-height: 1.35; margin: 0 0 6px !important; color: var(--bf-ink); }
+.bf-faq p { font-size: .97rem; margin: 0 0 10px; }
 .bf-about { background: var(--bf-soft); border: 1px solid var(--bf-line); border-radius: 8px; padding: 12px 14px; margin: 24px 0 10px; }
 .bf-about p { margin: 0; font-size: .92rem; }
 .bf-howpicked { border-top: 1px solid var(--bf-line); margin-top: 16px; padding-top: 14px; }

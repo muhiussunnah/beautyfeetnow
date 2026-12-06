@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (ROOT, SITE_URL, BRAND, CATEGORIES, esc, strip_tags, slugify,  # noqa: E402
                     amazon_url, load_products, load_articles)
 
-CSS_VERSION = '1'
+CSS_VERSION = '2'
 REL = 'nofollow sponsored noopener'
 
 
@@ -300,7 +300,7 @@ def figure(f):
 
 def faq_block(faqs):
     items = '\n'.join(
-        f'<details class="bf-faq"><summary>{esc(f["q"])}</summary><div class="bf-faq-a"><p>{f["a"]}</p></div></details>'
+        f'<div class="bf-faq">\n<h3>{esc(f["q"])}</h3>\n<p>{f["a"]}</p>\n</div>'
         for f in faqs)
     return f'<h2 id="faq" class="bf-notoc">Frequently asked questions</h2>\n<div class="bf-faqs">\n{items}\n</div>'
 
