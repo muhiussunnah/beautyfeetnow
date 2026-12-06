@@ -1,0 +1,107 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-heal-deep-cracked-heels-overnight-infographic.webp",
+ "slug": "how-to-heal-deep-cracked-heels-overnight",
+ "kicker": "Deep cracked heels",
+ "title": "Deep cracked heels won't heal in one night. Here's what helps",
+ "subtitle": "A nightly routine starts the repair, but it takes regular care. Here is how to treat a bleeding crack, the numbers to know and when to get help.",
+ "hero": {
+  "value": "2",
+  "label": "Weeks of regular use before over-the-counter urea creams show a response",
+  "note": "Cleveland Clinic: Cracked heels"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "10",
+     "label": "Most minutes to spend in a bath or shower",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "5",
+     "label": "Minutes after bathing to apply your cream",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "25%",
+     "label": "Top urea strength the AAD suggests for cracked heels",
+     "icon": "percent",
+     "tone": "green"
+    }
+   ],
+   "note": "American Academy of Dermatology: baths of 5 to 10 minutes; moisturize within 5 minutes; 10% to 25% urea."
+  },
+  {
+   "type": "steps",
+   "title": "If a crack is bleeding",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Wash it",
+     "text": "Clean a minor wound with soap and water.",
+     "icon": "drop"
+    },
+    {
+     "title": "Cover it",
+     "text": "Use an adhesive bandage, or a liquid bandage over the crack.",
+     "icon": "shield"
+    },
+    {
+     "title": "Skip strong creams there",
+     "text": "Keep urea and acids out of the open crack.",
+     "icon": "alert"
+    },
+    {
+     "title": "Watch it daily",
+     "text": "Get care if it does not heal or gets worse.",
+     "icon": "eye"
+    }
+   ],
+   "note": "AAD dry heels and diabetes pages. Antibiotic ointment only if your doctor advises."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a clinician?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Dry, rough or shallow cracks",
+     "No diabetes, good circulation",
+     "Improving with daily care"
+    ]
+   },
+   "right": {
+    "title": "See a clinician",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes, numbness or poor circulation",
+     "Pus, fluid or honey-colored crusts",
+     "Hot, swollen, painful skin"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Hot, swollen and painful skin can mean cellulitis",
+   "text": "Cellulitis is a skin infection treated with antibiotics. It can be serious if not treated quickly, and it can affect the feet."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Cracked heels",
+  "AAD: Dry, cracked heels",
+  "AAD: Diabetes skin care",
+  "NHS: Cellulitis"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/urea-cream-20-vs-40-percent-difference-infographic.webp",
+ "slug": "urea-cream-20-vs-40-percent-difference",
+ "kicker": "Urea cream 20% vs 40%",
+ "title": "20% or 40% urea? Match the strength to your skin",
+ "subtitle": "Urea moisturizes at lower strengths and breaks down thick skin at higher ones. Here is how to choose, use it and know when to see a clinician.",
+ "hero": {
+  "value": "30%",
+  "label": "The urea strength at which creams are used mainly to break down thick skin, like calluses",
+  "note": "Piquero-Casals et al., Dermatology and Therapy, 2021"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Which strength fits your heels?",
+   "icon": "layers",
+   "left": {
+    "title": "Pick 20% urea if",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Heels are dry, rough or cracked",
+     "You want a cream in the AAD's 10% to 25% range",
+     "You want to moisturize and soften"
+    ]
+   },
+   "right": {
+    "title": "Pick 40% urea if",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "You have thick calluses on unbroken skin",
+     "You can follow the label closely",
+     "You accept some risk of stinging"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "How to use either strength",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Keep baths short",
+     "text": "Limit baths and showers to 5 to 10 minutes.",
+     "icon": "clock"
+    },
+    {
+     "title": "Moisturize within 5 minutes",
+     "text": "Apply the urea cream soon after bathing.",
+     "icon": "drop"
+    },
+    {
+     "title": "Seal it at bedtime",
+     "text": "Add plain petroleum jelly and wear cotton socks.",
+     "icon": "moon"
+    },
+    {
+     "title": "Step down when smooth",
+     "text": "Switch to a gentler cream once heels improve.",
+     "icon": "check"
+    }
+   ],
+   "note": "Steps 1 to 3: American Academy of Dermatology. Step 4: Cleveland Clinic suggests stronger urea once heels are healthy, then upkeep."
+  },
+  {
+   "type": "stats",
+   "title": "What labels and doctors say",
+   "icon": "info",
+   "items": [
+    {
+     "value": "2 wk",
+     "label": "Regular use before urea creams show results",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "Sting",
+     "label": "A 40% urea label lists stinging and burning",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "Rx",
+     "label": "One 40% label says use it as a physician directs",
+     "icon": "shield",
+     "tone": "navy"
+    }
+   ],
+   "note": "Two weeks: Cleveland Clinic. Sting and Rx: DailyMed urea 40% cream label."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, numb feet or poor circulation?",
+   "text": "See a clinician before using strong urea on calluses or cracks. With diabetes, thick skin can break down and open up, and a dermatologist or podiatrist can treat it."
+  }
+ ],
+ "sources": [
+  "Piquero-Casals et al. 2021",
+  "AAD: Dry, cracked heels",
+  "AAD: Diabetes skin care",
+  "Cleveland Clinic: Cracked heels",
+  "DailyMed: Urea 40% cream label"
+ ]
+}

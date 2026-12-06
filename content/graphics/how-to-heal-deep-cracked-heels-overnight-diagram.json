@@ -1,0 +1,70 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-heal-deep-cracked-heels-overnight-diagram.webp",
+ "slug": "how-to-heal-deep-cracked-heels-overnight",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Cracked heels at bedtime",
+ "title": "A dermatologist-backed bedtime routine for cracked heels",
+ "subtitle": "Four steps from the AAD, plus what to do and skip while a crack heals",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "steps",
+     "title": "Every night until the skin heals",
+     "items": [
+      {
+       "title": "Short bath",
+       "text": "Keep it to 5 to 10 minutes"
+      },
+      {
+       "title": "Urea cream",
+       "text": "10% to 25% urea within 5 minutes"
+      },
+      {
+       "title": "Petroleum jelly",
+       "text": "A layer on top at bedtime"
+      },
+      {
+       "title": "Cotton socks",
+       "text": "Hold the cream and jelly in place"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Do",
+      "tone": "ok",
+      "points": [
+       "Liquid bandage over cracks",
+       "Shoes that cover the heel",
+       "File gently, if at all"
+      ]
+     },
+     "right": {
+      "title": "Skip",
+      "tone": "bad",
+      "points": [
+       "Flip-flops and slingbacks",
+       "Filing inflamed skin",
+       "Peels on broken skin"
+      ]
+     }
+    }
+   ],
+   "widths": [
+    5,
+    6
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "See a clinician:",
+   "text": "Diabetes, numb feet or poor circulation, or a crack with pus, fluid or honey-colored crusts.",
+   "tone": "bad"
+  }
+ ],
+ "source": "AAD (dry heels; diabetes skin care; corns and calluses); Cleveland Clinic"
+}

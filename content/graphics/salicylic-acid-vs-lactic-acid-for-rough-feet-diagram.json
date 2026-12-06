@@ -1,0 +1,96 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/salicylic-acid-vs-lactic-acid-for-rough-feet-diagram.webp",
+ "slug": "salicylic-acid-vs-lactic-acid-for-rough-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Salicylic acid vs lactic acid",
+ "title": "Two exfoliating acids with different jobs on rough feet",
+ "subtitle": "Strengths named in US rules and guidance, and how the two acids compare",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "ranges",
+     "title": "Strengths in US rules and guidance",
+     "unit": "%",
+     "min": 0,
+     "max": 40,
+     "items": [
+      {
+       "label": "Salicylic plasters",
+       "lo": 12,
+       "hi": 40,
+       "tone": "warn"
+      },
+      {
+       "label": "Salicylic liquids",
+       "lo": 12,
+       "hi": 17.6,
+       "tone": "warn"
+      },
+      {
+       "label": "AHA cosmetics",
+       "lo": 0,
+       "hi": 10,
+       "tone": "teal"
+      },
+      {
+       "label": "Heel urea (AAD)",
+       "lo": 10,
+       "hi": 25,
+       "tone": "ok"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "At a glance",
+     "columns": [
+      "",
+      "Salicylic acid",
+      "Lactic acid"
+     ],
+     "rows": [
+      [
+       "Group",
+       "Sold as a BHA",
+       "AHA"
+      ],
+      [
+       "Main role",
+       "Exfoliant",
+       "Exfoliant, humectant"
+      ],
+      [
+       "AAD heel list",
+       "Yes",
+       "Yes, as an AHA"
+      ],
+      [
+       "Sun care",
+       "Use protection",
+       "Sunscreen"
+      ],
+      [
+       "With diabetes",
+       "No corn removers",
+       "Ask a clinician"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    5,
+    6
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Corn remover label:",
+   "text": "Do not use on irritated, infected or reddened skin, or if you have diabetes or poor circulation.",
+   "tone": "bad"
+  }
+ ],
+ "source": "21 CFR 358.510 and 358.550; FDA (AHAs, BHAs); AAD dry heels; Sethi et al. 2016"
+}

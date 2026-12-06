@@ -1,0 +1,109 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/salicylic-acid-vs-lactic-acid-for-rough-feet-infographic.webp",
+ "slug": "salicylic-acid-vs-lactic-acid-for-rough-feet",
+ "kicker": "Salicylic acid vs lactic acid",
+ "title": "Salicylic or lactic acid? Match the acid to your feet",
+ "subtitle": "Both acids help shed rough skin. They differ in how they are sold, what else they do and the warnings that come with them.",
+ "hero": {
+  "value": "40%",
+  "label": "The top salicylic acid strength allowed in US over-the-counter corn and callus plasters",
+  "note": "FDA monograph, 21 CFR 358.510"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Which acid fits your feet?",
+   "icon": "layers",
+   "left": {
+    "title": "Lactic acid may suit",
+    "icon": "drop",
+    "tone": "green",
+    "points": [
+     "Dry, rough skin across the sole",
+     "An exfoliant that also holds water",
+     "Daily care once skin is smoother"
+    ]
+   },
+   "right": {
+    "title": "Salicylic acid may suit",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "One small, thick corn or callus",
+     "You can follow the label closely",
+     "No diabetes or circulation problems"
+    ]
+   },
+   "note": "Based on the AAD, Sethi et al. 2016 and the FDA corn and callus remover rules."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers from US rules",
+   "icon": "info",
+   "items": [
+    {
+     "value": "10%",
+     "label": "Top AHA strength CIR calls safe in cosmetics",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "14",
+     "label": "Days of use, at most, on a corn remover label",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "1 wk",
+     "label": "Keep using sunscreen after you stop an AHA",
+     "icon": "sun",
+     "tone": "navy"
+    }
+   ],
+   "note": "10%: CIR panel, reported by the FDA, with a pH of 3.5 or more. 14 days: 21 CFR 358.550. 1 week: FDA sunburn alert."
+  },
+  {
+   "type": "steps",
+   "title": "How to use either acid",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Patch test first",
+     "text": "Try a new acid product on a small area of skin.",
+     "icon": "eye"
+    },
+    {
+     "title": "Apply after bathing",
+     "text": "Moisturize within 5 minutes, while skin is damp.",
+     "icon": "drop"
+    },
+    {
+     "title": "Stop if it stings",
+     "text": "Stop and see a doctor if irritation or stinging lasts.",
+     "icon": "alert"
+    },
+    {
+     "title": "Protect from sun",
+     "text": "Use sunscreen on feet that sandals leave bare.",
+     "icon": "sun"
+    }
+   ],
+   "note": "Steps 1, 3 and 4: FDA. Step 2: American Academy of Dermatology."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, numb feet or poor circulation?",
+   "text": "US corn and callus remover labels say not to use them if you have diabetes or poor circulation. See a clinician for corns, calluses or cracks, and ask a doctor first if you are pregnant."
+  }
+ ],
+ "sources": [
+  "21 CFR 358.510 and 358.550",
+  "FDA: Alpha hydroxy acids",
+  "FDA: Beta hydroxy acids",
+  "AAD: Dry, cracked heels",
+  "Sethi et al. 2016"
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/urea-cream-20-vs-40-percent-difference-diagram.webp",
+ "slug": "urea-cream-20-vs-40-percent-difference",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Urea cream 20% vs 40%",
+ "title": "20% urea softens rough skin; 40% targets thick calluses",
+ "subtitle": "Where each strength sits in the urea ranges from a 2021 review, and the AAD's range for cracked heels",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "ranges",
+     "title": "Urea strength and its main job",
+     "unit": "%",
+     "min": 0,
+     "max": 50,
+     "items": [
+      {
+       "label": "Low: moisturize",
+       "lo": 2,
+       "hi": 10,
+       "tone": "gray"
+      },
+      {
+       "label": "Mid (20%): soften",
+       "lo": 10,
+       "hi": 30,
+       "tone": "teal"
+      },
+      {
+       "label": "High (40%): callus",
+       "lo": 30,
+       "hi": 50,
+       "tone": "warn"
+      },
+      {
+       "label": "AAD: cracked heels",
+       "lo": 10,
+       "hi": 25,
+       "tone": "ok"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "20% vs 40% at a glance",
+     "columns": [
+      "",
+      "20% urea",
+      "40% urea"
+     ],
+     "rows": [
+      [
+       "Main job",
+       "Moisturize, soften",
+       "Break down thick skin"
+      ],
+      [
+       "Best for",
+       "Dry, rough heels",
+       "Calluses"
+      ],
+      [
+       "AAD heel range",
+       "Inside it",
+       "Above it"
+      ],
+      [
+       "Sold as",
+       "OTC",
+       "OTC and Rx"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    5,
+    6
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "40% urea label:",
+   "text": "Stinging, burning, itching or irritation can occur. Keep strong urea off open or bleeding cracks.",
+   "tone": "warn"
+  }
+ ],
+ "source": "Piquero-Casals et al. 2021; AAD dry heels; Cleveland Clinic; DailyMed urea 40% label"
+}
