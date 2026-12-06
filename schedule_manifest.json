@@ -93,7 +93,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Medical Safety Guide",
     "scheduled_publish_utc": "2026-12-06T18:34:37Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-06T21:52:55Z"
   },
   {
     "id": 81,
@@ -104,7 +105,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-06T21:16:24Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-06T21:52:55Z"
   },
   {
     "id": 75,
