@@ -1,0 +1,119 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/seed-corn-on-foot-infographic.webp",
+ "slug": "seed-corn-on-foot",
+ "kicker": "Seed corn on foot",
+ "title": "How to care for a seed corn on the bottom of your foot",
+ "subtitle": "A seed corn is a tiny, round plug of dead skin on the sole. Most can be softened and thinned at home, with a few clear exceptions.",
+ "hero": {
+  "value": "5-10",
+  "label": "Minutes to soak a seed corn in warm water before you file it",
+  "note": "American Academy of Dermatology"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Soak",
+     "text": "Warm water for 5 to 10 minutes, or until the skin softens.",
+     "icon": "drop"
+    },
+    {
+     "title": "File gently",
+     "text": "Use a wet pumice stone or foot file. Do not take off too much skin.",
+     "icon": "tool"
+    },
+    {
+     "title": "Moisturize daily",
+     "text": "Look for urea, salicylic acid or ammonium lactate.",
+     "icon": "drop"
+    },
+    {
+     "title": "Pad it",
+     "text": "A donut-shaped pad takes pressure off a corn.",
+     "icon": "shield"
+    },
+    {
+     "title": "Fix the shoe",
+     "text": "Wear shoes that fit. Shop at the end of the day.",
+     "icon": "check"
+    }
+   ],
+   "note": "Steps from the American Academy of Dermatology."
+  },
+  {
+   "type": "stats",
+   "title": "What US rules allow in OTC corn removers",
+   "icon": "law",
+   "items": [
+    {
+     "value": "12-40%",
+     "label": "Salicylic acid in a medicated plaster or pad",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "12-17.6%",
+     "label": "Salicylic acid in a liquid (collodion-like) remover",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "48 h",
+     "label": "Time each plaster stays on before you replace it",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "14 days",
+     "label": "Longest the label lets you repeat the treatment",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "FDA monograph, 21 CFR 358.510 and 358.550."
+  },
+  {
+   "type": "compare",
+   "title": "Treat it at home or get it checked?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Small, firm spot on the heel or ball",
+     "No diabetes, good circulation",
+     "Mild tenderness only"
+    ]
+   },
+   "right": {
+    "title": "See a clinician first",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes or poor circulation",
+     "Redness, swelling or bleeding",
+     "Not sure it is a corn"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Why seed corns show up on the sole",
+   "text": "Friction, pressure and dry skin build them. Some doctors also think plugged sweat ducts play a part (WebMD)."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology",
+  "Cleveland Clinic: Corns and Calluses",
+  "WebMD: Corns and Calluses",
+  "21 CFR 358.510",
+  "21 CFR 358.550"
+ ]
+}

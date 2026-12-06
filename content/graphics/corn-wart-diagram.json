@@ -1,0 +1,70 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/corn-vs-callus-vs-plantar-wart-diagram.webp",
+ "slug": "corn-vs-callus-vs-plantar-wart",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Corn vs callus vs wart",
+ "title": "Skin lines and black dots tell a wart from a corn",
+ "subtitle": "Corns and calluses come from pressure. Plantar warts come from a virus (HPV).",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Sign",
+    "Corn",
+    "Callus",
+    "Plantar wart"
+   ],
+   "rows": [
+    [
+     "Cause",
+     "Pressure, friction",
+     "Pressure, friction",
+     "HPV virus"
+    ],
+    [
+     "Shape",
+     "Small, hard center",
+     "Wide, flat patch",
+     "Rough, can cluster"
+    ],
+    [
+     "Skin lines",
+     "May be hidden",
+     "Run through it",
+     "Broken at the edge"
+    ],
+    [
+     "Black dots",
+     "No",
+     "No",
+     "Yes, tiny clots"
+    ],
+    [
+     "Pared surface",
+     "No bleeding",
+     "No bleeding",
+     "Pinpoint bleeding"
+    ],
+    [
+     "Spreads to others",
+     "No",
+     "No",
+     "Yes"
+    ]
+   ],
+   "highlight": [
+    2,
+    3
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Quick check:",
+   "text": "Skin lines that run straight through the spot point to a corn or callus, not a wart.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Merck Manual Professional (warts), AAFP 2011, Cleveland Clinic"
+}

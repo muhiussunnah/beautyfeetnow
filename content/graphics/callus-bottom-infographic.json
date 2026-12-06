@@ -1,0 +1,115 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/callus-on-bottom-of-foot-infographic.webp",
+ "slug": "callus-on-bottom-of-foot",
+ "kicker": "Callus on bottom of foot",
+ "title": "Thin a sole callus, then take the pressure off",
+ "subtitle": "A callus on the bottom of the foot comes back if the pressure that built it stays. Treat the skin and the cause together.",
+ "hero": {
+  "value": "14",
+  "label": "Days: the longest an OTC salicylic acid corn and callus remover should be used",
+  "note": "FDA label rule, 21 CFR 358.550"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Thin it safely at home",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Soak 5 to 10 minutes",
+     "text": "Warm water softens the hard skin first.",
+     "icon": "drop"
+    },
+    {
+     "title": "File with a wet pumice or foot file",
+     "text": "Do not take off too much skin. That can cause bleeding and infection.",
+     "icon": "tool"
+    },
+    {
+     "title": "Moisturize every day",
+     "text": "Urea, salicylic acid or ammonium lactate keep softening it.",
+     "icon": "drop"
+    },
+    {
+     "title": "Cushion the spot",
+     "text": "Moleskin cut in a half-moon shape around a callus spreads the load.",
+     "icon": "shield"
+    }
+   ],
+   "note": "American Academy of Dermatology."
+  },
+  {
+   "type": "table",
+   "title": "Pick a tool for the job",
+   "icon": "tool",
+   "columns": [
+    "Tool",
+    "Good for",
+    "Watch out for"
+   ],
+   "rows": [
+    [
+     "Pumice stone",
+     "Light buildup",
+     "Wet it first"
+    ],
+    [
+     "Glass foot file",
+     "Thin or sensitive skin",
+     "Light pressure"
+    ],
+    [
+     "Electric roller",
+     "Thick heel calluses",
+     "Short, light passes"
+    ],
+    [
+     "Urea cream",
+     "Daily softening",
+     "Avoid open cracks"
+    ]
+   ],
+   "note": "Our general guidance for each tool type."
+  },
+  {
+   "type": "stats",
+   "title": "Take the pressure off",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "Fit",
+     "label": "Shoes that fit; shop late in the day when feet are largest",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "Socks",
+     "label": "Walking without socks raises friction on the sole",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "Insoles",
+     "label": "Cushioned insoles spread pressure under the ball and heel",
+     "icon": "shield",
+     "tone": "navy"
+    }
+   ],
+   "note": "Shoe and sock points: AAD and Cleveland Clinic. Insole point: general guidance."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Skip home care if you have diabetes",
+   "text": "Poor circulation slows healing. Cleveland Clinic advises people with diabetes not to treat corns or calluses themselves."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology",
+  "Cleveland Clinic: Corns and Calluses",
+  "21 CFR 358.510",
+  "21 CFR 358.550"
+ ]
+}

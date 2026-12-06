@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/callus-on-bottom-of-foot-diagram.webp",
+  "slug": "callus-on-bottom-of-foot", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Callus on bottom of foot",
+  "title": "Sole calluses form where pressure repeats",
+  "subtitle": "The usual spots on the bottom of the foot and what takes the pressure off",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Spot on the sole", "Common pressure source", "What can help"],
+     "rows": [
+       ["Ball of the foot", "Body weight on the bones under the toes", "Cushioned insole, roomier toe box"],
+       ["Heel", "Heel strike on hard floors, dry skin", "Daily moisturizer, heel cup"],
+       ["Big-toe edge", "Bunions, pushing off the big toe", "Wider shoes, moleskin pad"],
+       ["Under a toe joint", "Hammertoes, narrow shoes", "Shoes that fit, padding"]
+     ], "highlight": [0]},
+    {"type": "callout", "label": "Diabetes:", "text": "Do not treat a sole callus yourself. See your clinician, because healing can be slower.", "tone": "bad"}
+  ],
+  "source": "Cleveland Clinic (corns and calluses), American Academy of Dermatology"
+}

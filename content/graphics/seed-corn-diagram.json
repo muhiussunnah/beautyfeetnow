@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/seed-corn-on-foot-diagram.webp",
+  "slug": "seed-corn-on-foot", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Seed corn on foot",
+  "title": "A seed corn is the smallest of the three corn types",
+  "subtitle": "Where each type forms, what it looks like, and when home care is not the right move",
+  "blocks": [
+    {"title": "The three types of corns", "type": "table",
+     "columns": ["Type", "Where it usually forms", "What it looks like"],
+     "rows": [
+       ["Hard corn", "Tops and sides of the toes", "Small, dense core inside thicker skin"],
+       ["Soft corn", "Between the toes", "Whitish-gray, soft and rubbery"],
+       ["Seed corn", "Bottom of the foot, heel or ball", "Tiny, round plug of dead skin"]
+     ], "highlight": [2]},
+    {"type": "compare",
+     "left": {"title": "Home care is usually fine", "tone": "ok", "points": ["Soak 5 to 10 minutes in warm water", "File gently, do not take off too much", "Moisturize the area every day"]},
+     "right": {"title": "See a clinician first", "tone": "bad", "points": ["You have diabetes or poor circulation", "The spot is very painful or bleeds", "You are not sure it is a corn"]}}
+  ],
+  "source": "Cleveland Clinic (corns and calluses), WebMD (seed corns), American Academy of Dermatology"
+}

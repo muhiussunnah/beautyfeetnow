@@ -44,8 +44,9 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-05T14:01:32Z",
-    "status": "published",
-    "published_at_utc": "2026-12-05T14:22:26Z"
+    "status": "merged",
+    "published_at_utc": "2026-12-05T14:22:26Z",
+    "merged_into": "best-cracked-heel-creams-with-urea"
   },
   {
     "id": 76,
@@ -234,7 +235,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-10T23:33:21Z",
-    "status": "scheduled"
+    "status": "merged",
+    "merged_into": "best-orthotic-insoles-for-flat-feet"
   },
   {
     "id": 51,
@@ -245,7 +247,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-11T15:26:22Z",
-    "status": "scheduled"
+    "status": "merged",
+    "merged_into": "best-heated-foot-massagers-for-plantar-fasciitis"
   },
   {
     "id": 88,
@@ -399,7 +402,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Informational Diagnostic",
     "scheduled_publish_utc": "2026-12-24T20:41:14Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "seed-corn-on-foot"
   },
   {
     "id": 16,

@@ -1,0 +1,1397 @@
+{
+ "amope-pedi-perfect": {
+  "key": "amope-pedi-perfect",
+  "name": "Amope Pedi Perfect Wet & Dry Electronic Foot File",
+  "short": "Amope Pedi Perfect Wet & Dry",
+  "asin": "B00LE99PA2",
+  "img": "/assets/images/products/amope-pedi-perfect.webp",
+  "category": "callus-removers-and-tools",
+  "best_for": "everyday wet or dry use",
+  "score": 9.8,
+  "specs": [
+   [
+    "Motor Speed",
+    "2 Speeds (1,800 / 2,200 RPM)"
+   ],
+   [
+    "Waterproof Rating",
+    "IPX7 Full Submersion"
+   ],
+   [
+    "Roller Type",
+    "Fine & Coarse Mineral Quartz"
+   ],
+   [
+    "Battery Runtime",
+    "45 Minutes Rechargeable"
+   ]
+  ],
+  "chips": [
+   "2 Speeds (1,800 / 2,200 RPM)",
+   "IPX7 Full Submersion",
+   "Fine & Coarse Mineral Quartz",
+   "45 Minutes Rechargeable"
+  ],
+  "blurb": "The Amope Pedi Perfect Wet & Dry is the gold standard for clinical home pedicure care. Its dual-speed motor allows patients to transition from coarse calcaneal debridement to fine arch contouring without frictional thermal spikes.",
+  "pros": [
+   "100% waterproof IPX7 design safe for continuous shower and bath use",
+   "Ergonomic curved non-slip silicone handle provides superior wrist torque",
+   "Automatic safety lock instantly prevents excessive downforce skin gouging",
+   "Magnetic induction charging dock eliminates exposed charging ports"
+  ],
+  "cons": [
+   "Takes 3 hours for a complete recharge cycle",
+   "Replacement mineral rollers require brand-specific refill cartridges"
+  ]
+ },
+ "own-harmony-cr900": {
+  "key": "own-harmony-cr900",
+  "name": "Own Harmony CR900 High-Torque Rechargeable Callus Remover",
+  "short": "Own Harmony CR900",
+  "asin": "B00YO6DW74",
+  "img": "/assets/images/products/own-harmony-cr900.webp",
+  "category": "callus-removers-and-tools",
+  "best_for": "thick heel calluses",
+  "score": 9.6,
+  "specs": [
+   [
+    "Motor Speed",
+    "2,000 RPM Constant Torque"
+   ],
+   [
+    "Waterproof Rating",
+    "Splash Resistant"
+   ],
+   [
+    "Roller Type",
+    "3 Mineral Crystal Grits"
+   ],
+   [
+    "Battery Runtime",
+    "60 Minutes Li-ion"
+   ]
+  ],
+  "chips": [
+   "2,000 RPM Constant Torque",
+   "Splash Resistant",
+   "3 Mineral Crystal Grits",
+   "60 Minutes Li-ion"
+  ],
+  "blurb": "Engineered with a high-torque DC motor that does not stall even when applying the maximum recommended 150 grams of clinical downforce against stubborn hypertrophic plaques.",
+  "pros": [
+   "Industrial-grade DC motor maintains continuous 2,000 RPM rotational cadence",
+   "Includes 3 distinct precision mineral rollers (extra-coarse, regular, fine)",
+   "Fast 2-hour USB quick charging with lithium-ion power cell",
+   "Stall-resistant mechanical gearing ideal for thick, hardened heel rinds"
+  ],
+  "cons": [
+   "Not fully submersible for shower immersion (splash-resistant only)",
+   "Motor decibel rating is slightly louder (64 dB) than the Amope Pedi Perfect"
+  ]
+ },
+ "pritech-3-roller": {
+  "key": "pritech-3-roller",
+  "name": "PRITECH 3-Roller Rechargeable Electric Callus Remover",
+  "short": "PRITECH 3-Roller Callus Remover",
+  "asin": "B075QD7B78",
+  "img": "/assets/images/products/pritech-3-roller.webp",
+  "category": "callus-removers-and-tools",
+  "best_for": "three roller grits in one kit",
+  "score": 9.4,
+  "specs": [
+   [
+    "Motor Speed",
+    "Dual Speed (1,900 / 2,200 RPM)"
+   ],
+   [
+    "Waterproof Rating",
+    "IPX7 Waterproof"
+   ],
+   [
+    "Roller Type",
+    "3 Micro-Quartz Rollers"
+   ],
+   [
+    "Battery Runtime",
+    "120 Minutes Extended"
+   ]
+  ],
+  "chips": [
+   "Dual Speed (1,900 / 2,200 RPM)",
+   "IPX7 Waterproof",
+   "3 Micro-Quartz Rollers",
+   "120 Minutes Extended"
+  ],
+  "blurb": "Provides exceptional battery longevity and real-time LED percentage readout, preventing frustrating mid-treatment power cutoffs during bilateral foot debridement.",
+  "pros": [
+   "Clear digital LED screen shows exact remaining battery percentage",
+   "Extended 120-minute operational runtime on a single 2.5-hour charge",
+   "Comes bundled with 3 distinct quartz roller heads and cleaning brush",
+   "IPX7 waterproof construction allows thorough rinsing under running tap water"
+  ],
+  "cons": [
+   "ABS plastic handle feels slightly lighter than premium rubberized units",
+   "Protective dust cap can fit loosely after multiple roller changes"
+  ]
+ },
+ "care-me-powerful": {
+  "key": "care-me-powerful",
+  "name": "Care me Powerful Electric Foot Callus Remover",
+  "short": "Care me Electric Callus Remover",
+  "asin": "B08R9Z2H8M",
+  "img": "/assets/images/products/care-me-powerful.webp",
+  "category": "callus-removers-and-tools",
+  "best_for": "a strong rechargeable motor",
+  "score": 9.2,
+  "specs": [
+   [
+    "Motor Speed",
+    "Fast 2,400 RPM High Cadence"
+   ],
+   [
+    "Waterproof Rating",
+    "Water-Resistant Head"
+   ],
+   [
+    "Roller Type",
+    "Coarse Mineral Crystals"
+   ],
+   [
+    "Battery Runtime",
+    "50 Minutes NiMH"
+   ]
+  ],
+  "chips": [
+   "Fast 2,400 RPM High Cadence",
+   "Water-Resistant Head",
+   "Coarse Mineral Crystals",
+   "50 Minutes NiMH"
+  ],
+  "blurb": "Features a high-speed 2,400 RPM rotational cadence that reduces active treatment time by over 40% when debulking thick, widespread keratin buildup.",
+  "pros": [
+   "High 2,400 RPM rotational velocity cuts treatment time nearly in half",
+   "Stall-resistant drive shaft holds steady against dense calcaneal ridges",
+   "Includes extra-coarse and regular coarse crystal refill rollers",
+   "Compact, travel-friendly cylindrical profile"
+  ],
+  "cons": [
+   "Uses older NiMH battery technology requiring 6 to 8 hours for full charge",
+   "Requires gentle gliding touch to prevent localized friction heat build-up"
+  ]
+ },
+ "rikans-colossal-rasp": {
+  "key": "rikans-colossal-rasp",
+  "name": "Rikans Colossal Foot Rasp & Callus Remover",
+  "short": "Rikans Colossal Foot Rasp",
+  "asin": "B00VPNE57O",
+  "img": "/assets/images/products/rikans-colossal-rasp.webp",
+  "category": "callus-removers-and-tools",
+  "best_for": "a manual rasp with no batteries",
+  "score": 9.1,
+  "specs": [
+   [
+    "Blade Material",
+    "304 Surgical Grade Stainless Steel"
+   ],
+   [
+    "Surface Area",
+    "Large 5.5 x 2.5 Inch Paddle"
+   ],
+   [
+    "Operation",
+    "Manual Bi-Directional Rasp"
+   ],
+   [
+    "Maintenance",
+    "Autoclave & Sanitizer Safe"
+   ]
+  ],
+  "chips": [
+   "304 Surgical Grade Stainless Steel",
+   "Large 5.5 x 2.5 Inch Paddle",
+   "Manual Bi-Directional Rasp",
+   "Autoclave & Sanitizer Safe"
+  ],
+  "blurb": "The ultimate mechanical rasp for severe, thick calluses that need immediate debulking before transitioning to electronic rotary maintenance.",
+  "pros": [
+   "Surgical-grade stainless steel blade will never rust or dull with normal use",
+   "Massive surface area removes heavy calcaneal rinds in just 3 to 4 passes",
+   "100% washable, sanitizable, and zero electrical failure points",
+   "Large non-slip rubberized handle provides exceptional mechanical leverage"
+  ],
+  "cons": [
+   "Manual blade can cause micro-lacerations if used with excessive force",
+   "Strictly contraindicated for diabetic patients or individuals with peripheral neuropathy"
+  ]
+ },
+ "bonafide-nano-glass": {
+  "key": "bonafide-nano-glass",
+  "name": "Bona Fide Beauty Czech Nano Glass Foot File",
+  "short": "Bona Fide Nano Glass Foot File",
+  "asin": "B071Z9WVRD",
+  "img": "/assets/images/products/bonafide-nano-glass.webp",
+  "category": "callus-removers-and-tools",
+  "best_for": "sensitive or thin skin",
+  "score": 9.0,
+  "specs": [
+   [
+    "Material",
+    "Czech Bohemian Tempered Glass"
+   ],
+   [
+    "Technology",
+    "Micro-Etched Nano Glass Surface"
+   ],
+   [
+    "Safety",
+    "Zero Micro-Laceration Risk"
+   ],
+   [
+    "Longevity",
+    "Never Dulls, Lifetime Surface"
+   ]
+  ],
+  "chips": [
+   "Czech Bohemian Tempered Glass",
+   "Micro-Etched Nano Glass Surface",
+   "Zero Micro-Laceration Risk",
+   "Never Dulls, Lifetime Surface"
+  ],
+  "blurb": "Micro-etched nano-glass ridges buff away keratin at the micron level, eliminating the micro-tears and jagged edges caused by traditional metal rasps.",
+  "pros": [
+   "Micro-etched glass structure completely prevents accidental cuts or skin gouging",
+   "Non-porous glass cleans instantly with warm water and disinfectant spray",
+   "Produces an extraordinarily smooth, glass-like finish on rough heels",
+   "Durable tempered glass retains its abrasive surface indefinitely without dulling"
+  ],
+  "cons": [
+   "Fragile glass can shatter if dropped onto hard porcelain bathroom tiles",
+   "Debulking speed is slower on severe, deeply compacted calcaneal rinds"
+  ]
+ },
+ "finishing-touch-flawless": {
+  "key": "finishing-touch-flawless",
+  "name": "Finishing Touch Flawless Pedi Electronic Tool",
+  "short": "Finishing Touch Flawless Pedi",
+  "asin": "B08QMWH78F",
+  "img": "/assets/images/products/finishing-touch-flawless.webp",
+  "category": "callus-removers-and-tools",
+  "best_for": "toes and small areas",
+  "score": 8.9,
+  "specs": [
+   [
+    "Design",
+    "Slender Ergonomic Wand Architecture"
+   ],
+   [
+    "Speed",
+    "Dual Speed with Built-In LED"
+   ],
+   [
+    "Heads",
+    "1 Coarse Roller & 1 Fine Polishing Head"
+   ],
+   [
+    "Power",
+    "Rechargeable Li-Ion via USB"
+   ]
+  ],
+  "chips": [
+   "Slender Ergonomic Wand Architecture",
+   "Dual Speed with Built-In LED",
+   "1 Coarse Roller & 1 Fine Polishing Head",
+   "Rechargeable Li-Ion via USB"
+  ],
+  "blurb": "Its pen-like wand architecture provides surgical precision around tight toe webbings, sub-metatarsal heads, and the lateral borders of the hallux.",
+  "pros": [
+   "Slender wand design provides pinpoint access to toes and ball of the foot",
+   "Integrated bright LED task light clearly illuminates shadowed skin creases",
+   "Dual-speed push button allows fine control over rotational intensity",
+   "Lightweight, whisper-quiet motor operation suitable for discreet grooming"
+  ],
+  "cons": [
+   "Narrow roller drum takes significantly longer to treat broad heel areas",
+   "Battery capacity is modest (approximately 35 minutes continuous runtime)"
+  ]
+ },
+ "scholl-velvet-smooth": {
+  "key": "scholl-velvet-smooth",
+  "name": "Scholl Velvet Smooth Express Pedi Electric Callus Remover",
+  "short": "Scholl Velvet Smooth Express Pedi",
+  "asin": "B00K588G3M",
+  "img": "/assets/images/products/scholl-velvet-smooth.webp",
+  "category": "callus-removers-and-tools",
+  "best_for": "a classic mineral roller",
+  "score": 8.8,
+  "specs": [
+   [
+    "Roller Tech",
+    "Finely Ground Micralumina Minerals"
+   ],
+   [
+    "Power",
+    "4 x AA Alkaline Batteries"
+   ],
+   [
+    "Safety",
+    "Mechanical Pressure-Stop Safety Mechanism"
+   ],
+   [
+    "Handle",
+    "Soft-Touch Ergonomic Mold"
+   ]
+  ],
+  "chips": [
+   "Finely Ground Micralumina Minerals",
+   "4 x AA Alkaline Batteries",
+   "Mechanical Pressure-Stop Safety Mechanism",
+   "Soft-Touch Ergonomic Mold"
+  ],
+  "blurb": "A legacy podiatric favorite known for reliable mechanical pressure-stopping and balanced, gentle mineral exfoliation.",
+  "pros": [
+   "Proven clinical heritage backed by worldwide podiatric distribution",
+   "Immediate mechanical clutch safety stop completely prevents over-filing injuries",
+   "Ergonomic bulbous handle fits comfortably in hands with arthritic stiffness",
+   "Widely available replacement roller refills across pharmacies worldwide"
+  ],
+  "cons": [
+   "Requires 4 AA disposable batteries rather than modern rechargeable lithium-ion",
+   "Lacks an IPX7 waterproof rating (dry-use only; roller head washes separately)"
+  ]
+ },
+ "purorganica-urea-40": {
+  "key": "purorganica-urea-40",
+  "name": "PurOrganica 40% Urea Foot Cream with Tea Tree Oil",
+  "short": "PurOrganica 40% Urea Cream",
+  "asin": "B0886DBQCV",
+  "img": "/assets/images/products/purorganica-urea-40.webp",
+  "category": "foot-creams-and-lotions",
+  "best_for": "deep cracked heels",
+  "score": 9.8,
+  "specs": [
+   [
+    "Active Keratolytic",
+    "40% Medical-Grade Urea (Carbamide)"
+   ],
+   [
+    "Botanical Synergists",
+    "Tea Tree Oil, Aloe Vera, Camellia"
+   ],
+   [
+    "Emollient Base",
+    "Glycerin & Hyaluronic Acid"
+   ],
+   [
+    "Net Content",
+    "4.0 Fl. Oz (120 ml) Tub"
+   ]
+  ],
+  "chips": [
+   "40% Medical-Grade Urea (Carbamide)",
+   "Tea Tree Oil, Aloe Vera, Camellia",
+   "Glycerin & Hyaluronic Acid",
+   "4.0 Fl. Oz (120 ml) Tub"
+  ],
+  "blurb": "Combines maximum-strength 40% keratolytic urea with natural antimicrobial tea tree oil, rapidly closing painful heel fissures while neutralizing odor and microbial risks.",
+  "pros": [
+   "Maximum-strength 40% urea delivers rapid keratolytic fissure closure within 7 days",
+   "Antimicrobial tea tree oil protects open fissures from fungal and bacterial infection",
+   "Non-greasy, fast-absorbing emulsion leaves minimal residue on socks and sheets",
+   "Deeply hydrates without synthetic parabens, artificial dyes, or harsh petrochemicals"
+  ],
+  "cons": [
+   "Contains natural tea tree oil scent which may be noticeable to fragrance-sensitive users",
+   "Slight stinging sensation if applied directly into deep, actively bleeding vascular cuts"
+  ]
+ },
+ "ebanel-urea-40-plus": {
+  "key": "ebanel-urea-40-plus",
+  "name": "Ebanel 40% Urea Cream Plus 2% Salicylic Acid",
+  "short": "Ebanel 40% Urea + 2% Salicylic Acid",
+  "asin": "B07N8G6P3F",
+  "img": "/assets/images/products/ebanel-urea-40-plus.webp",
+  "category": "foot-creams-and-lotions",
+  "best_for": "thick calluses and corns",
+  "score": 9.7,
+  "specs": [
+   [
+    "Active Keratolytics",
+    "40% Urea + 2% Salicylic Acid (BHA)"
+   ],
+   [
+    "Soothing Complex",
+    "Tea Tree Oil & Coconut Oil"
+   ],
+   [
+    "Manufacturing",
+    "cGMP FDA-Registered Lab (USA)"
+   ],
+   [
+    "Net Content",
+    "4.6 Oz Jar with Application Brush"
+   ]
+  ],
+  "chips": [
+   "40% Urea + 2% Salicylic Acid (BHA)",
+   "Tea Tree Oil & Coconut Oil",
+   "cGMP FDA-Registered Lab (USA)",
+   "4.6 Oz Jar with Application Brush"
+  ],
+  "blurb": "The synergistic blend of 40% urea and 2% lipophilic salicylic acid penetrates deep into calcaneal pores, breaking up stubborn keratin plaques faster than urea alone.",
+  "pros": [
+   "Synergistic 40% urea + 2% salicylic acid provides unparalleled exfoliative speed",
+   "Includes a hygienic silicone applicator brush to prevent sticky hands and nail softening",
+   "Rapidly reduces severe callus thickness on heels, elbows, and knees",
+   "Manufactured in a cGMP FDA-registered facility in the United States"
+  ],
+  "cons": [
+   "High acid concentration requires patch testing for individuals with sensitive skin",
+   "Applicator brush requires thorough cleaning after every use to maintain hygiene"
+  ]
+ },
+ "grocerism-urea-40-tub": {
+  "key": "grocerism-urea-40-tub",
+  "name": "Grocerism 40% Urea Intensive Foot Cream Tub",
+  "short": "Grocerism 40% Urea Cream Tub",
+  "asin": "B08K7G5C2W",
+  "img": "/assets/images/products/grocerism-urea-40-tub.webp",
+  "category": "foot-creams-and-lotions",
+  "best_for": "overnight heel treatment",
+  "score": 9.5,
+  "specs": [
+   [
+    "Active Ingredient",
+    "40% Urea + 2% Salicylic Acid"
+   ],
+   [
+    "Botanicals",
+    "Green Tea, Camellia & Aloe Vera"
+   ],
+   [
+    "Texture",
+    "Rich Occlusive Barrier Salve"
+   ],
+   [
+    "Net Content",
+    "5.29 Oz Value Tub"
+   ]
+  ],
+  "chips": [
+   "40% Urea + 2% Salicylic Acid",
+   "Green Tea, Camellia & Aloe Vera",
+   "Rich Occlusive Barrier Salve",
+   "5.29 Oz Value Tub"
+  ],
+  "blurb": "A rich, protective barrier cream engineered specifically for overnight occlusion therapy under breathable cotton socks, sealing in moisture for 8 full hours.",
+  "pros": [
+   "Generous 5.29-ounce tub provides exceptional value for ongoing maintenance",
+   "Rich emollient base forms an optimal occlusive shield for overnight sock therapy",
+   "Enriched with green tea extract and aloe vera to calm burning, itchy fissures",
+   "Free from harsh mineral oils and drying synthetic alcohols"
+  ],
+  "cons": [
+   "Richer texture requires several minutes to fully absorb if walking barefoot",
+   "Wide-mouth tub requires clean fingers or a spatula to prevent product contamination"
+  ]
+ },
+ "okeeffes-healthy-feet": {
+  "key": "okeeffes-healthy-feet",
+  "name": "O'Keeffe's Healthy Feet Concentrated Foot Cream",
+  "short": "O'Keeffe's Healthy Feet",
+  "asin": "B00IN5VUUM",
+  "img": "/assets/images/products/okeeffes-healthy-feet.webp",
+  "category": "foot-creams-and-lotions",
+  "best_for": "everyday dry feet",
+  "score": 9.4,
+  "specs": [
+   [
+    "Primary Humectant",
+    "High Concentration Glycerin & Urea"
+   ],
+   [
+    "Barrier Agent",
+    "Microcrystalline Wax & Paraffin"
+   ],
+   [
+    "Fragrance",
+    "100% Unscented & Hypoallergenic"
+   ],
+   [
+    "Net Content",
+    "3.2 Oz Jar"
+   ]
+  ],
+  "chips": [
+   "High Concentration Glycerin & Urea",
+   "Microcrystalline Wax & Paraffin",
+   "100% Unscented & Hypoallergenic",
+   "3.2 Oz Jar"
+  ],
+  "blurb": "Creates a flexible, breathable moisture seal that prevents moisture loss during long shifts in work boots or standing on concrete floors.",
+  "pros": [
+   "Awarded the American Podiatric Medical Association (APMA) Seal of Approval",
+   "Forms an immediate protective barrier that withstands heavy friction inside work boots",
+   "Completely odorless, hypoallergenic, and safe for extremely sensitive skin profiles",
+   "Non-greasy formula absorbs quickly without staining footwear or socks"
+  ],
+  "cons": [
+   "Lower urea concentration makes it slower to dissolve pre-existing thick calluses",
+   "Best suited for crack prevention and mild fissures rather than severe hyperkeratotic rinds"
+  ]
+ },
+ "cerave-sa-foot-cream": {
+  "key": "cerave-sa-foot-cream",
+  "name": "CeraVe SA Renewing Foot Cream with Ceramides",
+  "short": "CeraVe SA Renewing Foot Cream",
+  "asin": "B00D7BZNT2",
+  "img": "/assets/images/products/cerave-sa-foot-cream.webp",
+  "category": "foot-creams-and-lotions",
+  "best_for": "sensitive, rough skin",
+  "score": 9.3,
+  "specs": [
+   [
+    "Exfoliants",
+    "Salicylic Acid & Ammonium Lactate"
+   ],
+   [
+    "Lipid Complex",
+    "3 Essential Ceramides (1, 3, 6-II)"
+   ],
+   [
+    "Delivery Tech",
+    "MVE Controlled-Release Technology"
+   ],
+   [
+    "Net Content",
+    "3.0 Oz (88 ml) Tube"
+   ]
+  ],
+  "chips": [
+   "Salicylic Acid & Ammonium Lactate",
+   "3 Essential Ceramides (1, 3, 6-II)",
+   "MVE Controlled-Release Technology",
+   "3.0 Oz (88 ml) Tube"
+  ],
+  "blurb": "Replenishes essential ceramides and hyaluronic acid using patented MVE controlled-release technology, restoring the natural lipid barrier without stinging.",
+  "pros": [
+   "Replenishes 3 bio-identical essential ceramides to rebuild the natural skin barrier",
+   "Patented MVE technology provides continuous 24-hour hydration release",
+   "Gentle non-comedogenic, fragrance-free formula will not sting micro-abrasions",
+   "Hygienic squeeze-tube packaging prevents bathroom cross-contamination"
+  ],
+  "cons": [
+   "Milder chemical exfoliation requires 3 to 4 weeks to soften thick calcaneal calluses",
+   "Not strong enough as a standalone treatment for deep, gaping calcaneal crevices"
+  ]
+ },
+ "amlactin-rapid-relief": {
+  "key": "amlactin-rapid-relief",
+  "name": "AmLactin Rapid Relief Restoring Foot Cream",
+  "short": "AmLactin Rapid Relief Foot Cream",
+  "asin": "B07CG6K9VT",
+  "img": "/assets/images/products/amlactin-rapid-relief.webp",
+  "category": "foot-creams-and-lotions",
+  "best_for": "a lactic acid formula",
+  "score": 9.2,
+  "specs": [
+   [
+    "Active Ingredient",
+    "15% Lactic Acid (Alpha-Hydroxy Acid)"
+   ],
+   [
+    "Formulation",
+    "Ceramides Complex & Emollients"
+   ],
+   [
+    "pH Level",
+    "Physiologically Balanced (pH 4.5 - 5.5)"
+   ],
+   [
+    "Net Content",
+    "3.0 Oz (85 g) Tube"
+   ]
+  ],
+  "chips": [
+   "15% Lactic Acid (Alpha-Hydroxy Acid)",
+   "Ceramides Complex & Emollients",
+   "Physiologically Balanced (pH 4.5 - 5.5)",
+   "3.0 Oz (85 g) Tube"
+  ],
+  "blurb": "Utilizes 15% lactic acid to stimulate natural ceramide production while gently dissolving dead corneocyte bonds through physiological acidification.",
+  "pros": [
+   "15% lactic acid naturally stimulates endogenous ceramide synthesis in the epidermis",
+   "Physiologically acidifies skin surface, strengthening the acid mantle against bacteria",
+   "Lightweight, non-staining lotion texture absorbs almost instantaneously",
+   "Dermatologist-recommended for rough, bumpy keratosis pilaris and dry heels"
+  ],
+  "cons": [
+   "Mild transient tingling sensation upon initial application to raw fissures",
+   "Increases cutaneous sun sensitivity (requires footwear or sunscreen on exposed areas)"
+  ]
+ },
+ "flexitol-heel-balm": {
+  "key": "flexitol-heel-balm",
+  "name": "Flexitol Heel Balm with 25% Medical Grade Urea",
+  "short": "Flexitol Heel Balm (25% Urea)",
+  "asin": "B0013838XQ",
+  "img": "/assets/images/products/flexitol-heel-balm.webp",
+  "category": "foot-creams-and-lotions",
+  "best_for": "a mid-strength urea balm",
+  "score": 9.1,
+  "specs": [
+   [
+    "Active Concentration",
+    "25% Medical-Grade Urea"
+   ],
+   [
+    "Conditioners",
+    "Pro-Vitamin B5, Vitamin E & L-Arginine"
+   ],
+   [
+    "Clinical Validation",
+    "Published Trials in Podiatric Medicine"
+   ],
+   [
+    "Net Content",
+    "4.0 Oz (112 g) Tube"
+   ]
+  ],
+  "chips": [
+   "25% Medical-Grade Urea",
+   "Pro-Vitamin B5, Vitamin E & L-Arginine",
+   "Published Trials in Podiatric Medicine",
+   "4.0 Oz (112 g) Tube"
+  ],
+  "blurb": "A clinically tested 25% urea balm backed by published podiatric clinical trials demonstrating visible fissure healing within just 24 hours of first use.",
+  "pros": [
+   "Clinically proven in peer-reviewed clinical trials to show visible results in 24 hours",
+   "25% urea provides potent debridement without excessive stinging or irritation",
+   "Enriched with L-arginine and pro-vitamin B5 to support tissue regeneration",
+   "Recognized by the APMA and recommended extensively in podiatric wound clinics"
+  ],
+  "cons": [
+   "Very thick, waxy balm texture feels somewhat heavy on the skin",
+   "Requires washing hands thoroughly with soap after application to remove waxy film"
+  ]
+ },
+ "urea-40-plus-gel": {
+  "key": "urea-40-plus-gel",
+  "name": "Urea 40 Plus Exfoliating Gel with 2% Salicylic Acid",
+  "short": "Urea 40 Plus Gel",
+  "asin": "B07V2BCRN2",
+  "img": "/assets/images/products/urea-40-plus-gel.webp",
+  "category": "foot-creams-and-lotions",
+  "best_for": "a non-greasy daytime gel",
+  "score": 9.0,
+  "specs": [
+   [
+    "Active Formulation",
+    "40% Urea + 2% Salicylic Acid Hydrogel"
+   ],
+   [
+    "Base",
+    "Water-Based Oil-Free Gel"
+   ],
+   [
+    "Cooling Agent",
+    "Menthol & Eucalyptus Leaf Oil"
+   ],
+   [
+    "Net Content",
+    "4.0 Oz Jar with Applicator"
+   ]
+  ],
+  "chips": [
+   "40% Urea + 2% Salicylic Acid Hydrogel",
+   "Water-Based Oil-Free Gel",
+   "Menthol & Eucalyptus Leaf Oil",
+   "4.0 Oz Jar with Applicator"
+  ],
+  "blurb": "An oil-free, non-greasy hydrogel formulation that delivers maximum 40% urea potency without leaving heavy butter residues inside socks or sandals.",
+  "pros": [
+   "Oil-free hydrogel formula leaves zero greasy film or stain on socks",
+   "Menthol and eucalyptus provide immediate soothing relief to burning, tired heels",
+   "Delivers full 40% urea and 2% salicylic acid keratolytic concentration",
+   "Ideal for warm-weather climates and individuals who wear open-back footwear"
+  ],
+  "cons": [
+   "Lacks heavy occlusive waxes needed for severe, gaping nocturnal cracks",
+   "Slightly more drying on surrounding normal skin if applied carelessly outside calluses"
+  ]
+ },
+ "miko-shiatsu-massager": {
+  "key": "miko-shiatsu-massager",
+  "name": "Miko Shiatsu Foot Massager Machine with Deep Kneading & Heat",
+  "short": "Miko Shiatsu Foot Massager",
+  "asin": "B0797G8736",
+  "img": "/assets/images/products/miko-shiatsu-massager.webp",
+  "category": "foot-massagers-and-spas",
+  "best_for": "plantar fasciitis relief",
+  "score": 9.8,
+  "specs": [
+   [
+    "Massage Modalities",
+    "Shiatsu Nodes, Rolling, Air Compression"
+   ],
+   [
+    "Heat Therapy",
+    "Targeted Infrared Thermal System (112°F)"
+   ],
+   [
+    "Customization",
+    "5 Pressure Levels & 2 Wireless Remotes"
+   ],
+   [
+    "Fit Capacity",
+    "Fits Up to US Men's Size 13"
+   ]
+  ],
+  "chips": [
+   "Shiatsu Nodes, Rolling, Air Compression",
+   "Targeted Infrared Thermal System (112°F)",
+   "5 Pressure Levels & 2 Wireless Remotes",
+   "Fits Up to US Men's Size 13"
+  ],
+  "blurb": "Features independently controlled rotational nodes that deliver targeted myofascial release to the medial plantar fascia arch, paired with gentle therapeutic heat and soothing air compression.",
+  "pros": [
+   "5 customizable pressure settings accommodate both acute flare-ups and chronic stiffness",
+   "Infrared heating system reaches optimal 112°F within 6 minutes for tissue relaxation",
+   "Includes 2 wireless remotes allowing effortless adjustment without bending over",
+   "Removable zippered fabric liners are fully machine-washable for medical-grade hygiene"
+  ],
+  "cons": [
+   "Enclosed chamber design does not accommodate calf or lower leg massage",
+   "Unit weight is 12 lbs, requiring dedicated floor space near an electrical outlet"
+  ]
+ },
+ "renpho-heated-compression": {
+  "key": "renpho-heated-compression",
+  "name": "RENPHO Heated Air Compression Foot Massager with Remote",
+  "short": "RENPHO Heated Foot Massager",
+  "asin": "B07F2H1NQR",
+  "img": "/assets/images/products/renpho-heated-compression.webp",
+  "category": "foot-massagers-and-spas",
+  "best_for": "air compression with heat",
+  "score": 9.6,
+  "specs": [
+   [
+    "Technology",
+    "Rotary Ball Nodes + Squeeze Compression"
+   ],
+   [
+    "Heat Function",
+    "Full Plantar Surface Heating"
+   ],
+   [
+    "Control Panel",
+    "Touch Display + Ergonomic Handheld Remote"
+   ],
+   [
+    "Chamber Size",
+    "Accommodates Up to US Men's Size 12"
+   ]
+  ],
+  "chips": [
+   "Rotary Ball Nodes + Squeeze Compression",
+   "Full Plantar Surface Heating",
+   "Touch Display + Ergonomic Handheld Remote",
+   "Accommodates Up to US Men's Size 12"
+  ],
+  "blurb": "Exceptional multi-chamber pneumatic air compression that simulates clinical lymphatic drainage, reducing lower extremity swelling and morning arch stiffness.",
+  "pros": [
+   "Superior multi-chamber air compression mimics professional lymphatic drainage",
+   "Uniform thermal distribution provides soothing warmth from heel to toe tips",
+   "Intuitive touch display with easy-to-read LED icons and handheld remote",
+   "Ultra-quiet operation measured at just 48 decibels during active massage"
+  ],
+  "cons": [
+   "Heavier compression settings can feel snug for individuals with wide (EE+) feet",
+   "Does not provide isolated heel cup tapping or percussion modalities"
+  ]
+ },
+ "cloud-massage-shiatsu": {
+  "key": "cloud-massage-shiatsu",
+  "name": "Cloud Massage Shiatsu Foot & Calf Massager Machine",
+  "short": "Cloud Massage Shiatsu Foot & Calf",
+  "asin": "B01FHOHVDC",
+  "img": "/assets/images/products/cloud-massage-shiatsu.webp",
+  "category": "foot-massagers-and-spas",
+  "best_for": "feet and calves together",
+  "score": 9.5,
+  "specs": [
+   [
+    "Chamber Design",
+    "Open-Cradle 360° Adjustable Bar"
+   ],
+   [
+    "Target Zones",
+    "Plantar Fascia, Achilles Tendon, Calves"
+   ],
+   [
+    "Intensity",
+    "3 Kneading Speeds & Dual Direction"
+   ],
+   [
+    "Medical Value",
+    "Relieves Kinetic Chain Tightness"
+   ]
+  ],
+  "chips": [
+   "Open-Cradle 360° Adjustable Bar",
+   "Plantar Fascia, Achilles Tendon, Calves",
+   "3 Kneading Speeds & Dual Direction",
+   "Relieves Kinetic Chain Tightness"
+  ],
+  "blurb": "Its 360-degree adjustable comfort bar allows users to pivot the machine from an angled foot position to full calf and Achilles tendon therapy, treating the entire superficial back line.",
+  "pros": [
+   "360-degree adjustable bar enables targeted massage for feet, ankles, and calves",
+   "Treats the gastrocnemius-soleus complex to unload mechanical stress on the plantar fascia",
+   "Open-cradle architecture easily accommodates any foot size or width without restriction",
+   "Deep mechanical kneading nodes simulate clinical cross-friction physical therapy"
+  ],
+  "cons": [
+   "Higher price point than basic enclosed foot chambers",
+   "Heavier 22 lb chassis requires more effort to move between rooms"
+  ]
+ },
+ "homedics-air-pro": {
+  "key": "homedics-air-pro",
+  "name": "HoMedics Shiatsu Air Pro Foot Massager with Heat",
+  "short": "HoMedics Shiatsu Air Pro",
+  "asin": "B019ITR4N2",
+  "img": "/assets/images/products/homedics-air-pro.webp",
+  "category": "foot-massagers-and-spas",
+  "best_for": "gentle compression",
+  "score": 9.3,
+  "specs": [
+   [
+    "Massage Nodes",
+    "Triple-Track Circular Shiatsu Mechanism"
+   ],
+   [
+    "Air Pressure",
+    "Rhythmic Variable Compression"
+   ],
+   [
+    "Thermal Rating",
+    "Low-Profile Soothing Heat"
+   ],
+   [
+    "Footbed",
+    "Breathable Mesh Air Chamber"
+   ]
+  ],
+  "chips": [
+   "Triple-Track Circular Shiatsu Mechanism",
+   "Rhythmic Variable Compression",
+   "Low-Profile Soothing Heat",
+   "Breathable Mesh Air Chamber"
+  ],
+  "blurb": "Delivers balanced, moderate-pressure circular kneading that relaxes tense plantar musculature without causing sharp pain or bruising on sensitive heels.",
+  "pros": [
+   "Balanced moderate pressure will not bruise sensitive or thinning calcaneal fat pads",
+   "Triple-track circular rolling action relaxes intrinsic plantar arch musculature",
+   "Breathable mesh footwell fabric prevents sweaty, uncomfortable feet",
+   "Reputable brand with extensive clinical history in consumer wellness therapy"
+  ],
+  "cons": [
+   "Infrared heat takes slightly longer (10 to 12 minutes) to reach peak temperature",
+   "Not aggressive enough for athletes seeking deep sports-massage intensity"
+  ]
+ },
+ "best-choice-shiatsu-calf": {
+  "key": "best-choice-shiatsu-calf",
+  "name": "Best Choice Products Heated Shiatsu Foot & Calf Massager",
+  "short": "Best Choice Shiatsu Foot & Calf",
+  "asin": "B0169G1R7K",
+  "img": "/assets/images/products/best-choice-shiatsu-calf.webp",
+  "category": "foot-massagers-and-spas",
+  "best_for": "a budget foot and calf machine",
+  "score": 9.2,
+  "specs": [
+   [
+    "Format",
+    "Dual-Slot Enclosed Calf & Foot Wells"
+   ],
+   [
+    "Programs",
+    "3 Auto Massage Modes & Manual Speed"
+   ],
+   [
+    "Heating",
+    "Integrated Plantar Heat Elements"
+   ],
+   [
+    "Control",
+    "Touch Panel with Wireless Remote"
+   ]
+  ],
+  "chips": [
+   "Dual-Slot Enclosed Calf & Foot Wells",
+   "3 Auto Massage Modes & Manual Speed",
+   "Integrated Plantar Heat Elements",
+   "Touch Panel with Wireless Remote"
+  ],
+  "blurb": "Provides simultaneous foot and calf therapy in a sturdy, tilted chassis at half the price of high-end specialized physical therapy machines.",
+  "pros": [
+   "Simultaneously treats both feet and calves in a single coordinated session",
+   "Ergonomically tilted design promotes healthy lumbar alignment while seated",
+   "3 pre-programmed massage modes offer variety for different stages of soreness",
+   "Exceptional feature-to-price ratio compared to single-zone competitors"
+  ],
+  "cons": [
+   "Calf well opening can be tight for individuals with calf circumferences over 16 inches",
+   "Foot rollers are somewhat firmer; wearing socks during early sessions is recommended"
+  ]
+ },
+ "tisscare-reflexology": {
+  "key": "tisscare-reflexology",
+  "name": "TISSCARE Shiatsu Foot Massager with Reflexology & Heat",
+  "short": "TISSCARE Reflexology Massager",
+  "asin": "B07R4R79T4",
+  "img": "/assets/images/products/tisscare-reflexology.webp",
+  "category": "foot-massagers-and-spas",
+  "best_for": "reflexology rollers",
+  "score": 9.1,
+  "specs": [
+   [
+    "Mechanism",
+    "Acupoint Reflexology Rolling Drums"
+   ],
+   [
+    "Heat System",
+    "High-Efficiency Carbon Fiber Heating"
+   ],
+   [
+    "Handle",
+    "Adjustable 360° Metal Kickstand"
+   ],
+   [
+    "Display",
+    "High-Contrast LED Touch Interface"
+   ]
+  ],
+  "chips": [
+   "Acupoint Reflexology Rolling Drums",
+   "High-Efficiency Carbon Fiber Heating",
+   "Adjustable 360° Metal Kickstand",
+   "High-Contrast LED Touch Interface"
+  ],
+  "blurb": "Engineered with specialized reflexology nodes that stimulate distal nerve endings, providing relief for burning feet syndrome and nocturnal arch cramps.",
+  "pros": [
+   "Specialized acupressure nodes stimulate distal plantar sensory mechanoreceptors",
+   "Carbon-fiber heating element delivers rapid, comforting warmth in under 3 minutes",
+   "Adjustable 360-degree metal kickstand provides versatile positioning for calves and arms",
+   "Clear LED touch screen makes mode selection simple for older adults"
+  ],
+  "cons": [
+   "Reflexology nodules can feel sharp on very tender heels (use thick socks initially)",
+   "Lacks enclosed pneumatic air compression cuffs around the instep"
+  ]
+ },
+ "foot-cure-spa-bath": {
+  "key": "foot-cure-spa-bath",
+  "name": "Foot Cure Motorized Heated Foot Spa Bath Massager",
+  "short": "Foot Cure Heated Foot Spa",
+  "asin": "B08CRX6M9W",
+  "img": "/assets/images/products/foot-cure-spa-bath.webp",
+  "category": "foot-massagers-and-spas",
+  "best_for": "a heated water foot spa",
+  "score": 9.0,
+  "specs": [
+   [
+    "Technology",
+    "Hydrotherapy Bubbles + Motorized Rollers"
+   ],
+   [
+    "Temperature Control",
+    "Digital Precision Thermostat (95°F - 118°F)"
+   ],
+   [
+    "Tub Features",
+    "Pumice Stone Attachment & Medicine Box"
+   ],
+   [
+    "Drainage",
+    "Convenient Gravity Drain Hose"
+   ]
+  ],
+  "chips": [
+   "Hydrotherapy Bubbles + Motorized Rollers",
+   "Digital Precision Thermostat (95°F - 118°F)",
+   "Pumice Stone Attachment & Medicine Box",
+   "Convenient Gravity Drain Hose"
+  ],
+  "blurb": "Combines soothing warm hydrotherapy with motorized arch rollers to soften stiff connective tissue and relieve acute calcaneal tension.",
+  "pros": [
+   "Water buoyancy removes gravity loading, allowing gentle zero-impact fascial mobilization",
+   "Digital thermostat keeps water at your exact desired temperature indefinitely",
+   "Motorized bottom rollers automate the massage without requiring manual foot sliding",
+   "Convenient bottom drain hose eliminates heavy lifting to empty the basin"
+  ],
+  "cons": [
+   "Requires filling, emptying, and sanitizing water basin before and after each use",
+   "Not suitable for dry, fast 10-minute sessions under an office desk"
+  ]
+ },
+ "superfeet-green-insole": {
+  "key": "superfeet-green-insole",
+  "name": "Superfeet GREEN Professional-Grade High Arch Insoles",
+  "short": "Superfeet GREEN Insoles",
+  "asin": "B000XY5Q6C",
+  "img": "/assets/images/products/superfeet-green-insole.webp",
+  "category": "orthotics-and-insoles",
+  "best_for": "overpronation and high arches",
+  "score": 9.8,
+  "specs": [
+   [
+    "Support Type",
+    "Rigid High-Density Stabilizer Cap"
+   ],
+   [
+    "Heel Cup",
+    "Deep Biomechanical Contoured Cup"
+   ],
+   [
+    "Top Layer",
+    "High-Density Closed-Cell Foam"
+   ],
+   [
+    "Antimicrobial",
+    "Natural Odor-Control Coating"
+   ]
+  ],
+  "chips": [
+   "Rigid High-Density Stabilizer Cap",
+   "Deep Biomechanical Contoured Cup",
+   "High-Density Closed-Cell Foam",
+   "Natural Odor-Control Coating"
+  ],
+  "blurb": "The legendary benchmark in biomechanical podiatry. Its patented rearfoot stabilizer cap cups the calcaneus, preventing excessive subtalar eversion and aligning the lower kinetic chain.",
+  "pros": [
+   "Rigid polymer stabilizer cap delivers maximum control over subtalar overpronation",
+   "Deepest biomechanical heel cup among OTC insoles naturally concentrates the heel fat pad",
+   "Proven clinical track record of lasting 12 months or 500 miles without crushing",
+   "Helps align ankles, knees, and hips, reducing patellofemoral tracking pain"
+  ],
+  "cons": [
+   "High volume profile requires removing factory shoe liners for a proper fit",
+   "Firm rearfoot structure requires a 5 to 7 day gradual adaptation break-in period"
+  ]
+ },
+ "powerstep-pinnacle": {
+  "key": "powerstep-pinnacle",
+  "name": "Powerstep Pinnacle Arch Support Insoles",
+  "short": "Powerstep Pinnacle Insoles",
+  "asin": "B000KGOHCS",
+  "img": "/assets/images/products/powerstep-pinnacle.webp",
+  "category": "orthotics-and-insoles",
+  "best_for": "plantar fasciitis cushioning",
+  "score": 9.7,
+  "specs": [
+   [
+    "Cradle Material",
+    "Semi-Rigid Polypropylene Arch Shell"
+   ],
+   [
+    "Cushioning",
+    "Dual-Layer EVA & Plush Poron Foam"
+   ],
+   [
+    "Fabric",
+    "Antimicrobial Friction-Reducing Top Cloth"
+   ],
+   [
+    "Profile",
+    "Full Length, Fits in Most Athletic Shoes"
+   ]
+  ],
+  "chips": [
+   "Semi-Rigid Polypropylene Arch Shell",
+   "Dual-Layer EVA & Plush Poron Foam",
+   "Antimicrobial Friction-Reducing Top Cloth",
+   "Full Length, Fits in Most Athletic Shoes"
+  ],
+  "blurb": "Combines a firm semi-rigid arch shell with dual-layer plush foam cushioning, providing immediate pain relief for inflamed heels without sacrificing biomechanical support.",
+  "pros": [
+   "Dual-layer Poron and EVA cushioning provides immediate relief for acute heel spurs",
+   "Semi-rigid polypropylene arch shell resists collapse under high body mass",
+   "Antimicrobial top fabric reduces friction and controls heat and perspiration",
+   "APMA-accepted design that easily fits into athletic shoes, work boots, and casual sneakers"
+  ],
+  "cons": [
+   "Arch height is medium-high; may feel prominent for individuals with rigid, flat feet",
+   "Top fabric can show cosmetic wear after 6 to 8 months of heavy running use"
+  ]
+ },
+ "walkhero-plantar-fasciitis": {
+  "key": "walkhero-plantar-fasciitis",
+  "name": "WalkHero Plantar Fasciitis Feet Insoles",
+  "short": "WalkHero Plantar Fasciitis Insoles",
+  "asin": "B075YB2J6Q",
+  "img": "/assets/images/products/walkhero-plantar-fasciitis.webp",
+  "category": "orthotics-and-insoles",
+  "best_for": "everyday value",
+  "score": 9.4,
+  "specs": [
+   [
+    "Arch Support",
+    "7-Degree Contoured Biomechanical TPU Arch"
+   ],
+   [
+    "Heel Cup",
+    "Deep U-Shape Calcaneal Cradle"
+   ],
+   [
+    "Forefoot",
+    "Silicone Metatarsal Cushioning"
+   ],
+   [
+    "Net Value",
+    "Highly Accessible Premium Support"
+   ]
+  ],
+  "chips": [
+   "7-Degree Contoured Biomechanical TPU Arch",
+   "Deep U-Shape Calcaneal Cradle",
+   "Silicone Metatarsal Cushioning",
+   "Highly Accessible Premium Support"
+  ],
+  "blurb": "Offers reliable 7-degree biomechanical arch support and silicone metatarsal cushioning at an accessible price point, making it easy to outfit multiple pairs of shoes.",
+  "pros": [
+   "Exceptional value allows users to outfit several pairs of daily shoes affordably",
+   "Deep U-shaped heel cup stabilizes the calcaneus and absorbs ground impact",
+   "Silicone metatarsal pad provides excellent relief for forefoot burning and ball-of-foot pain",
+   "Available in an extensive range of full and half shoe sizes for accurate fitting"
+  ],
+  "cons": [
+   "Slightly heavier weight profile than high-performance running insoles",
+   "Arch profile can feel rigid during the first 3 days of wear"
+  ]
+ },
+ "samurai-insoles-ninjas": {
+  "key": "samurai-insoles-ninjas",
+  "name": "Samurai Insoles Ninjas Orthotic Arch Support",
+  "short": "Samurai Insoles Ninjas",
+  "asin": "B00U3LGB3A",
+  "img": "/assets/images/products/samurai-insoles-ninjas.webp",
+  "category": "orthotics-and-insoles",
+  "best_for": "tight shoes and loafers",
+  "score": 9.3,
+  "specs": [
+   [
+    "Design",
+    "Ultra-Slim Low-Profile Shell"
+   ],
+   [
+    "Internal Core",
+    "Dynamic Spring-Like Polymer Core"
+   ],
+   [
+    "Fit Profile",
+    "Slides Under Existing Factory Insoles"
+   ],
+   [
+    "Origin",
+    "Designed by Podiatrists in the USA"
+   ]
+  ],
+  "chips": [
+   "Ultra-Slim Low-Profile Shell",
+   "Dynamic Spring-Like Polymer Core",
+   "Slides Under Existing Factory Insoles",
+   "Designed by Podiatrists in the USA"
+  ],
+  "blurb": "An ultra-slim, flexible orthotic that slides effortlessly into low-volume dress shoes, flats, and cleats without cramping toe room or elevating the heel out of the shoe.",
+  "pros": [
+   "Ultra-slim low-profile design fits into dress shoes and loafers without removing liners",
+   "Dynamic polymer core provides natural shock rebound rather than stiff blocking",
+   "Designed by practicing podiatrists specifically for flexible flat foot mechanics",
+   "Does not crowd the toe box or push the instep against the tongue of tight shoes"
+  ],
+  "cons": [
+   "Provides less rearfoot calcaneal eversion control than Superfeet GREEN",
+   "Not thick enough for individuals requiring heavy impact shock absorption in running shoes"
+  ]
+ },
+ "easyfeet-heavy-duty": {
+  "key": "easyfeet-heavy-duty",
+  "name": "Easyfeet Plantar Fasciitis Heavy Duty Arch Support Insoles",
+  "short": "Easyfeet Heavy Duty Insoles",
+  "asin": "B07D38D9M2",
+  "img": "/assets/images/products/easyfeet-heavy-duty.webp",
+  "category": "orthotics-and-insoles",
+  "best_for": "heavy-duty support",
+  "score": 9.2,
+  "specs": [
+   [
+    "Weight Capacity",
+    "Engineered for 220+ lbs / Heavy Duty"
+   ],
+   [
+    "Core Material",
+    "Reinforced High-Strength TPU Shell"
+   ],
+   [
+    "Shock Absorption",
+    "Gel Heel Pad + Forefoot PU Foam"
+   ],
+   [
+    "Target",
+    "Work Boots, Standing Shifts & High BMI"
+   ]
+  ],
+  "chips": [
+   "Engineered for 220+ lbs / Heavy Duty",
+   "Reinforced High-Strength TPU Shell",
+   "Gel Heel Pad + Forefoot PU Foam",
+   "Work Boots, Standing Shifts & High BMI"
+  ],
+  "blurb": "Reinforced with a heavy-duty TPU arch core that will not collapse under high body mass (220+ lbs) or the rugged punishment of heavy industrial work boots.",
+  "pros": [
+   "Reinforced arch core supports individuals over 220 lbs without mechanical flattening",
+   "Integrated shock-absorbing gel heel drop dissipates impact on hard concrete floors",
+   "Durable materials withstand abrasive wear inside steel-toe and composite work boots",
+   "Deep heel cradle prevents calcaneal wobble during heavy lifting and ladder climbing"
+  ],
+  "cons": [
+   "Thick profile requires removing factory liners and roomy footwear volume",
+   "Heavier mass than lightweight athletic and running insoles"
+  ]
+ },
+ "dr-scholls-plantar-fasciitis": {
+  "key": "dr-scholls-plantar-fasciitis",
+  "name": "Dr. Scholl's Plantar Fasciitis Sizing Orthotics",
+  "short": "Dr. Scholl's Plantar Fasciitis Orthotics",
+  "asin": "B0009EIMW0",
+  "img": "/assets/images/products/dr-scholls-plantar-fasciitis.webp",
+  "category": "orthotics-and-insoles",
+  "best_for": "a drugstore option",
+  "score": 9.0,
+  "specs": [
+   [
+    "Technology",
+    "Shock Guard Plantar Protection System"
+   ],
+   [
+    "Arch Support",
+    "Reinforced Flexible Thermoplastic Arch"
+   ],
+   [
+    "Format",
+    "Full Length with Trim-to-Fit Guidelines"
+   ],
+   [
+    "Availability",
+    "Widely Available in Pharmacies"
+   ]
+  ],
+  "chips": [
+   "Shock Guard Plantar Protection System",
+   "Reinforced Flexible Thermoplastic Arch",
+   "Full Length with Trim-to-Fit Guidelines",
+   "Widely Available in Pharmacies"
+  ],
+  "blurb": "A clinically designed, budget-friendly drugstore orthotic featuring targeted Shock Guard gel in the heel to absorb aggravating heel strike shocks.",
+  "pros": [
+   "Extremely accessible and affordable entry-level orthotic solution",
+   "Shock Guard gel pad cushions painful heel strikes immediately upon first wear",
+   "Trim-to-fit printed cut lines make sizing simple with household kitchen scissors",
+   "Gentle, flexible arch support requires zero break-in adaptation period"
+  ],
+  "cons": [
+   "Arch core is softer than Superfeet or Powerstep; may flatten under severe pronation",
+   "Durability is modest, typically requiring replacement every 4 to 6 months of daily use"
+  ]
+ },
+ "sole-active-thick": {
+  "key": "sole-active-thick",
+  "name": "SOLE Active Thick Custom Heat-Moldable Footbeds",
+  "short": "SOLE Active Thick Footbeds",
+  "asin": "B01G27K76Y",
+  "img": "/assets/images/products/sole-active-thick.webp",
+  "category": "orthotics-and-insoles",
+  "best_for": "heat-moldable custom fit",
+  "score": 8.9,
+  "specs": [
+   [
+    "Customization",
+    "Oven Heat-Moldable Custom Fit Technology"
+   ],
+   [
+    "Material",
+    "Recycled Polygiene Cork / EVA Matrix"
+   ],
+   [
+    "Arch Profile",
+    "Zero-Drop Full Biomechanical Contact"
+   ],
+   [
+    "Seal",
+    "APMA Accepted Orthotic Design"
+   ]
+  ],
+  "chips": [
+   "Oven Heat-Moldable Custom Fit Technology",
+   "Recycled Polygiene Cork / EVA Matrix",
+   "Zero-Drop Full Biomechanical Contact",
+   "APMA Accepted Orthotic Design"
+  ],
+  "blurb": "Allows users to heat the insole in an oven at 200°F and step on it, creating an exact customized impression of their unique foot contours at a fraction of custom orthotic costs.",
+  "pros": [
+   "Oven heat-moldable technology creates a customized anatomical match to your feet",
+   "Accommodates asymmetric feet, high insteps, and unique plantar contours perfectly",
+   "High-density cork base absorbs repetitive vibrations and dampens walking shock",
+   "Awarded the APMA Seal of Acceptance for promoting positive foot health"
+  ],
+  "cons": [
+   "Thick high-volume footbed requires footwear with removable insoles and deep toe boxes",
+   "Requires careful adherence to heating instructions to avoid overheating the material"
+  ]
+ },
+ "physix-gear-sport": {
+  "key": "physix-gear-sport",
+  "name": "Physix Gear Sport Full Length Athletic Orthotic Insoles",
+  "short": "Physix Gear Sport Insoles",
+  "asin": "B07797SL1Z",
+  "img": "/assets/images/products/physix-gear-sport.webp",
+  "category": "orthotics-and-insoles",
+  "best_for": "running and sports",
+  "score": 8.8,
+  "specs": [
+   [
+    "Profile",
+    "Ultra-Thin Ergonomic Sport Cut"
+   ],
+   [
+    "Materials",
+    "Medical-Grade High-Density Dual EVA"
+   ],
+   [
+    "Grip",
+    "Anti-Slip Bottom Texture"
+   ],
+   [
+    "Performance",
+    "Maintains Energy Return During Running"
+   ]
+  ],
+  "chips": [
+   "Ultra-Thin Ergonomic Sport Cut",
+   "Medical-Grade High-Density Dual EVA",
+   "Anti-Slip Bottom Texture",
+   "Maintains Energy Return During Running"
+  ],
+  "blurb": "An ultra-thin athletic insole that provides resilient arch support and rearfoot stabilization without robbing runners of explosive energy return or adding shoe weight.",
+  "pros": [
+   "Slim, lightweight athletic profile slips easily into narrow running shoes and cleats",
+   "Resilient dual-layer EVA provides energetic spring rebound rather than dead dampening",
+   "Non-slip bottom tread prevents the insole from sliding inside athletic footwear",
+   "Washable and quick-drying, making it ideal for high-perspiration sports activities"
+  ],
+  "cons": [
+   "Arch height is moderate; may not provide sufficient lift for severe rigid flatfoot",
+   "Less heel gel padding than dedicated heavy-duty walking insoles"
+  ]
+ }
+}

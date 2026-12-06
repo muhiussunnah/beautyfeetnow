@@ -1,0 +1,110 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/corn-vs-callus-vs-plantar-wart-infographic.webp",
+ "slug": "corn-vs-callus-vs-plantar-wart",
+ "kicker": "Corn vs callus vs wart",
+ "title": "Corn, callus or plantar wart? A 3-point check",
+ "subtitle": "Corns and calluses are thick skin from pressure. A plantar wart is a skin infection caused by HPV, and it needs different care.",
+ "hero": {
+  "value": "2/3",
+  "label": "Share of skin warts that clear up on their own within two years",
+  "note": "American Family Physician, 2011"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Check these three things",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Skin lines",
+     "text": "Lines run through a callus. They break at the edge of a wart.",
+     "icon": "layers"
+    },
+    {
+     "title": "Black dots",
+     "text": "Tiny dark dots are clotted capillaries, a sign of a wart.",
+     "icon": "eye"
+    },
+    {
+     "title": "Bleeding when pared",
+     "text": "Pinpoint bleeding after the top is shaved points to a wart.",
+     "icon": "drop"
+    }
+   ],
+   "note": "Signs from the Merck Manual Professional and AAFP. A clinician should pare the skin, not you."
+  },
+  {
+   "type": "bars",
+   "title": "How many skin warts go away without treatment",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Within 1 year",
+     "value": 50,
+     "text": "~50%",
+     "tone": "cyan"
+    },
+    {
+     "label": "Within 2 years",
+     "value": 67,
+     "text": "~67%",
+     "tone": "blue"
+    }
+   ],
+   "note": "Observational studies of cutaneous warts, summarized in American Family Physician (2011)."
+  },
+  {
+   "type": "table",
+   "title": "Side by side",
+   "icon": "layers",
+   "columns": [
+    "",
+    "Corn",
+    "Callus",
+    "Plantar wart"
+   ],
+   "rows": [
+    [
+     "Cause",
+     "Pressure",
+     "Pressure",
+     "HPV virus"
+    ],
+    [
+     "Shape",
+     "Small, hard center",
+     "Wide, flat",
+     "Rough, can cluster"
+    ],
+    [
+     "Contagious",
+     "No",
+     "No",
+     "Yes"
+    ],
+    [
+     "First step",
+     "Pad, soak, file",
+     "Soak, file, moisturize",
+     "See a clinician"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Keep your tools apart",
+   "text": "Never use the same file or pumice stone on a wart and on healthy skin. If you have diabetes, do not treat any of the three yourself."
+  }
+ ],
+ "sources": [
+  "Merck Manual Professional: Warts",
+  "American Family Physician 2011;84(3):288",
+  "Cleveland Clinic: Corns and Calluses",
+  "American Academy of Dermatology"
+ ]
+}
