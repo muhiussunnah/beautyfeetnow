@@ -1,0 +1,60 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/plantar-plate-tear-diagram.webp",
+ "slug": "plantar-plate-tear",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Plantar plate tear",
+ "title": "How a plantar plate problem can progress",
+ "subtitle": "The usual stages at a smaller toe joint, most often the second toe",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Inflamed joint",
+     "text": "Pain and swelling at the base of the toe; no deformity yet"
+    },
+    {
+     "title": "Partial slip",
+     "text": "The joint starts to slip out of line"
+    },
+    {
+     "title": "Dislocation",
+     "text": "The toe joint comes fully out of place"
+    },
+    {
+     "title": "Toe deformity",
+     "text": "Crossover toe, hammertoe or claw toe can follow"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "~40%",
+     "label": "of metatarsalgia comes from unstable smaller toe joints",
+     "tone": "teal"
+    },
+    {
+     "value": "60",
+     "label": "average age in the general population",
+     "tone": "gray"
+    },
+    {
+     "value": "50",
+     "label": "average age in athletes",
+     "tone": "gray"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Treat it early:",
+   "text": "Nonsurgical care works best in grades 0 to 2, before the toe dislocates. A drawer test helps a doctor spot it.",
+   "tone": "warn"
+  }
+ ],
+ "source": "Kinter and Hodgkins, Sports Health, 2020"
+}

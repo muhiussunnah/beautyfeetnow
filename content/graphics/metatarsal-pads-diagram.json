@@ -1,0 +1,61 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/metatarsal-pads-diagram.webp",
+ "slug": "metatarsal-pads",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Metatarsal pads",
+ "title": "Pad position changes how much pressure it takes off",
+ "subtitle": "Average drop in peak pressure by pad position, in 20 people with diabetes and nerve damage",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": "%",
+   "max": 40,
+   "items": [
+    {
+     "label": "6.1 to 10.6 mm behind the heads",
+     "value": 32,
+     "text": "~32%",
+     "tone": "ok",
+     "note": "Lower pressure every time"
+    },
+    {
+     "label": "Other spots, 1.8 mm in front to 16.8 mm behind",
+     "value": 16,
+     "text": "~16%",
+     "tone": "warn",
+     "note": "Smaller, less reliable drops"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Two other studies agree: just behind the heads",
+   "columns": [
+    "Study",
+    "Who took part",
+    "Best spot"
+   ],
+   "rows": [
+    [
+     "Landorf et al. 2020",
+     "36 adults aged 65+ with forefoot pain",
+     "5 mm behind the heads"
+    ],
+    [
+     "Hsi et al. 2005",
+     "10 people with metatarsalgia",
+     "Just behind the sore head"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Too far forward:",
+   "text": "Pressure went up when the pad sat more than 1.8 mm in front of the metatarsal heads (Hastings).",
+   "tone": "bad"
+  }
+ ],
+ "source": "Hastings et al., Foot and Ankle International 2007; Landorf et al. 2020; Hsi et al. 2005"
+}

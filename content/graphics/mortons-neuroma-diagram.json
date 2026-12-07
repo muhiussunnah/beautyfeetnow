@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/mortons-neuroma-diagram.webp",
+ "slug": "mortons-neuroma",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Morton's neuroma",
+ "title": "Morton's neuroma at a glance",
+ "subtitle": "Where it hurts, what it feels like and what makes it better or worse",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Question", "What the sources say"],
+   "rows": [
+    ["Where does it hurt?", "Between the toes, most often the 3rd and 4th"],
+    ["What does it feel like?", "Shooting, stabbing or burning pain; a pebble underfoot"],
+    ["Other signs?", "Tingling, numbness or swelling between the toes"],
+    ["What makes it worse?", "High heels, tight or thin-soled shoes, running"],
+    ["What eases it?", "Rest, taking the shoe off, wider shoes"],
+    ["Who gets it most?", "Women, about 5 for every man"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Not a tumor:",
+   "text": "The tissue around an irritated nerve thickens. The name is a misnomer (Merck Manual, Cleveland Clinic).",
+   "tone": "gray"
+  }
+ ],
+ "source": "NHS; Cleveland Clinic; Merck Manual; Colò et al., Acta Biomedica 2020"
+}

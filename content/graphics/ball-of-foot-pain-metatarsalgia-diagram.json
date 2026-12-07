@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ball-of-foot-pain-metatarsalgia-diagram.webp",
+ "slug": "ball-of-foot-pain-metatarsalgia",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Ball of foot pain",
+ "title": "Where and how it hurts can point to the cause",
+ "subtitle": "Common clues behind pain in the ball of the foot (metatarsalgia)",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["What you notice", "Possible cause"],
+   "rows": [
+    ["Shooting or burning pain near the toes, like a small stone underfoot", "Morton's neuroma"],
+    ["Pain under the big toe joint, worse in thin soles or high heels", "Sesamoiditis"],
+    ["Pain under the second toe joint; the joint may feel loose", "Plantar plate injury"],
+    ["Pain, swelling and bruising after hard or repeated exercise", "Sprain or stress fracture"],
+    ["Redness, swelling and a dull ache", "Bursitis"],
+    ["Thin padding under the ball of the foot, more common with age", "Fat pad thinning"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Not one diagnosis:",
+   "text": "Metatarsalgia is a general term for ball of foot pain (Merck Manual). See a doctor if it is no better after 2 weeks.",
+   "tone": "gray"
+  }
+ ],
+ "source": "NHS; Merck Manual; Cleveland Clinic"
+}

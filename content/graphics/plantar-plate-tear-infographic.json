@@ -1,0 +1,146 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/plantar-plate-tear-infographic.webp",
+ "slug": "plantar-plate-tear",
+ "kicker": "Plantar plate tear",
+ "title": "Plantar plate tear: spot it early, treat it early",
+ "subtitle": "A stretched or torn ligament under a smaller toe joint, most often the second toe. Nonsurgical care works best before the toe changes shape.",
+ "hero": {
+  "value": "~40%",
+  "label": "Share of metatarsalgia that comes from unstable smaller toe joints, where the plantar plate is the key structure",
+  "note": "Kinter and Hodgkins, Sports Health (2020 review)"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "How a doctor tells it apart",
+   "icon": "info",
+   "items": [
+    {
+     "value": "80.6%",
+     "label": "Of plate problems picked up by the drawer test (sensitivity)",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "99.8%",
+     "label": "Of people without the problem who had a negative drawer test",
+     "icon": "shield",
+     "tone": "cyan"
+    },
+    {
+     "value": "95%",
+     "label": "Sensitivity of MRI for plate tears in one study",
+     "icon": "info",
+     "tone": "navy"
+    },
+    {
+     "value": "3-14%",
+     "label": "Of patients in reports whose neuroma surgery did not help",
+     "icon": "alert",
+     "tone": "amber"
+    }
+   ],
+   "note": "Kinter and Hodgkins, Sports Health (2020)."
+  },
+  {
+   "type": "steps",
+   "title": "Home care after a diagnosis",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Rest from push-off",
+     "text": "Cut back on running and other activities that push off through the toes.",
+     "icon": "clock"
+    },
+    {
+     "title": "Ice",
+     "text": "20 minutes after activity, and up to 3 times a day when it flares.",
+     "icon": "drop"
+    },
+    {
+     "title": "Tape the toe",
+     "text": "Have a clinician show you how. Remove the tape if it causes blisters.",
+     "icon": "tool"
+    },
+    {
+     "title": "Stiff-soled or rocker shoes",
+     "text": "Both offload the joint. Skip high heels.",
+     "icon": "shield"
+    },
+    {
+     "title": "Metatarsal pad",
+     "text": "Just behind the ball of the foot, not over the sore joint.",
+     "icon": "layers"
+    }
+   ],
+   "note": "St. Charles Health System, Kinter and Hodgkins (2020), Merck Manual."
+  },
+  {
+   "type": "compare",
+   "title": "Early vs later stage",
+   "icon": "layers",
+   "left": {
+    "title": "Early (grades 0 to 2)",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Pain and swelling at the base of a toe",
+     "The joint has not dislocated",
+     "Nonsurgical care works best"
+    ]
+   },
+   "right": {
+    "title": "Later (grades 3 to 4)",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "The toe crosses over or hammers",
+     "The joint can dislocate",
+     "Surgery becomes more likely"
+    ]
+   },
+   "note": "Kinter and Hodgkins (2020)."
+  },
+  {
+   "type": "table",
+   "title": "Recovery after plate repair surgery",
+   "icon": "clock",
+   "columns": [
+    "After surgery",
+    "Typical figure"
+   ],
+   "rows": [
+    [
+     "Postoperative shoe and taping",
+     "4 to 6 weeks"
+    ],
+    [
+     "Healing",
+     "3 to 6 months"
+    ],
+    [
+     "High-impact sports avoided",
+     "1 year"
+    ],
+    [
+     "Patients satisfied after surgery",
+     "67% to 75% across studies"
+    ]
+   ],
+   "note": "Kinter and Hodgkins (2020)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Why steroid shots are used sparingly",
+   "text": "A steroid injection can weaken the plate and raise the risk that the toe dislocates. With diabetes, numbness or poor circulation, see a clinician before any home treatment."
+  }
+ ],
+ "sources": [
+  "Kinter and Hodgkins, Sports Health (2020)",
+  "St. Charles Health System: Plantar Plate Tear",
+  "Merck Manual: Metatarsophalangeal Joint Pain"
+ ]
+}

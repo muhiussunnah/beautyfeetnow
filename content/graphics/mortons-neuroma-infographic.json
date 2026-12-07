@@ -1,0 +1,127 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/mortons-neuroma-infographic.webp",
+ "slug": "mortons-neuroma",
+ "kicker": "Morton's neuroma",
+ "title": "Morton's neuroma: what helps, step by step",
+ "subtitle": "A thickened, irritated nerve between the toes. Most people do not need surgery, and simple shoe changes come first.",
+ "hero": {
+  "value": "5:1",
+  "label": "Women to men with Morton's neuroma, with an average age of 50 at surgery",
+  "note": "Colò et al., Acta Biomedica (2020 review)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The usual treatment ladder",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Roomier shoes",
+     "text": "A wide toe box, a low heel and a soft sole.",
+     "icon": "shield"
+    },
+    {
+     "title": "Pads or insoles",
+     "text": "A metatarsal pad sits just behind the ball of the foot.",
+     "icon": "layers"
+    },
+    {
+     "title": "Rest, ice and pain relief",
+     "text": "Wrap a cold pack in a thin towel. Ask before long use of pain relievers.",
+     "icon": "drop"
+    },
+    {
+     "title": "Injection",
+     "text": "Given by a doctor. Ultrasound guidance probably works better.",
+     "icon": "tool"
+    },
+    {
+     "title": "Nerve ablation or surgery",
+     "text": "Only when other care fails. Most people do not need surgery.",
+     "icon": "alert"
+    }
+   ],
+   "note": "NHS, Cleveland Clinic, Merck Manual, American Family Physician (2024)."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers worth knowing",
+   "icon": "info",
+   "items": [
+    {
+     "value": "2",
+     "label": "Weeks of home care before you see a doctor if it is no better",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "10",
+     "label": "Days in a row of anti-inflammatory pain relievers before you check with a provider",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "4.5",
+     "label": "Months after which shoes and orthotics seemed mostly to ease pain",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "373",
+     "label": "People in the 6 trials of a Cochrane review of injections and surgery",
+     "icon": "info",
+     "tone": "navy"
+    }
+   ],
+   "note": "NHS, Cleveland Clinic, Colò et al. (2020), American Family Physician (2024)."
+  },
+  {
+   "type": "compare",
+   "title": "Shoes and habits",
+   "icon": "shield",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Wide shoes with a low heel",
+     "Soft insoles or pads",
+     "Rest and raise the foot"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Tight or pointed shoes",
+     "High heels or thin soles",
+     "Running and jumping while sore"
+    ]
+   },
+   "note": "NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "What the injection research says",
+   "text": "Adding a steroid to a numbing injection did not improve pain at 3 to 6 months in a Cochrane review. Injections guided by ultrasound probably work better than unguided ones."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "The pain is no better after 2 weeks, it stops normal activities, or you have tingling, weakness or numbness in the foot. With diabetes, get any new foot pain checked."
+  }
+ ],
+ "sources": [
+  "NHS: Morton's neuroma",
+  "Cleveland Clinic: Morton's Neuroma",
+  "Merck Manual: Interdigital Neuroma",
+  "American Family Physician (2024): Treatment Options for Morton Neuroma",
+  "Colò et al., Acta Biomedica (2020)"
+ ]
+}

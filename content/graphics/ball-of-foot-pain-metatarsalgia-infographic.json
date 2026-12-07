@@ -1,0 +1,143 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ball-of-foot-pain-metatarsalgia-infographic.webp",
+ "slug": "ball-of-foot-pain-metatarsalgia",
+ "kicker": "Ball of foot pain",
+ "title": "Metatarsalgia: what helps ball of foot pain",
+ "subtitle": "Most ball of foot pain eases with simple care at home. Here is what to try, what pads can do and when to get help.",
+ "hero": {
+  "value": "2",
+  "label": "Weeks of home care to try first. See a doctor if the pain is no better by then.",
+  "note": "NHS; Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care to start with",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest and raise",
+     "text": "Stop the activity that hurts. Avoid long walks and long standing.",
+     "icon": "clock"
+    },
+    {
+     "title": "Ice",
+     "text": "An ice pack in a towel for up to 20 minutes every 2 to 3 hours.",
+     "icon": "drop"
+    },
+    {
+     "title": "Roomy shoes",
+     "text": "Plenty of room, a low heel and a soft sole. No tight or pointed shoes.",
+     "icon": "shield"
+    },
+    {
+     "title": "Soft insoles or pads",
+     "text": "Cushion the sole, or add a metatarsal pad behind the ball of the foot.",
+     "icon": "layers"
+    },
+    {
+     "title": "Gentle stretches",
+     "text": "Regular, gentle foot and ankle stretches.",
+     "icon": "spark"
+    }
+   ],
+   "note": "NHS and Cleveland Clinic."
+  },
+  {
+   "type": "table",
+   "title": "Three groups of causes",
+   "icon": "info",
+   "columns": [
+    "Group",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Primary",
+     "Bunions, hammertoes, calluses, high arches, a long second toe"
+    ],
+    [
+     "Secondary",
+     "Arthritis, gout, Morton's neuroma, sesamoiditis, diabetes, overuse"
+    ],
+    [
+     "Iatrogenic",
+     "Rare: a complication of earlier forefoot surgery"
+    ]
+   ],
+   "note": "Cleveland Clinic."
+  },
+  {
+   "type": "stats",
+   "title": "What small studies found about metatarsal pads",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "4.9",
+     "label": "Average pain score (0 to 10) before a metatarsal pad",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "3.9",
+     "label": "Average pain score after 2 weeks of wearing the pad",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "4/18",
+     "label": "Feet where the pad raised pressure instead, so placement matters",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "~1/2",
+     "label": "Share of people in a small study still using their pads after a year",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "Kang et al. 2006 (13 people, 18 feet) and American Family Physician 2018. Small studies, not proof for everyone."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Where a metatarsal pad goes",
+   "text": "Just behind the ball of the foot, not under the sore spot. In the Kang study the pad sat just behind the second metatarsal head."
+  },
+  {
+   "type": "compare",
+   "title": "See a doctor or get urgent help?",
+   "icon": "alert",
+   "left": {
+    "title": "See a doctor if",
+    "icon": "info",
+    "tone": "amber",
+    "points": [
+     "No better after 2 weeks",
+     "Tingling or loss of feeling",
+     "You have diabetes and foot pain"
+    ]
+   },
+   "right": {
+    "title": "Get urgent help if",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Severe pain or you cannot walk",
+     "The foot has changed shape",
+     "A hot, swollen, painful foot"
+    ]
+   },
+   "note": "NHS and Cleveland Clinic."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Metatarsalgia",
+  "NHS: Pain in the ball of the foot",
+  "American Family Physician (2018): Common Foot Problems",
+  "Kang et al., BMC Musculoskeletal Disorders (2006)"
+ ]
+}

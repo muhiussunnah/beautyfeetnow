@@ -1,0 +1,149 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/metatarsal-pads-infographic.webp",
+ "slug": "metatarsal-pads",
+ "kicker": "Metatarsal pads",
+ "title": "Metatarsal pads: where they go and what they do",
+ "subtitle": "A metatarsal pad sits just behind the ball of the foot, not under it. Here is how to place one and what small studies found.",
+ "hero": {
+  "value": "5",
+  "label": "Millimeters behind the metatarsal heads: the best dome position in 36 older adults with forefoot pain",
+  "note": "Landorf et al., Journal of Foot and Ankle Research (2020)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How to place a metatarsal pad",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Mark the sore spot",
+     "text": "A small lipstick mark on the painful area or the callus.",
+     "icon": "eye"
+    },
+    {
+     "title": "Transfer the mark",
+     "text": "Step into the shoe so the mark shows on the insole.",
+     "icon": "layers"
+    },
+    {
+     "title": "Place it behind the mark",
+     "text": "On the heel side of the mark, never on top of it.",
+     "icon": "check"
+    },
+    {
+     "title": "Walk and check",
+     "text": "It should feel more comfortable, not sorer.",
+     "icon": "clock"
+    },
+    {
+     "title": "Move it back if it hurts",
+     "text": "A pad that sits too far forward can raise pressure.",
+     "icon": "alert"
+    }
+   ],
+   "note": "UMass Memorial Health, Suffolk Podiatry (NHS) and Hastings et al. (2007)."
+  },
+  {
+   "type": "table",
+   "title": "What small studies found",
+   "icon": "info",
+   "columns": [
+    "Study",
+    "Who",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Kang 2006",
+     "13 people, metatarsalgia",
+     "Pain fell from 4.9 to 3.9 out of 10 in 2 weeks"
+    ],
+    [
+     "Landorf 2020",
+     "36 adults aged 65+",
+     "Every dome lowered forefoot pressure"
+    ],
+    [
+     "Hastings 2007",
+     "20 people with diabetes",
+     "Pressure rose when the pad sat in front of the heads"
+    ],
+    [
+     "Hähni 2016",
+     "23 healthy runners",
+     "Pad did not lower pressure; cushioning did"
+    ]
+   ],
+   "note": "Small, short studies. They show pressure and pain changes, not a cure."
+  },
+  {
+   "type": "stats",
+   "title": "Getting used to a pad",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "10/60",
+     "label": "People still uncomfortable after a week with a large metatarsal pad",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "1/60",
+     "label": "Still needed the pad moved after a recheck",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "~1/2",
+     "label": "Share of people in a small study still using pads after a year",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "2",
+     "label": "Weeks of home care before you see a doctor if it is no better",
+     "icon": "info",
+     "tone": "navy"
+    }
+   ],
+   "note": "Ferrari (2011), American Family Physician (2018), NHS and Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "Pad or something else?",
+   "icon": "layers",
+   "left": {
+    "title": "A pad may suit",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Pain under the ball of the foot",
+     "Morton's neuroma",
+     "Older adults with forefoot pain"
+    ]
+   },
+   "right": {
+    "title": "Ask a clinician first",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes or numb feet",
+     "The pad makes pain worse",
+     "Tingling or loss of feeling"
+    ]
+   },
+   "note": "Cleveland Clinic, Merck Manual, Landorf et al. (2020), UMass Memorial Health, Suffolk Podiatry (NHS)."
+  }
+ ],
+ "sources": [
+  "UMass Memorial Health: Treating Metatarsalgia",
+  "Suffolk Podiatry (NHS service): Buying insoles to help your foot pain",
+  "Landorf et al., J Foot Ankle Res (2020)",
+  "Hastings et al., Foot Ankle Int (2007)",
+  "Kang et al., BMC Musculoskelet Disord (2006)",
+  "Hähni et al., J Foot Ankle Res (2016)",
+  "Ferrari, J Chiropr Med (2011)",
+  "American Family Physician (2018)"
+ ]
+}
