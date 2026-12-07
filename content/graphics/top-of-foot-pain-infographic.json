@@ -1,0 +1,129 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/top-of-foot-pain-infographic.webp",
+ "slug": "top-of-foot-pain",
+ "kicker": "Top of foot pain",
+ "title": "Top of foot pain: what to do first",
+ "subtitle": "Most top of foot pain eases with simple care. A stress fracture is the one to watch for.",
+ "hero": {
+  "value": "10%",
+  "label": "initial X-ray sensitivity for stress fractures, rising to 30% to 70% after 3 weeks",
+  "note": "American Family Physician (2011)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care to start with",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest and raise",
+     "text": "Cut back on long walks, standing and the activity that hurts.",
+     "icon": "clock"
+    },
+    {
+     "title": "Ice",
+     "text": "An ice pack in a towel for up to 20 minutes every 2 to 3 hours.",
+     "icon": "drop"
+    },
+    {
+     "title": "Roomy shoes",
+     "text": "A low heel and a soft sole; no tight or pointed shoes.",
+     "icon": "shield"
+    },
+    {
+     "title": "Looser laces",
+     "text": "Tie laces firmly but not tight over the sore area.",
+     "icon": "tool"
+    },
+    {
+     "title": "Soft insoles or pads",
+     "text": "Swap the shoe's own insole so the top is not squeezed.",
+     "icon": "layers"
+    }
+   ],
+   "note": "NHS (pain in the top of the foot) and NHS Lanarkshire (extensor tendinopathy)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Stress fracture warning signs",
+   "text": "Pain at one spot on a bone that gets worse with weight, stays after you stop, or is tender to light touch. See a provider early.",
+   "note": "Cleveland Clinic (stress fractures) and HSS."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers worth knowing",
+   "icon": "info",
+   "items": [
+    {
+     "value": "2 wk",
+     "label": "See a GP if home care has not helped by then",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "6-8",
+     "label": "Weeks a stress fracture usually takes to heal",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "300",
+     "label": "Miles before you replace running shoes",
+     "icon": "tool",
+     "tone": "cyan"
+    },
+    {
+     "value": "3 mo",
+     "label": "When most people with extensor tendon pain improve",
+     "icon": "check",
+     "tone": "green"
+    }
+   ],
+   "note": "NHS, Cleveland Clinic (stress fractures) and NHS Lanarkshire."
+  },
+  {
+   "type": "compare",
+   "title": "Book a visit or get urgent help?",
+   "icon": "alert",
+   "left": {
+    "title": "See a GP if",
+    "icon": "info",
+    "tone": "amber",
+    "points": [
+     "No better after 2 weeks",
+     "Tingling or loss of feeling",
+     "You have diabetes and foot pain"
+    ]
+   },
+   "right": {
+    "title": "Get urgent help if",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Severe pain or you cannot walk",
+     "The foot looks misshapen",
+     "A snap or pop when it happened"
+    ]
+   },
+   "note": "NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Check first if your feet are at risk",
+   "text": "With diabetes, numbness or poor circulation, see a clinician before home treatment. Never ice a numb area.",
+   "note": "NHS Lanarkshire and the NHS."
+  }
+ ],
+ "sources": [
+  "NHS: Pain in the top of the foot",
+  "Cleveland Clinic: Stress fractures",
+  "American Family Physician (2011): Stress fractures",
+  "NHS Lanarkshire: Extensor tendinopathy",
+  "Hospital for Special Surgery: Foot pain causes"
+ ]
+}

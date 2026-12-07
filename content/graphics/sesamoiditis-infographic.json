@@ -1,0 +1,148 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/sesamoiditis-infographic.webp",
+ "slug": "sesamoiditis",
+ "kicker": "Sesamoiditis",
+ "title": "Sesamoiditis: take the pressure off",
+ "subtitle": "Pain under the big toe joint from two small bones in a tendon. Most cases settle once the pressure stops.",
+ "hero": {
+  "value": "82%",
+  "label": "of treated sesamoids in a 2025 review of nonsurgical care were the inner (tibial) one",
+  "note": "Biz et al., Medicina 2025: 51 of 62 sesamoids"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "First steps at home",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Stop the activity",
+     "text": "Take a break from running, jumping or dance.",
+     "icon": "clock"
+    },
+    {
+     "title": "Ice and raise",
+     "text": "An ice pack in a towel for up to 20 minutes every 2 to 3 hours.",
+     "icon": "drop"
+    },
+    {
+     "title": "Thick soles, low heels",
+     "text": "Skip thin, flexible soles and high heels.",
+     "icon": "shield"
+    },
+    {
+     "title": "Offload the spot",
+     "text": "Offloading pads or shoe inserts ease pressure.",
+     "icon": "layers"
+    },
+    {
+     "title": "Tape the big toe",
+     "text": "Taping limits how far the toe bends.",
+     "icon": "tool"
+    }
+   ],
+   "note": "Cleveland Clinic, NHS (ball of foot pain) and Merck Manual."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers worth knowing",
+   "icon": "info",
+   "items": [
+    {
+     "value": "2",
+     "label": "Sesamoid bones under the big toe joint",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "2 wk",
+     "label": "See a GP if home care has not helped by then",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "13/27",
+     "label": "Had pain relief at 3 months in one study",
+     "icon": "check",
+     "tone": "cyan"
+    },
+    {
+     "value": "1",
+     "label": "Sesamoid, not both, removed in rare surgery",
+     "icon": "alert",
+     "tone": "navy"
+    }
+   ],
+   "note": "Merck Manual, NHS, Biz et al. review (Medicina 2025) and Cleveland Clinic."
+  },
+  {
+   "type": "table",
+   "title": "If home care is not enough",
+   "icon": "tool",
+   "columns": [
+    "Doctor's option",
+    "What it is for"
+   ],
+   "rows": [
+    [
+     "Boot or walking cast",
+     "Rests the sesamoids"
+    ],
+    [
+     "Steroid injection",
+     "Severe pain and swelling"
+    ],
+    [
+     "Physical therapy",
+     "Brings back big toe movement"
+    ],
+    [
+     "Surgery",
+     "Rare last resort; removes one sesamoid"
+    ]
+   ],
+   "note": "University Hospitals and Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "Book a visit or get urgent help?",
+   "icon": "alert",
+   "left": {
+    "title": "See a GP if",
+    "icon": "info",
+    "tone": "amber",
+    "points": [
+     "No better after 2 weeks",
+     "Tingling or numbness",
+     "You have diabetes and foot pain"
+    ]
+   },
+   "right": {
+    "title": "Get urgent help if",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Severe pain or you cannot walk",
+     "A snap or pop when it happened",
+     "A hot, swollen, painful foot"
+    ]
+   },
+   "note": "NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Check first if your feet are at risk",
+   "text": "With diabetes, numbness or poor circulation, see a clinician before home treatment, and ask before using ice on a foot with reduced feeling."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Sesamoiditis",
+  "Merck Manual: Sesamoiditis",
+  "NHS: Pain in the ball of the foot",
+  "University Hospitals: Sesamoiditis",
+  "Biz C, et al. Medicina 2025: Conservative treatment of sesamoiditis"
+ ]
+}

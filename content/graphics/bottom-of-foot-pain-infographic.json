@@ -1,0 +1,147 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/bottom-of-foot-pain-infographic.webp",
+ "slug": "bottom-of-foot-pain",
+ "kicker": "Bottom of foot pain",
+ "title": "Sore soles: what helps first",
+ "subtitle": "Most pain under the foot eases with rest, the right shoes and simple stretches. These are the steps and the warning signs.",
+ "hero": {
+  "value": "52%",
+  "label": "improvement in heel pain at 8 weeks with plantar fascia stretches, vs 22% with Achilles stretches, in one trial of 82 people",
+  "note": "American Family Physician (2019)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care to start with",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest and raise",
+     "text": "Cut back on long walks, standing and the activity that hurts.",
+     "icon": "clock"
+    },
+    {
+     "title": "Ice",
+     "text": "An ice pack in a towel for up to 20 minutes every 2 to 3 hours.",
+     "icon": "drop"
+    },
+    {
+     "title": "Roomy shoes",
+     "text": "A low heel and a soft sole; no tight or pointed shoes.",
+     "icon": "shield"
+    },
+    {
+     "title": "Soft insoles or pads",
+     "text": "Cushion the heel, the arch or the ball of the foot.",
+     "icon": "layers"
+    },
+    {
+     "title": "Gentle stretches",
+     "text": "Stretch the foot and the ankle regularly.",
+     "icon": "spark"
+    }
+   ],
+   "note": "NHS (pain in the bottom of the foot; plantar fasciitis)."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers worth knowing",
+   "icon": "info",
+   "items": [
+    {
+     "value": "2 wk",
+     "label": "See a GP if home care has not helped by then",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "10%",
+     "label": "Lifetime chance of plantar fasciitis",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "80%",
+     "label": "People with plantar fasciitis who improve within 12 months without surgery",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "6-8",
+     "label": "Weeks a stress fracture usually takes to heal",
+     "icon": "layers",
+     "tone": "navy"
+    }
+   ],
+   "note": "NHS, American Family Physician (2019) and Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "Shoes for sore soles",
+   "icon": "shield",
+   "left": {
+    "title": "Choose",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Cushioned heels and arch support",
+     "A low heel and a soft sole",
+     "Soft insoles or heel pads"
+    ]
+   },
+   "right": {
+    "title": "Avoid",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Flip-flops and backless slippers",
+     "Barefoot on hard floors",
+     "High heels and tight, pointed shoes"
+    ]
+   },
+   "note": "NHS."
+  },
+  {
+   "type": "compare",
+   "title": "Book a visit or get urgent help?",
+   "icon": "alert",
+   "left": {
+    "title": "See a GP if",
+    "icon": "info",
+    "tone": "amber",
+    "points": [
+     "No better after 2 weeks",
+     "Tingling, numbness or weakness",
+     "You have diabetes and foot pain"
+    ]
+   },
+   "right": {
+    "title": "Get urgent help if",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Severe pain or you cannot walk",
+     "The foot has changed shape",
+     "A snap or pop when it happened"
+    ]
+   },
+   "note": "NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "eye",
+   "tone": "red",
+   "title": "Numb feet can hide a wound",
+   "text": "Nerve damage can hide a cut or sore on the sole. Get urgent help for a wound that is not healing, has pus or has hot, swollen skin.",
+   "note": "NHS (peripheral neuropathy)."
+  }
+ ],
+ "sources": [
+  "NHS: Pain in the bottom of the foot",
+  "NHS: Plantar fasciitis",
+  "NHS: Peripheral neuropathy",
+  "American Family Physician (2019): Plantar fasciitis",
+  "Cleveland Clinic: Stress fractures"
+ ]
+}

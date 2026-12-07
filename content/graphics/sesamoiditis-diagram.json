@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/sesamoiditis-diagram.webp",
+ "slug": "sesamoiditis",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Sesamoiditis",
+ "title": "Pain under the big toe joint: what is it?",
+ "subtitle": "How the pain starts is the first clue. Only an exam, and often an X-ray, can confirm it.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["What you notice", "Likely cause"],
+   "rows": [
+    ["A slow-building ache under the big toe joint, worse with walking, thin soles or heels", "Sesamoiditis"],
+    ["Pain and swelling after a direct blow, or from repeated stress", "Sesamoid fracture"],
+    ["Sudden pain with a pop when the big toe bends back; bruising at its base", "Turf toe"],
+    ["Intense pain, swelling and warmth in the joint, often starting overnight", "Gout"],
+    ["Sharp, burning pain near the toes, like standing on a small stone", "Morton's neuroma"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Do not guess:",
+   "text": "The NHS advises against self-diagnosing foot pain. Get urgent help if you cannot walk or heard a snap.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Merck Manual; Cleveland Clinic; NHS"
+}

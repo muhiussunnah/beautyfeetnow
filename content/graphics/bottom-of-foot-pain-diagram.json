@@ -1,0 +1,62 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/bottom-of-foot-pain-diagram.webp",
+ "slug": "bottom-of-foot-pain",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Bottom of foot pain",
+ "title": "Where the sole hurts points to the cause",
+ "subtitle": "Common causes of pain under the foot, by zone and by how the pain feels",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Where it hurts",
+    "What it feels like",
+    "Common causes"
+   ],
+   "rows": [
+    [
+     "Heel and arch",
+     "Sharp, worst with first steps after rest",
+     "Plantar fasciitis"
+    ],
+    [
+     "Arch",
+     "No gap under the arch when you stand",
+     "Flat feet; a firm lump may be a plantar fibroma"
+    ],
+    [
+     "Ball of the foot",
+     "Aching or burning; a pebble or stone feeling",
+     "Metatarsalgia, Morton's neuroma, sesamoiditis"
+    ],
+    [
+     "Pressure spots on the skin",
+     "Hard, thick skin that hurts when pressed",
+     "Corns, calluses; a black dot suggests a verruca"
+    ],
+    [
+     "One spot on a bone",
+     "Builds with activity, stays at rest",
+     "Stress fracture"
+    ],
+    [
+     "From the inner ankle, or all over the feet",
+     "Burning, tingling or numbness",
+     "Tarsal tunnel syndrome, neuropathy"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes and foot pain:",
+   "text": "See a GP, and do not treat corns, calluses or verrucas yourself.",
+   "tone": "warn"
+  }
+ ],
+ "source": "NHS; Cleveland Clinic; HSS; Merck Manual"
+}

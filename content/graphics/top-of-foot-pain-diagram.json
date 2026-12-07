@@ -1,0 +1,56 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/top-of-foot-pain-diagram.webp",
+ "slug": "top-of-foot-pain",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Top of foot pain",
+ "title": "How the pain started is the first clue",
+ "subtitle": "Common causes of pain on the top of the foot, sorted by how they begin",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Started with an injury",
+    "tone": "bad",
+    "points": [
+     "A fall, slip or twist: fracture or Lisfranc injury",
+     "Pain, swelling, bruising after hard exercise: sprain",
+     "A bruise on the sole, swelling on top: Lisfranc sign",
+     "Get checked if you cannot stand on it"
+    ]
+   },
+   "right": {
+    "title": "Built up over time",
+    "tone": "teal",
+    "points": [
+     "An ache along the tendons, worse in tight shoes: extensor tendonitis",
+     "One tender spot on a bone, worse with weight: stress fracture",
+     "Stiffness, worst in the morning: midfoot arthritis",
+     "A lump that moves under the skin: ganglion cyst"
+    ]
+   }
+  },
+  {
+   "row": [
+    {
+     "type": "callout",
+     "label": "Sudden red, hot, swollen joint:",
+     "text": "Gout or an infection. See a doctor promptly.",
+     "tone": "warn"
+    },
+    {
+     "type": "callout",
+     "label": "Tingling or numbness:",
+     "text": "A nerve problem such as sciatica. See a GP.",
+     "tone": "gray"
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  }
+ ],
+ "source": "NHS; Cleveland Clinic; HSS; American College of Foot and Ankle Surgeons"
+}

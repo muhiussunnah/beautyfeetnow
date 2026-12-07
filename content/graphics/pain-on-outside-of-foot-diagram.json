@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/pain-on-outside-of-foot-diagram.webp",
+ "slug": "pain-on-outside-of-foot",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Outside of foot pain",
+ "title": "Pain on the outer edge of the foot: what is it?",
+ "subtitle": "Match what you notice to the likely cause. Only an exam, and often an X-ray, can confirm it.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["What you notice", "Likely cause"],
+   "rows": [
+    ["Ache around the outer ankle bone and along the edge, worse with activity", "Peroneal tendonitis"],
+    ["Pain, swelling and bruising after rolling the ankle", "Ankle sprain"],
+    ["A tender spot at the base of the outer foot bone after a rolled ankle", "Fifth metatarsal avulsion fracture"],
+    ["Pain at one spot on the outer bone that builds with activity", "Jones or stress fracture"],
+    ["A bony bump at the base of the pinky toe that rubs in shoes", "Tailor's bunion"]
+   ],
+   "highlight": [2]
+  },
+  {
+   "type": "callout",
+   "label": "Rolled your ankle?",
+   "text": "About 93% of fifth metatarsal fractures are avulsion fractures, and they are often missed alongside a sprain.",
+   "tone": "warn"
+  }
+ ],
+ "source": "Cleveland Clinic; HSS; NHS"
+}

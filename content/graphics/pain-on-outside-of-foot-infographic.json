@@ -1,0 +1,85 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/pain-on-outside-of-foot-infographic.webp",
+ "slug": "pain-on-outside-of-foot",
+ "kicker": "Outside of foot pain",
+ "title": "Pain on the outside of the foot",
+ "subtitle": "Tendon strain, a rolled ankle or a hidden fracture. What to do first and when to get it checked.",
+ "hero": {
+  "value": "60%",
+  "label": "of 40 patients in one study were first misdiagnosed, because peroneal tendonitis can look like a sprain or a fracture",
+  "note": "Cleveland Clinic (peroneal tendonitis)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "First 2 to 3 days after a flare-up or sprain",
+   "icon": "check",
+   "items": [
+    {"title": "Protect and rest", "text": "Stop the activity that hurts.", "icon": "shield"},
+    {"title": "Ice", "text": "An ice pack in a towel for up to 20 minutes every 2 to 3 hours.", "icon": "drop"},
+    {"title": "Compress", "text": "A bandage that supports but is not too tight.", "icon": "layers"},
+    {"title": "Raise the foot", "text": "Keep it up when you can to limit swelling.", "icon": "clock"},
+    {"title": "Skip heat and massage", "text": "Avoid them for the first couple of days.", "icon": "thermo"}
+   ],
+   "note": "NHS (sprains and strains)."
+  },
+  {
+   "type": "table",
+   "title": "The three fifth metatarsal fractures",
+   "icon": "layers",
+   "columns": ["Zone", "Type", "What to know"],
+   "rows": [
+    ["1", "Avulsion", "About 93% of cases; often missed with a sprain"],
+    ["2", "Jones", "Less blood supply, so it heals less easily"],
+    ["3", "Mid-shaft", "Usually from trauma or twisting"]
+   ],
+   "note": "Cleveland Clinic (fifth metatarsal fracture)."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers worth knowing",
+   "icon": "info",
+   "items": [
+    {"value": "2 wk", "label": "When most sprains improve", "icon": "clock", "tone": "green"},
+    {"value": "8 wk", "label": "Avoid running and hard exercise after a sprain for up to this long", "icon": "alert", "tone": "amber"},
+    {"value": "3-4", "label": "Weeks for conservative care to ease peroneal tendonitis", "icon": "check", "tone": "blue"},
+    {"value": "6-8", "label": "Weeks a fifth metatarsal fracture heals in a boot or cast", "icon": "layers", "tone": "navy"}
+   ],
+   "note": "NHS (sprains and strains) and Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "Book a visit or get urgent help?",
+   "icon": "alert",
+   "left": {
+    "title": "See a doctor if",
+    "icon": "info",
+    "tone": "amber",
+    "points": ["No better after 2 weeks", "It started after an injury", "You have diabetes"]
+   },
+   "right": {
+    "title": "Get urgent help if",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["You cannot walk more than a few steps", "You heard a crack", "The foot is numb, blue or cold"]
+   },
+   "note": "Cleveland Clinic (foot pain) and NHS (sprains and strains)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "High arches load the outer edge",
+   "text": "High arches put extra pressure on the outside of the foot, and they make a fifth metatarsal stress fracture more likely.",
+   "note": "Cleveland Clinic and HSS."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Peroneal tendonitis",
+  "Cleveland Clinic: Fifth metatarsal fracture",
+  "Cleveland Clinic: Foot pain",
+  "NHS: Sprains and strains",
+  "Hospital for Special Surgery: Foot pain causes"
+ ]
+}
