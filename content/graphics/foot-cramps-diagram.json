@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/foot-cramps-diagram.webp",
+ "slug": "foot-cramps",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Foot cramps",
+ "title": "What sets off foot cramps, and what helps",
+ "subtitle": "Common triggers of arch and toe cramps. Many cramps have no clear cause.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Trigger", "Clue", "What helps"],
+   "rows": [
+    ["Tight or small shoes", "Toes curl and cramp in the shoe", "Roomy toe box, arch support"],
+    ["Overexertion", "Cramps after a harder workout", "Ease back, stretch"],
+    ["Dehydration", "Hot weather, heavy sweating", "Drink enough fluid"],
+    ["Flat feet", "Arch cramps that keep coming back", "Supportive shoes or inserts"],
+    ["Medicines", "Began after a statin or diuretic", "Ask your doctor; don't stop alone"],
+    ["Nerve or blood flow problem", "Numbness, or cramps when walking", "See a doctor"]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "See a doctor if:",
+   "text": "a cramp lasts longer than 10 minutes, cramps disturb your sleep, or you also have numbness or swelling (NHS).",
+   "tone": "warn"
+  }
+ ],
+ "source": "Cleveland Clinic (foot cramps; leg cramps at night), NHS (leg cramps), MedlinePlus (muscle cramps), AAFP 2012"
+}

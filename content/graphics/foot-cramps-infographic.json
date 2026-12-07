@@ -1,0 +1,143 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-cramps-infographic.webp",
+ "slug": "foot-cramps",
+ "kicker": "Foot cramps",
+ "title": "Foot cramps: stop one fast, then cut the odds of the next",
+ "subtitle": "Arch and toe cramps are common and usually harmless. A few patterns need a doctor's check.",
+ "hero": {
+  "value": "10",
+  "label": "Minutes: the longest a typical cramp lasts. One that goes on longer needs medical advice.",
+  "note": "NHS; Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Stop a foot cramp now",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Stretch",
+     "text": "Straighten your leg and pull your toes back toward your shin.",
+     "icon": "spark"
+    },
+    {
+     "title": "Massage",
+     "text": "Rub the knotted muscle in the arch or under the toes.",
+     "icon": "layers"
+    },
+    {
+     "title": "Stand on it",
+     "text": "Put weight on the foot and press it into the floor.",
+     "icon": "shield"
+    },
+    {
+     "title": "Heat, then cold",
+     "text": "Warmth as the spasm starts, ice once the pain eases.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Soreness after",
+     "text": "Pain relievers help later, not during the cramp.",
+     "icon": "clock"
+    }
+   ],
+   "note": "NHS (leg cramps); Cleveland Clinic; MedlinePlus (muscle cramps)."
+  },
+  {
+   "type": "stats",
+   "title": "How common are night cramps?",
+   "icon": "moon",
+   "items": [
+    {
+     "value": "60%",
+     "label": "Up to this share of adults get leg cramps at night",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "3/4",
+     "label": "About 3 out of 4 reported leg cramps happen at night",
+     "icon": "moon",
+     "tone": "navy"
+    },
+    {
+     "value": "40%",
+     "label": "About this share of people get leg cramps in pregnancy",
+     "icon": "info",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Cleveland Clinic (leg cramps at night)."
+  },
+  {
+   "type": "steps",
+   "title": "Cut the odds of the next one",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Wall stretch",
+     "text": "Lean into a wall, feet flat, 3 times a day; last round before bed.",
+     "icon": "clock"
+    },
+    {
+     "title": "Drink enough",
+     "text": "Especially when you exercise or it is hot.",
+     "icon": "drop"
+    },
+    {
+     "title": "Better shoes",
+     "text": "Arch support and room to wiggle your toes.",
+     "icon": "check"
+    },
+    {
+     "title": "Ask about medicines",
+     "text": "Statins and diuretics can cause cramps. Don't stop them alone.",
+     "icon": "info"
+    }
+   ],
+   "note": "NHS; Cleveland Clinic; MedlinePlus."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "What about magnesium or quinine?",
+   "text": "A 2020 Cochrane review found magnesium is unlikely to prevent cramps in older adults. Quinine is no longer recommended for leg cramps in the US after a 2010 FDA warning (AAFP). Ask your doctor before any supplement."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor?",
+   "icon": "eye",
+   "left": {
+    "title": "Fine to treat at home",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Short cramp that eases with stretching",
+     "After a hard workout or a hot day",
+     "Tight shoes; roomier pairs help"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Lasts longer than 10 minutes",
+     "Keeps waking you at night",
+     "Numbness, swelling or skin changes",
+     "Comes on when you walk, eases at rest"
+    ]
+   },
+   "note": "NHS; Cleveland Clinic. With diabetes or numb feet, ask a clinician before using heat."
+  }
+ ],
+ "sources": [
+  "NHS: Leg cramps",
+  "Cleveland Clinic: Foot cramps; Leg cramps at night",
+  "MedlinePlus: Muscle cramps",
+  "American Family Physician (2012): Nocturnal leg cramps",
+  "Cochrane review (2020): Magnesium for muscle cramps"
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-massage-feet-infographic.webp",
+ "slug": "how-to-massage-feet",
+ "kicker": "Foot massage",
+ "title": "How to give a foot massage, safely",
+ "subtitle": "Simple strokes for your own feet or a partner's, plus the checks to make before you start.",
+ "hero": {
+  "value": "4",
+  "label": "Checks before any foot massage: diabetes or numbness, broken skin, a possible clot, pregnancy",
+  "note": "Our checklist, from NIDDK, NHS and Cleveland Clinic guidance"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Massaging a partner's feet",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Ask first",
+     "text": "Diabetes, numb feet, a clot, pregnancy, blood thinners or a recent injury?",
+     "icon": "info"
+    },
+    {
+     "title": "Look at the feet",
+     "text": "Skip cuts, sores, blisters, red or warm spots and swelling.",
+     "icon": "eye"
+    },
+    {
+     "title": "Warm the lotion",
+     "text": "Rub it between your palms, then over the top and sole.",
+     "icon": "drop"
+    },
+    {
+     "title": "Thumbs and knuckles",
+     "text": "Press along the sole and arch; knead for deeper pressure.",
+     "icon": "layers"
+    },
+    {
+     "title": "Stretch and check in",
+     "text": "Ease the toes apart. Ask about pressure; stop if it hurts.",
+     "icon": "spark"
+    }
+   ],
+   "note": "Harvard Health; NIDDK; Cleveland Clinic (massage therapy)."
+  },
+  {
+   "type": "table",
+   "title": "Five simple techniques",
+   "icon": "layers",
+   "columns": [
+    "Technique",
+    "How",
+    "Good for"
+   ],
+   "rows": [
+    [
+     "Lotion glide",
+     "Flat hands over toes, arch, heel",
+     "Starting gently"
+    ],
+    [
+     "Knuckle kneading",
+     "Knuckles into the sole",
+     "Deeper pressure"
+    ],
+    [
+     "Thumb pressure",
+     "Both hands, thumbs press in",
+     "Focused pressure"
+    ],
+    [
+     "Toe stretch",
+     "Pull toes back, forth, apart",
+     "Muscles under the toes"
+    ],
+    [
+     "Frozen bottle roll",
+     "Towel-wrapped bottle under foot",
+     "Plantar fasciitis heel pain"
+    ]
+   ],
+   "note": "Harvard Health; Cleveland Clinic (plantar fasciitis)."
+  },
+  {
+   "type": "stats",
+   "title": "Time limits worth knowing",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "15",
+     "label": "Minutes at a time: HoMedics' limit for its Air Pro massager",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "30",
+     "label": "Minutes: the most RENPHO says to run its foot massager at once",
+     "icon": "clock",
+     "tone": "navy"
+    },
+    {
+     "value": "10-15",
+     "label": "Minutes of icing, twice a day, for plantar fasciitis",
+     "icon": "thermo",
+     "tone": "cyan"
+    }
+   ],
+   "note": "HoMedics and RENPHO manuals; Cleveland Clinic (plantar fasciitis)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Possible blood clot? Don't massage",
+   "text": "Throbbing pain and swelling in one leg, usually the calf, with red or darkened skin, can be a DVT. Get urgent help. With chest pain or shortness of breath it is an emergency, so call 911 (NHS)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Diabetes or pregnancy?",
+   "text": "Nerve damage can hide an injury, so ask a clinician first, skip heat and keep lotion from between the toes (NIDDK). In pregnancy, ask your midwife or OB-GYN before massage (Cleveland Clinic)."
+  }
+ ],
+ "sources": [
+  "Harvard Health Publishing: Foot massage",
+  "NIDDK: Diabetes and foot problems",
+  "NHS: Deep vein thrombosis (DVT)",
+  "Cleveland Clinic: Massage therapy; Plantar fasciitis",
+  "NCCIH: Massage therapy",
+  "HoMedics and RENPHO manuals"
+ ]
+}

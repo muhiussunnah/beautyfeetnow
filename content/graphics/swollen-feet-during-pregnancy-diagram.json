@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/swollen-feet-during-pregnancy-diagram.webp",
+ "slug": "swollen-feet-during-pregnancy",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Swelling in pregnancy",
+ "title": "Swollen feet in pregnancy: normal or call now?",
+ "subtitle": "From NHS, Merck Manual and CDC guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["What you notice", "Could be", "What to do"],
+   "rows": [
+    ["Sudden swelling of face, hands or feet", "Preeclampsia", "Call maternity unit or doctor now"],
+    ["Severe headache, vision changes, pain below ribs", "Preeclampsia", "Call maternity unit or doctor now"],
+    ["One swollen, painful calf or leg", "Blood clot (DVT)", "Urgent care the same day"],
+    ["Chest pain or trouble breathing", "Clot in the lungs", "Call 911"],
+    ["Both feet, gradual, worse by evening", "Normal pregnancy swelling", "Feet up, walk, roomy shoes"]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Know the timing:",
+   "text": "preeclampsia is most likely from 20 weeks and can start after the birth (NHS).",
+   "tone": "warn"
+  }
+ ],
+ "source": "NHS (swelling in pregnancy; pre-eclampsia; DVT), Merck Manual (swelling during late pregnancy), CDC (pregnancy and blood clots)"
+}

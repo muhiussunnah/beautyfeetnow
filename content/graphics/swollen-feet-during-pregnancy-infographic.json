@@ -1,0 +1,88 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/swollen-feet-during-pregnancy-infographic.webp",
+ "slug": "swollen-feet-during-pregnancy",
+ "kicker": "Swelling in pregnancy",
+ "title": "Swollen feet in pregnancy: red flags first, then relief",
+ "subtitle": "Slow swelling in both feet is common. Sudden swelling or one painful leg needs a call today.",
+ "hero": {
+  "value": "20",
+  "label": "Weeks: preeclampsia is most likely from this point, but it can start any time, even after birth",
+  "note": "NHS"
+ },
+ "sections": [
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Call your maternity unit or doctor now",
+   "text": "Sudden swelling of the face, hands or feet. A severe headache. Blurred vision or flashing lights. Severe pain just below the ribs. Feeling very unwell or vomiting. These can be signs of preeclampsia (NHS)."
+  },
+  {
+   "type": "compare",
+   "title": "Normal swelling or not?",
+   "icon": "eye",
+   "left": {
+    "title": "Usually normal",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Both feet and ankles",
+     "Builds slowly, worse by evening",
+     "Worse in hot weather or after standing"
+    ]
+   },
+   "right": {
+    "title": "Not normal",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Sudden increase anywhere",
+     "Face or noticeably puffy hands",
+     "One swollen, painful calf",
+     "Chest pain or trouble breathing: 911"
+    ]
+   },
+   "note": "NHS; Merck Manual; CDC."
+  },
+  {
+   "type": "steps",
+   "title": "Ease normal swelling",
+   "icon": "check",
+   "items": [
+    {"title": "Feet up", "text": "Rest with your feet raised as much as you can.", "icon": "layers"},
+    {"title": "Left side", "text": "Lying on your left side takes the womb off a large vein.", "icon": "moon"},
+    {"title": "Foot exercises", "text": "Flex each foot up and down 30 times; circle it 8 times each way.", "icon": "spark"},
+    {"title": "Keep moving", "text": "Take regular walks and avoid standing for long periods.", "icon": "clock"},
+    {"title": "Roomy fit", "text": "Comfortable shoes and socks; no tight straps or ankle bands.", "icon": "shield"}
+   ],
+   "note": "NHS (swelling in pregnancy); Merck Manual."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {"value": "5-8%", "label": "Of US births are affected by preeclampsia", "icon": "percent", "tone": "navy"},
+    {"value": "5x", "label": "Pregnancy raises the risk of a blood clot fivefold", "icon": "alert", "tone": "blue"},
+    {"value": "3 mo", "label": "Clot risk stays raised for this long after delivery", "icon": "clock", "tone": "cyan"}
+   ],
+   "note": "Cleveland Clinic (preeclampsia); CDC (pregnancy and blood clots)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Foot massage or a massager?",
+   "text": "Ask your midwife or doctor first. Never rub a calf that is swollen and painful on one side. RENPHO and HoMedics both tell pregnant users to check with a doctor, and HoMedics says not to use its massager on swollen areas."
+  }
+ ],
+ "sources": [
+  "NHS: Swollen ankles, feet and fingers in pregnancy",
+  "NHS: Pre-eclampsia; DVT",
+  "Merck Manual: Swelling during late pregnancy",
+  "Cleveland Clinic: Preeclampsia; Massage therapy",
+  "CDC: Pregnancy and blood clots",
+  "HoMedics and RENPHO manuals"
+ ]
+}

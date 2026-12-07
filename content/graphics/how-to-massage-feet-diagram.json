@@ -1,0 +1,60 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-massage-feet-diagram.webp",
+ "slug": "how-to-massage-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Foot massage",
+ "title": "How to massage your own feet, step by step",
+ "subtitle": "A simple hands-only method. Repeat on the other foot, and ease off if a spot hurts.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Sit",
+     "text": "Foot on the opposite thigh."
+    },
+    {
+     "title": "Lotion",
+     "text": "Cover toes, arch and heel."
+    },
+    {
+     "title": "Knead",
+     "text": "Knuckles into the sole."
+    },
+    {
+     "title": "Thumbs",
+     "text": "Press along the arch."
+    },
+    {
+     "title": "Toes",
+     "text": "Ease them back and apart."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Do",
+    "tone": "ok",
+    "points": [
+     "Use firm but comfortable pressure",
+     "Check your feet for blisters and sores",
+     "With diabetes, keep lotion from between the toes"
+    ]
+   },
+   "right": {
+    "title": "Ask a clinician first",
+    "tone": "bad",
+    "points": [
+     "Diabetes or numb feet",
+     "Broken skin, blisters or a rash",
+     "Pregnancy",
+     "A swollen, painful calf (possible clot)"
+    ]
+   }
+  }
+ ],
+ "source": "Harvard Health Publishing (foot massage), NIDDK (diabetes foot care), NHS (DVT), Cleveland Clinic (massage therapy)"
+}
