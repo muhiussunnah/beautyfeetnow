@@ -1,0 +1,29 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/what-are-corns-on-feet-diagram.webp",
+ "slug": "what-are-corns-on-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "What are corns on feet",
+ "title": "How a corn forms, and why it fades",
+ "subtitle": "A corn is the skin's response to repeated pressure or rubbing on one small spot",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {"title": "Pressure repeats", "text": "A tight shoe, a bent toe or a bone rubs the same spot"},
+    {"title": "Skin thickens", "text": "The skin builds up a hard layer to protect itself"},
+    {"title": "A core forms", "text": "A dense, cone-shaped core of dead skin builds up"},
+    {"title": "It hurts", "text": "The core is tender when a shoe presses on it"},
+    {"title": "Pressure stops", "text": "Most corns go away once the rubbing ends"}
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Not contagious:",
+   "text": "Corns come from pressure and friction, not a virus. A plantar wart can look similar but is caused by HPV.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic, American Family Physician (Freeman 2002), Merck Manual Consumer, American Academy of Dermatology"
+}

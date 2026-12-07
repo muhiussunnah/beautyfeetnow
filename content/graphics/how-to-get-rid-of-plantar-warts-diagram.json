@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-get-rid-of-plantar-warts-diagram.webp",
+ "slug": "how-to-get-rid-of-plantar-warts",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "How to get rid of a plantar wart",
+ "title": "Many warts clear on their own; salicylic acid speeds it up",
+ "subtitle": "Share of skin warts cleared in published studies (warts on any body site, not only the feet)",
+ "blocks": [
+  {
+   "type": "bars",
+   "title": "Share of warts cleared",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {"label": "No treatment, within 1 year", "value": 50, "text": "~50%", "tone": "gray"},
+    {"label": "No treatment, within 2 years", "value": 67, "text": "~2/3", "tone": "gray"},
+    {"label": "Placebo, 6 to 12 weeks", "value": 48, "text": "48%", "tone": "warn"},
+    {"label": "Salicylic acid, 6 to 12 weeks", "value": 73, "text": "73%", "tone": "teal"}
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "In the clinic:",
+   "text": "Freezing (cryotherapy) cleared 50% to 70% of warts after 3 or 4 treatments, spaced 2 to 3 weeks apart.",
+   "tone": "gray"
+  }
+ ],
+ "source": "American Family Physician 2011 (Mulhem and Pinelis): observational studies and pooled trials"
+}

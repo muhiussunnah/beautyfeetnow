@@ -1,0 +1,122 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/plantar-fasciitis-symptoms-infographic.webp",
+ "slug": "plantar-fasciitis-symptoms",
+ "kicker": "Plantar fasciitis symptoms",
+ "title": "Is your heel pain plantar fasciitis?",
+ "subtitle": "Who gets it, how a doctor checks for it, and the other heel problems that can look similar.",
+ "hero": {
+  "value": "10%",
+  "label": "of people will have plantar fasciitis at some point in their lives",
+  "note": "AAFP, American Family Physician (2019)"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Who gets it most",
+   "icon": "info",
+   "items": [
+    {
+     "value": "40-60",
+     "label": "Age range when it is most common",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": ">27",
+     "label": "Body mass index above 27 is linked with higher risk",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "15 lb",
+     "label": "Gained in a few months is a listed risk factor",
+     "icon": "layers",
+     "tone": "navy"
+    }
+   ],
+   "note": "NHS (age); AAFP 2019 (BMI above 27); Cleveland Clinic (weight gain)."
+  },
+  {
+   "type": "steps",
+   "title": "How a doctor diagnoses it",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Your story",
+     "text": "Where it hurts, when it is worst and what changed before it started.",
+     "icon": "info"
+    },
+    {
+     "title": "Press test",
+     "text": "Tenderness where the fascia meets the heel bone is the main finding.",
+     "icon": "tool"
+    },
+    {
+     "title": "Windlass test",
+     "text": "Lifting the big toe tightens the fascia. Pain strongly points to plantar fasciitis.",
+     "icon": "check"
+    },
+    {
+     "title": "Scans only if needed",
+     "text": "Considered when pain lasts past 3 months, or to rule out a tear or fracture.",
+     "icon": "layers"
+    }
+   ],
+   "note": "AAFP 2019; Cleveland Clinic says most people need no tests."
+  },
+  {
+   "type": "table",
+   "title": "Other causes of heel pain",
+   "icon": "alert",
+   "columns": [
+    "Condition",
+    "Main clue"
+   ],
+   "rows": [
+    [
+     "Heel pad syndrome",
+     "Deep bruise-like ache in the middle of the heel"
+    ],
+    [
+     "Stress fracture",
+     "Pain spreads from activity to rest"
+    ],
+    [
+     "Nerve entrapment",
+     "Burning, tingling or numbness"
+    ],
+    [
+     "Achilles tendinopathy",
+     "Pain at the back of the heel"
+    ],
+    [
+     "Sever disease",
+     "Back-of-heel pain in active children"
+    ]
+   ],
+   "note": "AAFP 2011 and 2018."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "A heel spur on an X-ray is not proof",
+   "text": "About half of people with plantar fasciitis have a heel spur (AAFP 2018). Spurs match symptoms poorly, and many people with a spur have no pain at all (Merck Manual)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "Pain has not improved after 2 weeks of home care, is severe or getting worse, or comes with tingling, numbness or diabetes. These triggers come from the NHS."
+  }
+ ],
+ "sources": [
+  "AAFP: Plantar Fasciitis (2019)",
+  "AAFP: Heel Pain (2018); Diagnosis of Heel Pain (2011)",
+  "NHS: Plantar fasciitis",
+  "Cleveland Clinic: Plantar Fasciitis",
+  "Merck Manual: Plantar Fasciitis"
+ ]
+}

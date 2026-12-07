@@ -1,0 +1,130 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/plantar-fasciitis-treatment-infographic.webp",
+ "slug": "plantar-fasciitis-treatment",
+ "kicker": "Plantar fasciitis treatment",
+ "title": "What works for plantar fasciitis, from home care to the clinic",
+ "subtitle": "Simple daily steps help most people. Stronger options are kept for heel pain that does not settle.",
+ "hero": {
+  "value": "80%",
+  "label": "of people with plantar fasciitis improve within 12 months without surgery",
+  "note": "AAFP, American Family Physician (2019)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Daily home care",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest the trigger",
+     "text": "Cut back on the activity that hurts for at least a week if you can.",
+     "icon": "moon"
+    },
+    {
+     "title": "Ice it",
+     "text": "10 to 15 minutes, twice a day, wrapped in a towel.",
+     "icon": "drop"
+    },
+    {
+     "title": "Stretch",
+     "text": "Calf and sole stretches daily, and the sole before you get out of bed.",
+     "icon": "spark"
+    },
+    {
+     "title": "Support the heel",
+     "text": "Cushioned heels, good arch support, insoles or heel pads. No bare feet on hard floors.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Cleveland Clinic, NHS, MedlinePlus."
+  },
+  {
+   "type": "bars",
+   "title": "Which stretch? One small trial compared two",
+   "icon": "percent",
+   "unit": "%",
+   "max": 60,
+   "items": [
+    {
+     "label": "Plantar fascia stretch",
+     "value": 52,
+     "text": "52%",
+     "tone": "blue"
+    },
+    {
+     "label": "Achilles stretch",
+     "value": 22,
+     "text": "22%",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Improvement in heel pain at 8 weeks, as reported in the AAFP 2019 review. A small trial, so treat it as a guide."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "10",
+     "label": "Days in a row, at most, for OTC NSAIDs without asking a provider",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "2 wks",
+     "label": "See a doctor if home care has not helped by then",
+     "icon": "clock",
+     "tone": "navy"
+    },
+    {
+     "value": "7-12",
+     "label": "Weeks when orthoses eased pain vs sham inserts in trials",
+     "icon": "layers",
+     "tone": "blue"
+    }
+   ],
+   "note": "Cleveland Clinic (NSAIDs); NHS (2 weeks); AAFP 2019 (orthoses)."
+  },
+  {
+   "type": "compare",
+   "title": "What the evidence says about other options",
+   "icon": "info",
+   "left": {
+    "title": "Some support",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Orthoses: store-bought match custom",
+     "Steroid shot, but relief is short-term",
+     "Shock wave therapy for stubborn cases"
+    ]
+   },
+   "right": {
+    "title": "Mixed or weak",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Night splints: trials disagree",
+     "Taping: relief faded after 1 week",
+     "PRP: minimal, if any, benefit"
+    ]
+   },
+   "note": "AAFP 2019 review of plantar fasciitis treatments."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor sooner if",
+   "text": "The pain is severe or getting worse, you have tingling or loss of feeling, or you have diabetes and foot pain (NHS). Get urgent help after an injury if you cannot walk or heard a snap."
+  }
+ ],
+ "sources": [
+  "AAFP: Plantar Fasciitis (American Family Physician, 2019)",
+  "Cleveland Clinic: Plantar Fasciitis",
+  "NHS: Plantar fasciitis; Heel pain",
+  "MedlinePlus: Plantar fasciitis"
+ ]
+}

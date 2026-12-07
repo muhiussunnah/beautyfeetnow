@@ -1,0 +1,86 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-get-rid-of-plantar-warts-infographic.webp",
+ "slug": "how-to-get-rid-of-plantar-warts",
+ "kicker": "Plantar warts",
+ "title": "How to get rid of a plantar wart",
+ "subtitle": "Plantar warts are caused by HPV. Salicylic acid at home and freezing in the clinic are the best-studied options.",
+ "hero": {
+  "value": "12",
+  "label": "Weeks, at most, that an OTC salicylic acid wart remover label allows",
+  "note": "FDA rule, 21 CFR 358.150"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Salicylic acid at home, step by step",
+   "icon": "check",
+   "items": [
+    {"title": "Soak", "text": "Warm water for 5 minutes, or after a bath or shower.", "icon": "drop"},
+    {"title": "File with a throwaway file", "text": "Use a disposable emery board or pumice on the wart only, then bin it.", "icon": "tool"},
+    {"title": "Dry and apply", "text": "Dry the skin well and apply the product as the label directs.", "icon": "drop"},
+    {"title": "Repeat daily", "text": "File only every few days. Stop once the wart is gone.", "icon": "clock"},
+    {"title": "Stop if it hurts", "text": "Pain, bleeding or blisters mean stop and see a dermatologist.", "icon": "alert"}
+   ],
+   "note": "Steps from the American Academy of Dermatology."
+  },
+  {
+   "type": "stats",
+   "title": "What US rules allow in OTC wart removers",
+   "icon": "law",
+   "items": [
+    {"value": "12-40%", "label": "Salicylic acid in a medicated plaster", "icon": "percent", "tone": "blue"},
+    {"value": "5-17%", "label": "Salicylic acid in a liquid (collodion-like) remover", "icon": "drop", "tone": "cyan"},
+    {"value": "48 h", "label": "How often to replace a standard medicated plaster", "icon": "clock", "tone": "amber"},
+    {"value": "1-2x", "label": "Times a day to apply a liquid remover", "icon": "clock", "tone": "navy"}
+   ],
+   "note": "FDA monograph, 21 CFR 358.110 and 358.150."
+  },
+  {
+   "type": "table",
+   "title": "What a dermatologist or podiatrist may use",
+   "icon": "tool",
+   "columns": ["Treatment", "What to expect"],
+   "rows": [
+    ["Freezing (cryotherapy)", "Often repeated every 2 to 4 weeks (AAD)"],
+    ["Cantharidin", "Applied in the office; causes a blister"],
+    ["Burning and scraping", "Most need one treatment; can scar the sole"],
+    ["Stubborn warts", "5-FU, bleomycin or immunotherapy"]
+   ],
+   "note": "American Academy of Dermatology and American Family Physician (2011)."
+  },
+  {
+   "type": "compare",
+   "title": "Stop the spread",
+   "icon": "shield",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Wear sandals in shared showers", "Cover the wart when swimming", "Wash hands after touching it", "Change socks daily"]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["Share towels, socks or shoes", "Pick, scratch or shave over it", "Use the wart file on healthy skin", "Walk barefoot in public places"]
+   },
+   "note": "NHS, Cleveland Clinic and the AAD."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Check with a doctor first",
+   "text": "OTC wart removers are not for people with diabetes or poor circulation, or for irritated, infected or red skin (21 CFR 358.150)."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: Warts, tips for at-home treatment",
+  "American Academy of Dermatology: Warts, diagnosis and treatment",
+  "21 CFR 358.110 and 358.150",
+  "American Family Physician (2011): Treatment of Nongenital Cutaneous Warts",
+  "Cleveland Clinic: Plantar Warts",
+  "NHS: Warts and verrucas"
+ ]
+}

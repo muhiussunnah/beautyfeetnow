@@ -1,0 +1,64 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/plantar-fasciitis-symptoms-diagram.webp",
+ "slug": "plantar-fasciitis-symptoms",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Plantar fasciitis symptoms",
+ "title": "Plantar fasciitis pain follows a daily pattern",
+ "subtitle": "The typical signs, and the ones that point to a different cause",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Clue",
+    "Plantar fasciitis"
+   ],
+   "rows": [
+    [
+     "Where",
+     "Bottom of the heel, inner side, toward the arch"
+    ],
+    [
+     "Worst",
+     "First steps after sleep or rest"
+    ],
+    [
+     "Then",
+     "Often eases within 5 to 10 minutes of walking"
+    ],
+    [
+     "Later",
+     "Returns after long standing or at day's end"
+    ],
+    [
+     "Feel",
+     "Stabbing, dull or aching"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Fits the pattern",
+    "tone": "ok",
+    "points": [
+     "Pain when you raise your toes or climb stairs",
+     "Worse when you push off the heel"
+    ]
+   },
+   "right": {
+    "title": "Points elsewhere",
+    "tone": "bad",
+    "points": [
+     "Tingling, numbness or shooting pain",
+     "Pain at the back of the heel, or after an injury"
+    ]
+   }
+  }
+ ],
+ "source": "NHS (plantar fasciitis, heel pain); Merck Manual; AAFP (2019, 2018)"
+}

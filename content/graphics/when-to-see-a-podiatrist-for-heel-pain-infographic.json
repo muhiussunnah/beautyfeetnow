@@ -1,0 +1,139 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/when-to-see-a-podiatrist-for-heel-pain-infographic.webp",
+ "slug": "when-to-see-a-podiatrist-for-heel-pain",
+ "kicker": "Heel pain and podiatrists",
+ "title": "When to see a podiatrist for heel pain",
+ "subtitle": "Most heel pain starts with home care. These signs mean it is time for a foot doctor, or for urgent help.",
+ "hero": {
+  "value": "2",
+  "label": "weeks of home care with no improvement is the point to book a doctor visit",
+  "note": "NHS (heel pain)"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Urgent help or a booked visit?",
+   "icon": "alert",
+   "left": {
+    "title": "Get urgent help",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "A snap or pop at the injury",
+     "Foot out of shape",
+     "Cannot walk or stand on tiptoe",
+     "Faint or sick from the pain"
+    ]
+   },
+   "right": {
+    "title": "Book a visit",
+    "icon": "clock",
+    "tone": "amber",
+    "points": [
+     "No better after 2 weeks",
+     "Severe or getting worse",
+     "Tingling or loss of feeling",
+     "Diabetes with heel pain"
+    ]
+   },
+   "note": "NHS (heel pain)."
+  },
+  {
+   "type": "steps",
+   "title": "What happens at the visit",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "History",
+     "text": "Your health, medicines, symptoms and when they started.",
+     "icon": "info"
+    },
+    {
+     "title": "Shoes and habits",
+     "text": "The shoes you wear and the work or sports that load your feet.",
+     "icon": "shield"
+    },
+    {
+     "title": "Gait and exam",
+     "text": "How you stand and walk, and where the heel is tender.",
+     "icon": "eye"
+    },
+    {
+     "title": "Tests if needed",
+     "text": "X-rays to rule out bone problems. Many people need none.",
+     "icon": "layers"
+    }
+   ],
+   "note": "Cleveland Clinic (podiatrist); APMA (heel pain); AAFP 2019."
+  },
+  {
+   "type": "stats",
+   "title": "How podiatrists train",
+   "icon": "law",
+   "items": [
+    {
+     "value": "4 yrs",
+     "label": "Undergraduate college",
+     "icon": "info",
+     "tone": "cyan"
+    },
+    {
+     "value": "4 yrs",
+     "label": "Podiatric medical school (DPM)",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "3 yrs",
+     "label": "Hospital-based surgical residency",
+     "icon": "shield",
+     "tone": "navy"
+    }
+   ],
+   "note": "APMA. Some podiatrists also complete a fellowship."
+  },
+  {
+   "type": "table",
+   "title": "Who treats heel pain",
+   "icon": "check",
+   "columns": [
+    "Who",
+    "Good choice for"
+   ],
+   "rows": [
+    [
+     "Podiatrist (DPM)",
+     "Lasting heel pain, orthotics, diabetic feet"
+    ],
+    [
+     "Orthopedist",
+     "Other joints involved, or a surgical opinion"
+    ],
+    [
+     "Primary care doctor",
+     "A first check for heel pain"
+    ],
+    [
+     "Physical therapist",
+     "A guided exercise plan"
+    ]
+   ],
+   "note": "Cleveland Clinic (podiatrist vs orthopedist); NHS (physiotherapy)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "If you have diabetes",
+   "text": "About half of people with diabetes have some nerve damage. Visit a foot doctor every year for a full exam, and go right away for a sore, blister or color change (CDC)."
+  }
+ ],
+ "sources": [
+  "NHS: Heel pain",
+  "Cleveland Clinic: What Is a Podiatrist?",
+  "APMA: What is a Podiatrist?; Heel Pain",
+  "AAFP: Plantar Fasciitis (2019)",
+  "CDC: Your Feet and Diabetes"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-remove-a-corn-infographic.webp",
+ "slug": "how-to-remove-a-corn",
+ "kicker": "How to remove a corn",
+ "title": "How to remove a corn on your toe safely",
+ "subtitle": "Soften it, thin it a little at a time and take the pressure off. Never cut it out yourself.",
+ "hero": {
+  "value": "14",
+  "label": "Days, at most, that the label lets you use an OTC salicylic acid corn remover",
+  "note": "FDA rule, 21 CFR 358.550"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Soak",
+     "text": "Warm water for 5 to 10 minutes, or until the skin softens (AAD).",
+     "icon": "drop"
+    },
+    {
+     "title": "File gently",
+     "text": "A wet pumice stone or emery board. Stop before the skin gets sore.",
+     "icon": "tool"
+    },
+    {
+     "title": "Moisturize daily",
+     "text": "A cream with urea, salicylic acid or ammonium lactate.",
+     "icon": "drop"
+    },
+    {
+     "title": "Pad it",
+     "text": "A donut-shaped pad keeps the shoe off the corn.",
+     "icon": "shield"
+    },
+    {
+     "title": "Fix the shoe",
+     "text": "Room for the toes, a low heel and a soft upper.",
+     "icon": "check"
+    },
+    {
+     "title": "Trim toenails",
+     "text": "Long nails push toes against the shoe (AAD).",
+     "icon": "tool"
+    }
+   ],
+   "note": "Steps from the American Academy of Dermatology, Cleveland Clinic and American Family Physician."
+  },
+  {
+   "type": "stats",
+   "title": "What US rules allow in OTC corn removers",
+   "icon": "law",
+   "items": [
+    {
+     "value": "12-40%",
+     "label": "Salicylic acid in a medicated plaster",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "12-17.6%",
+     "label": "Salicylic acid in a liquid (collodion-like) remover",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "48 h",
+     "label": "How long each plaster stays on before you replace it",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "1-2x",
+     "label": "Times a day to apply a liquid remover",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "FDA monograph, 21 CFR 358.510 and 358.550. Not for diabetes, poor circulation, or irritated, infected or red skin."
+  },
+  {
+   "type": "compare",
+   "title": "Treat it at home or see a podiatrist?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Small, firm corn on a toe",
+     "No diabetes, good circulation",
+     "Mild soreness in shoes"
+    ]
+   },
+   "right": {
+    "title": "See a clinician first",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes, numbness or poor circulation",
+     "Redness, pus or bleeding",
+     "No better after 3 weeks (NHS)"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "What a podiatrist can do",
+   "icon": "tool",
+   "columns": [
+    "Option",
+    "What it does"
+   ],
+   "rows": [
+    [
+     "Paring",
+     "Trims the hard core with a blade; often brings relief"
+    ],
+    [
+     "Pads and toe sleeves",
+     "Keep shoe pressure off the corn"
+    ],
+    [
+     "Shoe advice",
+     "Extra depth for bent toes, extra width for pinky-toe corns"
+    ],
+    [
+     "Surgery",
+     "Only if other care fails; fixes the bone that rubs"
+    ]
+   ],
+   "note": "American Family Physician (2002) and Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Never cut a corn yourself",
+   "text": "Do not cut, shave or remove a corn with a sharp object (Cleveland Clinic). Cutting can damage the skin and lead to infection (NIDDK)."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: How to treat corns and calluses",
+  "Cleveland Clinic: Corns and Calluses",
+  "American Family Physician (2002): Corns and Calluses Resulting from Mechanical Hyperkeratosis",
+  "21 CFR 358.510 and 358.550",
+  "NIDDK: Diabetes and Foot Problems",
+  "NHS: Corns and calluses"
+ ]
+}

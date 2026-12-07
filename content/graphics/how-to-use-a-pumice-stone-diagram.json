@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-use-a-pumice-stone-diagram.webp",
+ "slug": "how-to-use-a-pumice-stone",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "How to use a pumice stone",
+ "title": "Use a wet pumice stone on thick skin only",
+ "subtitle": "Where a pumice stone fits, where it does not, and who should ask a doctor first",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Spot", "Pumice stone?", "Why"],
+   "rows": [
+    ["Heel or ball-of-foot callus", "Yes, after a soak", "Thick dead skin from pressure (AAD)"],
+    ["Hard corn on a toe", "Yes, gently", "Add a donut pad to ease pressure (AAD)"],
+    ["Cut, open wound or raw crack", "No", "Do not file broken skin (WebMD)"],
+    ["Plantar wart", "Separate stone only", "Use it on the wart, then toss it (AAD)"],
+    ["Diabetes, numbness, poor circulation", "Ask a doctor first", "Healthwise, NIDDK"]
+   ],
+   "highlight": [2, 3]
+  },
+  {
+   "type": "callout",
+   "label": "Stop early:",
+   "text": "Taking off too much skin can cause bleeding and infection (AAD).",
+   "tone": "bad"
+  }
+ ],
+ "source": "American Academy of Dermatology, WebMD (pumice stone), Healthwise via HealthLink BC, NIDDK"
+}

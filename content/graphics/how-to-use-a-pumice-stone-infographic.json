@@ -1,0 +1,156 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-use-a-pumice-stone-infographic.webp",
+ "slug": "how-to-use-a-pumice-stone",
+ "kicker": "How to use a pumice stone",
+ "title": "How to use a pumice stone on calluses safely",
+ "subtitle": "Soften the skin, keep the stone wet, use light strokes and stop while some hard skin is left.",
+ "hero": {
+  "value": "2‑3",
+  "label": "Minutes of light to medium rubbing with a wet stone, after a soak",
+  "note": "Healthwise (HealthLink BC)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Six steps, start to finish",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Soak",
+     "text": "Warm water for 5 to 10 minutes, or until the skin softens (AAD).",
+     "icon": "drop"
+    },
+    {
+     "title": "Wet the stone",
+     "text": "Dip the pumice stone in warm water before you start.",
+     "icon": "drop"
+    },
+    {
+     "title": "Rub lightly",
+     "text": "Small circles or side-to-side strokes over the thick skin.",
+     "icon": "tool"
+    },
+    {
+     "title": "Stop early",
+     "text": "Leave a thin layer. Too much filing can cause bleeding and infection.",
+     "icon": "alert"
+    },
+    {
+     "title": "Moisturize",
+     "text": "A daily cream with urea, salicylic acid or ammonium lactate.",
+     "icon": "drop"
+    },
+    {
+     "title": "Rinse the stone",
+     "text": "Rinse it after each use and let it dry before you store it.",
+     "icon": "check"
+    }
+   ],
+   "note": "Steps from the American Academy of Dermatology and Healthwise."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers from published guidance",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "5-10",
+     "label": "Minutes to soak the skin first (AAD)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "1-2x",
+     "label": "Times a week to soak the stone in an antibacterial cleaner (WebMD)",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "1 mo",
+     "label": "About how often to replace the stone (WebMD)",
+     "icon": "layers",
+     "tone": "amber"
+    },
+    {
+     "value": "3 wk",
+     "label": "No better after 3 weeks of home care? See a doctor (NHS)",
+     "icon": "alert",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "shield",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Soak first and keep the stone wet",
+     "Use light, short strokes",
+     "Keep your own stone"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "File cuts, wounds or raw cracks",
+     "Switch to a razor or blade",
+     "Use a wart stone on healthy skin"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "What each source says about the strokes",
+   "icon": "info",
+   "columns": [
+    "Source",
+    "Soak",
+    "Strokes"
+   ],
+   "rows": [
+    [
+     "AAD",
+     "5 to 10 min, warm water",
+     "Small circles or side to side"
+    ],
+    [
+     "Healthwise",
+     "About 5 min, warm soapy water",
+     "Light to medium, 2 to 3 min"
+    ],
+    [
+     "NIDDK (diabetes)",
+     "After a bath or shower",
+     "Gently, in one direction"
+    ],
+    [
+     "WebMD",
+     "5 to 10 min",
+     "Light, short strokes"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, numbness or poor circulation",
+   "text": "Talk to your doctor before any corn or callus treatment (Healthwise). With diabetes, use a pumice stone only if your doctor approves (NIDDK)."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: How to treat corns and calluses",
+  "American Academy of Dermatology: Warts self-care",
+  "Healthwise (HealthLink BC): Using pumice stones",
+  "NIDDK: Diabetes and foot problems",
+  "WebMD: What is a pumice stone?",
+  "NHS: Corns and calluses"
+ ]
+}

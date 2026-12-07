@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/plantar-fasciitis-treatment-diagram.webp",
+ "slug": "plantar-fasciitis-treatment",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Plantar fasciitis treatment",
+ "title": "Plantar fasciitis usually improves without surgery",
+ "subtitle": "Treatment climbs a ladder. Each step is added only when the one before has not helped.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Step", "What it includes", "When it applies"],
+   "rows": [
+    ["1. Home care", "Rest, ice, stretches, supportive shoes or insoles, short-term pain relievers", "Start here"],
+    ["2. Guided care", "Physical therapy, podiatrist insoles or night splints, walking boot", "No better after 2 weeks of self-care"],
+    ["3. Procedures", "Steroid shot, shock wave therapy (ESWT)", "Conservative care has failed"],
+    ["4. Surgery", "Plantar fascia release or calf muscle lengthening", "Very rare, after all else fails"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "The outlook:",
+   "text": "About 80% of people improve within 12 months with nonsurgical care (AAFP 2019).",
+   "tone": "ok"
+  }
+ ],
+ "source": "AAFP (2019, 2018); NHS (plantar fasciitis); Cleveland Clinic (plantar fasciitis)"
+}

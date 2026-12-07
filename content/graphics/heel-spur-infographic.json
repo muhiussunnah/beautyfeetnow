@@ -1,0 +1,77 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/heel-spur-infographic.webp",
+ "slug": "heel-spur",
+ "kicker": "Heel spur",
+ "title": "Heel spur or plantar fasciitis? What to know",
+ "subtitle": "A heel spur is a bone growth that often causes no pain. When the heel hurts, treat the cause.",
+ "hero": {
+  "value": "15%",
+  "label": "of people have a heel spur, and most of them feel no pain from it",
+  "note": "Cleveland Clinic (heel spurs)"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Heel spur vs plantar fasciitis",
+   "icon": "layers",
+   "left": {
+    "title": "Heel spur",
+    "icon": "layers",
+    "tone": "navy",
+    "points": ["A bony growth on the heel bone", "Seen on an X-ray", "Usually painless", "Stays once it forms"]
+   },
+   "right": {
+    "title": "Plantar fasciitis",
+    "icon": "alert",
+    "tone": "amber",
+    "points": ["Irritated tissue band on the sole", "Found with a foot exam", "Worst on first steps after rest", "Usually improves with care"]
+   },
+   "note": "Cleveland Clinic; AAFP 2019."
+  },
+  {
+   "type": "stats",
+   "title": "Spur facts",
+   "icon": "info",
+   "items": [
+    {"value": "1/2 in", "label": "How far a heel spur can project forward", "icon": "layers", "tone": "blue"},
+    {"value": "55%", "label": "Share of people over 62 with a spur in one study", "icon": "clock", "tone": "navy"},
+    {"value": "6.9x", "label": "Times more likely to have obesity, with a spur", "icon": "alert", "tone": "amber"}
+   ],
+   "note": "APMA (half an inch); Kirkpatrick et al., Journal of Anatomy 2017 (age and obesity)."
+  },
+  {
+   "type": "steps",
+   "title": "Easing a painful heel with a spur",
+   "icon": "check",
+   "items": [
+    {"title": "Rest the heel", "text": "Cut down long walks, runs and long standing.", "icon": "moon"},
+    {"title": "Ice the sole", "text": "Up to 20 minutes every 2 to 3 hours, wrapped in a towel.", "icon": "drop"},
+    {"title": "Stretch", "text": "Calf and sole stretches every day, as for plantar fasciitis.", "icon": "spark"},
+    {"title": "Support the foot", "text": "Low-heeled shoes with soft soles, plus insoles or heel pads.", "icon": "shield"}
+   ],
+   "note": "Cleveland Clinic (heel spurs); NHS (heel pain)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "green",
+   "title": "Surgery is rarely needed",
+   "text": "Surgery to remove a spur is rarely done (Cleveland Clinic). APMA says a functional orthotic treats most heel and arch pain without surgery."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "Heel pain has not improved after 2 weeks of home care, is severe or getting worse, or comes with tingling, numbness or diabetes. Get urgent help after an injury if you cannot walk (NHS)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Heel Spurs",
+  "Kirkpatrick et al., Journal of Anatomy (2017)",
+  "APMA: Heel Pain",
+  "AAFP: Plantar Fasciitis (2019)",
+  "NHS: Heel pain"
+ ]
+}

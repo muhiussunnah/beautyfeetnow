@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/when-to-see-a-podiatrist-for-heel-pain-diagram.webp",
+ "slug": "when-to-see-a-podiatrist-for-heel-pain",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Heel pain decision guide",
+ "title": "Home care, a podiatrist or urgent care?",
+ "subtitle": "Match your heel pain to the row that fits, starting from the top",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["If you have", "Next step"],
+   "rows": [
+    ["Pain after an injury with a snap, a misshapen foot, or you cannot walk", "Urgent care now"],
+    ["Severe or worsening pain, tingling or numbness, or diabetes with foot pain", "See a doctor or podiatrist soon"],
+    ["Mild heel pain that has not improved after 2 weeks of home care", "Book a podiatrist visit"],
+    ["Mild heel pain, no injury, no numbness, no diabetes", "Rest, ice, stretch and support for 2 weeks"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "With diabetes:",
+   "text": "See your doctor or foot doctor right away for a sore, blister, color change or new numbness, and get a full foot exam every year (CDC).",
+   "tone": "bad"
+  }
+ ],
+ "source": "NHS (heel pain); CDC (your feet and diabetes)"
+}

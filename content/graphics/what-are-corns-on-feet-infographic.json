@@ -1,0 +1,152 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/what-are-corns-on-feet-infographic.webp",
+ "slug": "what-are-corns-on-feet",
+ "kicker": "What are corns on feet",
+ "title": "Corns on feet: the types, the causes and what helps",
+ "subtitle": "A corn is a small, hard area of thick skin that forms where a shoe or a bone keeps pressing.",
+ "hero": {
+  "value": "3",
+  "label": "Types of corns on the feet: hard corns, soft corns and seed corns",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The three types of corns",
+   "icon": "layers",
+   "columns": [
+    "Type",
+    "Where it forms",
+    "What it is like"
+   ],
+   "rows": [
+    [
+     "Hard corn",
+     "Outer pinky toe, tops of toe joints",
+     "Dry, with a hard central core"
+    ],
+    [
+     "Soft corn",
+     "Between the toes, often 4th and 5th",
+     "Whitish-gray, soft and rubbery"
+    ],
+    [
+     "Seed corn",
+     "Bottom of the foot",
+     "Small, round plug of hard skin"
+    ]
+   ],
+   "note": "Cleveland Clinic and American Family Physician. Medical names: heloma durum (hard), heloma molle (soft)."
+  },
+  {
+   "type": "compare",
+   "title": "Corn or callus?",
+   "icon": "info",
+   "left": {
+    "title": "Corn",
+    "icon": "spark",
+    "tone": "blue",
+    "points": [
+     "Small and round",
+     "Hard center",
+     "Tops and sides of toes",
+     "Often tender when pressed"
+    ]
+   },
+   "right": {
+    "title": "Callus",
+    "icon": "layers",
+    "tone": "amber",
+    "points": [
+     "Larger, flat patch",
+     "No clear center",
+     "Ball and sides of the foot",
+     "Usually painless"
+    ]
+   },
+   "note": "Merck Manual Consumer Version and Cleveland Clinic."
+  },
+  {
+   "type": "steps",
+   "title": "Five common causes",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Poorly fitting shoes",
+     "text": "The most common cause, according to Cleveland Clinic.",
+     "icon": "alert"
+    },
+    {
+     "title": "Toe and foot shape",
+     "text": "Hammertoes, bunions, bone spurs and arthritis add pressure.",
+     "icon": "tool"
+    },
+    {
+     "title": "No socks, or socks that bunch",
+     "text": "Bare feet in shoes and loose socks add friction.",
+     "icon": "layers"
+    },
+    {
+     "title": "Long hours on your feet",
+     "text": "Standing, walking or running for long periods.",
+     "icon": "clock"
+    },
+    {
+     "title": "Long toenails",
+     "text": "They push the toes against the shoe (AAD).",
+     "icon": "tool"
+    }
+   ],
+   "note": "Cleveland Clinic and the American Academy of Dermatology."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers worth knowing",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "5-10",
+     "label": "Minutes to soak a corn in warm water before gentle filing (AAD)",
+     "icon": "drop",
+     "tone": "blue"
+    },
+    {
+     "value": "20",
+     "label": "Most minutes at a time for a cold pack on a sore corn (Cleveland Clinic)",
+     "icon": "thermo",
+     "tone": "cyan"
+    },
+    {
+     "value": "14",
+     "label": "Most days of use on an OTC salicylic acid corn remover label (FDA)",
+     "icon": "law",
+     "tone": "amber"
+    },
+    {
+     "value": "3 wk",
+     "label": "No better after 3 weeks of home care? See a doctor (NHS)",
+     "icon": "alert",
+     "tone": "navy"
+    }
+   ],
+   "note": "Sources: AAD; Cleveland Clinic (cold pack 10 to 20 minutes); 21 CFR 358.550; NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, numbness or poor circulation",
+   "text": "Do not treat corns yourself (Cleveland Clinic). With nerve damage, a corn can turn into an ulcer (NIDDK). See a podiatrist."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Corns and Calluses",
+  "American Family Physician (2002): Corns and Calluses Resulting from Mechanical Hyperkeratosis",
+  "Merck Manual Consumer Version: Corns and Calluses",
+  "American Academy of Dermatology: How to treat corns and calluses",
+  "21 CFR 358.550",
+  "NHS: Corns and calluses",
+  "NIDDK: Diabetes and Foot Problems"
+ ]
+}

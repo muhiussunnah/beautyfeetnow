@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-remove-a-corn-diagram.webp",
+ "slug": "how-to-remove-a-corn",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "How to remove a corn",
+ "title": "Where toe corns form and what takes the pressure off",
+ "subtitle": "A corn comes back if the rubbing that built it stays, so match the fix to the spot",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Where the corn is", "What presses on it", "What helps"],
+   "rows": [
+    ["Top of a toe joint", "Shoe upper on a bent toe", "Deeper toe box, toe sleeve or pad"],
+    ["Outer side of the pinky toe", "Shoe side pressing in", "Wider shoes, a foam pad"],
+    ["Tip of a toe", "Hammer toe pushing down", "Pad, room for the toe"],
+    ["Between the toes (soft corn)", "Toes squeezing, moisture", "Foam toe spacer or lamb's wool"]
+   ],
+   "highlight": [1]
+  },
+  {
+   "type": "callout",
+   "label": "No root:",
+   "text": "A corn has a cone-shaped core of packed dead skin. Do not dig or cut it out.",
+   "tone": "gray"
+  }
+ ],
+ "source": "American Family Physician (Freeman 2002), Merck Manual Consumer, Cleveland Clinic"
+}

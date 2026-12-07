@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/heel-spur-diagram.webp",
+ "slug": "heel-spur",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Heel spur",
+ "title": "Heel spurs are common, even in heels that do not hurt",
+ "subtitle": "Share of people with a spur under the heel bone, as ranges reported across studies",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "items": [
+    {"label": "Young and middle-aged adults", "lo": 11, "hi": 21, "tone": "teal"},
+    {"label": "People with no heel pain", "lo": 10, "hi": 63, "tone": "gray"},
+    {"label": "People with plantar fasciitis", "lo": 45, "hi": 85, "tone": "warn"},
+    {"label": "People with current or past heel pain", "lo": 59, "hi": 78, "tone": "bad"}
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "What it means:",
+   "text": "A spur on an X-ray does not prove it causes your pain. Heel pain blamed on a spur is usually plantar fasciitis (Cleveland Clinic).",
+   "tone": "gray"
+  }
+ ],
+ "source": "Kirkpatrick et al., Journal of Anatomy (2017), review of published studies; Cleveland Clinic (heel spurs)"
+}
