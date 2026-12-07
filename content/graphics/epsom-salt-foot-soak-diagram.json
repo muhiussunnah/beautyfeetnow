@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/epsom-salt-foot-soak-diagram.webp",
+ "slug": "epsom-salt-foot-soak",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Epsom salt foot soak",
+ "title": "What an Epsom salt soak can and cannot do",
+ "subtitle": "Common claims checked against published guidance and research. General information, not medical advice.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Claim", "What the evidence says", "Source"],
+   "rows": [
+    ["Eases tired, sore feet", "Plausible; warm water may explain much of it", "Cleveland Clinic"],
+    ["Softens hard skin before filing", "Yes; a short warm soak softens calluses", "AAD"],
+    ["Raises your magnesium level", "Not proven; no definitive studies", "Cleveland Clinic, Nutrients 2017"],
+    ["Treats athlete's foot", "Not shown; it does not kill the fungus", "Medical News Today"],
+    ["Removes toxins", "Evidence is mixed or lacking", "Medical News Today"]
+   ],
+   "highlight": [2]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes:",
+   "text": "NIDDK says not to soak your feet. Wash them in warm water and test it first with a thermometer or your elbow.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic (Epsom salt bath), Gröber et al., Nutrients 2017, AAD (corns and calluses), Medical News Today, NIDDK (diabetes foot problems)"
+}

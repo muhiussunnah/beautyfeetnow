@@ -1,0 +1,82 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/apple-cider-vinegar-foot-soak-infographic.webp",
+ "slug": "apple-cider-vinegar-foot-soak",
+ "kicker": "Apple cider vinegar foot soak",
+ "title": "Apple cider vinegar foot soak: recipe and safety",
+ "subtitle": "A diluted vinegar soak is a home remedy for foot odor. Here is the mix, how long to soak, and when vinegar does more harm than good.",
+ "hero": {
+  "value": "2:1",
+  "label": "Parts warm water to vinegar, the foot odor soak Cleveland Clinic suggests, once a week",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How to do it",
+   "icon": "check",
+   "items": [
+    {"title": "Check your skin", "text": "Skip the soak with open sores, scratches or cuts.", "icon": "eye"},
+    {"title": "Use warm water", "text": "Not hot. Test it with your elbow or a thermometer.", "icon": "thermo"},
+    {"title": "Dilute the vinegar", "text": "Never soak in straight vinegar. Start weak if skin is sensitive.", "icon": "drop"},
+    {"title": "Soak 15 to 20 minutes", "text": "Take your feet out early if the skin stings or reddens.", "icon": "clock"},
+    {"title": "Rinse and dry", "text": "Rinse with plain water and dry well between the toes.", "icon": "shield"}
+   ],
+   "note": "Cleveland Clinic (smelly feet; ingrown toenail), NIDDK, NHS."
+  },
+  {
+   "type": "stats",
+   "title": "The numbers, with sources",
+   "icon": "info",
+   "items": [
+    {"value": "5-6%", "label": "Acetic acid in US cider vinegar, a weak acid (Poison Control)", "icon": "percent", "tone": "blue"},
+    {"value": "1/4", "label": "Cup of cider vinegar in a basin of warm water for a sore ingrown toenail (Cleveland Clinic)", "icon": "drop", "tone": "cyan"},
+    {"value": "16/22", "label": "People who had side effects from daily dilute vinegar soaks (Pediatric Dermatology, 2019)", "icon": "alert", "tone": "amber"},
+    {"value": "6-12", "label": "Months of brush-on antifungal treatment for a fungal nail (NHS)", "icon": "clock", "tone": "navy"}
+   ],
+   "note": "Poison Control, Cleveland Clinic, Luu et al. 2019, NHS."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "layers",
+   "left": {
+    "title": "Reasonable to try",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Mild foot odor with healthy skin", "A diluted soak about once a week", "Plain vinegar and water only"]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["Use undiluted vinegar", "Leave vinegar under a bandage", "Use it instead of an antifungal"]
+   },
+   "note": "Cleveland Clinic; Feldstein et al., J Clin Aesthet Dermatol 2015; Poison Control; NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "A lab dish is not a foot",
+   "text": "In a 2018 lab study, apple cider vinegar slowed bacteria and the yeast Candida in culture. It was not tested on feet, and the authors said more studies are needed."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Skip it or ask a clinician first if",
+   "text": "You have diabetes, numbness, poor circulation, broken skin or eczema. NIDDK advises people with diabetes not to soak their feet."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: How To Get Rid of Smelly Feet",
+  "Cleveland Clinic: Ingrown Toenail? Try These Home Remedies",
+  "Poison Control: No, vinegar is not always safe",
+  "Luu et al. 2019, Pediatric Dermatology (via Dermatology Times)",
+  "Yagnik et al. 2018, Scientific Reports",
+  "Feldstein et al. 2015, J Clin Aesthet Dermatol",
+  "NHS: Athlete's foot; Fungal nail infection",
+  "NIDDK: Diabetes and Foot Problems"
+ ]
+}

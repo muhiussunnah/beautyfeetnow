@@ -1,0 +1,128 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/hydrogen-peroxide-foot-soak-infographic.webp",
+ "slug": "hydrogen-peroxide-foot-soak",
+ "kicker": "Hydrogen peroxide foot soak",
+ "title": "Hydrogen peroxide foot soak: safe, or worth skipping?",
+ "subtitle": "Peroxide kills germs, but it also harms the healthy skin your feet need to heal. Here is what the evidence says, and what to use instead.",
+ "hero": {
+  "value": "3%",
+  "label": "Drugstore peroxide strength, enough to damage healthy tissue along with germs",
+  "note": "Poison Control; Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What to use instead",
+   "icon": "check",
+   "columns": [
+    "Problem",
+    "Better-supported option"
+   ],
+   "rows": [
+    [
+     "Minor cut",
+     "Soap and water, petroleum jelly, a bandage"
+    ],
+    [
+     "Foot odor",
+     "Daily washing, drying and dry socks"
+    ],
+    [
+     "Athlete's foot",
+     "A pharmacy antifungal cream, spray or powder"
+    ],
+    [
+     "Toenail fungus",
+     "Antifungal nail treatment from a pharmacist or doctor"
+    ],
+    [
+     "Calluses",
+     "A plain warm soak, gentle filing, daily cream"
+    ]
+   ],
+   "note": "Cleveland Clinic, NHS, AAD."
+  },
+  {
+   "type": "stats",
+   "title": "The numbers, with sources",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1 wk",
+     "label": "Longest use on the 3% label, unless a doctor directs more (DailyMed)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "1-3",
+     "label": "Times a day the 3% label directs a small amount on minor cuts (DailyMed)",
+     "icon": "check",
+     "tone": "cyan"
+    },
+    {
+     "value": "10 mL",
+     "label": "Oxygen released by about 1 mL of peroxide, the fizz you see (Lu and Hansen, 2017)",
+     "icon": "drop",
+     "tone": "navy"
+    },
+    {
+     "value": "35%",
+     "label": "\"Food-grade\" peroxide, which can cause burns (Poison Control)",
+     "icon": "alert",
+     "tone": "amber"
+    }
+   ],
+   "note": "Poison Control, DailyMed 3% hydrogen peroxide label, Lu and Hansen, J Bone Jt Infect 2017."
+  },
+  {
+   "type": "compare",
+   "title": "What peroxide does to skin",
+   "icon": "layers",
+   "left": {
+    "title": "What it does",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Kills bacteria well",
+     "Fizzes as it releases oxygen",
+     "Works as a first aid antiseptic"
+    ]
+   },
+   "right": {
+    "title": "The trade-off",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Harms healthy tissue too",
+     "Can slow wound healing",
+     "Can whiten and sting skin"
+    ]
+   },
+   "note": "Cleveland Clinic; Lu and Hansen 2017; Poison Control."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "The label is not a soak recipe",
+   "text": "The 3% label says to use a small amount on minor cuts, not over large areas of skin, and for no more than 1 week unless a doctor directs it."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Never use a peroxide soak if",
+   "text": "You have diabetes, numb feet, poor circulation, a foot ulcer or an open wound. NIDDK advises people with diabetes not to soak their feet."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic Newsroom: Why Hydrogen Peroxide Is Not Recommended",
+  "Lu and Hansen 2017, J Bone Jt Infect",
+  "Poison Control: Is hydrogen peroxide safe?",
+  "DailyMed: 3% Hydrogen Peroxide label",
+  "NHS: Athlete's foot; Fungal nail infection",
+  "AAD: How to treat corns and calluses",
+  "NIDDK: Diabetes and Foot Problems"
+ ]
+}

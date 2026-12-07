@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/foot-reflexology-chart-diagram.webp",
+ "slug": "foot-reflexology-chart",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Foot reflexology chart",
+ "title": "The traditional foot reflexology map",
+ "subtitle": "What reflexology charts claim each area of the sole matches. A traditional belief, not anatomy or a medical test.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Foot area", "Traditional claim (not proven)", "Source"],
+   "rows": [
+    ["Toes", "The head; tops of the toes linked to the sinuses", "MASSAGE Mag., Cleveland Clinic"],
+    ["Ball of the foot", "The lungs and chest", "MASSAGE Magazine"],
+    ["Arch", "Middle of the body; one spot said to match the bladder", "Univ. of Minnesota"],
+    ["Heel", "Lower body; claimed to help lower back and sciatic pain", "MASSAGE Mag., Cleveland Clinic"],
+    ["Inner edge", "The spine", "MASSAGE Magazine"],
+    ["Left vs right foot", "Each foot stands for its own half of the body", "Univ. of Minnesota"]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Research:",
+   "text": "studies have not shown that reflexology diagnoses or treats disease, and charts do not agree on every point (NCCIH, Maturitas 2011, White 2000).",
+   "tone": "warn"
+  }
+ ],
+ "source": "MASSAGE Magazine (reflexology charts), Cleveland Clinic (reflexology), University of Minnesota Taking Charge, NCCIH, Ernst et al. Maturitas 2011, White et al. 2000"
+}

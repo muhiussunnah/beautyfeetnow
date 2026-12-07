@@ -1,0 +1,80 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/epsom-salt-foot-soak-infographic.webp",
+ "slug": "epsom-salt-foot-soak",
+ "kicker": "Epsom salt foot soak",
+ "title": "How to do an Epsom salt foot soak safely",
+ "subtitle": "A warm soak can soothe tired feet and soften rough skin. Here is how to do one, what the research says about magnesium, and who should skip it.",
+ "hero": {
+  "value": "15",
+  "label": "Minutes: about how long Cleveland Clinic suggests soaking in an Epsom salt bath",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "A simple foot soak, step by step",
+   "icon": "check",
+   "items": [
+    {"title": "Check your feet", "text": "Skip the soak with an open cut, sore or skin infection.", "icon": "eye"},
+    {"title": "Test the water", "text": "Warm, not hot. Use your elbow or a thermometer.", "icon": "thermo"},
+    {"title": "Dissolve the salt", "text": "Follow the package. Use plain magnesium sulfate.", "icon": "drop"},
+    {"title": "Keep it short", "text": "About 15 minutes or less is enough.", "icon": "clock"},
+    {"title": "Dry and moisturize", "text": "Dry between the toes. Keep cream out of those gaps.", "icon": "shield"}
+   ],
+   "note": "Cleveland Clinic, NIDDK, American Diabetes Association, AAD."
+  },
+  {
+   "type": "stats",
+   "title": "The numbers, with sources",
+   "icon": "info",
+   "items": [
+    {"value": "5-10", "label": "Minutes of warm soaking the AAD says softens a corn or callus", "icon": "clock", "tone": "blue"},
+    {"value": "1.25", "label": "Cups (about 300 g) of Epsom salt for a full bath, per Cleveland Clinic", "icon": "drop", "tone": "cyan"},
+    {"value": "1-2", "label": "Soaks a week, a common limit to avoid dry skin (Medical News Today)", "icon": "moon", "tone": "navy"},
+    {"value": "90-95", "label": "Degrees F that NIDDK calls safe for washing feet with diabetes", "icon": "thermo", "tone": "amber"}
+   ],
+   "note": "AAD (corns and calluses), Cleveland Clinic (Epsom salt bath), Medical News Today, NIDDK."
+  },
+  {
+   "type": "compare",
+   "title": "Where the relief comes from",
+   "icon": "layers",
+   "left": {
+    "title": "Likely: the warm water",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Tired feet feel soothed", "Hard skin softens before filing", "A calm routine before bed"]
+   },
+   "right": {
+    "title": "Not proven: the magnesium",
+    "icon": "alert",
+    "tone": "amber",
+    "points": ["Raising body magnesium", "Removing toxins", "Killing athlete's foot fungus"]
+   },
+   "note": "Cleveland Clinic; Gröber et al., Nutrients 2017; Medical News Today."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "The famous absorption study was never peer reviewed",
+   "text": "The often-quoted Epsom salt bath study of 19 people appeared on the Epsom Salt Council's website, not in a journal. A 2017 review in Nutrients called transdermal magnesium unproven."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Skip it or ask a clinician first if",
+   "text": "You have diabetes, numbness, poor circulation, an open wound or a skin infection. NIDDK advises people with diabetes not to soak their feet at all."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Should You Take an Epsom Salt Bath?",
+  "Gröber et al. 2017, Nutrients: Myth or Reality, Transdermal Magnesium?",
+  "NIDDK: Diabetes and Foot Problems",
+  "American Diabetes Association: 8 Tips to Protect Your Feet",
+  "American Academy of Dermatology: How to treat corns and calluses",
+  "Medical News Today: Epsom salt foot soak"
+ ]
+}

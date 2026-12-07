@@ -1,0 +1,131 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-reflexology-chart-infographic.webp",
+ "slug": "foot-reflexology-chart",
+ "kicker": "Foot reflexology chart",
+ "title": "Foot reflexology charts: the map and the evidence",
+ "subtitle": "Reflexology charts are a traditional map of the soles. See what a foot rub may do, what research has not shown, and who should be careful.",
+ "hero": {
+  "value": "23",
+  "label": "Randomized trials in a 2011 review that found no convincing proof reflexology works for any medical condition",
+  "note": "Ernst, Posadzki and Lee, Maturitas, 2011"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "A gentle foot rub at home",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Check your feet",
+     "text": "Skip cuts, blisters, sores, swelling and recent injuries.",
+     "icon": "eye"
+    },
+    {
+     "title": "Get comfortable",
+     "text": "Rest one foot across the opposite knee or on a cushion.",
+     "icon": "moon"
+    },
+    {
+     "title": "Use your thumbs",
+     "text": "Press and work up the sole from the heel to the toes.",
+     "icon": "spark"
+    },
+    {
+     "title": "Then your knuckles",
+     "text": "Use them for firmer pressure on tight spots.",
+     "icon": "layers"
+    },
+    {
+     "title": "Keep it comfortable",
+     "text": "Stop if anything hurts sharply. Lotion is optional.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Cleveland Clinic (reflexology); NIDDK."
+  },
+  {
+   "type": "stats",
+   "title": "The numbers, with sources",
+   "icon": "info",
+   "items": [
+    {
+     "value": "18",
+     "label": "Adults in a blinded test where reflexologists could not reliably spot their conditions (White, 2000)",
+     "icon": "eye",
+     "tone": "amber"
+    },
+    {
+     "value": "50",
+     "label": "Minutes in a typical reflexology session, about 25 per foot (Cleveland Clinic)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "1930s",
+     "label": "When Eunice Ingham refined the foot maps and named them reflexology (EBSCO)",
+     "icon": "info",
+     "tone": "navy"
+    },
+    {
+     "value": "15",
+     "label": "Minutes at a time, the most the HoMedics massager manual allows",
+     "icon": "clock",
+     "tone": "cyan"
+    }
+   ],
+   "note": "White et al., Complementary Therapies in Medicine 2000; Cleveland Clinic; EBSCO Research Starters; HoMedics FMS-350H manual."
+  },
+  {
+   "type": "compare",
+   "title": "What a foot rub may do, and what it has not shown",
+   "icon": "layers",
+   "left": {
+    "title": "May help",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Relaxation and stress",
+     "Mood and sleep",
+     "Tired feet at the end of the day"
+    ]
+   },
+   "right": {
+    "title": "Not shown",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Diagnosing disease",
+     "Treating organ disease",
+     "Beating a regular foot massage"
+    ]
+   },
+   "note": "Cancer Research UK; Cleveland Clinic; NCCIH; White et al. 2000."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Charts do not agree",
+   "text": "Reflexologists do not agree on every point, and no published studies show that one chart is more accurate than another (University of Minnesota; MASSAGE Magazine)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Check with a clinician first if you have",
+   "text": "Blood clots, foot ulcers, gout, a foot injury, circulation problems, diabetes with numb feet, or a pregnancy. Do not use it in place of medical care."
+  }
+ ],
+ "sources": [
+  "NCCIH: Reflexology",
+  "Ernst, Posadzki and Lee 2011, Maturitas",
+  "White et al. 2000, Complementary Therapies in Medicine",
+  "Cancer Research UK: Reflexology",
+  "Cleveland Clinic: Reflexology",
+  "University of Minnesota: Reflexology points and areas",
+  "MASSAGE Magazine: Why are there different reflexology charts?",
+  "EBSCO Research Starters: Reflexology",
+  "HoMedics FMS-350H manual; NIDDK"
+ ]
+}

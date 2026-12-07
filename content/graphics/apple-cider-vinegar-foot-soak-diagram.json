@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/apple-cider-vinegar-foot-soak-diagram.webp",
+ "slug": "apple-cider-vinegar-foot-soak",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Apple cider vinegar foot soak",
+ "title": "What a vinegar foot soak can and cannot do",
+ "subtitle": "Common uses checked against published guidance and studies. General information, not medical advice.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Use", "What the evidence says", "Source"],
+   "rows": [
+    ["Foot odor", "A listed home remedy; no trials cited", "Cleveland Clinic"],
+    ["Athlete's foot", "Lab-dish studies only; use an antifungal", "Sci Rep 2018, NHS"],
+    ["Toenail fungus", "No good evidence; treatment takes months", "NHS"],
+    ["Eczema, weak skin barrier", "No benefit; irritated 16 of 22 people", "Pediatr Dermatol 2019"],
+    ["Cuts and wounds", "Do not use; it can burn", "Poison Control"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Never:",
+   "text": "soak in undiluted vinegar, leave vinegar under a bandage, or soak with cuts or sores. With diabetes, ask a clinician first.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic (smelly feet), Yagnik et al., Scientific Reports 2018, NHS (athlete's foot; fungal nail), Luu et al., Pediatric Dermatology 2019, Poison Control, NIDDK"
+}

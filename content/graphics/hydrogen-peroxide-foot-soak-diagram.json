@@ -1,0 +1,81 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/hydrogen-peroxide-foot-soak-diagram.webp",
+ "slug": "hydrogen-peroxide-foot-soak",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Hydrogen peroxide foot soak",
+ "title": "Peroxide strengths, and what the 3% label allows",
+ "subtitle": "Drugstore 3% peroxide is the first aid strength. Its label does not cover soaking. Not medical advice.",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "bars",
+     "title": "Hydrogen peroxide strength by product",
+     "unit": "%",
+     "max": 100,
+     "items": [
+      {
+       "label": "Drugstore first aid",
+       "value": 3,
+       "text": "3%",
+       "tone": "ok"
+      },
+      {
+       "label": "Hair bleach",
+       "value": 10,
+       "text": "6-10%",
+       "tone": "warn"
+      },
+      {
+       "label": "\"Food-grade\"",
+       "value": 35,
+       "text": "35%",
+       "tone": "bad"
+      },
+      {
+       "label": "Industrial (up to)",
+       "value": 90,
+       "text": "90%",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "title": "The 3% label",
+     "left": {
+      "title": "What it says",
+      "points": [
+       "Small amount on minor cuts",
+       "1 to 3 times a day",
+       "No more than 1 week"
+      ],
+      "tone": "ok"
+     },
+     "right": {
+      "title": "Not on the label",
+      "points": [
+       "Soaking whole feet",
+       "Large areas of skin",
+       "Stronger peroxide"
+      ],
+      "tone": "bad"
+     }
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Healthy tissue:",
+   "text": "peroxide damages healthy tissue along with germs and can slow healing (Cleveland Clinic).",
+   "tone": "bad"
+  }
+ ],
+ "source": "Poison Control (hydrogen peroxide), DailyMed 3% hydrogen peroxide label, Cleveland Clinic. Hair bleach bar shows the top of its 6-10% range."
+}
