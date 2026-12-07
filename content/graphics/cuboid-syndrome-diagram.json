@@ -1,0 +1,45 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/cuboid-syndrome-diagram.webp",
+ "slug": "cuboid-syndrome",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Cuboid syndrome",
+ "title": "Cuboid syndrome showed up most in ballet dancers",
+ "subtitle": "How often it was found in three groups described in early reports",
+ "blocks": [
+  {
+   "title": "Share of each group found to have cuboid syndrome",
+   "type": "bars",
+   "unit": "%",
+   "max": 20,
+   "items": [
+    {
+     "label": "Athletes seen for foot injuries",
+     "value": 4,
+     "text": "4%",
+     "tone": "gray"
+    },
+    {
+     "label": "People with an inversion ankle sprain",
+     "value": 6.7,
+     "text": "6.7%",
+     "tone": "teal"
+    },
+    {
+     "label": "Pro ballet dancers' foot and ankle injuries",
+     "value": 17,
+     "text": "17%",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "gray",
+   "label": "Most common cause:",
+   "text": "an ankle sprain that overstretches the ligaments holding the cuboid. Repeated strain from running, ballet or basketball can also cause it."
+  }
+ ],
+ "source": "Durall, Sports Health 2011; Patterson, J Sports Sci Med 2006 (reviews of earlier studies); Cleveland Clinic (causes)"
+}

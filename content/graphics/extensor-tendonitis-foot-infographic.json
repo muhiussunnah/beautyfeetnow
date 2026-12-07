@@ -1,0 +1,86 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/extensor-tendonitis-foot-infographic.webp",
+ "slug": "extensor-tendonitis-foot",
+ "kicker": "Extensor tendonitis",
+ "title": "Extensor tendonitis in the foot at a glance",
+ "subtitle": "Irritated tendons on the top of the foot usually settle with rest, ice and looser laces. Here is what to do and what to expect.",
+ "hero": {
+  "value": "3",
+  "label": "Months: most people improve within this time when they follow self-care advice",
+  "note": "NHS Lanarkshire. Some people take up to 1 year."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care, step by step",
+   "icon": "check",
+   "items": [
+    {"title": "Rest", "text": "Stop the activity that set off the pain. Protect the foot for the first 24 to 72 hours.", "icon": "moon"},
+    {"title": "Ice", "text": "A wrapped cold pack for 15 minutes at a time, four times a day.", "icon": "drop"},
+    {"title": "Wrap and raise", "text": "An elastic bandage that is not too tight. Raise the foot above heart level.", "icon": "shield"},
+    {"title": "Loosen the laces", "text": "Loosen laces or switch shoes. Padding under the tongue may help.", "icon": "tool"},
+    {"title": "Build back slowly", "text": "Return to walking and running a little at a time. Stop if it hurts.", "icon": "clock"}
+   ],
+   "note": "Cleveland Clinic, NHS Lanarkshire and WebMD."
+  },
+  {
+   "type": "table",
+   "title": "What recovery usually looks like",
+   "icon": "clock",
+   "columns": ["When", "What to expect"],
+   "rows": [
+    ["First 24 to 72 hours", "Protect the foot and rest it"],
+    ["Within 6 weeks", "Most flare-ups settle"],
+    ["After 6 to 12 weeks", "Not better? Ask about physiotherapy"],
+    ["Within 3 months", "Most people improve"],
+    ["Up to 1 year", "Some people take this long"]
+   ],
+   "note": "NHS Lanarkshire (extensor tendinopathy)."
+  },
+  {
+   "type": "table",
+   "title": "Tendonitis or something else?",
+   "icon": "eye",
+   "columns": ["Cause", "Typical signs"],
+   "rows": [
+    ["Extensor tendonitis", "Gradual ache, worse with use and tight laces"],
+    ["Stress fracture", "Overuse pain over a foot bone that can feel the same"],
+    ["Broken bone", "Severe pain, bruising, hard to move the foot"],
+    ["Gout", "Red, hot, swollen skin, sudden severe pain near the big toe"]
+   ],
+   "note": "Cleveland Clinic and NHS. Only a clinician can tell them apart for sure."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor visit?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is a fair start",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Gradual ache after activity", "You can walk normally", "Easing after a few days"]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["You cannot walk or bear weight", "You heard a snap or pop", "Diabetes, numbness or tingling"]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Pain relievers have a limit",
+   "text": "Talk to a provider before you take over-the-counter NSAIDs such as ibuprofen for longer than 10 days (Cleveland Clinic). If you are pregnant, ask your midwife or doctor first."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Extensor Tendinitis",
+  "Cleveland Clinic: Foot Tendonitis",
+  "NHS Lanarkshire: Extensor Tendinopathy",
+  "NHS: Pain in the top of the foot",
+  "WebMD: What Is Extensor Tendonitis?"
+ ]
+}

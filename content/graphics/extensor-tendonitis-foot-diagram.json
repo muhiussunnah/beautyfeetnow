@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/extensor-tendonitis-foot-diagram.webp",
+ "slug": "extensor-tendonitis-foot",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Extensor tendonitis",
+ "title": "Extensor tendonitis builds slowly on the top of the foot",
+ "subtitle": "The usual signs, what sets it off, and who is more likely to get it",
+ "blocks": [
+  {
+   "title": "Common signs",
+   "type": "table",
+   "columns": ["Sign", "What it is like"],
+   "rows": [
+    ["Pain on top of the foot", "Builds slowly and gets worse with use"],
+    ["Pain under the laces", "Often during walking or running"],
+    ["Swelling", "Top of the foot, sometimes a bump on the tendon"],
+    ["Stiffness or warmth", "Around the sore tendon"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "compare",
+   "left": {"title": "Common triggers", "tone": "warn", "points": ["Tight shoes or laces tied too tight", "A sudden jump in walking or running", "Lots of uphill running"]},
+   "right": {"title": "Raises your risk", "tone": "gray", "points": ["Flat feet or high arches", "Age over 40, tight tendons", "Gout, arthritis, smoking"]}
+  }
+ ],
+ "source": "Cleveland Clinic (extensor tendinitis), WebMD, NHS Lanarkshire (extensor tendinopathy)"
+}

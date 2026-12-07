@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/lump-on-top-of-foot-diagram.webp",
+ "slug": "lump-on-top-of-foot",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Lump on top of foot",
+ "title": "Common lumps on the top of the foot and how they feel",
+ "subtitle": "Clues only. A doctor's exam, and sometimes a scan, tells them apart",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Lump", "How it feels", "Typical clue"],
+   "rows": [
+    ["Ganglion cyst", "Smooth, soft to firm, often moves", "Can change size; filled with fluid"],
+    ["Bone spur (tarsal boss)", "Hard, fixed to the bone", "Sore where the shoe presses"],
+    ["Lipoma", "Soft, doughy, moves", "Usually painless"],
+    ["Tendon swelling", "Bump along a tendon", "Aches with activity"],
+    ["Gout or infection", "Red, hot, swollen", "Sudden pain, or a fever"]
+   ],
+   "highlight": [0, 1]
+  },
+  {
+   "type": "callout",
+   "tone": "bad",
+   "label": "Get it checked soon:",
+   "text": "a lump that grows, is hard and does not move, is red, hot or painful, or is still there after 2 weeks."
+  }
+ ],
+ "source": "NHS (lumps, ganglion cyst, pain in the top of the foot), Cleveland Clinic, FootEducation, EFORT Open Reviews 2023"
+}

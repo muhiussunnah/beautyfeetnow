@@ -1,0 +1,84 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/lump-on-top-of-foot-infographic.webp",
+ "slug": "lump-on-top-of-foot",
+ "kicker": "Lump on top of foot",
+ "title": "A lump on top of the foot: red flags first",
+ "subtitle": "Most lumps here are harmless, such as a ganglion cyst or a bone spur. A few signs mean you should have it checked soon.",
+ "hero": {
+  "value": "80%",
+  "label": "of tumors in the foot and ankle are benign, which means not cancer",
+  "note": "EFORT Open Reviews, 2023. A new lump still needs a doctor's check."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Watch it, or get it checked?",
+   "icon": "alert",
+   "left": {
+    "title": "Usually reassuring",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Smooth and soft, and it moves", "Has not changed in size", "No redness, heat or skin change"]
+   },
+   "right": {
+    "title": "Get it checked soon",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["It is getting bigger", "Hard and does not move", "Red, hot or painful", "Still there after 2 weeks"]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Bone spur or ganglion cyst?",
+   "icon": "eye",
+   "columns": ["Clue", "Bone spur", "Ganglion cyst"],
+   "rows": [
+    ["How it feels", "Hard", "Smooth, soft to firm"],
+    ["Does it move?", "No, fixed to bone", "Often moves"],
+    ["Light test", "Solid", "Fluid may let light through"],
+    ["Best seen on", "X-ray", "Ultrasound"],
+    ["Goes away alone?", "No", "Often, over months"]
+   ],
+   "note": "FootEducation, Cleveland Clinic, NHS, EFORT Open Reviews."
+  },
+  {
+   "type": "steps",
+   "title": "Ease shoe pressure at home",
+   "icon": "shield",
+   "items": [
+    {"title": "Leave it alone", "text": "Do not try to pop or burst a cyst. It can cause infection or skin damage.", "icon": "alert"},
+    {"title": "Loosen the laces", "text": "Tie them looser over the lump, or skip the eyelets that cross it.", "icon": "tool"},
+    {"title": "Make a soft spot", "text": "Soft uppers or padding inside the shoe take pressure off the bump.", "icon": "layers"},
+    {"title": "Stiff soles for a spur", "text": "A stiff sole cuts the force through the midfoot.", "icon": "shield"},
+    {"title": "Ease the pain", "text": "Ibuprofen can help if it is safe for you. Ask a pharmacist.", "icon": "drop"}
+   ],
+   "note": "NHS (ganglion cyst), FootEducation (tarsal boss, midfoot arthritis)."
+  },
+  {
+   "type": "stats",
+   "title": "Ganglion cyst facts",
+   "icon": "info",
+   "items": [
+    {"value": "20-50", "label": "Ages when ganglion cysts are most likely (Cleveland Clinic)", "icon": "clock", "tone": "blue"},
+    {"value": "Women", "label": "get them more often than men (NHS)", "icon": "info", "tone": "cyan"},
+    {"value": "1 yr", "label": "A cyst can take several months to a year to go away on its own (NHS)", "icon": "moon", "tone": "amber"}
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Why a bone spur can come back",
+   "text": "Removing the spur alone does not treat the wear in the midfoot joint underneath, so the spur is more likely to grow back over time (FootEducation)."
+  }
+ ],
+ "sources": [
+  "NHS: Lumps",
+  "NHS: Ganglion cyst",
+  "Cleveland Clinic: Ganglion Cyst",
+  "FootEducation: Tarsal Boss (Dorsal Exostosis)",
+  "FootEducation: Midfoot Arthritis",
+  "EFORT Open Reviews 2023: Benign tumours of foot and ankle"
+ ]
+}

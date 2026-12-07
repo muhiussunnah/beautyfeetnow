@@ -1,0 +1,81 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/turf-toe-infographic.webp",
+ "slug": "turf-toe",
+ "kicker": "Turf toe",
+ "title": "Turf toe at a glance",
+ "subtitle": "A sprain of the main joint at the base of the big toe. Most cases heal without surgery when the toe is rested and kept from bending too far.",
+ "hero": {
+  "value": "<2%",
+  "label": "of turf toe injuries need surgery",
+  "note": "Gupta et al., Current Reviews in Musculoskeletal Medicine, 2023."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Who gets turf toe",
+   "icon": "info",
+   "items": [
+    {"value": "1/3", "label": "of pro football players report having had turf toe (Yale Medicine)", "icon": "layers", "tone": "blue"},
+    {"value": ">80%", "label": "of those injuries happen on artificial turf (Yale Medicine)", "icon": "percent", "tone": "cyan"},
+    {"value": ">90°", "label": "Upward bend at the big toe joint that can cause it (MSD Manual)", "icon": "alert", "tone": "amber"}
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Home care for a mild sprain",
+   "icon": "check",
+   "items": [
+    {"title": "Rest", "text": "Stay off the foot for days or weeks, depending on the grade.", "icon": "moon"},
+    {"title": "Ice and raise it", "text": "A cold pack for about 20 minutes every few hours, foot above the heart.", "icon": "drop"},
+    {"title": "Tape the toe", "text": "Tape the big toe to the next toe to limit its motion.", "icon": "tool"},
+    {"title": "Stiffen the shoe", "text": "A stiff-soled or rocker shoe, or a stiff insert, keeps the toe from bending.", "icon": "shield"},
+    {"title": "Ease the pain", "text": "Ibuprofen or acetaminophen, after checking with a provider.", "icon": "check"}
+   ],
+   "note": "Cleveland Clinic, MSD Manual and Henry Ford Health."
+  },
+  {
+   "type": "table",
+   "title": "Recovery time differs by source",
+   "icon": "clock",
+   "columns": ["Grade", "Cleveland Clinic", "Henry Ford Health"],
+   "rows": [
+    ["Grade 1", "Within about a week", "2 to 3 weeks"],
+    ["Grade 2", "2 to 3 weeks", "4 to 6 weeks in a splint or boot"],
+    ["Grade 3", "2 to 6 months", "About 3 months after surgery"]
+   ],
+   "note": "Times depend on the grade, your age, your sport and your health."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor visit?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is a fair start",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Mild soreness at the big toe", "You can walk normally", "Little or no swelling"]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["You heard or felt a pop", "You cannot bear weight", "The toe looks out of place"]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Shoes that bend too easily raise the risk",
+   "text": "Football and soccer players should avoid shoes that are too flexible in the toe area (Cleveland Clinic). Flexible rubber soles are a known risk factor (Yale Medicine)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Turf Toe",
+  "MSD Manual Professional: First MTP Joint Sprain",
+  "Yale Medicine: Turf Toe",
+  "Henry Ford Health: All About Turf Toe",
+  "Gupta et al., Current Reviews in Musculoskeletal Medicine 2023"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/cuboid-syndrome-infographic.webp",
+ "slug": "cuboid-syndrome",
+ "kicker": "Cuboid syndrome",
+ "title": "Cuboid syndrome at a glance",
+ "subtitle": "The cuboid is a small bone on the outer edge of the midfoot. When it slips slightly out of line, the outside of the foot hurts. A trained clinician can usually ease it back.",
+ "hero": {
+  "value": "1‑2",
+  "label": "Manipulations often enough when symptoms have lasted about a week",
+  "note": "Patterson 2006 review of small case reports. Longer cases can need more."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Outside-of-foot pain: what else could it be?",
+   "icon": "eye",
+   "columns": [
+    "Problem",
+    "Typical signs"
+   ],
+   "rows": [
+    [
+     "Cuboid syndrome",
+     "Pain over the outer midfoot, worse when you push off"
+    ],
+    [
+     "Peroneal tendonitis",
+     "Pain along the tendon on the outer ankle, worse with activity"
+    ],
+    [
+     "Fifth metatarsal fracture",
+     "Pain, swelling and bruising on the outer foot, trouble walking"
+    ],
+    [
+     "Ankle sprain",
+     "Often comes first; cuboid pain can linger after the ankle heals"
+    ]
+   ],
+   "note": "Cleveland Clinic and Durall 2011. An X-ray helps rule out a fracture."
+  },
+  {
+   "type": "steps",
+   "title": "How a clinician usually treats it",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rule out a break",
+     "text": "An exam, and often an X-ray, checks for a fracture first.",
+     "icon": "eye"
+    },
+    {
+     "title": "Ease the cuboid back",
+     "text": "A trained clinician uses a quick move called the cuboid whip or squeeze.",
+     "icon": "tool"
+    },
+    {
+     "title": "Calm it down",
+     "text": "Rest, ice, compression and elevation ease pain and swelling.",
+     "icon": "drop"
+    },
+    {
+     "title": "Hold off on running",
+     "text": "Avoid hard weight-bearing such as running for several days.",
+     "icon": "clock"
+    },
+    {
+     "title": "Support the foot",
+     "text": "Taping, a cuboid pad or orthotics may help stop it coming back.",
+     "icon": "layers"
+    }
+   ],
+   "note": "Cleveland Clinic, Durall 2011 and Patterson 2006."
+  },
+  {
+   "type": "stats",
+   "title": "What the reviews report",
+   "icon": "info",
+   "items": [
+    {
+     "value": "80%",
+     "label": "of patients in one early series had pronated feet",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "24 h",
+     "label": "Many people get back to daily activities within a day of a successful manipulation",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "6 mo",
+     "label": "Cases that lasted over 6 months may take up to 6 months to settle",
+     "icon": "moon",
+     "tone": "amber"
+    }
+   ],
+   "note": "Durall 2011 and Patterson 2006. Most data come from small case reports."
+  },
+  {
+   "type": "compare",
+   "title": "Rest at home or see a clinician?",
+   "icon": "alert",
+   "left": {
+    "title": "Rest is a fair start",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Mild ache after activity",
+     "You can walk normally",
+     "Easing after a few days of rest"
+    ]
+   },
+   "right": {
+    "title": "See a clinician",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "You cannot walk or move the foot",
+     "Pain lasts after an ankle roll",
+     "Swelling, bruising or numbness"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Never try to pop it back yourself",
+   "text": "Cleveland Clinic warns never to try the cuboid whip or squeeze on yourself, or to let an untrained person do it."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Cuboid Syndrome",
+  "Durall, Sports Health 2011: Examination and Treatment of Cuboid Syndrome",
+  "Patterson, J Sports Sci Med 2006: Cuboid Syndrome, a Review of the Literature",
+  "Cleveland Clinic: Peroneal Tendonitis",
+  "Cleveland Clinic: Fifth Metatarsal Fracture"
+ ]
+}

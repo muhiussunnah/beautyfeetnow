@@ -1,0 +1,29 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/turf-toe-diagram.webp",
+ "slug": "turf-toe",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Turf toe",
+ "title": "Turf toe grades and typical time away from sport",
+ "subtitle": "Athletes in a 2023 review; everyday recovery can take longer",
+ "blocks": [
+  {"row": [
+   {"title": "The three grades", "type": "table",
+    "columns": ["Grade", "What happens to the joint"],
+    "rows": [
+     ["Grade 1", "Soft tissue stretched, not torn"],
+     ["Grade 2", "Soft tissue partly torn"],
+     ["Grade 3", "Complete tear, joint may dislocate"]
+    ], "highlight": [0]},
+   {"title": "Typical time before return to play", "type": "bars", "unit": " days", "max": 56,
+    "items": [
+     {"label": "Grade 1", "value": 5, "text": "3-5 days", "tone": "ok"},
+     {"label": "Grade 2", "value": 28, "text": "2-4 weeks", "tone": "warn"},
+     {"label": "Grade 3", "value": 42, "text": "4-6+ weeks", "tone": "bad"}
+    ]}
+  ], "widths": [1, 1]},
+  {"type": "callout", "tone": "ok", "label": "Good to know:", "text": "grade 1 and 2 sprains usually get better with care you can do at home."}
+ ],
+ "source": "Cleveland Clinic (grades, home care); Gupta et al., Current Reviews in Musculoskeletal Medicine 2023 (return to play)"
+}
