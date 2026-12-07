@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/rash-on-feet-diagram.webp",
+ "slug": "rash-on-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Rash on feet",
+ "title": "5 common foot rashes and the first step for each",
+ "subtitle": "Key clues and first steps from AAD, NHS, CDC and FDA guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Cause",
+    "Key clue",
+    "First step"
+   ],
+   "rows": [
+    [
+     "Athlete's foot",
+     "Itchy, peeling skin that starts between the toes",
+     "OTC antifungal for 4 weeks (FDA label)"
+    ],
+    [
+     "Contact dermatitis",
+     "Starts hours or days after a new trigger",
+     "Find and avoid the trigger (AAD)"
+    ],
+    [
+     "Dyshidrotic eczema",
+     "Tiny, very itchy blisters on soles or toes",
+     "Do not burst them; see a GP (NHS)"
+    ],
+    [
+     "Hand, foot and mouth",
+     "Red spots on soles, fever, mouth sores",
+     "Most recover in 7 to 10 days (CDC)"
+    ],
+    [
+     "Cellulitis",
+     "Painful, hot, swollen skin",
+     "Urgent medical care (NHS)"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Get help fast:",
+   "text": "a hot, swollen, painful foot (possible cellulitis), or fever and a rash after a tick bite (NHS, CDC).",
+   "tone": "bad"
+  }
+ ],
+ "source": "AAD (athlete's foot, contact dermatitis), NHS (pompholyx, cellulitis), CDC (hand, foot and mouth disease), FDA 21 CFR 333.250"
+}

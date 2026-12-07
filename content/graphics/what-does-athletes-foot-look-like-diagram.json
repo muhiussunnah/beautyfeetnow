@@ -1,0 +1,75 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/what-does-athletes-foot-look-like-diagram.webp",
+ "slug": "what-does-athletes-foot-look-like",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "What athlete's foot looks like",
+ "title": "The 4 types of athlete's foot and where each shows",
+ "subtitle": "How each type looks, from Cleveland Clinic and Merck Manual guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Type",
+    "Where it shows",
+    "What it looks like"
+   ],
+   "rows": [
+    [
+     "Toe web (most common)",
+     "Between the toes, usually 4th and 5th",
+     "Cracked, peeling, flaky or white, soggy skin"
+    ],
+    [
+     "Moccasin",
+     "Soles, heels, edges of the feet",
+     "Sore at first, then thick, scaly, cracked skin"
+    ],
+    [
+     "Vesicular",
+     "Usually the soles",
+     "Small bumps or fluid-filled blisters"
+    ],
+    [
+     "Ulcerative (rarest)",
+     "Between the toes, sometimes soles",
+     "Open sores with soggy, scaly edges"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "row": [
+    {
+     "type": "stats",
+     "items": [
+      {
+       "value": "70%",
+       "label": "get it at some point in life",
+       "tone": "teal"
+      },
+      {
+       "value": "1-8 wk",
+       "label": "to clear with proper treatment",
+       "tone": "ok"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "label": "Skin tone:",
+     "text": "skin may look red, purple, gray or white (Cleveland Clinic). Redness may be harder to see on brown or black skin (NHS).",
+     "tone": "warn"
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  }
+ ],
+ "source": "Cleveland Clinic (athlete's foot), Merck Manual (tinea pedis), NHS (athlete's foot)"
+}

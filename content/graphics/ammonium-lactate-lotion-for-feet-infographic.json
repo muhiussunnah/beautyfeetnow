@@ -1,0 +1,131 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ammonium-lactate-lotion-for-feet-infographic.webp",
+ "slug": "ammonium-lactate-lotion-for-feet",
+ "kicker": "Ammonium lactate lotion",
+ "title": "How to use ammonium lactate lotion on your feet",
+ "subtitle": "A lactic acid moisturizer for dry, scaly and rough feet. Use it on unbroken skin, keep it out of the sun, and give it time.",
+ "hero": {
+  "value": "12%",
+  "label": "Lactic acid, formulated as ammonium lactate, in the prescription lotion",
+  "note": "DailyMed label"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How to apply it",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Wash your hands",
+     "text": "Start with clean hands and clean, dry skin.",
+     "icon": "drop"
+    },
+    {
+     "title": "Shake and apply",
+     "text": "Use just enough to cover the dry, rough areas.",
+     "icon": "layers"
+    },
+    {
+     "title": "Rub it in well",
+     "text": "Twice a day, or as your doctor directs.",
+     "icon": "clock"
+    },
+    {
+     "title": "Skip broken skin",
+     "text": "Keep it off cuts, cracks and scrapes.",
+     "icon": "shield"
+    },
+    {
+     "title": "Cover up outdoors",
+     "text": "Limit sun on treated skin.",
+     "icon": "sun"
+    }
+   ],
+   "note": "DailyMed 12% label; Cleveland Clinic."
+  },
+  {
+   "type": "table",
+   "title": "Ammonium lactate, urea or salicylic acid?",
+   "icon": "layers",
+   "columns": [
+    "Ingredient",
+    "Best fit on the feet"
+   ],
+   "rows": [
+    [
+     "Ammonium lactate",
+     "Dry, scaly soles and rough heels"
+    ],
+    [
+     "Urea",
+     "Dry, cracked heels (AAD suggests 10% to 25%)"
+    ],
+    [
+     "Salicylic acid",
+     "Hard corns and calluses"
+    ]
+   ],
+   "note": "All three soften corns and calluses (AAD). One small 2002 trial found 40% urea worked faster."
+  },
+  {
+   "type": "compare",
+   "title": "Good fit, or ask a doctor first?",
+   "icon": "alert",
+   "left": {
+    "title": "A good fit",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Dry, scaly soles",
+     "Rough heels with no open cracks",
+     "Calluses between gentle filing"
+    ]
+   },
+   "right": {
+    "title": "Ask a doctor first",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes, numbness or poor circulation",
+     "Raw, bleeding or infected cracks",
+     "Itchy peeling between the toes"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1 in 30",
+     "label": "People with dry skin who had brief stinging in the label studies",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "4 wk",
+     "label": "No better by then? Contact your care team",
+     "icon": "clock",
+     "tone": "blue"
+    }
+   ],
+   "note": "DailyMed 12% label; Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "sun",
+   "tone": "amber",
+   "title": "Sun alert for lactic acid",
+   "text": "For alpha hydroxy acids, the FDA advises sunscreen, protective clothing and limited sun while you use the product and for a week afterward."
+  }
+ ],
+ "sources": [
+  "DailyMed: Ammonium Lactate Lotion 12% label",
+  "Cleveland Clinic: Ammonium Lactate Skin Cream",
+  "American Academy of Dermatology",
+  "FDA: Alpha Hydroxy Acids",
+  "Ademola et al., Am J Clin Dermatol 2002"
+ ]
+}

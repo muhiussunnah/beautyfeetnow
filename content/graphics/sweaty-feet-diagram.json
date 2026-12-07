@@ -1,0 +1,54 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/sweaty-feet-diagram.webp",
+ "slug": "sweaty-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Sweaty feet",
+ "title": "Primary or secondary: two kinds of sweaty feet",
+ "subtitle": "How the common type differs from sweating caused by an illness or a medicine. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "3%",
+     "label": "of US adults aged 20 to 60 have hyperhidrosis (Cleveland Clinic estimate)",
+     "tone": "teal"
+    },
+    {
+     "value": "<25",
+     "label": "years old: primary hyperhidrosis tends to start before this age (Cleveland Clinic)",
+     "tone": "ok"
+    },
+    {
+     "value": "6 mo",
+     "label": "of sweating is part of the diagnostic criteria (Cleveland Clinic)",
+     "tone": "gray"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Primary (most common)",
+    "tone": "ok",
+    "points": [
+     "One or two areas, such as soles and palms",
+     "Starts in childhood or the teen years",
+     "Can run in families"
+    ]
+   },
+   "right": {
+    "title": "Secondary: see a doctor",
+    "tone": "bad",
+    "points": [
+     "Usually sweating over most of the body",
+     "Can happen during sleep",
+     "Caused by an illness or a medicine"
+    ]
+   }
+  }
+ ],
+ "source": "Cleveland Clinic (hyperhidrosis), American Academy of Dermatology (hyperhidrosis signs and symptoms)"
+}

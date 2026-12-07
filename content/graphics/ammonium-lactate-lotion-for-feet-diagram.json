@@ -1,0 +1,27 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ammonium-lactate-lotion-for-feet-diagram.webp",
+ "slug": "ammonium-lactate-lotion-for-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Ammonium lactate lotion",
+ "title": "What the 12% ammonium lactate label says",
+ "subtitle": "Strength, dosing and side effects from the prescription lotion label on DailyMed",
+ "blocks": [
+  {"row": [
+   {"type": "stats", "title": "The label at a glance", "items": [
+    {"value": "12%", "label": "lactic acid, as ammonium lactate", "tone": "teal"},
+    {"value": "2x", "label": "a day, or as a doctor directs", "tone": "ok"},
+    {"value": "4.5-5.5", "label": "lotion pH", "tone": "gray"}
+   ]},
+   {"type": "bars", "title": "Side effects in the dry-skin studies", "unit": "%", "max": 4, "items": [
+    {"label": "Stinging (brief)", "value": 3.3, "text": "1 in 30", "tone": "warn"},
+    {"label": "Burning", "value": 3.3, "text": "1 in 30", "tone": "warn"},
+    {"label": "Redness", "value": 2.0, "text": "1 in 50", "tone": "teal"},
+    {"label": "Peeling", "value": 1.7, "text": "1 in 60", "tone": "teal"}
+   ]}
+  ], "widths": [1, 1]},
+  {"type": "callout", "label": "Use with care:", "text": "it can sting on cracked or scraped skin, and treated skin should be kept out of the sun.", "tone": "bad"}
+ ],
+ "source": "DailyMed, Ammonium Lactate Lotion 12% label (Rx). Bar lengths: 1 in 30 = 3.3%, 1 in 50 = 2%, 1 in 60 = 1.7% (our arithmetic)"
+}

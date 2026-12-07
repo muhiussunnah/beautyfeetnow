@@ -1,0 +1,152 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/rash-on-feet-infographic.webp",
+ "slug": "rash-on-feet",
+ "kicker": "Rash on feet",
+ "title": "Rash on your feet? Where it is gives a clue",
+ "subtitle": "Many foot rashes look alike. Use where the rash sits and what came with it to narrow it down, then treat the cause.",
+ "hero": {
+  "value": "15k+",
+  "label": "Things that touch our skin and can cause an allergic skin reaction",
+  "note": "American Academy of Dermatology"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Where is the rash?",
+   "icon": "eye",
+   "columns": [
+    "Where",
+    "Possible causes"
+   ],
+   "rows": [
+    [
+     "Between the toes",
+     "Athlete's foot, erythrasma"
+    ],
+    [
+     "Soles, tiny itchy blisters",
+     "Dyshidrotic eczema, athlete's foot"
+    ],
+    [
+     "Soles, brown and yellow spots",
+     "Psoriasis"
+    ],
+    [
+     "Soles and palms, with fever",
+     "Hand, foot and mouth disease"
+    ],
+    [
+     "Soles of a baby, very itchy",
+     "Scabies"
+    ]
+   ],
+   "note": "AAD, NHS, CDC, Merck Manual. Not a diagnosis: a doctor can confirm the cause."
+  },
+  {
+   "type": "steps",
+   "title": "Home care while you find the cause",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Stop anything new",
+     "text": "New shoes, socks, soaps or lotions can trigger a reaction.",
+     "icon": "alert"
+    },
+    {
+     "title": "Wash and pat dry",
+     "text": "Dry well between the toes.",
+     "icon": "drop"
+    },
+    {
+     "title": "Leave blisters alone",
+     "text": "Do not scratch or burst them.",
+     "icon": "shield"
+    },
+    {
+     "title": "Match the treatment",
+     "text": "Antifungals are for athlete's foot only.",
+     "icon": "check"
+    },
+    {
+     "title": "Moisturize once healed",
+     "text": "Use a plain, unscented emollient on dry, cracked skin.",
+     "icon": "layers"
+    }
+   ],
+   "note": "AAD, NHS, CDC, FDA 21 CFR 333.250."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {
+     "value": "4 wk",
+     "label": "Daily use that OTC antifungal labels direct for athlete's foot",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "3-4 wk",
+     "label": "For dyshidrotic eczema blisters to clear",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "7-10 d",
+     "label": "For most people to recover from hand, foot and mouth disease",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "2-4 d",
+     "label": "From fever to rash in spotted fever",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ],
+   "note": "FDA 21 CFR 333.250; AAD; CDC (hand, foot and mouth disease; Rocky Mountain spotted fever)."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or urgent care?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care first",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Itchy, peeling toe webs",
+     "A mild rash after new shoes",
+     "Feeling well otherwise"
+    ]
+   },
+   "right": {
+    "title": "Get help fast",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Hot, swollen, painful skin",
+     "Fever and a rash after a tick bite",
+     "Pus or a yellow-brown crust"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Diabetes changes the rules",
+   "text": "With diabetes, call your provider right away about skin that turns red, warm or painful, and keep cream out from between the toes (NIDDK)."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology",
+  "NHS: Contact dermatitis; Pompholyx; Psoriasis; Cellulitis",
+  "CDC: Hand, foot and mouth disease; Scabies; Rocky Mountain spotted fever",
+  "Merck Manual: Tinea Pedis; Erythrasma",
+  "FDA, 21 CFR 333.250",
+  "NIDDK: Diabetes and Foot Problems"
+ ]
+}

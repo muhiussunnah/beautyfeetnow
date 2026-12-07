@@ -1,0 +1,152 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/what-does-athletes-foot-look-like-infographic.webp",
+ "slug": "what-does-athletes-foot-look-like",
+ "kicker": "What athlete's foot looks like",
+ "title": "How to spot athlete's foot, and what to do next",
+ "subtitle": "Athlete's foot is a common fungal infection. Know the signs, rule out look-alikes, and treat it for long enough.",
+ "hero": {
+  "value": "70%",
+  "label": "Of people will have athlete's foot at some point in their lives",
+  "note": "Cleveland Clinic estimate"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Signs to look for",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Between the toes",
+     "text": "Itchy white patches, often between the 4th and 5th toes.",
+     "icon": "eye"
+    },
+    {
+     "title": "Peeling or cracking",
+     "text": "Flaky, cracked skin between the toes or on the side of the foot.",
+     "icon": "layers"
+    },
+    {
+     "title": "Scaly soles",
+     "text": "Dry, thick, cracked skin on the soles and heels can be the moccasin type.",
+     "icon": "info"
+    },
+    {
+     "title": "Blisters",
+     "text": "Small fluid-filled blisters, usually on the soles.",
+     "icon": "drop"
+    },
+    {
+     "title": "Itch, sting or burn",
+     "text": "The rash often itches, stings or burns, and may smell.",
+     "icon": "alert"
+    }
+   ],
+   "note": "NHS, Cleveland Clinic, MedlinePlus, AAD."
+  },
+  {
+   "type": "table",
+   "title": "Athlete's foot or a look-alike?",
+   "icon": "layers",
+   "columns": [
+    "Condition",
+    "Clue"
+   ],
+   "rows": [
+    [
+     "Dyshidrotic eczema",
+     "Tiny, very itchy blisters that clear in 3 to 4 weeks, then peel (AAD)"
+    ],
+    [
+     "Contact dermatitis",
+     "Can follow contact with shoe rubber, glue or leather (Merck Manual)"
+    ],
+    [
+     "Psoriasis on the feet",
+     "Red, swollen skin with pus-filled bumps that are not an infection (AAD)"
+    ],
+    [
+     "Plain dry skin",
+     "Rough, flaky soles that improve with a daily moisturizer"
+    ],
+    [
+     "Erythrasma",
+     "Bacterial; glows coral-red under a Wood's lamp (Merck Manual)"
+    ]
+   ],
+   "note": "Only a doctor can confirm the cause, often with a quick skin scraping."
+  },
+  {
+   "type": "stats",
+   "title": "OTC antifungal ingredients in FDA rules",
+   "icon": "law",
+   "items": [
+    {
+     "value": "1%",
+     "label": "Clotrimazole",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "2%",
+     "label": "Miconazole nitrate",
+     "icon": "percent",
+     "tone": "cyan"
+    },
+    {
+     "value": "1%",
+     "label": "Tolnaftate",
+     "icon": "percent",
+     "tone": "navy"
+    },
+    {
+     "value": "10-25%",
+     "label": "Undecylenic acid and its salts",
+     "icon": "percent",
+     "tone": "green"
+    }
+   ],
+   "note": "21 CFR 333.210. Terbinafine is also sold OTC (Cleveland Clinic). Labels: thin layer twice a day for 4 weeks."
+  },
+  {
+   "type": "compare",
+   "title": "Treat it at home or see a doctor?",
+   "icon": "alert",
+   "left": {
+    "title": "Try home care first",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Mild itch and peeling between the toes",
+     "No diabetes, healthy immune system",
+     "Improving with an OTC antifungal"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "No better within 4 weeks",
+     "Warm, swollen foot, pus or fever",
+     "Diabetes or a weak immune system"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "clock",
+   "tone": "amber",
+   "title": "Do not stop too soon",
+   "text": "Keep using the antifungal for 1 to 2 weeks after the skin clears (MedlinePlus). Stopping early can let it come back (Cleveland Clinic)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Athlete's Foot (Tinea Pedis)",
+  "NHS: Athlete's foot",
+  "MedlinePlus: Athlete's foot",
+  "American Academy of Dermatology",
+  "Merck Manual: Tinea Pedis; Erythrasma",
+  "FDA, 21 CFR 333.210 and 333.250"
+ ]
+}

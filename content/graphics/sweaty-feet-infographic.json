@@ -1,0 +1,147 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/sweaty-feet-infographic.webp",
+ "slug": "sweaty-feet",
+ "kicker": "Sweaty feet",
+ "title": "How to stop sweaty feet, step by step",
+ "subtitle": "Plantar hyperhidrosis is common and treatable. Start at home, then move up to medical treatments if you need them.",
+ "hero": {
+  "value": "5%",
+  "label": "Nearly this share of the world's population has excessive sweating",
+  "note": "International Hyperhidrosis Society"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Start at home",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Moisture-wicking socks",
+     "text": "Bamboo or socks labeled moisture-wicking. Change them often.",
+     "icon": "drop"
+    },
+    {
+     "title": "Rotate your shoes",
+     "text": "Skip the same pair two days in a row so each pair dries.",
+     "icon": "clock"
+    },
+    {
+     "title": "Breathable shoes",
+     "text": "Leather and natural materials. Enclosed boots can add sweat.",
+     "icon": "shield"
+    },
+    {
+     "title": "Insoles and powder",
+     "text": "Absorbent insoles and foot powder help keep feet drier.",
+     "icon": "layers"
+    },
+    {
+     "title": "Antiperspirant at bedtime",
+     "text": "On completely dry feet, nightly until sweating is under control.",
+     "icon": "moon"
+    }
+   ],
+   "note": "AAD, NHS, International Hyperhidrosis Society."
+  },
+  {
+   "type": "table",
+   "title": "If home care is not enough",
+   "icon": "layers",
+   "columns": [
+    "Treatment",
+    "What to expect"
+   ],
+   "rows": [
+    [
+     "Prescription antiperspirant",
+     "Control within a few weeks, then 1 to 2 times a week"
+    ],
+    [
+     "Iontophoresis",
+     "Tap water and a mild current; FDA-cleared for hands and feet"
+    ],
+    [
+     "Botox",
+     "Less sweat in 7 to 10 days; lasts 3 to 6 months on the feet"
+    ],
+    [
+     "Tablets",
+     "Work on the whole body; dry mouth is common"
+    ]
+   ],
+   "note": "American Academy of Dermatology. A dermatologist picks the right option for you."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {
+     "value": "15%",
+     "label": "Most aluminum chloride allowed in OTC antiperspirant solutions",
+     "icon": "law",
+     "tone": "blue"
+    },
+    {
+     "value": "20-30",
+     "label": "Minutes per early iontophoresis session",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "5-10",
+     "label": "Iontophoresis treatments before results usually show",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "3-6",
+     "label": "Months Botox usually lasts on the feet",
+     "icon": "spark",
+     "tone": "navy"
+    }
+   ],
+   "note": "FDA, 21 CFR 350.10; American Academy of Dermatology."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or see a doctor?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care first",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Sweaty soles and palms since your teens",
+     "No sweating at night",
+     "Getting better with home steps"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Night sweats or sweating all over",
+     "New sweating after a new medicine",
+     "Pus, swelling or pain on the feet"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Surgery is not a foot treatment",
+   "text": "The International Hyperhidrosis Society says ETS surgery is not recommended for sweaty feet, not even as a last resort."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: Hyperhidrosis",
+  "International Hyperhidrosis Society",
+  "NHS: Excessive sweating",
+  "Cleveland Clinic: Hyperhidrosis",
+  "FDA, 21 CFR 350.10"
+ ]
+}
