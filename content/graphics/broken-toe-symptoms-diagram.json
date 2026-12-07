@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/broken-toe-symptoms-diagram.webp",
+ "slug": "broken-toe-symptoms",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Broken toe symptoms",
+ "title": "What a hurt toe looks like, and what to do",
+ "subtitle": "Four of these six signs need emergency care",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["What you see", "What it may mean", "What to do"],
+   "rows": [
+    ["Swelling and bruising, toe straight", "Bruise, sprain or simple break", "Home care; doctor if no better by day 5"],
+    ["Dark toenail after a knock", "Blood trapped under the nail", "See a doctor if very painful"],
+    ["Toe crooked or pointing the wrong way", "Displaced break or dislocation", "Emergency care"],
+    ["Open wound or bone through the skin", "Open fracture", "Emergency care"],
+    ["Numb, tingling, pale or cold toe", "Nerve or blood flow problem", "Emergency care"],
+    ["Big toe swollen and bruised", "Possible big toe fracture", "Emergency care"]
+   ],
+   "highlight": [2, 3, 4, 5]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes:",
+   "text": "See a doctor about any toe injury, even one that looks mild.",
+   "tone": "warn"
+  }
+ ],
+ "source": "NHS (broken toe), Cleveland Clinic (broken toe, stubbed toe), MedlinePlus (broken toe, broken bone), Merck Manual"
+}

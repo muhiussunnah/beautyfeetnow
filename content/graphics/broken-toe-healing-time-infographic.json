@@ -1,0 +1,86 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/broken-toe-healing-time-infographic.webp",
+ "slug": "broken-toe-healing-time",
+ "kicker": "Broken toe healing time",
+ "title": "Healing a broken toe, week by week",
+ "subtitle": "Tape a smaller toe, wear a stiff-soled shoe and build up slowly. Some breaks need a doctor's care instead.",
+ "hero": {
+  "value": "6",
+  "label": "weeks: most broken toes heal within 4 to 6 weeks",
+  "note": "NHS, MedlinePlus"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How to buddy tape a smaller toe",
+   "icon": "tool",
+   "items": [
+    {"title": "Pad", "text": "Put cotton wool or gauze between the hurt toe and its neighbor.", "icon": "layers"},
+    {"title": "Tape", "text": "Tape 1/2 to 1 inch wide around both toes. Not tight, not over the joints.", "icon": "tool"},
+    {"title": "Check", "text": "The tip of the toe should keep its normal color and feeling.", "icon": "eye"},
+    {"title": "Change", "text": "Fresh cotton every day; new tape if it gets wet.", "icon": "drop"},
+    {"title": "Keep it up", "text": "Usually 2 to 3 weeks, or as long as your doctor advises.", "icon": "clock"}
+   ],
+   "note": "NHS, MedlinePlus, Merck Manual."
+  },
+  {
+   "type": "compare",
+   "title": "Tape at home, or see a doctor first?",
+   "icon": "alert",
+   "left": {
+    "title": "Home taping can be fine",
+    "icon": "check",
+    "tone": "green",
+    "points": ["A smaller toe", "The toe is straight", "No wound", "An adult without diabetes"]
+   },
+   "right": {
+    "title": "Do not tape; see a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["The big toe", "A toe at an odd angle", "An open wound", "A child's toe", "Diabetes, numbness or poor circulation"]
+   },
+   "note": "NHS, Merck Manual. Tight tape can cut off blood flow."
+  },
+  {
+   "type": "bars",
+   "title": "Recovery milestones, in weeks",
+   "icon": "clock",
+   "unit": " wk",
+   "max": 12,
+   "items": [
+    {"label": "Much less pain", "value": 4, "text": "4 wk", "tone": "green"},
+    {"label": "Walking normally", "value": 8, "text": "8 wk", "tone": "blue"},
+    {"label": "Running and jumping", "value": 12, "text": "12 wk", "tone": "navy"}
+   ],
+   "note": "Dominic King, DO, Cleveland Clinic. Your own timeline depends on the break."
+  },
+  {
+   "type": "table",
+   "title": "Which shoe, when",
+   "icon": "shield",
+   "columns": ["Stage", "Shoe"],
+   "rows": [
+    ["While the toe is swollen", "Stiff-bottomed shoe, or the post-op shoe or boot you are given"],
+    ["Once swelling goes down", "Solid, stable shoe"],
+    ["Back to sport", "The right shoe for the sport"],
+    ["Throughout", "No tight or pointed shoes"]
+   ],
+   "note": "Cleveland Clinic, MedlinePlus, NHS. The NHS advises no football, rugby or hockey for 6 weeks, or until pain eases."
+  },
+  {
+   "type": "fact",
+   "title": "See a doctor if",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Pain and swelling are not easing 5 days after the injury, it still hurts to walk at 6 weeks, or you get a fever, red streaks, numbness or a more crooked toe."
+  }
+ ],
+ "sources": [
+  "NHS: Broken toe",
+  "MedlinePlus: Broken toe self-care",
+  "Cleveland Clinic: Broken toe; Health Essentials (Dominic King, DO)",
+  "Merck Manual: How to buddy-tape toes",
+  "American Family Physician: foot fractures, 2016"
+ ]
+}

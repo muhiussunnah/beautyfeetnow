@@ -1,0 +1,148 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/broken-toe-symptoms-infographic.webp",
+ "slug": "broken-toe-symptoms",
+ "kicker": "Broken toe symptoms",
+ "title": "Is your toe broken, or just stubbed?",
+ "subtitle": "Pain, swelling and bruising come with all toe injuries. Time, shape and red flags tell them apart.",
+ "hero": {
+  "value": "2",
+  "label": "hours or less: a stubbed toe that stops hurting within an hour or two, and lets you walk without limping, is probably not broken",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Stubbed or broken?",
+   "icon": "eye",
+   "left": {
+    "title": "Probably stubbed",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Pain fades in an hour or two",
+     "You walk without limping",
+     "Toe looks straight"
+    ]
+   },
+   "right": {
+    "title": "May be broken",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Severe pain, worse when the toe moves",
+     "Pain lasts more than a day or two",
+     "Hard to walk or bear weight",
+     "Toe crooked or nail bed hurt"
+    ]
+   },
+   "note": "Cleveland Clinic (stubbed toe)."
+  },
+  {
+   "type": "stats",
+   "title": "Toe fracture facts",
+   "icon": "info",
+   "items": [
+    {
+     "value": "2x",
+     "label": "How much more often the smaller toes break than the big toe",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "95%",
+     "label": "Toe fractures in one series with minimal shift; all treated without surgery",
+     "icon": "percent",
+     "tone": "green"
+    },
+    {
+     "value": "2-4",
+     "label": "Weeks an X-ray can miss a stress fracture",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "4-6",
+     "label": "Weeks most broken toes take to heal",
+     "icon": "clock",
+     "tone": "cyan"
+    }
+   ],
+   "note": "American Family Physician 2016 (2x; 95% of 339 fractures), AFP 2003 (2 to 4 weeks), NHS (4 to 6 weeks)."
+  },
+  {
+   "type": "table",
+   "title": "Will you need an X-ray?",
+   "icon": "eye",
+   "columns": [
+    "Situation",
+    "X-ray"
+   ],
+   "rows": [
+    [
+     "Big toe hurt",
+     "Likely"
+    ],
+    [
+     "Toe crooked or twisted",
+     "Likely"
+    ],
+    [
+     "Wound near the injury",
+     "Likely"
+    ],
+    [
+     "Pain not easing by day 5",
+     "Your doctor may order one"
+    ],
+    [
+     "Smaller toe, straight, no wound",
+     "Often not needed"
+    ]
+   ],
+   "note": "American Family Physician, Cleveland Clinic, NHS, Merck Manual. Your doctor decides."
+  },
+  {
+   "type": "steps",
+   "title": "First aid for a hurt smaller toe",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest and raise",
+     "text": "Keep the foot up while it is swollen.",
+     "icon": "moon"
+    },
+    {
+     "title": "Ice",
+     "text": "Wrapped ice pack, up to 20 minutes every few hours for the first few days.",
+     "icon": "drop"
+    },
+    {
+     "title": "Stiff-soled shoes",
+     "text": "Wide, flat shoes with stiff soles. No tight or pointed shoes.",
+     "icon": "shield"
+    },
+    {
+     "title": "Buddy tape",
+     "text": "Cotton or gauze between the toes, then tape. Never the big toe.",
+     "icon": "tool"
+    }
+   ],
+   "note": "NHS. With diabetes, numbness or poor circulation, see a clinician before taping."
+  },
+  {
+   "type": "fact",
+   "title": "Go to the emergency room if",
+   "icon": "alert",
+   "tone": "red",
+   "text": "There is an open wound or bone through the skin, the toe points at an odd angle, the big toe is hurt, the toe is numb, pale or cold, or a child is hurt."
+  }
+ ],
+ "sources": [
+  "NHS: Broken toe",
+  "Cleveland Clinic: Broken toe; Stubbed toe",
+  "MedlinePlus: Broken toe self-care; Broken bone",
+  "American Family Physician: toe fractures 2003, foot fractures 2016",
+  "Merck Manual: Broken toe"
+ ]
+}

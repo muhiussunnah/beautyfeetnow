@@ -1,0 +1,34 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/broken-toe-healing-time-diagram.webp",
+ "slug": "broken-toe-healing-time",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Broken toe healing time",
+ "title": "Most broken toes heal in 4 to 6 weeks",
+ "subtitle": "When each stage usually ends, in weeks after the injury",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " wk",
+   "min": 0,
+   "max": 12,
+   "items": [
+    {"label": "Pain and swelling ease", "lo": 0, "hi": 1, "tone": "ok"},
+    {"label": "Buddy taping, smaller toe", "lo": 2, "hi": 3, "tone": "teal"},
+    {"label": "Smaller toe heals", "lo": 4, "hi": 6, "tone": "teal"},
+    {"label": "Big toe heals", "lo": 4, "hi": 6, "tone": "teal"},
+    {"label": "Big toe: back to work and sport", "lo": 6, "hi": 8, "tone": "warn"},
+    {"label": "Severe break (cast, realigned, surgery)", "lo": 6, "hi": 8, "tone": "bad"},
+    {"label": "Normal walking, then running (one surgeon)", "lo": 8, "hi": 12, "tone": "gray"}
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Note:",
+   "text": "Some swelling can last for several months (Cleveland Clinic).",
+   "tone": "teal"
+  }
+ ],
+ "source": "MedlinePlus, NHS, American Family Physician 2016, Cleveland Clinic (incl. Dominic King, DO)"
+}

@@ -1,0 +1,92 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/toe-pain-infographic.webp",
+ "slug": "toe-pain",
+ "kicker": "Toe pain",
+ "title": "Toe pain: find the cause, then treat it",
+ "subtitle": "Most sore toes come from tight shoes, overuse, nails, joints or a knock. Where and how it hurts is the first clue.",
+ "hero": {
+  "value": "2",
+  "label": "weeks of home care with no improvement is the point to see a doctor. Red flags need help sooner.",
+  "note": "NHS"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Where it hurts points to the cause",
+   "icon": "eye",
+   "columns": ["Where or when", "Likely cause"],
+   "rows": [
+    ["Red, swollen skin at the nail edge", "Ingrown toenail"],
+    ["Sudden, hot, swollen big toe joint", "Gout"],
+    ["Bony lump near the big toe", "Bunion"],
+    ["Bump at the base of the little toe", "Tailor's bunion"],
+    ["Burning near the 3rd and 4th toes", "Morton's neuroma"],
+    ["Toes tingle and change color in the cold", "Raynaud's or chilblains"]
+   ],
+   "note": "NHS and Cleveland Clinic. A guide only, not a diagnosis."
+  },
+  {
+   "type": "stats",
+   "title": "How common are toe problems?",
+   "icon": "percent",
+   "items": [
+    {"value": "1/3", "label": "Americans who have bunions", "icon": "layers", "tone": "blue"},
+    {"value": "20%", "label": "Share of foot and ankle problems that are hammertoes, at most", "icon": "percent", "tone": "amber"},
+    {"value": "1/40", "label": "Adults over 50 with big toe arthritis", "icon": "info", "tone": "cyan"},
+    {"value": "3x", "label": "How much more common gout is in males", "icon": "alert", "tone": "red"}
+   ],
+   "note": "Cleveland Clinic (bunions, hammertoes, hallux rigidus, gout)."
+  },
+  {
+   "type": "bars",
+   "title": "How long common toe problems last, in weeks",
+   "icon": "clock",
+   "unit": " wk",
+   "max": 26,
+   "items": [
+    {"label": "Turf toe, grade 1 sprain", "value": 1, "text": "1 wk", "tone": "green"},
+    {"label": "Gout flare", "value": 2, "text": "1-2 wk", "tone": "amber"},
+    {"label": "Broken toe", "value": 6, "text": "4-6 wk", "tone": "blue"},
+    {"label": "Turf toe, complete tear", "value": 26, "text": "2-6 mo", "tone": "red"}
+   ],
+   "note": "Cleveland Clinic (turf toe, gout), NHS (broken toe). Upper end shown; 6 months is about 26 weeks (our math)."
+  },
+  {
+   "type": "steps",
+   "title": "Home care for a sore toe",
+   "icon": "check",
+   "items": [
+    {"title": "Rest and raise", "text": "Raise the foot and avoid long walks or standing.", "icon": "moon"},
+    {"title": "Ice", "text": "Wrapped ice pack, up to 20 minutes every 2 to 3 hours. Skip it with chilblains or Raynaud's.", "icon": "drop"},
+    {"title": "Roomy shoes", "text": "Wide shoes with a low heel and soft sole. No tight, pointed shoes.", "icon": "shield"},
+    {"title": "Pain relief", "text": "Acetaminophen or ibuprofen if needed, short term.", "icon": "clock"}
+   ],
+   "note": "NHS. With diabetes, numbness or poor circulation, see a clinician first."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or urgent help?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Mild ache after activity or tight shoes", "You can walk on it", "Getting better within 2 weeks"]
+   },
+   "right": {
+    "title": "Get help now",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["Toe at an odd angle or a snap", "Badly hurt big toe", "Cannot walk or move the toes", "Tingling or loss of feeling", "Pain with feeling hot or shivery"]
+   },
+   "note": "NHS (toe pain)."
+  }
+ ],
+ "sources": [
+  "NHS: Toe pain",
+  "NHS: Ingrown toenail; Broken toe",
+  "Cleveland Clinic: Bunions, Hammertoes, Hallux Rigidus",
+  "Cleveland Clinic: Gout, Turf Toe, Morton's Neuroma"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/toe-pain-diagram.webp",
+ "slug": "toe-pain",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Toe pain",
+ "title": "Nine common causes of toe pain and their clues",
+ "subtitle": "Where it hurts and how it started point to the cause",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "Where it hurts", "How it starts", "Key clue"],
+   "rows": [
+    ["Ingrown toenail", "Nail edge, usually big toe", "Gradually", "Red, swollen skin at the nail"],
+    ["Gout", "Big toe joint most often", "Suddenly, often overnight", "Hot, swollen joint"],
+    ["Bunion", "Inside edge of big toe joint", "Slowly, over years", "Bony lump near the big toe"],
+    ["Hammer toe", "Top of a smaller toe", "Slowly", "Toe curls up in the middle"],
+    ["Corn", "Top of a toe or between toes", "Slowly, from rubbing", "Small, hard, round spot"],
+    ["Turf toe", "Big toe joint", "Toe forced to bend back", "A pop, then swelling"],
+    ["Morton's neuroma", "Ball of foot, 3rd and 4th toes", "Gradually", "Burning, pebble-in-shoe feel"],
+    ["Hallux rigidus", "Top of big toe joint", "Slowly, over years", "Stiff toe, bump on top"],
+    ["Broken toe", "The injured toe", "After a stub or a drop", "Swelling, bruising, hurts to walk"]
+   ],
+   "highlight": [8]
+  }
+ ],
+ "source": "NHS (toe pain, ingrown toenail, broken toe), Cleveland Clinic (gout, bunions, hammertoes, corns, turf toe, Morton's neuroma, hallux rigidus)"
+}
