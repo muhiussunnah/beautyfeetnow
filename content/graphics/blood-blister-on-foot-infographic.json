@@ -1,0 +1,151 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/blood-blister-on-foot-infographic.webp",
+ "slug": "blood-blister-on-foot",
+ "kicker": "Blood blister on foot",
+ "title": "Blood blister on your foot? Leave it intact and let it heal",
+ "subtitle": "A blood blister is a blister filled with blood. Most heal on their own if you keep them clean, covered and free of pressure.",
+ "hero": {
+  "value": "1 wk",
+  "label": "About how long most blood blisters take to heal on their own",
+  "note": "NHS and Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Should you pop it?",
+   "icon": "alert",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Leave the skin on top in place",
+     "Wash gently and pat dry",
+     "Cover it loosely, change daily"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Pop, drain or cut it yourself",
+     "Peel or pick at the loose skin",
+     "Wear the shoes that caused it"
+    ]
+   },
+   "note": "NHS, Cleveland Clinic and AAD. A doctor can drain a large, painful blister safely."
+  },
+  {
+   "type": "steps",
+   "title": "Home care, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Wash",
+     "text": "Clean your hands, then the blister, with mild soap and water.",
+     "icon": "drop"
+    },
+    {
+     "title": "Protect",
+     "text": "Apply an antibacterial ointment or petroleum jelly.",
+     "icon": "shield"
+    },
+    {
+     "title": "Cover",
+     "text": "Use a loose bandage. Change it at least once a day.",
+     "icon": "layers"
+    },
+    {
+     "title": "Pad the sole",
+     "text": "Put donut-shaped padding around a blister on the sole.",
+     "icon": "tool"
+    },
+    {
+     "title": "Rest it",
+     "text": "Skip the shoes that caused it until it heals.",
+     "icon": "clock"
+    }
+   ],
+   "note": "Steps from Cleveland Clinic, the AAD and the NHS."
+  },
+  {
+   "type": "bars",
+   "title": "Feet that stayed blister-free in one insole study",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "With a neoprene insole",
+     "value": 99.5,
+     "text": "99.5%",
+     "tone": "blue"
+    },
+    {
+     "label": "Without one",
+     "value": 75,
+     "text": "75%",
+     "tone": "cyan"
+    }
+   ],
+   "note": "200 athletes, an older study cited in Rushton and Richie, Journal of Athletic Training (2024). The review questions how well most prevention methods work."
+  },
+  {
+   "type": "stats",
+   "title": "Why diabetes changes the advice",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1/2",
+     "label": "People with diabetes who have some kind of nerve damage",
+     "icon": "percent",
+     "tone": "red"
+    },
+    {
+     "value": "Now",
+     "label": "When to see a doctor about a foot blister if you have diabetes",
+     "icon": "alert",
+     "tone": "amber"
+    }
+   ],
+   "note": "CDC: Diabetes and your feet. Numb feet may not feel a blister getting worse."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor?",
+   "icon": "shield",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "A clear cause, like a pinch",
+     "Mild pain, no spreading redness",
+     "No diabetes, good circulation"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Pus, heat, swelling or fever",
+     "No better after a week",
+     "Keeps coming back",
+     "Diabetes, numbness or poor circulation"
+    ]
+   },
+   "note": "NHS, Cleveland Clinic, Harvard Health and CDC."
+  }
+ ],
+ "sources": [
+  "NHS: Blisters",
+  "Cleveland Clinic: Blood Blister",
+  "American Academy of Dermatology: How to prevent and treat blisters",
+  "Harvard Health: Friction blisters",
+  "CDC: Diabetes and your feet",
+  "Rushton and Richie, Journal of Athletic Training, 2024"
+ ]
+}

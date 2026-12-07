@@ -1,0 +1,142 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/heel-bursitis-infographic.webp",
+ "slug": "heel-bursitis",
+ "kicker": "Heel bursitis",
+ "title": "Heel bursitis: calm the swelling at the back of the heel",
+ "subtitle": "A bursa is a small fluid-filled cushion. When the one near the Achilles tendon is irritated, rest, ice and better shoes help most people.",
+ "hero": {
+  "value": "2‑3",
+  "label": "Weeks of home treatment after which most people with heel bursitis feel better",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest",
+     "text": "Stop the walking, running or jumping that makes it hurt.",
+     "icon": "moon"
+    },
+    {
+     "title": "Ice",
+     "text": "Up to 20 minutes, 3 to 4 times a day, wrapped in a towel.",
+     "icon": "drop"
+    },
+    {
+     "title": "Change shoes",
+     "text": "Pick a soft back or a U- or V-shaped notch at the collar.",
+     "icon": "shield"
+    },
+    {
+     "title": "Heel wedge or insert",
+     "text": "Over-the-counter or custom wedges ease stress on the heel.",
+     "icon": "layers"
+    },
+    {
+     "title": "Stretch gently",
+     "text": "Calf and toe-to-wall stretches. Stop if the pain gets worse.",
+     "icon": "spark"
+    }
+   ],
+   "note": "From Cleveland Clinic and MedlinePlus. With diabetes or poor circulation, ask a clinician first."
+  },
+  {
+   "type": "compare",
+   "title": "Shoes and the sore heel",
+   "icon": "shield",
+   "left": {
+    "title": "Easier on the heel",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Soft or notched back collar",
+     "Open back for daily wear",
+     "Medium heel as a step down"
+    ]
+   },
+   "right": {
+    "title": "Harder on the heel",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Tight shoes",
+     "Stiff, rigid heel backs",
+     "High heels straight to flats"
+    ]
+   },
+   "note": "Cleveland Clinic, WebMD and the Merck Manual."
+  },
+  {
+   "type": "stats",
+   "title": "Timelines worth knowing",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "1-2 wk",
+     "label": "No better after this much self-care? See a doctor",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "6-12 mo",
+     "label": "How long more serious cases can take to settle",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "7 days",
+     "label": "Minimum antibiotic course for an infected bursa",
+     "icon": "shield",
+     "tone": "navy"
+    }
+   ],
+   "note": "Sources: NHS (1-2 weeks, antibiotics); Cleveland Clinic (6-12 months)."
+  },
+  {
+   "type": "table",
+   "title": "What a doctor may do",
+   "icon": "tool",
+   "columns": [
+    "Option",
+    "What to know"
+   ],
+   "rows": [
+    [
+     "Aspiration",
+     "Draws fluid from the bursa to test for infection"
+    ],
+    [
+     "Antibiotics",
+     "Only when bacteria caused the bursitis"
+    ],
+    [
+     "Steroid injection",
+     "Into the bursa only, never the tendon"
+    ],
+    [
+     "Surgery",
+     "Rare; considered if no better in 6 to 12 months"
+    ]
+   ],
+   "note": "Cleveland Clinic, Merck Manual."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Signs it may be infected",
+   "text": "A high temperature, or feeling hot, cold or shivery, needs a doctor (NHS). So does a heel that turns very red, hot and swollen."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Heel Bursitis",
+  "MedlinePlus: Bursitis of the heel",
+  "Merck Manual: Achilles tendon bursitis",
+  "WebMD: Heel Bursitis",
+  "NHS: Bursitis"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/blood-blister-on-foot-diagram.webp",
+  "slug": "blood-blister-on-foot", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Blood blister on foot",
+  "title": "A blood blister forms when an injury also breaks tiny blood vessels",
+  "subtitle": "Common causes on the feet and toes, and why the blister looks dark",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Cause", "What happens to the skin"],
+     "rows": [
+       ["Pinching", "Skin is squeezed hard but the surface does not break"],
+       ["Stubbing a toe", "A hard knock damages vessels under the skin"],
+       ["Friction from sweaty feet", "Damp skin rubs inside the shoe or sock"],
+       ["Severe frostbite", "Cold injury raises a blood-filled blister"],
+       ["Blood-thinning medicine", "Anticoagulants are a listed cause"]
+     ], "highlight": [2]},
+    {"type": "callout", "label": "Why it looks dark:", "text": "The blister holds blood from damaged small vessels. It starts light red and darkens over time.", "tone": "warn"}
+  ],
+  "source": "Cleveland Clinic (blood blister), NHS (blisters)"
+}

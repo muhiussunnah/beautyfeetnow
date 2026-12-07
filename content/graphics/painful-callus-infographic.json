@@ -1,0 +1,126 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/painful-callus-infographic.webp",
+ "slug": "painful-callus",
+ "kicker": "Painful callus",
+ "title": "Painful callus: ease it now, then take the pressure off",
+ "subtitle": "Callus skin is drier and stiffer than normal sole skin, so a thick callus can crack and hurt. Relief comes from padding, gentle thinning and less pressure.",
+ "hero": {
+  "value": "3x",
+  "label": "More water in normal sole skin than in the center of a callus",
+  "note": "Hashmi and colleagues, Journal of Foot and Ankle Research, 2015"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Quick relief at home",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Pad it",
+     "text": "Put moleskin or a donut pad around the callus to take pressure off.",
+     "icon": "shield"
+    },
+    {
+     "title": "Cool it",
+     "text": "Use a cold pack for no more than 10 to 20 minutes at a time.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Soak and file",
+     "text": "Soak 5 to 10 minutes, then file gently. Do not take off too much.",
+     "icon": "tool"
+    },
+    {
+     "title": "Moisturize daily",
+     "text": "Choose a cream with urea, salicylic acid or ammonium lactate.",
+     "icon": "drop"
+    }
+   ],
+   "note": "AAD and Cleveland Clinic. Skip the cold pack on numb feet."
+  },
+  {
+   "type": "bars",
+   "title": "Paring alone helps for a short time",
+   "icon": "clock",
+   "unit": "",
+   "max": 100,
+   "items": [
+    {
+     "label": "Before paring",
+     "value": 54.6,
+     "text": "55",
+     "tone": "red"
+    },
+    {
+     "label": "1 week after",
+     "value": 12.7,
+     "text": "13",
+     "tone": "green"
+    },
+    {
+     "label": "6 weeks after",
+     "value": 38.7,
+     "text": "39",
+     "tone": "amber"
+    }
+   ],
+   "note": "Pain on a 0 to 100 scale after scalpel paring, in 80 adults aged 65+. A fake-paring group improved almost as much. Landorf and colleagues, Trials, 2013. Numbers rounded."
+  },
+  {
+   "type": "stats",
+   "title": "What the research shows",
+   "icon": "info",
+   "items": [
+    {
+     "value": "2x",
+     "label": "More stretch in normal sole skin than in callus skin",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "11x",
+     "label": "Higher ulcer risk under a callus in people with diabetic neuropathy",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ],
+   "note": "Hashmi, 2015 (elasticity); Murray, Diabetic Medicine, 1996 (relative risk 11.0)."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a clinician?",
+   "icon": "shield",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Mild pain that eases with padding",
+     "No diabetes, good circulation",
+     "No bleeding, pus or spreading redness"
+    ]
+   },
+   "right": {
+    "title": "See a clinician",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes, numbness or poor circulation",
+     "Bleeding, pus or discharge",
+     "Severe pain or trouble walking",
+     "No better after 3 weeks"
+    ]
+   },
+   "note": "NHS, Cleveland Clinic and Harvard Health."
+  }
+ ],
+ "sources": [
+  "Hashmi et al., Journal of Foot and Ankle Research, 2015",
+  "Landorf et al., Trials, 2013",
+  "Murray et al., Diabetic Medicine, 1996",
+  "American Academy of Dermatology",
+  "Cleveland Clinic: Corns and Calluses",
+  "NHS: Corns and calluses"
+ ]
+}

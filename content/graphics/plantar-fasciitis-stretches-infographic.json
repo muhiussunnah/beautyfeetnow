@@ -1,0 +1,159 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/plantar-fasciitis-stretches-infographic.webp",
+ "slug": "plantar-fasciitis-stretches",
+ "kicker": "Plantar fasciitis stretches",
+ "title": "Plantar fasciitis stretches that ease heel pain",
+ "subtitle": "Gentle daily stretches for the sole of the foot and the calf, from Cleveland Clinic and NHS physiotherapy teams.",
+ "hero": {
+  "value": "10",
+  "label": "Minimum minutes of stretching a day that Cleveland Clinic recommends for plantar fasciitis",
+  "note": "Cleveland Clinic Health Essentials"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Seven stretches for one routine",
+   "icon": "spark",
+   "items": [
+    {
+     "title": "Towel stretch in bed",
+     "text": "Pull the forefoot toward you before your first steps.",
+     "icon": "moon"
+    },
+    {
+     "title": "Seated toe stretch",
+     "text": "Pull the toes back toward the shin to stretch the arch.",
+     "icon": "spark"
+    },
+    {
+     "title": "Foot roll",
+     "text": "Roll a frozen bottle or ball from heel to toe.",
+     "icon": "drop"
+    },
+    {
+     "title": "Wall calf stretch",
+     "text": "Back leg straight, heel down, lean in.",
+     "icon": "layers"
+    },
+    {
+     "title": "Bent-knee calf stretch",
+     "text": "Same, with the back knee slightly bent.",
+     "icon": "layers"
+    },
+    {
+     "title": "Seated hamstring and calf",
+     "text": "Legs straight, lean forward or use a towel.",
+     "icon": "check"
+    },
+    {
+     "title": "Stair stretch",
+     "text": "Heels off a step, lower one heel gently.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Cleveland Clinic (1, 2, 3, 6, 7) and United Lincolnshire Hospitals NHS (4, 5)."
+  },
+  {
+   "type": "table",
+   "title": "Hold times differ by source",
+   "icon": "clock",
+   "columns": [
+    "Source",
+    "Hold",
+    "Repeat"
+   ],
+   "rows": [
+    [
+     "Cleveland Clinic, towel stretch",
+     "20 seconds",
+     "5 to 10 times"
+    ],
+    [
+     "Cleveland Clinic, toe stretch",
+     "3 to 5 breaths",
+     "2 to 3 times"
+    ],
+    [
+     "United Lincolnshire NHS",
+     "20 to 30 seconds",
+     "3 times, daily"
+    ],
+    [
+     "Cambridge University NHS",
+     "30 seconds",
+     "Morning, after sitting, sport"
+    ],
+    [
+     "Kingston and Richmond NHS",
+     "30 s, up to about 3 min",
+     "Up to every 3 to 4 hours"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "How common it is",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1 in 10",
+     "label": "People who develop it at some point in life",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "2M+",
+     "label": "People treated for it in the US each year",
+     "icon": "info",
+     "tone": "cyan"
+    },
+    {
+     "value": "6-9 mo",
+     "label": "How often to replace sneakers, or every 250 to 500 miles",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "Source: Cleveland Clinic, Plantar Fasciitis."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "check",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Stretch every day",
+     "Hold each stretch steady",
+     "Keep going after pain eases"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Push into sharp pain",
+     "Run or jump while healing",
+     "Go barefoot on hard floors"
+    ]
+   },
+   "note": "Cleveland Clinic, NHS and Kingston and Richmond NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "When to see a doctor",
+   "text": "No better after 2 weeks of self-care, tingling or numbness, diabetes with foot pain, or pain that is severe or getting worse (NHS)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Plantar Fasciitis; Stretches and Exercises",
+  "NHS: Plantar fasciitis",
+  "NHS trusts: United Lincolnshire, Cambridge, Kingston and Richmond"
+ ]
+}

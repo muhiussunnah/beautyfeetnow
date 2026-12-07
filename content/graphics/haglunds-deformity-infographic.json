@@ -1,0 +1,139 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/haglunds-deformity-infographic.webp",
+ "slug": "haglunds-deformity",
+ "kicker": "Haglund's deformity",
+ "title": "Pump bump: how to ease pain at the back of the heel",
+ "subtitle": "Haglund's deformity is a bony bump on the back of the heel bone, near the Achilles tendon. Most people manage it without surgery.",
+ "hero": {
+  "value": "40‑60",
+  "label": "Age range in which heel bursitis tied to a Haglund bump is more common in women",
+  "note": "American Family Physician, 2025 (retrocalcaneal bursitis)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Change shoes",
+     "text": "Choose a soft or low back. Avoid stiff heel counters.",
+     "icon": "shield"
+    },
+    {
+     "title": "Ice the heel",
+     "text": "Ice after your shoes come off. Wrap it in a cloth.",
+     "icon": "drop"
+    },
+    {
+     "title": "Pad or lift the heel",
+     "text": "A heel pad or lift keeps the shoe edge off the sore spot.",
+     "icon": "layers"
+    },
+    {
+     "title": "Support the arch",
+     "text": "OTC arch supports, heel cups or custom orthotics.",
+     "icon": "tool"
+    },
+    {
+     "title": "Stretch",
+     "text": "Achilles stretching may help a tight tendon.",
+     "icon": "spark"
+    }
+   ],
+   "note": "From APMA, Cleveland Clinic and the Merck Manual. With diabetes or poor circulation, ask a clinician first."
+  },
+  {
+   "type": "compare",
+   "title": "Shoes and the bump",
+   "icon": "shield",
+   "left": {
+    "title": "Easier on the bump",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Soft or low heel counter",
+     "Open back, if no other foot issue",
+     "Room for a heel pad or insert"
+    ]
+   },
+   "right": {
+    "title": "Harder on the bump",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Rigid, stiff shoe backs",
+     "Tight, narrow shoes",
+     "Pumps with firm backs"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Numbers worth knowing",
+   "icon": "info",
+   "items": [
+    {
+     "value": "Both",
+     "label": "Feet: Haglund's deformity almost always shows up on both sides",
+     "icon": "eye",
+     "tone": "blue"
+    },
+    {
+     "value": "1-3 cm",
+     "label": "Size of the tender lump a shoe-pressure bursa can form after months",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "Months",
+     "label": "Time most people need to recover fully from surgery, which is rare",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "Sources: Cleveland Clinic (both feet, surgery recovery); Merck Manual (bursa size)."
+  },
+  {
+   "type": "table",
+   "title": "If home care is not enough",
+   "icon": "tool",
+   "columns": [
+    "Option",
+    "What to know"
+   ],
+   "rows": [
+    [
+     "Orthotics",
+     "OTC or custom inserts and heel cups (APMA, Cleveland Clinic)"
+    ],
+    [
+     "Walking boot",
+     "Soft cast or boot for severe inflammation (APMA)"
+    ],
+    [
+     "Steroid injection",
+     "Short-term relief; raises Achilles rupture risk (AAFP)"
+    ],
+    [
+     "Surgery",
+     "Rare; removes the bony growth (Cleveland Clinic)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "When to see a doctor",
+   "text": "New heel pain that gets worse or lasts more than a few weeks, trouble standing or walking, or swelling. Go to the ER for sudden severe pain or a foot you cannot move (Cleveland Clinic)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Haglund's Deformity",
+  "American Podiatric Medical Association: Haglund's Deformity",
+  "Merck Manual: Achilles tendon bursitis",
+  "American Family Physician 2025;112(6): Heel Pain"
+ ]
+}

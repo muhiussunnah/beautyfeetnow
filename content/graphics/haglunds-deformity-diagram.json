@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/haglunds-deformity-diagram.webp",
+ "slug": "haglunds-deformity",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Haglund's deformity",
+ "title": "What presses on a pump bump, and what to try first",
+ "subtitle": "Contributors named by Cleveland Clinic and APMA, matched with first-line shoe and home changes",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Contributor", "Named by", "First thing to try"],
+   "rows": [
+    ["Stiff, rigid shoe back", "APMA, Cleveland Clinic", "Soft, low or open-back shoes"],
+    ["Tight, narrow shoes", "Cleveland Clinic", "Roomier, supportive shoes"],
+    ["High arches", "APMA, Cleveland Clinic", "Arch supports or orthotics"],
+    ["Tight Achilles tendon", "APMA, Cleveland Clinic", "Achilles stretching"],
+    ["Walking on outer edge of feet", "APMA", "Inserts, podiatrist check"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Good to know:",
+   "text": "Haglund's deformity almost always develops on both feet, and surgery is rare.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (Haglund's deformity), American Podiatric Medical Association (APMA)"
+}

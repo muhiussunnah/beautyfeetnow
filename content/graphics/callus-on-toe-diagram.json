@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/callus-on-toe-diagram.webp",
+  "slug": "callus-on-toe", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Callus on toe",
+  "title": "Where calluses form on the toes, and the usual cause",
+  "subtitle": "Most toe calluses mark a spot that takes extra pressure when you walk or wear shoes",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Spot", "Usual cause", "What can help"],
+     "rows": [
+       ["Inner underside of the big toe (pinch callus)", "Big toe joint that does not bend enough", "Orthotics, stiff or rocker-sole shoes"],
+       ["Under the big toe", "Extra pressure from a stiff big toe joint", "Cushioning, roomy shoes"],
+       ["Sole near the big toe, with a bunion", "Big toe pushed toward the others", "Wide toe box, moleskin or gel pad"],
+       ["Top of a smaller toe (often a corn)", "Hammertoe rubbing on the shoe", "Roomy toe box, padding"]
+     ], "highlight": [0]},
+    {"type": "callout", "label": "Diabetes:", "text": "In one study, 20 of 33 first big toe ulcers sat on the inner underside near the toe joint. See a clinician, not a file.", "tone": "bad"}
+  ],
+  "source": "Cleveland Clinic (corns; hallux limitus), Harvard Health (bunions), AAFP 2002, Sanchez-Gomez 2020, Boffeli 2002"
+}

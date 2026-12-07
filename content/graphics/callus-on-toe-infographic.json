@@ -1,0 +1,126 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/callus-on-toe-infographic.webp",
+ "slug": "callus-on-toe",
+ "kicker": "Callus on toe",
+ "title": "Big toe callus: thin the skin, then fix the push-off",
+ "subtitle": "A callus on the big toe marks a spot that takes extra pressure. Filing treats the skin. Shoes, padding and support treat the cause.",
+ "hero": {
+  "value": "1/40",
+  "label": "Adults over 50 with hallux limitus, a stiff big toe joint that can cause a callus under the toe",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care for a toe callus",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Soak",
+     "text": "Warm water for about 5 to 10 minutes, until the skin softens.",
+     "icon": "drop"
+    },
+    {
+     "title": "File gently",
+     "text": "Use a wet pumice stone. Stop before you take off too much skin.",
+     "icon": "tool"
+    },
+    {
+     "title": "Moisturize daily",
+     "text": "Choose a cream with urea, salicylic acid or ammonium lactate.",
+     "icon": "drop"
+    },
+    {
+     "title": "Cushion it",
+     "text": "Place two half-moons of moleskin around the callus.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Steps from the American Academy of Dermatology. Never cut or shave a callus yourself."
+  },
+  {
+   "type": "table",
+   "title": "If a stiff big toe joint is behind it",
+   "icon": "layers",
+   "columns": [
+    "What helps",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Wide shoes",
+     "Wide across the top of the shoe"
+    ],
+    [
+     "Stiff or rocker sole",
+     "Flat shoes with a rigid or rocker sole"
+    ],
+    [
+     "Low heels",
+     "Avoid heels higher than 1 inch"
+    ],
+    [
+     "Orthotics",
+     "Over-the-counter or custom-made inserts"
+    ]
+   ],
+   "note": "Cleveland Clinic: Hallux limitus. In a 2020 study, a pinch callus was the sign most linked to a big toe joint that does not bend enough when walking."
+  },
+  {
+   "type": "stats",
+   "title": "Why diabetes changes the advice",
+   "icon": "alert",
+   "items": [
+    {
+     "value": "20/33",
+     "label": "First big toe ulcers in diabetes found on the inner underside, near the joint",
+     "icon": "percent",
+     "tone": "red"
+    },
+    {
+     "value": "28/29",
+     "label": "Limbs in the same study with a stiff big toe joint (structural hallux limitus)",
+     "icon": "layers",
+     "tone": "amber"
+    }
+   ],
+   "note": "Boffeli and colleagues, J Foot Ankle Surg, 2002 (26 patients). With diabetes, do not treat a toe callus yourself."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a clinician?",
+   "icon": "shield",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Thick skin that does not hurt much",
+     "No diabetes, good circulation",
+     "No bleeding or color change"
+    ]
+   },
+   "right": {
+    "title": "See a clinician",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes, numbness or poor circulation",
+     "Bleeding, pus or dark color under it",
+     "No better after 3 weeks",
+     "Stiff, painful big toe joint"
+    ]
+   },
+   "note": "NHS, Cleveland Clinic, Harvard Health and AAD."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology",
+  "Cleveland Clinic: Hallux Limitus",
+  "Cleveland Clinic: Corns and Calluses",
+  "NHS: Corns and calluses",
+  "Sanchez-Gomez et al., Foot & Ankle International, 2020",
+  "Boffeli et al., Journal of Foot and Ankle Surgery, 2002"
+ ]
+}

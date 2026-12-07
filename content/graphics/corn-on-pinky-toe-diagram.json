@@ -1,0 +1,19 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/corn-on-pinky-toe-diagram.webp",
+  "slug": "corn-on-pinky-toe", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Corn on pinky toe",
+  "title": "Where corns form on the pinky toe and what helps",
+  "subtitle": "Hard corns, soft corns and calluses on the little toe, with the usual cause of each",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Spot", "What forms there", "Common cause", "What can help"],
+     "rows": [
+       ["Top or outer side of the toe", "Hard corn", "Tight shoe, hammertoe, bony bump", "Wider toe box, donut pad"],
+       ["Between the 4th and 5th toes", "Soft corn", "Toes rub, skin stays moist", "Toe spacer or lamb's wool"],
+       ["Base of the pinky toe", "Corn or callus over a tailor's bunion", "Bony bump at the toe joint", "Wide, deep toe box, bunion pad"]
+     ], "highlight": [0]},
+    {"type": "callout", "label": "Shoes:", "text": "People with corns on the fifth toe may benefit from extra shoe width (AAFP).", "tone": "ok"}
+  ],
+  "source": "AAFP (Freeman, 2002), Cleveland Clinic (corns; tailor's bunion)"
+}

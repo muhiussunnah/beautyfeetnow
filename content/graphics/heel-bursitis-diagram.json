@@ -1,0 +1,60 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/heel-bursitis-diagram.webp",
+ "slug": "heel-bursitis",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Heel bursitis",
+ "title": "Two bursae at the back of the heel can swell",
+ "subtitle": "Retrocalcaneal bursitis, under the Achilles tendon, is the more common type",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Type",
+    "Bursa sits between",
+    "Also called",
+    "Common triggers"
+   ],
+   "rows": [
+    [
+     "Retrocalcaneal",
+     "Heel bone and tendon",
+     "Achilles tendon bursitis",
+     "Overuse, arthritis, gout"
+    ],
+    [
+     "Subcutaneous calcaneal",
+     "Skin and tendon",
+     "Posterior Achilles bursitis",
+     "Stiff shoe backs, high heels"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Home care usually helps",
+    "tone": "ok",
+    "points": [
+     "Rest from painful activity",
+     "Ice up to 20 minutes, 3 to 4 times a day",
+     "Shoes with a soft or notched back"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "tone": "bad",
+    "points": [
+     "Fever, chills or a hot, red heel",
+     "No better after 1 to 2 weeks",
+     "Diabetes or poor circulation"
+    ]
+   }
+  }
+ ],
+ "source": "Cleveland Clinic (heel bursitis), Merck Manual (Achilles tendon bursitis), MedlinePlus, NHS (bursitis)"
+}

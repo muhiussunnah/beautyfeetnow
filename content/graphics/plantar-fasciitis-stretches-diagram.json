@@ -1,0 +1,60 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/plantar-fasciitis-stretches-diagram.webp",
+ "slug": "plantar-fasciitis-stretches",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Plantar fasciitis stretches",
+ "title": "A five-stretch routine for heel pain, with holds",
+ "subtitle": "Hold times and reps as Cleveland Clinic and NHS physiotherapy leaflets give them",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Stretch",
+    "How to do it",
+    "Hold",
+    "Repeat"
+   ],
+   "rows": [
+    [
+     "1. Towel stretch in bed",
+     "Pull the front of the foot toward you",
+     "20 seconds",
+     "5 to 10 times"
+    ],
+    [
+     "2. Seated toe stretch",
+     "Pull the toes back toward the shin",
+     "3 to 5 breaths",
+     "2 to 3 times"
+    ],
+    [
+     "3. Foot roll",
+     "Roll a frozen bottle or ball, heel to toe",
+     "2 to 3 minutes",
+     "Each foot"
+    ],
+    [
+     "4. Wall calf stretch",
+     "Back leg straight, heel on the floor",
+     "20 to 30 seconds",
+     "3 times"
+    ],
+    [
+     "5. Bent-knee calf stretch",
+     "Back knee bent, heel on the floor",
+     "20 to 30 seconds",
+     "3 times"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "How much:",
+   "text": "At least 10 minutes of stretching a day. Stop any stretch that makes the pain worse.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (towel stretch, toe stretch, foot roll, 10 minutes a day); United Lincolnshire Hospitals NHS (calf stretches)"
+}

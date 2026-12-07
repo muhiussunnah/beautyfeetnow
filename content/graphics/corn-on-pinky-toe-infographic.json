@@ -1,0 +1,116 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/corn-on-pinky-toe-infographic.webp",
+ "slug": "corn-on-pinky-toe",
+ "kicker": "Corn on pinky toe",
+ "title": "How to ease a corn on your pinky toe",
+ "subtitle": "A pinky toe corn is thick skin from shoe pressure. Thin it gently, then give the little toe more room so it does not come back.",
+ "hero": {
+  "value": "3 wk",
+  "label": "Of home care with no improvement: time to see a doctor about the corn",
+  "note": "NHS"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Soak",
+     "text": "Warm water for about 5 to 10 minutes, until the skin softens.",
+     "icon": "drop"
+    },
+    {
+     "title": "File gently",
+     "text": "Use a wet pumice stone with circular or sideways strokes. Do not take off too much skin.",
+     "icon": "tool"
+    },
+    {
+     "title": "Moisturize daily",
+     "text": "Choose a cream with urea, salicylic acid or ammonium lactate.",
+     "icon": "drop"
+    },
+    {
+     "title": "Pad it",
+     "text": "Set a donut-shaped pad around the corn to take the pressure off.",
+     "icon": "shield"
+    },
+    {
+     "title": "Make room",
+     "text": "Wear shoes that fit, and keep your toenails trimmed.",
+     "icon": "check"
+    }
+   ],
+   "note": "Steps from the American Academy of Dermatology."
+  },
+  {
+   "type": "stats",
+   "title": "What US rules allow in OTC corn plasters",
+   "icon": "law",
+   "items": [
+    {
+     "value": "12-40%",
+     "label": "Salicylic acid in a medicated corn plaster",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "48 h",
+     "label": "Time each plaster stays on before you replace it",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "14",
+     "label": "Days at most that the label lets you repeat it",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "21 CFR 358.510 and 358.550. The AAFP advises against OTC acid products, which can harm nearby skin."
+  },
+  {
+   "type": "compare",
+   "title": "Treat it at home or see a clinician?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Small, firm corn with mild pain",
+     "No diabetes, good circulation",
+     "Improving after shoe changes"
+    ]
+   },
+   "right": {
+    "title": "See a clinician",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes or poor circulation",
+     "Bleeding, pus or spreading redness",
+     "No better after 3 weeks",
+     "A bony bump or a bent toe"
+    ]
+   },
+   "note": "NHS, Cleveland Clinic and AAD."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "If corns keep coming back",
+   "text": "A clinician can pare the corn and add padding. Surgery is a last step: for repeated fifth-toe corns, a surgeon may remove the bony bump under the corn (AAFP)."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology",
+  "NHS: Corns and calluses",
+  "Cleveland Clinic: Corns and Calluses",
+  "AAFP: Corns and Calluses Resulting from Mechanical Hyperkeratosis (2002)",
+  "21 CFR 358.510",
+  "21 CFR 358.550"
+ ]
+}

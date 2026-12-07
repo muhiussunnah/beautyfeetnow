@@ -1,0 +1,145 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/back-of-heel-pain-infographic.webp",
+ "slug": "back-of-heel-pain",
+ "kicker": "Back of heel pain",
+ "title": "Pain at the back of the heel: causes and first steps",
+ "subtitle": "Most back of heel pain comes from the Achilles tendon and the tissue where it meets the heel bone. Here is how to narrow it down.",
+ "hero": {
+  "value": "24%",
+  "label": "Share of athletes who develop an Achilles tendon injury in their lifetime",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Back of the heel or bottom of the heel?",
+   "icon": "eye",
+   "left": {
+    "title": "Back of the heel",
+    "icon": "info",
+    "tone": "blue",
+    "points": [
+     "Achilles tendinitis",
+     "Haglund's deformity",
+     "Heel bursitis",
+     "Sever's disease (kids)"
+    ]
+   },
+   "right": {
+    "title": "Bottom of the heel",
+    "icon": "info",
+    "tone": "cyan",
+    "points": [
+     "Plantar fasciitis",
+     "Heel spurs",
+     "Bone bruise",
+     "Stress fracture (can be both)"
+    ]
+   },
+   "note": "Grouping from Cleveland Clinic: Heel Pain."
+  },
+  {
+   "type": "steps",
+   "title": "Self-care for heel pain",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest and raise it",
+     "text": "Avoid long walks or standing, especially barefoot.",
+     "icon": "moon"
+    },
+    {
+     "title": "Ice",
+     "text": "Up to 20 minutes every 2 to 3 hours, wrapped in a towel.",
+     "icon": "drop"
+    },
+    {
+     "title": "Shoes",
+     "text": "Wide, low heel, soft sole. Skip high heels and tight shoes.",
+     "icon": "shield"
+    },
+    {
+     "title": "Soft insoles or heel pads",
+     "text": "A pharmacist can help you choose.",
+     "icon": "layers"
+    },
+    {
+     "title": "Gentle stretches",
+     "text": "Do them regularly, and stop if the pain gets worse.",
+     "icon": "spark"
+    }
+   ],
+   "note": "From the NHS. With diabetes, numbness or poor circulation, see a clinician first."
+  },
+  {
+   "type": "stats",
+   "title": "Sever's disease in children",
+   "icon": "info",
+   "items": [
+    {
+     "value": "8-14",
+     "label": "Ages when Sever's disease is most common",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "15",
+     "label": "Usual age by which the heel growth plate closes",
+     "icon": "check",
+     "tone": "cyan"
+    },
+    {
+     "value": "16%",
+     "label": "Up to this share of musculoskeletal problems seen in kids' clinics",
+     "icon": "percent",
+     "tone": "navy"
+    }
+   ],
+   "note": "Cleveland Clinic (ages, growth plate); American Family Physician 2025 (up to 16%, outpatient care)."
+  },
+  {
+   "type": "table",
+   "title": "See a doctor if",
+   "icon": "alert",
+   "columns": [
+    "Sign",
+    "Source"
+   ],
+   "rows": [
+    [
+     "No better after 2 weeks of home care",
+     "NHS"
+    ],
+    [
+     "Severe pain, or it keeps coming back",
+     "NHS"
+    ],
+    [
+     "Tingling or loss of feeling in the foot",
+     "NHS"
+    ],
+    [
+     "Diabetes and heel pain",
+     "NHS"
+    ],
+    [
+     "Pain that builds until it hurts at rest",
+     "AAFP (possible stress fracture)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Get urgent care the same day",
+   "text": "A snap or pop at injury, severe pain, or not being able to walk, stand on tiptoe or climb stairs can mean a torn Achilles tendon or a fracture (NHS)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Heel Pain; Achilles Tendinitis; Sever's Disease",
+  "NHS: Heel pain",
+  "American Family Physician, 2025: Heel Pain"
+ ]
+}

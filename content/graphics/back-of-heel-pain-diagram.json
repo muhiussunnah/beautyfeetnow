@@ -1,0 +1,60 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/back-of-heel-pain-diagram.webp",
+ "slug": "back-of-heel-pain",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Back of heel pain",
+ "title": "Five causes of pain at the back of the heel",
+ "subtitle": "Where each one hurts, the clue that points to it, and who it often affects",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Cause",
+    "Where it hurts",
+    "Key clue",
+    "Often affects"
+   ],
+   "rows": [
+    [
+     "Achilles tendinitis",
+     "Tendon above the heel",
+     "Worse in the morning and on stairs",
+     "Runners, active adults"
+    ],
+    [
+     "Haglund's deformity",
+     "Bony bump on the heel",
+     "Hard bump; stiff shoe backs hurt",
+     "Middle-aged women"
+    ],
+    [
+     "Heel bursitis",
+     "Just above the heel bone",
+     "Swelling, warmth; tiptoe hurts",
+     "Overuse, arthritis"
+    ],
+    [
+     "Sever's disease",
+     "Back of a child's heel",
+     "Hurts when squeezed; limping",
+     "Active kids, 8 to 14"
+    ],
+    [
+     "Achilles rupture",
+     "Tendon above the heel",
+     "Sudden snap or pop; no tiptoe",
+     "Urgent care needed"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Get urgent care:",
+   "text": "A snap or pop at the time of injury, or not being able to walk or stand on tiptoe, can mean a torn Achilles tendon (NHS).",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic (heel pain, Achilles tendinitis, Sever's disease, heel bursitis), NHS (heel pain), AAFP 2018"
+}

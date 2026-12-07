@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/painful-callus-diagram.webp",
+  "slug": "painful-callus", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Painful callus",
+  "title": "What the pain from a callus can mean",
+  "subtitle": "Most calluses do not hurt. The kind of pain points to the likely reason and the next step",
+  "blocks": [
+    {"type": "table",
+     "columns": ["What you feel", "Likely reason", "Next step"],
+     "rows": [
+       ["Sharp pain from one hard spot", "A hard core pressing inward (corn or cored callus)", "Pad around it, see a podiatrist"],
+       ["Burning or nerve-like pain", "Irritation from strong friction", "Cut friction: socks, shoes, cushioning"],
+       ["Pain from splits or cracks", "Dry, stiff callus skin cracking", "Thin it gently, moisturize daily"],
+       ["Redness, warmth, swelling or pus", "Possible infection", "See a doctor"],
+       ["Pain when squeezed from the sides", "May be a plantar wart", "Wart care, not callus care"]
+     ], "highlight": [0]},
+    {"type": "callout", "label": "Diabetes or poor circulation:", "text": "Do not treat a painful callus yourself. See a clinician (NHS, Cleveland Clinic).", "tone": "bad"}
+  ],
+  "source": "AAFP (Freeman, 2002), Merck Manual, Cleveland Clinic, NHS"
+}
