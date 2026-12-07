@@ -1,0 +1,44 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/plantar-fibroma-diagram.webp",
+ "slug": "plantar-fibroma",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Plantar fibroma",
+ "title": "Who gets plantar fibromas, in four numbers",
+ "subtitle": "A plantar fibroma is a firm, noncancerous knot in the arch tissue (plantar fascia)",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "30-50",
+     "label": "Most common age range",
+     "tone": "teal"
+    },
+    {
+     "value": "2:1",
+     "label": "Men to women, in some reports",
+     "tone": "teal"
+    },
+    {
+     "value": "~25%",
+     "label": "Cases that affect both feet",
+     "tone": "warn"
+    },
+    {
+     "value": "1-2 cm",
+     "label": "Typical size of a nodule",
+     "tone": "gray"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Linked conditions:",
+   "text": "Up to 25% of middle-aged or older people with Dupuytren contracture of the hand also have plantar fibromatosis (DermNet).",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (plantar fibromatosis); DermNet (plantar fibromatosis)"
+}

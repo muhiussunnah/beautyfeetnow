@@ -1,0 +1,118 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/plantar-fibroma-infographic.webp",
+ "slug": "plantar-fibroma",
+ "kicker": "Plantar fibroma",
+ "title": "A lump in your arch: plantar fibroma care at a glance",
+ "subtitle": "Plantar fibromas are not cancer and do not spread. Most care aims to take pressure off the lump.",
+ "hero": {
+  "value": "60%",
+  "label": "Recurrence rate reported after surgery, one reason care usually starts without it",
+  "note": "Orthopedic Research and Reviews, 2019 review"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Care that can ease the pain",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Ice",
+     "text": "Up to 20 minutes, three to four times a day.",
+     "icon": "drop"
+    },
+    {
+     "title": "Pain relievers",
+     "text": "Over-the-counter anti-inflammatory medicine, if it is safe for you.",
+     "icon": "info"
+    },
+    {
+     "title": "Cut-out insoles",
+     "text": "Store-bought or custom inserts with holes cut around the lumps.",
+     "icon": "layers"
+    },
+    {
+     "title": "Gentle massage",
+     "text": "Massage the foot but avoid pressing on the growths.",
+     "icon": "spark"
+    },
+    {
+     "title": "Physical therapy",
+     "text": "Stretching and strengthening for the foot.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Cleveland Clinic."
+  },
+  {
+   "type": "table",
+   "title": "How often it comes back after surgery",
+   "icon": "layers",
+   "columns": [
+    "Type of surgery",
+    "Recurrence reported"
+   ],
+   "rows": [
+    [
+     "Local excision (lump only)",
+     "57% to 100%"
+    ],
+    [
+     "Wide excision (lump plus margin)",
+     "8% to 80%"
+    ],
+    [
+     "Total fasciectomy (whole fascia)",
+     "0% to 50%"
+    ]
+   ],
+   "note": "Ranges from studies summarized in Orthopedic Research and Reviews (2019)."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "alert",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Take pressure off the lump",
+     "Have a new lump checked",
+     "Go back if it grows or hurts more"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Wear a firm arch that presses on it",
+     "Massage hard on the nodule",
+     "Try to cut or remove it yourself"
+    ]
+   },
+   "note": "Cleveland Clinic, Merck Manual and FootHealthFacts (ACFAS)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "green",
+   "title": "Not cancer",
+   "text": "Plantar fibromatosis does not spread and is not life-threatening. Ultrasound, MRI or a biopsy can confirm what a lump is (Cleveland Clinic)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a provider if",
+   "text": "You notice a lump near the middle of your sole, have trouble standing or walking, have lasting sole pain or cannot straighten your toes (Cleveland Clinic). With diabetes, see a clinician before any home care."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Plantar Fibromatosis (Ledderhose Disease)",
+  "Orthopedic Research and Reviews (2019): Plantar fibromatosis review",
+  "Merck Manual: Plantar Fibromatosis",
+  "FootHealthFacts (ACFAS): Plantar Fibroma"
+ ]
+}

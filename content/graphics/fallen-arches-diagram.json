@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/fallen-arches-diagram.webp",
+ "slug": "fallen-arches",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Fallen arches",
+ "title": "Five common reasons an adult arch collapses",
+ "subtitle": "Acquired causes of flat feet in adults, with the clue each one tends to leave",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Cause",
+    "What happens",
+    "Clue to look for"
+   ],
+   "rows": [
+    [
+     "Tibial tendon (PTTD)",
+     "The tendon that holds up the inner arch wears out",
+     "Pain and swelling along the inner ankle"
+    ],
+    [
+     "Arthritis",
+     "Wear-and-tear or inflammatory arthritis damages foot joints",
+     "Painful, stiff joints in the foot"
+    ],
+    [
+     "Injury",
+     "A fracture or torn ligament lets the arch sag",
+     "Flattening after an injury, often in one foot"
+    ],
+    [
+     "Charcot foot",
+     "Diabetes nerve damage lets midfoot bones collapse",
+     "A warm, red, swollen foot: get care fast"
+    ],
+    [
+     "Age or extra weight",
+     "Foot tissues stretch over the years",
+     "Slow change; extra weight may add to pain"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Most common:",
+   "text": "PTTD is the leading cause of adult-acquired flatfoot (Cleveland Clinic).",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (flat feet, PTTD, Charcot foot); NHS (flat feet); MedlinePlus"
+}

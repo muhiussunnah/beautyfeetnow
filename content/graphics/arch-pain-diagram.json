@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/arch-pain-diagram.webp",
+ "slug": "arch-pain",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Arch pain",
+ "title": "How your arch hurts can point to the cause",
+ "subtitle": "Six common sources of pain between the heel and the ball of the foot",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["What you notice", "Common cause"],
+   "rows": [
+    ["Sharp pain from the heel into the arch, worst on first steps", "Plantar fasciitis"],
+    ["Pain at the inner ankle that runs into the arch", "Posterior tibial tendon problem"],
+    ["No gap under the arch when you stand; ache along the inner foot", "Flat feet (fallen arches)"],
+    ["Pain with standing and activity, plus calluses, on a very high arch", "High arches"],
+    ["Burning, tingling or numbness along the sole", "Tarsal tunnel syndrome"],
+    ["A firm lump in the arch", "Plantar fibroma"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Often more than one:",
+   "text": "Arch pain can have more than one cause at once (UPMC). A clinician can sort it out if home care does not help.",
+   "tone": "gray"
+  }
+ ],
+ "source": "NHS; UPMC; UK HealthCare; Merck Manual"
+}

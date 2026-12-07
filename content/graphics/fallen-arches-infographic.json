@@ -1,0 +1,124 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/fallen-arches-infographic.webp",
+ "slug": "fallen-arches",
+ "kicker": "Fallen arches",
+ "title": "Fallen arches: what helps and what to watch for",
+ "subtitle": "Many flat feet never hurt. When an adult arch starts to collapse, these are the facts worth knowing.",
+ "hero": {
+  "value": "3.3%",
+  "label": "of women over 40 in an English survey had early-stage tendon dysfunction (PTTD), and none had been diagnosed",
+  "note": "Kohls-Gatzoulis et al., Foot and Ankle Surgery, 2009"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Flexible or rigid flat foot?",
+   "icon": "layers",
+   "left": {
+    "title": "Flexible",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Arch shows off the ground or on tiptoe",
+     "The most common type",
+     "No treatment if it does not hurt"
+    ]
+   },
+   "right": {
+    "title": "Rigid",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "No arch, sitting or standing",
+     "Stiff foot; this type is rare",
+     "Have a provider check it"
+    ]
+   },
+   "note": "Cleveland Clinic and MedlinePlus."
+  },
+  {
+   "type": "steps",
+   "title": "Home care that eases symptoms",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Supportive shoes",
+     "text": "Wide, comfortable shoes with a low heel.",
+     "icon": "shield"
+    },
+    {
+     "title": "Arch support",
+     "text": "A store-bought insert with a firm arch that does not easily give.",
+     "icon": "layers"
+    },
+    {
+     "title": "Stretch",
+     "text": "Calf stretches and foot exercises.",
+     "icon": "spark"
+    },
+    {
+     "title": "Ease the pain",
+     "text": "Rest sore feet; ask a pharmacist about pain relievers.",
+     "icon": "clock"
+    },
+    {
+     "title": "Healthy weight",
+     "text": "Extra body weight may make the pain worse.",
+     "icon": "info"
+    }
+   ],
+   "note": "NHS, MedlinePlus and Cleveland Clinic."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "1 mo",
+     "label": "Time it can take your feet to adjust to new orthotics",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "3-4",
+     "label": "Months to recover from tendon dysfunction with nonsurgical care",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "4",
+     "label": "Stages of posterior tibial tendon dysfunction",
+     "icon": "layers",
+     "tone": "navy"
+    }
+   ],
+   "note": "Cleveland Clinic (orthotics; posterior tibial tendon dysfunction)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "What insoles cannot do",
+   "text": "Shoes, insoles and stretches ease pain and stiffness, but they will not change the shape of your feet (NHS). Orthotics, boots and braces have not been shown to correct the deformity or stop it from getting worse (HSS)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "Your feet are painful, stiff, weak or numb, the flat foot is new, or only one foot is affected (NHS). With diabetes, a warm, red or swollen foot needs prompt care (Cleveland Clinic)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Flat Feet (Pes Planus)",
+  "Cleveland Clinic: Posterior Tibial Tendon Dysfunction",
+  "Cleveland Clinic: Orthotics",
+  "Cleveland Clinic: Charcot Foot",
+  "NHS: Flat feet",
+  "MedlinePlus: Flat feet",
+  "HSS: Posterior Tibial Tendon Dysfunction",
+  "Kohls-Gatzoulis et al. 2009 (Europe PMC)"
+ ]
+}

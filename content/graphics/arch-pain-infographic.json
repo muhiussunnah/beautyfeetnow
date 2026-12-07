@@ -1,0 +1,120 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/arch-pain-infographic.webp",
+ "slug": "arch-pain",
+ "kicker": "Arch pain",
+ "title": "Arch pain: what to do first",
+ "subtitle": "Most arch pain eases with simple care at home. These are the steps, the numbers and the warning signs.",
+ "hero": {
+  "value": "90%+",
+  "label": "of people with foot arch pain can improve with conservative, nonsurgical care (UPMC says 90% to 95%)",
+  "note": "UPMC HealthBeat"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care to start with",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest and raise",
+     "text": "Cut back on long walks, standing and the activity that hurts.",
+     "icon": "clock"
+    },
+    {
+     "title": "Ice",
+     "text": "An ice pack in a towel for up to 20 minutes every 2 to 3 hours.",
+     "icon": "drop"
+    },
+    {
+     "title": "Roomy shoes",
+     "text": "A low heel, a soft sole and support under the arch.",
+     "icon": "shield"
+    },
+    {
+     "title": "Insoles or pads",
+     "text": "Soft insoles, heel pads or arch supports in your shoes.",
+     "icon": "layers"
+    },
+    {
+     "title": "Gentle stretches",
+     "text": "Stretch the foot, the ankle and the calf regularly.",
+     "icon": "spark"
+    }
+   ],
+   "note": "NHS (pain in the bottom of the foot; plantar fasciitis) and UPMC."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers worth knowing",
+   "icon": "info",
+   "items": [
+    {
+     "value": "2 wk",
+     "label": "See a GP if home care has not helped by then",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "10%",
+     "label": "Lifetime chance of plantar fasciitis",
+     "icon": "percent",
+     "tone": "cyan"
+    },
+    {
+     "value": "80%",
+     "label": "Plantar fasciitis cases that improve within 12 months with proper care",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "2-5",
+     "label": "Minutes to roll your arch over a can or bottle",
+     "icon": "tool",
+     "tone": "navy"
+    }
+   ],
+   "note": "NHS, American Family Physician (2019) and ColumbiaDoctors."
+  },
+  {
+   "type": "fact",
+   "icon": "layers",
+   "tone": "green",
+   "title": "Store-bought insoles can be enough",
+   "text": "For plantar fasciitis, off-the-shelf orthoses worked as well as custom ones in the studies an American Family Physician review looked at. Their benefit was clearest in the first 12 weeks."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or urgent help?",
+   "icon": "alert",
+   "left": {
+    "title": "See a GP if",
+    "icon": "info",
+    "tone": "amber",
+    "points": [
+     "No better after 2 weeks",
+     "Tingling, numbness or weak feet",
+     "You have diabetes and foot pain"
+    ]
+   },
+   "right": {
+    "title": "Get urgent help if",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Severe pain or you cannot walk",
+     "The foot has changed shape",
+     "A snap or pop when it happened"
+    ]
+   },
+   "note": "NHS."
+  }
+ ],
+ "sources": [
+  "UPMC HealthBeat: What causes foot arch pain",
+  "NHS: Pain in the bottom of the foot",
+  "NHS: Plantar fasciitis",
+  "American Family Physician (2019): Plantar fasciitis",
+  "ColumbiaDoctors: Plantar fascia self-massage"
+ ]
+}

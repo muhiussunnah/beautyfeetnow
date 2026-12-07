@@ -1,0 +1,128 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/high-arches-infographic.webp",
+ "slug": "high-arches",
+ "kicker": "High arches",
+ "title": "High arches (pes cavus) at a glance",
+ "subtitle": "A high arch stays raised when you stand, so the heel and the ball of the foot take more of the load.",
+ "hero": {
+  "value": "2,500",
+  "label": "About 1 in every 2,500 people has Charcot-Marie-Tooth disease, a nerve disorder that can cause high arches",
+  "note": "MedlinePlus Genetics"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "High arches or flat feet?",
+   "icon": "layers",
+   "left": {
+    "title": "High arches",
+    "icon": "sun",
+    "tone": "amber",
+    "points": [
+     "Footprint shows only heel and ball",
+     "Feet roll outward as you walk",
+     "Shoes wear on the outside edges"
+    ]
+   },
+   "right": {
+    "title": "Flat feet",
+    "icon": "layers",
+    "tone": "blue",
+    "points": [
+     "Footprint shows the whole outline",
+     "Feet roll inward as you walk",
+     "Shoes wear on the inside edges"
+    ]
+   },
+   "note": "Cleveland Clinic, Henry Ford Health and Ohio State Wexner Medical Center."
+  },
+  {
+   "type": "table",
+   "title": "Problems high arches can cause",
+   "icon": "alert",
+   "columns": [
+    "Problem",
+    "Where you feel it"
+   ],
+   "rows": [
+    [
+     "Calluses and corns",
+     "Under the ball, the heel or the outer toes"
+    ],
+    [
+     "Ankle sprains",
+     "The ankle rolls outward"
+    ],
+    [
+     "Plantar fasciitis",
+     "Heel and arch"
+    ],
+    [
+     "Metatarsalgia",
+     "Ball of the foot"
+    ],
+    [
+     "Claw toes or hammertoes",
+     "The toes"
+    ]
+   ],
+   "note": "Cleveland Clinic."
+  },
+  {
+   "type": "steps",
+   "title": "What can help at home",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Roomy, supportive shoes",
+     "text": "Choose shoes made for high arches.",
+     "icon": "shield"
+    },
+    {
+     "title": "Loosen the laces",
+     "text": "Do not tie laces tight over the top of the arch.",
+     "icon": "tool"
+    },
+    {
+     "title": "Cushioning orthotics",
+     "text": "Inserts add cushioning and help position the foot.",
+     "icon": "layers"
+    },
+    {
+     "title": "Stretch and strengthen",
+     "text": "A regular routine keeps muscles flexible and strong.",
+     "icon": "spark"
+    },
+    {
+     "title": "Ice after walking",
+     "text": "Ice and pain relievers ease pain and swelling.",
+     "icon": "drop"
+    }
+   ],
+   "note": "Henry Ford Health, Ohio State, MedlinePlus and Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "check",
+   "tone": "green",
+   "title": "What the evidence says",
+   "text": "In a trial of 154 adults with painful high arches, custom foot orthoses eased foot pain more than sham insoles over 3 months. A Cochrane review found no trial evidence for any other treatment (Burns et al., 2007)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "High arches cause pain, your ankles keep rolling, or your feet feel numb or weak. A child whose feet change shape needs an early check (Cleveland Clinic). With diabetes, see a clinician before home care."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: High Arch Feet (Pes Cavus)",
+  "MedlinePlus: High arch",
+  "MedlinePlus Genetics: Charcot-Marie-Tooth disease",
+  "Cochrane review: Burns et al. 2007 (Europe PMC)",
+  "Henry Ford Health",
+  "Ohio State Wexner Medical Center"
+ ]
+}

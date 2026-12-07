@@ -1,0 +1,47 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/high-arches-diagram.webp",
+ "slug": "high-arches",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "High arches (pes cavus)",
+ "title": "Whether high arches get worse depends on the cause",
+ "subtitle": "The three main sources of a high arch and what Cleveland Clinic says usually happens next",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Cause",
+    "Examples",
+    "What usually happens"
+   ],
+   "rows": [
+    [
+     "Inherited foot shape",
+     "High arches that run in the family, with no nerve disorder",
+     "Probably will not get worse"
+    ],
+    [
+     "Neuromuscular",
+     "Charcot-Marie-Tooth disease, diabetic neuropathy, stroke",
+     "Tends to worsen; treat it early"
+    ],
+    [
+     "Injury",
+     "Misaligned bones or tight tissue after an injury",
+     "Tends to stay stable"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Children:",
+   "text": "A child whose feet change shape or who walks oddly should be checked early. A nerve disorder may not have been found yet.",
+   "tone": "warn"
+  }
+ ],
+ "source": "Cleveland Clinic (high arch feet); MedlinePlus (high arch)"
+}
