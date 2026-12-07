@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/dry-feet-diagram.webp",
+ "slug": "dry-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Dry feet",
+ "title": "What dries feet out, and what helps",
+ "subtitle": "Common causes of dry, rough feet, from AAD, Cleveland Clinic and MedlinePlus guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "What it does", "What helps"],
+   "rows": [
+    ["Dry or cold air, indoor heat", "Pulls water from the skin", "Humidifier in the bedroom (AAD)"],
+    ["Long, hot baths, harsh soap", "Strip natural oils", "5 to 10 min, warm water (AAD)"],
+    ["Age", "Skin makes less oil", "Daily cream or ointment (AAD)"],
+    ["Heel pressure, open-heeled shoes", "Thickens and cracks heel skin", "Closed-heel shoes that fit (AAD)"],
+    ["Athlete's foot, moccasin type", "Dry, scaly, cracked soles", "OTC antifungal (Cleveland Clinic)"],
+    ["Diabetes, thyroid, eczema, psoriasis", "Very dry or inflamed skin", "See a doctor (AAD, MedlinePlus)"]
+   ],
+   "highlight": [1]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes:",
+   "text": "check your feet every day, including the soles and between the toes. Get care for deep or bleeding cracks (AAD).",
+   "tone": "bad"
+  }
+ ],
+ "source": "American Academy of Dermatology (dry heels; dry skin tips; diabetes skin care), Cleveland Clinic (dry skin; athlete's foot), MedlinePlus (dry skin)"
+}

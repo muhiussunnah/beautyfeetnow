@@ -1,0 +1,120 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/peeling-skin-between-toes-infographic.webp",
+ "slug": "peeling-skin-between-toes",
+ "kicker": "Peeling skin between toes",
+ "title": "How to treat peeling skin between the toes",
+ "subtitle": "Peeling in the toe spaces is often athlete's foot. Treat it long enough, keep the toes dry, and know when to see a doctor.",
+ "hero": {
+  "value": "4",
+  "label": "Weeks of daily use that standard FDA antifungal labels direct for athlete's foot",
+  "note": "FDA, 21 CFR 333.250"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Using an antifungal between the toes",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Wash and dry",
+     "text": "Clean the area and dry it well before each use.",
+     "icon": "drop"
+    },
+    {
+     "title": "Thin layer, twice a day",
+     "text": "Pay special attention to the spaces between the toes.",
+     "icon": "layers"
+    },
+    {
+     "title": "Change shoes and socks",
+     "text": "At least once a day. Pick well-fitting, ventilated shoes.",
+     "icon": "shield"
+    },
+    {
+     "title": "Keep going",
+     "text": "Follow the label for the full course, even once it looks better.",
+     "icon": "clock"
+    },
+    {
+     "title": "No better in 4 weeks?",
+     "text": "Stop and see a doctor.",
+     "icon": "alert"
+    }
+   ],
+   "note": "FDA labeling rules for OTC antifungals, 21 CFR 333.250. Follow your product's own label."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {
+     "value": "70%",
+     "label": "Of people get athlete's foot at some point (estimate)",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "1-2 wk",
+     "label": "Keep using the antifungal after the infection clears",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "2-3",
+     "label": "Most days in a row to wear the same shoes",
+     "icon": "shield",
+     "tone": "navy"
+    },
+    {
+     "value": "Under 2",
+     "label": "Years old: use an antifungal only if a doctor says so",
+     "icon": "alert",
+     "tone": "amber"
+    }
+   ],
+   "note": "Cleveland Clinic; MedlinePlus; NHS; FDA 21 CFR 333.250."
+  },
+  {
+   "type": "compare",
+   "title": "Where to moisturize, and where to keep dry",
+   "icon": "drop",
+   "left": {
+    "title": "Between the toes: keep dry",
+    "icon": "shield",
+    "tone": "amber",
+    "points": [
+     "Dab dry after washing",
+     "Lamb's wool or powder in the spaces",
+     "No lotion or cream there with diabetes"
+    ]
+   },
+   "right": {
+    "title": "Tops and soles: moisturize",
+    "icon": "drop",
+    "tone": "green",
+    "points": [
+     "Lotion, cream or petroleum jelly",
+     "Apply after washing and drying",
+     "Keep it out of the toe spaces"
+    ]
+   },
+   "note": "NIDDK (diabetes and foot problems); MedlinePlus; NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Get care right away if",
+   "text": "The foot is swollen and warm, with red streaks, pain, pus or fever. These can mean a bacterial infection (MedlinePlus). With diabetes or a weak immune system, see a doctor about athlete's foot (NHS)."
+  }
+ ],
+ "sources": [
+  "FDA: 21 CFR 333.210 and 333.250",
+  "Cleveland Clinic: Athlete's foot",
+  "MedlinePlus: Athlete's foot",
+  "NHS: Athlete's foot",
+  "NIDDK: Diabetes and foot problems"
+ ]
+}

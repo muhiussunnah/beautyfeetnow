@@ -1,0 +1,123 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/itchy-feet-infographic.webp",
+ "slug": "itchy-feet",
+ "kicker": "Itchy feet",
+ "title": "How to calm itchy feet, day and night",
+ "subtitle": "Itchy soles are often dry skin or athlete's foot. Itch also tends to feel worse at night. Here is what helps, and when to get checked.",
+ "hero": {
+  "value": "6",
+  "label": "Weeks: itch that lasts this long or longer counts as chronic, so get it checked",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Calm itchy soles tonight",
+   "icon": "moon",
+   "items": [
+    {
+     "title": "Cool it",
+     "text": "Hold a cool, damp towel on the itchy skin.",
+     "icon": "drop"
+    },
+    {
+     "title": "Pat, don't scratch",
+     "text": "Tap or pat the skin, and keep nails short.",
+     "icon": "shield"
+    },
+    {
+     "title": "Moisturize before bed",
+     "text": "Use an unperfumed moisturizer on the soles.",
+     "icon": "drop"
+    },
+    {
+     "title": "Cool, humid bedroom",
+     "text": "Keep the room cool and run a humidifier.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Short, lukewarm baths",
+     "text": "Skip long, hot soaks and perfumed soaps.",
+     "icon": "clock"
+    }
+   ],
+   "note": "NHS (itchy skin); Cleveland Clinic (itchy skin at night)."
+  },
+  {
+   "type": "compare",
+   "title": "Dry skin itch or athlete's foot?",
+   "icon": "eye",
+   "left": {
+    "title": "Dry skin",
+    "icon": "drop",
+    "tone": "green",
+    "points": [
+     "Rough, flaky soles and heels",
+     "Eases with a daily moisturizer",
+     "Not contagious"
+    ]
+   },
+   "right": {
+    "title": "Athlete's foot",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Itchy white patches between toes",
+     "Burning or stinging, may crack",
+     "Contagious; needs an antifungal"
+    ]
+   },
+   "note": "NHS (athlete's foot); Cleveland Clinic (athlete's foot; dry skin)."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {
+     "value": "4 wk",
+     "label": "Daily use that standard FDA antifungal labels direct for athlete's foot",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "60-69°F",
+     "label": "A cool bedroom range for itchy skin at night",
+     "icon": "thermo",
+     "tone": "navy"
+    },
+    {
+     "value": "70%",
+     "label": "Of people get athlete's foot at some point (estimate)",
+     "icon": "percent",
+     "tone": "cyan"
+    }
+   ],
+   "note": "FDA 21 CFR 333.250; Cleveland Clinic (itchy skin at night; athlete's foot)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Pregnant with itchy palms and soles?",
+   "text": "Intense itching on the palms and soles that is worse at night can be cholestasis of pregnancy, a liver condition (Alberta Health). Tell your midwife or doctor (NHS)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "Itching keeps you from sleeping, gets worse after treatment, or comes with fever, pain or a wound that won't heal (Cleveland Clinic). With diabetes or numb feet, get itchy feet checked."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Itchy skin at night",
+  "Cleveland Clinic: Itch and underlying medical problems",
+  "Cleveland Clinic: Athlete's foot",
+  "NHS: Itchy skin",
+  "NHS: Athlete's foot",
+  "Alberta Health: Cholestasis of pregnancy",
+  "FDA: 21 CFR 333.250"
+ ]
+}

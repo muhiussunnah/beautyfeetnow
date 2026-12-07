@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/peeling-skin-between-toes-diagram.webp",
+ "slug": "peeling-skin-between-toes",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Peeling skin between toes",
+ "title": "Peeling between the toes: what it could be",
+ "subtitle": "Common causes in the toe spaces, from Cleveland Clinic, Merck Manual, AAD and FDA guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "What you may see", "First step"],
+   "rows": [
+    ["Athlete's foot", "Cracked, peeling skin, often 4th-5th toes", "OTC antifungal for 4 weeks (FDA label)"],
+    ["Trapped sweat", "Soft, white, soggy skin", "Dry the toe spaces (Merck)"],
+    ["Soft corn", "Whitish-gray, rubbery bump", "Lamb's wool, roomier shoes (CC)"],
+    ["Erythrasma", "Scaling, cracks, soggy skin", "See a doctor (Merck)"],
+    ["Dyshidrotic eczema", "Tiny itchy blisters, then peeling", "See a doctor (AAD)"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes:",
+   "text": "do not put lotion or cream between the toes (NIDDK), and see a doctor about athlete's foot (NHS).",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic (athlete's foot; corns), Merck Manual (tinea pedis; erythrasma), AAD (dyshidrotic eczema), FDA 21 CFR 333.250, NIDDK, NHS"
+}

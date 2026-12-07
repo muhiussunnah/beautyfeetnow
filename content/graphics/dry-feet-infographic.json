@@ -1,0 +1,129 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/dry-feet-infographic.webp",
+ "slug": "dry-feet",
+ "kicker": "Dry feet",
+ "title": "How to moisturize dry, rough feet",
+ "subtitle": "Most dry feet improve with a short daily routine and the right cream. Here is what the guidance says, and when dry feet need a doctor.",
+ "hero": {
+  "value": "5",
+  "label": "Minutes after a bath or shower to put on moisturizer, while your feet are still damp",
+  "note": "American Academy of Dermatology"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "A daily routine for dry feet",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Keep baths short",
+     "text": "5 to 10 minutes in warm, not hot, water.",
+     "icon": "clock"
+    },
+    {
+     "title": "Wash gently",
+     "text": "Use a fragrance-free cleanser, then pat dry.",
+     "icon": "drop"
+    },
+    {
+     "title": "Dry between toes",
+     "text": "Do not leave water sitting between the toes.",
+     "icon": "shield"
+    },
+    {
+     "title": "Moisturize while damp",
+     "text": "A cream or ointment works better than a lotion.",
+     "icon": "drop"
+    },
+    {
+     "title": "Seal it in at night",
+     "text": "Plain petroleum jelly on the heels, then cotton socks.",
+     "icon": "moon"
+    }
+   ],
+   "note": "American Academy of Dermatology (dry heels; dry skin tips; diabetes skin care)."
+  },
+  {
+   "type": "stats",
+   "title": "Urea strength, by job",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "2-10%",
+     "label": "Low strength: moisturizes and supports the skin barrier",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "10-30%",
+     "label": "Medium strength: moisturizes and softens rough skin",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "30%+",
+     "label": "High strength: breaks down thick skin, such as calluses",
+     "icon": "tool",
+     "tone": "navy"
+    },
+    {
+     "value": "10-25%",
+     "label": "The AAD's suggested range for a dry heel cream",
+     "icon": "check",
+     "tone": "green"
+    }
+   ],
+   "note": "Piquero-Casals et al., Dermatology and Therapy, 2021; American Academy of Dermatology."
+  },
+  {
+   "type": "compare",
+   "title": "Dry skin or athlete's foot?",
+   "icon": "eye",
+   "left": {
+    "title": "Plain dry skin",
+    "icon": "drop",
+    "tone": "green",
+    "points": [
+     "Rough, tight or flaky heels and soles",
+     "Gets better with a daily cream",
+     "Not contagious"
+    ]
+   },
+   "right": {
+    "title": "Moccasin athlete's foot",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Soles, heels and edges thicken and crack",
+     "Itching, burning or stinging",
+     "Contagious; needs an antifungal"
+    ]
+   },
+   "note": "Cleveland Clinic (dry skin; athlete's foot)."
+  },
+  {
+   "type": "fact",
+   "icon": "clock",
+   "tone": "amber",
+   "title": "Give a cream about two weeks",
+   "text": "Cleveland Clinic says over-the-counter urea and lactic acid creams take about two weeks of regular use to show a response."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "You have diabetes, poor circulation or numbness. The skin is red, warm, swollen or oozing. Itching keeps you up at night. Or dry skin does not get better with home care."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: Dry heels",
+  "American Academy of Dermatology: Tips to relieve dry skin",
+  "American Academy of Dermatology: Diabetes skin care",
+  "Cleveland Clinic: Dry skin",
+  "Cleveland Clinic: Athlete's foot",
+  "Cleveland Clinic: Dry heels",
+  "Piquero-Casals et al. 2021, Dermatology and Therapy"
+ ]
+}

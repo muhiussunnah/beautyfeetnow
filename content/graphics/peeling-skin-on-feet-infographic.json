@@ -1,0 +1,83 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/peeling-skin-on-feet-infographic.webp",
+ "slug": "peeling-skin-on-feet",
+ "kicker": "Peeling skin on feet",
+ "title": "Why feet peel, and what to do about it",
+ "subtitle": "Most peeling feet come from dry skin, a fungus or a skin condition. Most cases can be treated at home, once you know the cause.",
+ "hero": {
+  "value": "70%",
+  "label": "Share of people who get athlete's foot at some point, a common cause of peeling feet",
+  "note": "Cleveland Clinic estimate"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care for peeling feet",
+   "icon": "check",
+   "items": [
+    {"title": "Wash gently", "text": "A dye-free, fragrance-free cleanser once a day.", "icon": "drop"},
+    {"title": "Dry between the toes", "text": "Pat dry. Fungus grows on damp skin.", "icon": "shield"},
+    {"title": "Moisturize at bedtime", "text": "Ointments hold the most moisture, then creams, then lotions.", "icon": "moon"},
+    {"title": "Treat a fungus", "text": "Use an over-the-counter antifungal if it is athlete's foot.", "icon": "check"},
+    {"title": "Don't pick or burst", "text": "Leave blisters alone and don't scratch.", "icon": "alert"}
+   ],
+   "note": "Cleveland Clinic (peeling feet); NHS (athlete's foot; pompholyx)."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "clock",
+   "items": [
+    {"value": "3-4 wk", "label": "For dyshidrotic eczema blisters to clear; the skin then peels", "icon": "clock", "tone": "blue"},
+    {"value": "1-8 wk", "label": "For treated athlete's foot to clear; finish the full course", "icon": "check", "tone": "cyan"},
+    {"value": "5-7 d", "label": "Until peeling usually starts after a chemical foot peel", "icon": "layers", "tone": "navy"},
+    {"value": "SPF 30", "label": "Or higher sunscreen on bare feet, to prevent sunburn peeling", "icon": "sun", "tone": "amber"}
+   ],
+   "note": "AAD (dyshidrotic eczema); Cleveland Clinic (athlete's foot; peeling feet); Baby Foot FAQ."
+  },
+  {
+   "type": "compare",
+   "title": "Can it spread?",
+   "icon": "eye",
+   "left": {
+    "title": "Can spread",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Athlete's foot (a fungus)",
+     "Passes on floors, towels, socks and shoes",
+     "Wear sandals in shared showers"
+    ]
+   },
+   "right": {
+    "title": "Does not spread",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Dry skin and sunburn",
+     "Dyshidrotic eczema and psoriasis",
+     "Contact dermatitis"
+    ]
+   },
+   "note": "Cleveland Clinic; NHS (psoriasis); AAD (dyshidrotic eczema; contact dermatitis)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "Home care is not working, or you have pain, swelling, warm skin, fever or chills, trouble walking, or cracks that ooze pus (Cleveland Clinic). With diabetes, have your feet checked."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Why are my feet peeling?",
+  "Cleveland Clinic: Athlete's foot",
+  "NHS: Athlete's foot",
+  "NHS: Pompholyx",
+  "NHS: Psoriasis",
+  "NHS: Contact dermatitis",
+  "American Academy of Dermatology: Dyshidrotic eczema",
+  "Baby Foot: FAQ"
+ ]
+}

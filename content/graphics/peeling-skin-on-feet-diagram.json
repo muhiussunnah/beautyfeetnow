@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/peeling-skin-on-feet-diagram.webp",
+ "slug": "peeling-skin-on-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Peeling skin on feet",
+ "title": "Peeling feet: common causes and the clues",
+ "subtitle": "From Cleveland Clinic, NHS and AAD guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "Clues", "First step"],
+   "rows": [
+    ["Dry skin", "Rough, flaky heels and soles", "Daily moisturizer (CC)"],
+    ["Athlete's foot", "Itchy white patches between toes", "OTC antifungal (NHS)"],
+    ["Dyshidrotic eczema", "Tiny itchy blisters, then peeling", "Don't burst them; see a GP (NHS)"],
+    ["Psoriasis", "Thick, scaly, flaky patches", "See a doctor (NHS)"],
+    ["Contact dermatitis", "Itchy rash where shoes or socks touch", "Find and avoid the trigger (NHS)"],
+    ["Sunburn", "Peeling on the tops of the feet", "SPF 30+ on bare feet (CC)"]
+   ],
+   "highlight": [1]
+  },
+  {
+   "type": "callout",
+   "label": "See a doctor:",
+   "text": "for pain, swelling, warm skin, fever, pus or trouble walking (Cleveland Clinic). With diabetes, have peeling feet checked.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic (why are my feet peeling), NHS (athlete's foot; pompholyx; psoriasis; contact dermatitis), American Academy of Dermatology"
+}

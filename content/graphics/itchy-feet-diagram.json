@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/itchy-feet-diagram.webp",
+ "slug": "itchy-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Itchy feet",
+ "title": "Itchy feet: common causes and the clues",
+ "subtitle": "From NHS, Cleveland Clinic, AAD and Alberta Health guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "Clues", "First step"],
+   "rows": [
+    ["Dry skin", "Rough, flaky soles and heels", "Unperfumed moisturizer (NHS)"],
+    ["Athlete's foot", "Itchy white patches between toes", "OTC antifungal (NHS)"],
+    ["Contact dermatitis", "Itchy rash where shoes or socks touch", "Avoid the trigger (NHS)"],
+    ["Dyshidrotic eczema", "Tiny, very itchy blisters", "See a doctor (AAD)"],
+    ["Diabetic nerve damage", "Itch with tingling or numbness", "See a doctor (CC)"],
+    ["Pregnancy (cholestasis)", "Itchy palms and soles, worse at night", "Call your midwife or doctor"]
+   ],
+   "highlight": [1]
+  },
+  {
+   "type": "callout",
+   "label": "Get care if:",
+   "text": "itching keeps you from sleeping, gets worse after treatment, or comes with fever, pain or a wound that won't heal (Cleveland Clinic).",
+   "tone": "bad"
+  }
+ ],
+ "source": "NHS (itchy skin; athlete's foot; contact dermatitis), Cleveland Clinic (itchy skin at night; itch and underlying problems), AAD (dyshidrotic eczema), Alberta Health (cholestasis of pregnancy)"
+}
