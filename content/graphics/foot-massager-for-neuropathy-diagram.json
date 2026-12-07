@@ -1,0 +1,50 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/foot-massager-for-neuropathy-diagram.webp",
+  "slug": "foot-massager-for-neuropathy",
+  "size": "wide",
+  "brand_name": "Beauty Feet Now",
+  "site": "beautyfeetnow.com",
+  "kicker": "Neuropathy and heat",
+  "title": "Massager heat runs warmer than safe wash water",
+  "subtitle": "Maker-listed heat next to the water range NIDDK calls safe with diabetes. Different kinds of heat, shown for scale",
+  "blocks": [
+    {
+      "type": "bars",
+      "unit": "°F",
+      "max": 130,
+      "items": [
+        {
+          "label": "Safe wash water, top of range (NIDDK)",
+          "value": 95,
+          "text": "95°F",
+          "tone": "ok"
+        },
+        {
+          "label": "Miko heat setting (maker listing)",
+          "value": 112,
+          "text": "112°F",
+          "tone": "warn"
+        },
+        {
+          "label": "Foot Cure spa, top setting (maker listing)",
+          "value": 118,
+          "text": "118°F",
+          "tone": "warn"
+        },
+        {
+          "label": "RENPHO heat stays below (manual)",
+          "value": 122,
+          "text": "122°F",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Numb feet:",
+      "text": "You may burn your feet and not know it (NIDDK). Ask a clinician first, and if approved, keep heat off.",
+      "tone": "bad"
+    }
+  ],
+  "source": "NIDDK; HoMedics, RENPHO and Miko manuals; maker listings (maker specs)"
+}

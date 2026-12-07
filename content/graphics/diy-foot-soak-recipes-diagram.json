@@ -1,0 +1,63 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/diy-foot-soak-recipes-diagram.webp",
+  "slug": "diy-foot-soak-recipes",
+  "size": "wide",
+  "brand_name": "Beauty Feet Now",
+  "site": "beautyfeetnow.com",
+  "kicker": "DIY foot soak",
+  "title": "Simple foot soaks and how long to use them",
+  "subtitle": "Recipes from published health guidance. Use warm, not hot, water and one ingredient at a time",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Soak",
+        "Recipe",
+        "Time",
+        "Used for"
+      ],
+      "rows": [
+        [
+          "Plain warm water",
+          "Warm, not hot, water",
+          "A couple of minutes",
+          "Tired, achy feet (Cleveland Clinic)"
+        ],
+        [
+          "Plain warm water",
+          "Warm water only",
+          "5 to 10 min",
+          "Softening corns and calluses (AAD)"
+        ],
+        [
+          "Epsom salt",
+          "1/2 cup in a tub or large bowl",
+          "10 to 20 min",
+          "Foot odor (Cleveland Clinic)"
+        ],
+        [
+          "Vinegar",
+          "2 parts water, 1 part vinegar",
+          "15 to 20 min, weekly",
+          "Foot odor (Cleveland Clinic)"
+        ],
+        [
+          "Baking soda",
+          "1 tbsp per quart of water",
+          "15 min",
+          "Foot odor (UPMC)"
+        ]
+      ],
+      "highlight": [
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Diabetes or numb feet:",
+      "text": "NIDDK and the ADA advise not soaking. Test wash water with your elbow.",
+      "tone": "bad"
+    }
+  ],
+  "source": "AAD, Cleveland Clinic, UPMC, NIDDK, American Diabetes Association"
+}

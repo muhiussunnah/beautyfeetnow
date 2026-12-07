@@ -1,0 +1,55 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/foot-massager-benefits-diagram.webp",
+  "slug": "foot-massager-benefits",
+  "size": "wide",
+  "brand_name": "Beauty Feet Now",
+  "site": "beautyfeetnow.com",
+  "kicker": "Foot massage research",
+  "title": "What foot massage studies found, and their limits",
+  "subtitle": "Most trials are small, short and tested hands-on massage or reflexology, not machines",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Possible benefit",
+        "What a study found",
+        "Limits"
+      ],
+      "rows": [
+        [
+          "Less anxiety, low mood",
+          "Reflexology review, 26 trials: lower scores",
+          "Trials varied widely"
+        ],
+        [
+          "Better sleep",
+          "Same review; RLS massager pilot (28 people)",
+          "Small, short trials"
+        ],
+        [
+          "Less pain",
+          "75 ICU patients: lower pain scores",
+          "Hands-on, not a machine"
+        ],
+        [
+          "Foot blood flow",
+          "25 adults with diabetes: brief rise",
+          "Right after 1 session only"
+        ],
+        [
+          "Treating disease",
+          "18 reflexology trials: no convincing evidence",
+          "Better trials mostly negative"
+        ]
+      ],
+      "highlight": []
+    },
+    {
+      "type": "callout",
+      "label": "Makers agree:",
+      "text": "HoMedics and RENPHO say their foot massagers are not for medical use.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Wang 2020; Park 2020; Momeni 2020; Chatchawan 2020; Ernst 2009; HoMedics and RENPHO manuals"
+}

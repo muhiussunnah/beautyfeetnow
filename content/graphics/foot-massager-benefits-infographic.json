@@ -1,0 +1,83 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-massager-benefits-infographic.webp",
+ "slug": "foot-massager-benefits",
+ "kicker": "Foot massager benefits",
+ "title": "Foot massager benefits: what the research really shows",
+ "subtitle": "Foot massage can bring short-term comfort. It is not a treatment, and machines have far less research behind them than hands-on massage.",
+ "hero": {
+  "value": "26",
+  "label": "Randomized trials in a 2020 review that linked foot reflexology to less anxiety and better sleep",
+  "note": "Wang and colleagues, 2020. 2,366 adults; results varied widely between trials."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "How big were the studies?",
+   "icon": "layers",
+   "items": [
+    {"value": "75", "label": "ICU patients in a hands-on foot massage trial that lowered pain scores", "icon": "check", "tone": "green"},
+    {"value": "28", "label": "People with restless legs in a foot massager pilot trial", "icon": "moon", "tone": "blue"},
+    {"value": "18", "label": "Reflexology trials reviewed, with no convincing evidence for any disease", "icon": "alert", "tone": "amber"}
+   ],
+   "note": "Momeni 2020; Park 2020; Ernst 2009."
+  },
+  {
+   "type": "compare",
+   "title": "Supported vs not shown",
+   "icon": "info",
+   "left": {
+    "title": "Some support",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Short-term relaxation",
+     "Better sleep scores in small trials",
+     "Short-term pain relief",
+     "A brief rise in foot blood flow"
+    ]
+   },
+   "right": {
+    "title": "Not shown",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Treating any disease",
+     "Healing organs through foot points",
+     "Lasting effects after sessions stop",
+     "Replacing care for heel pain"
+    ]
+   },
+   "note": "Wang 2020, Momeni 2020, Chatchawan 2020, NCCIH, Ernst 2009."
+  },
+  {
+   "type": "steps",
+   "title": "Get the comfort safely",
+   "icon": "shield",
+   "items": [
+    {"title": "Start low", "text": "Both manuals start air and kneading on the lowest level.", "icon": "spark"},
+    {"title": "Wear socks and sit", "text": "Use it seated, with socks, never standing on it.", "icon": "check"},
+    {"title": "Use heat with care", "text": "Heated surfaces may cause serious burns on numb skin.", "icon": "thermo"},
+    {"title": "Skip sore skin", "text": "Never use it on swollen or inflamed areas.", "icon": "eye"},
+    {"title": "Not before bed", "text": "HoMedics says its massager can delay sleep.", "icon": "moon"}
+   ],
+   "note": "HoMedics FMS-350H and RENPHO RF-FM059 manuals."
+  },
+  {
+   "type": "fact",
+   "title": "Ask a clinician first",
+   "icon": "alert",
+   "tone": "red",
+   "text": "HoMedics says its massager is not recommended for diabetics. RENPHO says to consult a medical professional first with diabetes or other sensory impairment, pregnancy, a clot risk, weak bones or implants."
+  }
+ ],
+ "sources": [
+  "Wang et al., Evidence-Based Complementary and Alternative Medicine, 2020",
+  "Momeni et al., Evidence-Based Complementary and Alternative Medicine, 2020",
+  "Park et al., PLOS ONE, 2020",
+  "Chatchawan et al., J Altern Complement Med, 2020",
+  "Ernst, Medical Journal of Australia, 2009",
+  "NCCIH: Massage therapy; Reflexology",
+  "HoMedics FMS-350H and RENPHO RF-FM059 manuals"
+ ]
+}

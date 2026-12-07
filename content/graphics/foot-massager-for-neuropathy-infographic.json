@@ -1,0 +1,80 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-massager-for-neuropathy-infographic.webp",
+ "slug": "foot-massager-for-neuropathy",
+ "kicker": "Neuropathy",
+ "title": "Foot massagers and neuropathy: safety first",
+ "subtitle": "Numb feet cannot warn you about too much heat or pressure. Talk to your clinician before you use a foot massager.",
+ "hero": {
+  "value": "1/2",
+  "label": "Up to half of people with diabetes have peripheral neuropathy, which often affects the feet",
+  "note": "NIDDK: about one-third to one-half"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What the maker manuals say",
+   "icon": "info",
+   "columns": ["Manual", "Diabetes caution"],
+   "rows": [
+    ["HoMedics Shiatsu Air Pro", "Not recommended for use by diabetics"],
+    ["RENPHO RF-FM059", "Consult a medical professional first (diabetes or other sensory impairment)"],
+    ["Miko Y2", "Consult your doctor first (a condition like diabetes)"]
+   ],
+   "note": "HoMedics and RENPHO also warn that heated surfaces may cause serious burns on skin that cannot feel heat."
+  },
+  {
+   "type": "compare",
+   "title": "If your clinician says yes",
+   "icon": "shield",
+   "left": {
+    "title": "Safer choices",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Heat switched off",
+     "Lowest pressure level",
+     "Short sessions with auto shut-off",
+     "Socks on, seated, awake"
+    ]
+   },
+   "right": {
+    "title": "Avoid",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Heat on numb feet",
+     "Turning pressure up to feel it",
+     "Use on sores, swelling or redness",
+     "Soaking feet in water or Epsom salt"
+    ]
+   },
+   "note": "HoMedics, RENPHO and Miko manuals; NIDDK; ADA."
+  },
+  {
+   "type": "steps",
+   "title": "Check your feet every day",
+   "icon": "eye",
+   "items": [
+    {"title": "Look all over", "text": "Check tops, bottoms and between the toes, by sight or touch.", "icon": "eye"},
+    {"title": "Before and after", "text": "Look for redness, blisters or marks around each massage.", "icon": "check"},
+    {"title": "Test water with your elbow", "text": "Do it before a bath or shower.", "icon": "thermo"},
+    {"title": "Never barefoot", "text": "Wear shoes that fit and good socks, even indoors.", "icon": "shield"}
+   ],
+   "note": "American Diabetes Association; NIDDK."
+  },
+  {
+   "type": "fact",
+   "title": "What the research shows",
+   "icon": "layers",
+   "tone": "amber",
+   "text": "In 60 adults with diabetic neuropathy, hands-on Thai foot massage 3 times a week for 2 weeks improved a balance test and foot sensation. No trial we found tested an electric massager, and massage does not repair nerves."
+  }
+ ],
+ "sources": [
+  "NIDDK: Diabetic neuropathy; Peripheral neuropathy; Foot problems",
+  "American Diabetes Association: Don't Let Diabetes Get on Your Nerves",
+  "HoMedics FMS-350H, RENPHO RF-FM059 and Miko Y2 manuals",
+  "Chatchawan et al., Medical Science Monitor Basic Research, 2015"
+ ]
+}

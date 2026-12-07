@@ -1,0 +1,65 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/poor-circulation-in-feet-diagram.webp",
+  "slug": "poor-circulation-in-feet",
+  "size": "wide",
+  "brand_name": "Beauty Feet Now",
+  "site": "beautyfeetnow.com",
+  "kicker": "Poor circulation",
+  "title": "Signs of poor circulation in the feet, and how fast to act",
+  "subtitle": "What each sign can point to. Only a doctor can confirm the cause",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Sign",
+        "Can point to",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "Leg pain when walking that eases with rest",
+          "PAD",
+          "See a doctor"
+        ],
+        [
+          "Cold, pale or bluish toes",
+          "PAD or Raynaud's",
+          "See a doctor if frequent"
+        ],
+        [
+          "Foot sores that heal slowly",
+          "PAD or diabetes",
+          "See a doctor soon"
+        ],
+        [
+          "Swelling and bulging veins",
+          "Varicose veins",
+          "See a doctor"
+        ],
+        [
+          "One swollen, painful leg",
+          "Possible blood clot (DVT)",
+          "Urgent care"
+        ],
+        [
+          "Leg pain or pins and needles at rest",
+          "Severe PAD",
+          "Emergency care"
+        ],
+        [
+          "Foot you cannot feel or move, or new color",
+          "Sudden blockage",
+          "Emergency care now"
+        ]
+      ],
+      "highlight": []
+    },
+    {
+      "type": "callout",
+      "label": "No symptoms?",
+      "text": "Up to 4 in 10 people with PAD have no leg pain (CDC).",
+      "tone": "warn"
+    }
+  ],
+  "source": "CDC, NHLBI, Cleveland Clinic, NHS"
+}

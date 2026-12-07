@@ -1,0 +1,122 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/diy-foot-soak-recipes-infographic.webp",
+ "slug": "diy-foot-soak-recipes",
+ "kicker": "DIY foot soak",
+ "title": "DIY foot soaks: simple recipes, used safely",
+ "subtitle": "Warm water does most of the work. Salt, vinegar and baking soda are optional add-ins with little research behind them.",
+ "hero": {
+  "value": "5‑10",
+  "label": "Minutes in warm water to soften a corn or callus before gentle filing",
+  "note": "American Academy of Dermatology"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Recipe amounts from health sources",
+   "icon": "drop",
+   "items": [
+    {
+     "value": "1/2",
+     "label": "Cup of Epsom salt in a tub or large bowl of warm water, 10 to 20 min",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "2:1",
+     "label": "Water to white or apple cider vinegar, 15 to 20 min once a week",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "1",
+     "label": "Tablespoon of baking soda per quart of water, 15 min",
+     "icon": "drop",
+     "tone": "green"
+    }
+   ],
+   "note": "Epsom salt and vinegar: Cleveland Clinic. Baking soda: UPMC. All three are odor routines, not treatments."
+  },
+  {
+   "type": "steps",
+   "title": "How to soak safely",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Check your feet",
+     "text": "Skip the soak if you have cuts, sores or scratches.",
+     "icon": "eye"
+    },
+    {
+     "title": "Warm, not hot",
+     "text": "Test the water with your elbow or a thermometer first.",
+     "icon": "thermo"
+    },
+    {
+     "title": "One ingredient",
+     "text": "Measure it, so you know what caused any reaction.",
+     "icon": "drop"
+    },
+    {
+     "title": "Keep it short",
+     "text": "Stop at the recipe time. Long soaks dry the skin.",
+     "icon": "clock"
+    },
+    {
+     "title": "Dry and moisturize",
+     "text": "Dry between the toes, then moisturize within 5 minutes.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Cleveland Clinic, NIDDK and AAD."
+  },
+  {
+   "type": "fact",
+   "title": "If you have diabetes",
+   "icon": "alert",
+   "tone": "red",
+   "text": "NIDDK and the ADA advise not soaking your feet. Wash them in warm water instead. NIDDK lists 90°F to 95°F as safe on a thermometer, or test with your elbow, because nerve damage can hide a burn."
+  },
+  {
+   "type": "compare",
+   "title": "Soak at home or ask a clinician?",
+   "icon": "shield",
+   "left": {
+    "title": "Usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Healthy skin with no cuts or cracks",
+     "Normal feeling in your feet",
+     "Short soak, then dry and moisturize"
+    ]
+   },
+   "right": {
+    "title": "Skip it or ask first",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes, numbness or poor circulation",
+     "Open sores, cuts or a rash",
+     "Redness, warmth, swelling or pus",
+     "Odor that lasts despite daily care"
+    ]
+   },
+   "note": "NIDDK, ADA, Cleveland Clinic and UPMC."
+  },
+  {
+   "type": "fact",
+   "title": "After the soak",
+   "icon": "info",
+   "tone": "blue",
+   "text": "For dry heels, the AAD suggests a cream with 10% to 25% urea, an alpha hydroxy acid or salicylic acid. Frequent soaking can dry skin and raise the risk of athlete's foot (Cleveland Clinic)."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: corns and calluses; dry, cracked heels",
+  "Cleveland Clinic: How to get rid of smelly feet; Foot soaks",
+  "UPMC HealthBeat: Foot odor (bromodosis)",
+  "NIDDK: Diabetes and foot problems",
+  "American Diabetes Association: Don't Let Diabetes Get on Your Nerves"
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/poor-circulation-in-feet-infographic.webp",
+ "slug": "poor-circulation-in-feet",
+ "kicker": "Poor circulation",
+ "title": "Poor circulation in the feet: what to watch and what helps",
+ "subtitle": "Peripheral artery disease (PAD) is a common cause, and it can be silent. Walking, not smoking and medical care help most.",
+ "hero": {
+  "value": "40%",
+  "label": "Up to 4 in 10 people with PAD have no leg pain, so a check-up matters",
+  "note": "CDC. 4 in 10 shown as 40% (our arithmetic)."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "PAD by the numbers",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "6.5M",
+     "label": "US adults age 40 and older with PAD (CDC estimate)",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "8M+",
+     "label": "US adults age 40 and older with PAD (NHLBI estimate)",
+     "icon": "info",
+     "tone": "cyan"
+    },
+    {
+     "value": "12‑20",
+     "label": "in 100 people with PAD reach its severe stage",
+     "icon": "alert",
+     "tone": "amber"
+    }
+   ],
+   "note": "CDC and NHLBI give different US estimates; both are shown. Severe stage: Cleveland Clinic (chronic limb-threatening ischemia)."
+  },
+  {
+   "type": "steps",
+   "title": "What helps PAD and poor circulation",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Walk on a plan",
+     "text": "Supervised programs meet at least 3 times a week for 3 to 9 months.",
+     "icon": "clock"
+    },
+    {
+     "title": "Quit smoking",
+     "text": "It can reduce symptoms and the risk of complications.",
+     "icon": "shield"
+    },
+    {
+     "title": "Control the risk factors",
+     "text": "Keep blood pressure, cholesterol and diabetes in check.",
+     "icon": "check"
+    },
+    {
+     "title": "Take prescribed medicines",
+     "text": "Such as antiplatelets and statins, as your doctor advises.",
+     "icon": "drop"
+    },
+    {
+     "title": "Check your feet daily",
+     "text": "Look for cracks or sores, and avoid walking barefoot.",
+     "icon": "eye"
+    }
+   ],
+   "note": "NHLBI, CDC and Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "See a doctor or get emergency care?",
+   "icon": "alert",
+   "left": {
+    "title": "See a doctor",
+    "icon": "info",
+    "tone": "amber",
+    "points": [
+     "Leg pain when walking",
+     "Cold, pale or bluish toes",
+     "Sores that heal slowly",
+     "Swelling or bulging veins"
+    ]
+   },
+   "right": {
+    "title": "Emergency care",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Foot you cannot feel or move",
+     "Foot a different color from the other",
+     "Pain or pins and needles at rest",
+     "Chest pain or sudden breathlessness"
+    ]
+   },
+   "note": "Cleveland Clinic, NHLBI and NHS."
+  },
+  {
+   "type": "fact",
+   "title": "Where a foot massager fits",
+   "icon": "info",
+   "tone": "blue",
+   "text": "A massager is a comfort aid only. Small studies found brief changes in blood flow, not a treatment. HoMedics and RENPHO say not to use heat with poor circulation, so ask your doctor and keep the heat off."
+  }
+ ],
+ "sources": [
+  "CDC: About peripheral arterial disease",
+  "NHLBI: Peripheral artery disease (overview, symptoms, treatment)",
+  "Cleveland Clinic: Poor circulation; Peripheral artery disease",
+  "NHS: Deep vein thrombosis",
+  "HoMedics FMS-350H and RENPHO RF-FM059 manuals"
+ ]
+}
