@@ -61,7 +61,9 @@ HEAD_SCRIPTS = """<!-- Google tag (gtag.js) -->
 
   gtag('config', 'GTM-WM5WJX4Z');
   gtag('config', 'G-P46YK8P571');
-</script>"""
+</script>
+<!-- Ahrefs Web Analytics -->
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="FwihcJlqbrwNHm4MgpI/GA" async></script>"""
 
 HEADER = """<header class="site-header">
   <div class="wrap">
