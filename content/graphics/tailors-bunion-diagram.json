@@ -1,0 +1,29 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/tailors-bunion-diagram.webp",
+ "slug": "tailors-bunion",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Tailor's bunion",
+ "title": "Three bone shapes behind a tailor's bunion",
+ "subtitle": "How the fifth metatarsal bone differs in each type of bunionette, and the usual surgery if it is needed",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Type", "What is different about the bone", "Usual surgery, if needed"],
+   "rows": [
+    ["Type 1", "Enlarged head of the fifth metatarsal", "Cut near the head (distal osteotomy)"],
+    ["Type 2", "Shaft of the bone bows outward", "Cut through the shaft"],
+    ["Type 3", "Wider angle between 4th and 5th metatarsals", "Cut through the shaft"]
+   ],
+   "highlight": [2]
+  },
+  {
+   "type": "callout",
+   "label": "Good to know:",
+   "text": "Type 3 is the most common in painful bunionettes. Roomy shoes and pads come first, and most people manage without surgery.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cooper, Granadillo and Coughlin, Annals of Joint 2020; Cleveland Clinic (tailor's bunion)"
+}

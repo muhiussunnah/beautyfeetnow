@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/hallux-rigidus-diagram.webp",
+ "slug": "hallux-rigidus",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Hallux rigidus",
+ "title": "How hallux rigidus is graded by lost big toe motion",
+ "subtitle": "Upward movement lost compared with the other big toe, by grade",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "items": [
+    {"label": "Grade 0", "lo": 10, "hi": 20, "tone": "teal"},
+    {"label": "Grade 1", "lo": 20, "hi": 50, "tone": "teal"},
+    {"label": "Grade 2", "lo": 50, "hi": 75, "tone": "warn"},
+    {"label": "Grade 3", "lo": 75, "hi": 100, "tone": "bad"},
+    {"label": "Grade 4 (plus more severe pain)", "lo": 75, "hi": 100, "tone": "bad"}
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Surgery, if needed:",
+   "text": "Removing the bone spur (cheilectomy) is used for grades 1 to 2. Joint fusion is the standard for advanced disease.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Cleveland Clinic (hallux rigidus grades); Ho and Baumhauer, EFORT Open Reviews 2017"
+}

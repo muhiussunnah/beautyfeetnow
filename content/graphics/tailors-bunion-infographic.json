@@ -1,0 +1,85 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/tailors-bunion-infographic.webp",
+ "slug": "tailors-bunion",
+ "kicker": "Tailor's bunion",
+ "title": "Tailor's bunion: give the pinky toe room",
+ "subtitle": "A bunionette is a bony bump at the base of the pinky toe. Most care takes the pressure off it.",
+ "hero": {
+  "value": "14%",
+  "label": "of people have a bunionette, with higher rates in women and older adults",
+  "note": "Lewis and colleagues, Foot & Ankle Orthopaedics, 2024"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Who gets a tailor's bunion",
+   "icon": "info",
+   "items": [
+    {"value": "2:1+", "label": "Ratio of women to men, with reports up to 10:1", "icon": "percent", "tone": "blue"},
+    {"value": "70%+", "label": "People with bunions whose parent also had them", "icon": "layers", "tone": "amber"},
+    {"value": "Both", "label": "Feet are often affected, not just one", "icon": "eye", "tone": "navy"}
+   ],
+   "note": "Cooper and colleagues, Annals of Joint 2020 (ratios, both feet). Cleveland Clinic (over 70%)."
+  },
+  {
+   "type": "steps",
+   "title": "Easing a tailor's bunion at home",
+   "icon": "check",
+   "items": [
+    {"title": "Roomy shoes", "text": "A wide, deep toe box. Stretch pairs you already own.", "icon": "shield"},
+    {"title": "Pad the bump", "text": "Over-the-counter bunion pads cushion the area.", "icon": "layers"},
+    {"title": "Ice", "text": "A cold pack wrapped in a thin towel.", "icon": "drop"},
+    {"title": "Short pain relief", "text": "NSAIDs, not more than 10 days in a row without a provider.", "icon": "clock"}
+   ],
+   "note": "Cleveland Clinic. Home care eases pain but does not shrink the bone."
+  },
+  {
+   "type": "table",
+   "title": "If a corn forms over the bump",
+   "icon": "tool",
+   "columns": ["Step", "How"],
+   "rows": [
+    ["Soak", "Warm water for 5 to 10 minutes"],
+    ["File gently", "Wet pumice, light strokes; stop early"],
+    ["Moisturize daily", "Urea, salicylic acid or ammonium lactate"],
+    ["Pad", "A donut-shaped pad around the corn"],
+    ["Never cut it", "No blades or sharp objects"]
+   ],
+   "note": "American Academy of Dermatology and Cleveland Clinic. With diabetes, do not treat corns yourself."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Mild ache in tight shoes", "Pain eases in roomy shoes", "No diabetes or numbness"]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["New bump that is painful or swollen", "Redness, pus or broken skin", "Diabetes or poor circulation", "Hard to walk"]
+   },
+   "note": "Cleveland Clinic (tailor's bunion; corns and calluses)."
+  },
+  {
+   "type": "fact",
+   "title": "About surgery",
+   "icon": "info",
+   "tone": "navy",
+   "text": "Surgery is the only way to remove a tailor's bunion completely, but most people manage without it. After surgery, most return to usual activities within a few months.",
+   "note": "Cleveland Clinic."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Tailor's Bunion (Bunionette)",
+  "Cleveland Clinic: Corns and Calluses",
+  "American Academy of Dermatology: Corns and calluses",
+  "Cooper et al., Annals of Joint, 2020",
+  "Lewis et al., Foot & Ankle Orthopaedics, 2024"
+ ]
+}

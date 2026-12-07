@@ -1,0 +1,27 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/hammer-toe-diagram.webp",
+ "slug": "hammer-toe",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Hammer toe",
+ "title": "Hammer toe, mallet toe or claw toe: which joint bends",
+ "subtitle": "The three common smaller-toe deformities differ by the joint that bends",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Toe shape", "Joint that bends", "What you see"],
+   "rows": [
+    ["Hammer toe", "Middle joint", "Middle of the toe rises, tip points down"],
+    ["Mallet toe", "Joint nearest the toenail", "Only the tip curls down"],
+    ["Claw toe", "All three joints", "The whole toe is curled"]
+   ],
+   "highlight": [0]
+  },
+  {"row": [
+   {"type": "callout", "label": "Flexible:", "text": "The toe still bends. An early shoe change may straighten it.", "tone": "ok"},
+   {"type": "callout", "label": "Rigid:", "text": "The toe is frozen in the curl and more likely to need surgery.", "tone": "bad"}
+  ], "widths": [1, 1]}
+ ],
+ "source": "Cleveland Clinic (hammertoes; painful toe deformities)"
+}

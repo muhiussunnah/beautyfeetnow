@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/big-toe-joint-pain-diagram.webp",
+ "slug": "big-toe-joint-pain",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Big toe joint pain",
+ "title": "Six common causes of big toe joint pain, and their clues",
+ "subtitle": "Where it hurts and how it started are the best first clues",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "Where it hurts", "How it starts", "Key clue"],
+   "rows": [
+    ["Hallux rigidus", "Top of the joint", "Slowly, over years", "Stiff toe, bump on top"],
+    ["Bunion", "Inside edge of the joint", "Slowly, over years", "Toe leans to the other toes"],
+    ["Gout", "Whole joint", "Suddenly, often overnight", "Hot, swollen joint"],
+    ["Turf toe", "The joint, with bruising", "Toe forced backward", "A pop, then swelling"],
+    ["Sesamoiditis", "Under the joint", "Gradually, from stress", "Hard to push off"],
+    ["Rheumatoid arthritis", "Often several joints", "Gradually", "Morning stiffness"]
+   ],
+   "highlight": [2]
+  },
+  {
+   "type": "callout",
+   "label": "Get urgent help:",
+   "text": "A hot, red, swollen joint with a very high temperature can be a joint infection.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic (hallux rigidus, bunions, gout, turf toe, sesamoiditis), Merck Manual, NHS"
+}

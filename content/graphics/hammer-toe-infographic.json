@@ -1,0 +1,89 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/hammer-toe-infographic.webp",
+ "slug": "hammer-toe",
+ "kicker": "Hammer toe",
+ "title": "Hammer toe: catch it while it still bends",
+ "subtitle": "A hammer toe curls at its middle joint. A flexible one responds best to roomy shoes, padding and toe exercises.",
+ "hero": {
+  "value": "20%",
+  "label": "Up to this share of all foot and ankle issues are hammertoes, experts estimate",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Flexible, semi-rigid or rigid?",
+   "icon": "layers",
+   "columns": ["Type", "What it means", "Usual first step"],
+   "rows": [
+    ["Flexible", "The toe still bends", "Roomy shoes, pads, taping"],
+    ["Semi-rigid", "Stiff, hard to uncurl", "Same, plus a podiatrist check"],
+    ["Rigid", "Frozen in the curl", "Deeper toe box; surgery if needed"]
+   ],
+   "note": "Cleveland Clinic (hammertoes; painful toe deformities)."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {"value": "2nd", "label": "Toe most often affected", "icon": "eye", "tone": "blue"},
+    {"value": "1/2\"", "label": "Extra shoe length beyond your longest toe", "icon": "layers", "tone": "amber"},
+    {"value": "10", "label": "Days in a row, at most, for NSAIDs without a provider", "icon": "clock", "tone": "navy"}
+   ],
+   "note": "Merck Manual (2nd toe), Harvard Health (half-inch), Cleveland Clinic (10 days)."
+  },
+  {
+   "type": "steps",
+   "title": "Toe exercises for a flexible hammer toe",
+   "icon": "check",
+   "items": [
+    {"title": "Towel pick-up", "text": "Pick up a small towel with your toes.", "icon": "tool"},
+    {"title": "Carpet grip", "text": "Grip the carpet with your toes.", "icon": "shield"},
+    {"title": "Curl and uncurl", "text": "Curl and uncurl your toes again and again.", "icon": "spark"}
+   ],
+   "note": "Harvard Health. A physical therapist can help you start. Exercises are unlikely to change a rigid toe."
+  },
+  {
+   "type": "table",
+   "title": "If a corn forms on top of the toe",
+   "icon": "tool",
+   "columns": ["Step", "How"],
+   "rows": [
+    ["Soak", "Warm water for 5 to 10 minutes"],
+    ["File gently", "Light strokes; stop while some thick skin is left"],
+    ["Moisturize daily", "Urea, salicylic acid or ammonium lactate"],
+    ["Pad", "A donut-shaped pad around the corn"],
+    ["Never cut it", "No blades or sharp objects"]
+   ],
+   "note": "American Academy of Dermatology and Cleveland Clinic. With diabetes, do not treat corns yourself."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Toe still bends", "Mild ache in tight shoes", "No diabetes or numbness"]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["A toe starting to curl", "Daily pain or trouble walking", "Diabetes and any toe problem", "Sore, redness or pus on the toe"]
+   },
+   "note": "Cleveland Clinic and Harvard Health."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Hammertoes",
+  "Cleveland Clinic: Painful toe deformities",
+  "Cleveland Clinic: Corns and Calluses",
+  "Merck Manual: Hammer Toe Deformity",
+  "Harvard Health: Hammertoe",
+  "American Academy of Dermatology"
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/hallux-rigidus-infographic.webp",
+ "slug": "hallux-rigidus",
+ "kicker": "Hallux rigidus",
+ "title": "Stiff big toe: stop the bend, ease the pain",
+ "subtitle": "Hallux rigidus is arthritis of the big toe joint. Most care aims to limit how far the toe bends when you walk.",
+ "hero": {
+  "value": "55%",
+  "label": "of 772 patients were helped by nonsurgical care such as orthotics, shoe changes and injections",
+  "note": "Grady and colleagues, cited in Ho and Baumhauer, EFORT Open Reviews 2017"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Why the big toe joint wears out",
+   "icon": "info",
+   "items": [
+    {"value": "1/40", "label": "Adults over 50 who have hallux rigidus", "icon": "percent", "tone": "blue"},
+    {"value": "2x", "label": "Your body weight, the force on the joint with each step", "icon": "layers", "tone": "amber"},
+    {"value": "79%", "label": "Highest share of patients with both feet affected in earlier reports", "icon": "eye", "tone": "navy"}
+   ],
+   "note": "Cleveland Clinic (1 in 40, twice body weight). Ho and Baumhauer, citing earlier reports (up to 79%)."
+  },
+  {
+   "type": "table",
+   "title": "Shoes and inserts that limit the bend",
+   "icon": "shield",
+   "columns": ["Option", "Why it helps"],
+   "rows": [
+    ["Stiff sole", "The sole does not bend at the toe joint"],
+    ["Rocker sole", "Rolls the foot forward with less toe bend"],
+    ["Carbon plate", "Stiffens the forefoot of an ordinary shoe"],
+    ["Morton's extension", "Orthotic extension that limits big toe motion"],
+    ["High, wide toe box", "Keeps pressure off the bump on top"],
+    ["Low heel", "Avoid heels over 1 inch"]
+   ],
+   "note": "Merck Manual, Ho and Baumhauer, Cleveland Clinic (hallux rigidus and hallux limitus)."
+  },
+  {
+   "type": "steps",
+   "title": "Calming a flare at home",
+   "icon": "check",
+   "items": [
+    {"title": "Ice", "text": "Wrapped cold pack, once or twice a day for up to 20 minutes.", "icon": "drop"},
+    {"title": "Contrast soak", "text": "Alternate hot and cold water, 30 seconds each.", "icon": "thermo"},
+    {"title": "Short pain relief", "text": "OTC anti-inflammatories, not more than 10 days in a row without a provider.", "icon": "clock"},
+    {"title": "Rest after hard activity", "text": "Do not play through pain, and pause sports if advised.", "icon": "moon"}
+   ],
+   "note": "Cleveland Clinic. With diabetes, numbness or poor circulation, ask a clinician before home care."
+  },
+  {
+   "type": "bars",
+   "title": "Small trial: still wearing the insert at 12 weeks",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {"label": "Flexible carbon fiber insole", "value": 100, "text": "100%", "tone": "green"},
+    {"label": "Rigid Morton's extension", "value": 50, "text": "50%", "tone": "amber"}
+   ],
+   "note": "Bhimani and colleagues, Foot & Ankle Orthopaedics, 2022. Only 13 adults, so treat it as an early signal."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Slow, mild stiffness", "Pain eases in stiff shoes", "No diabetes or numbness"]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["Sudden warm, red, swollen joint", "Diabetes, numbness or poor circulation", "Badly hurt toe or cannot walk", "No better after 2 weeks"]
+   },
+   "note": "Cleveland Clinic, Merck Manual and NHS."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Hallux Rigidus",
+  "Cleveland Clinic: Hallux Limitus",
+  "Ho and Baumhauer, EFORT Open Reviews, 2017",
+  "Bhimani et al., Foot & Ankle Orthopaedics, 2022",
+  "Merck Manual: Metatarsophalangeal Joint Pain",
+  "NHS: Toe pain"
+ ]
+}

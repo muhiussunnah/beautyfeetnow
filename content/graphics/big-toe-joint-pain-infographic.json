@@ -1,0 +1,90 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/big-toe-joint-pain-infographic.webp",
+ "slug": "big-toe-joint-pain",
+ "kicker": "Big toe joint pain",
+ "title": "Big toe joint pain: find the cause, then treat it",
+ "subtitle": "Arthritis, bunions, gout, turf toe and sesamoiditis all hurt the same joint. Where and how it started tell them apart.",
+ "hero": {
+  "value": "1/3",
+  "label": "of Americans have bunions, one of the most common big toe joint problems",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Where it hurts points to the cause",
+   "icon": "eye",
+   "columns": ["Where or how", "Likely cause"],
+   "rows": [
+    ["On top, with a stiff toe", "Hallux rigidus"],
+    ["Bony bump on the inside edge", "Bunion"],
+    ["Under the joint, builds with use", "Sesamoiditis"],
+    ["Sudden, hot and swollen", "Gout (or infection)"],
+    ["After the toe bent back", "Turf toe"]
+   ],
+   "note": "Cleveland Clinic and Merck Manual. A guide only, not a diagnosis."
+  },
+  {
+   "type": "stats",
+   "title": "Gout and the big toe",
+   "icon": "alert",
+   "items": [
+    {"value": "56%+", "label": "Gout patients with big toe joint involvement, in a range up to 78%", "icon": "percent", "tone": "red"},
+    {"value": "3x", "label": "How much more common gout is in males", "icon": "layers", "tone": "amber"},
+    {"value": "1-2", "label": "Weeks an untreated gout attack usually lasts", "icon": "clock", "tone": "blue"}
+   ],
+   "note": "American Family Physician 2020 (56% to 78%), Cleveland Clinic (3 times), NHS (1 to 2 weeks)."
+  },
+  {
+   "type": "bars",
+   "title": "Turf toe: longest recovery by grade, in weeks",
+   "icon": "clock",
+   "unit": " wk",
+   "max": 26,
+   "items": [
+    {"label": "Grade 1, stretched", "value": 1, "text": "1 wk", "tone": "green"},
+    {"label": "Grade 2, partly torn", "value": 3, "text": "3 wk", "tone": "amber"},
+    {"label": "Grade 3, fully torn", "value": 26, "text": "26 wk", "tone": "red"}
+   ],
+   "note": "Cleveland Clinic. Upper end of each range; 6 months is about 26 weeks (our arithmetic)."
+  },
+  {
+   "type": "steps",
+   "title": "Home care for a sore big toe joint",
+   "icon": "check",
+   "items": [
+    {"title": "Rest and raise", "text": "Cut back on standing and walking, and raise the foot.", "icon": "moon"},
+    {"title": "Ice", "text": "Wrapped ice pack for up to 20 minutes every 2 to 3 hours.", "icon": "drop"},
+    {"title": "Roomy shoes", "text": "Wide shoes with a low heel. No tight, pointed shoes.", "icon": "shield"},
+    {"title": "Pain relief", "text": "Ibuprofen or acetaminophen if needed, short term.", "icon": "clock"}
+   ],
+   "note": "NHS. With diabetes, numbness or poor circulation, see a clinician first."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or urgent help?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Mild ache after activity", "No injury, no fever", "Improving within 2 weeks"]
+   },
+   "right": {
+    "title": "Get help now",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["Hot, swollen joint and fever", "Toe at an odd angle or a snap", "Cannot walk or move the toes", "Tingling or loss of feeling"]
+   },
+   "note": "NHS (toe pain and gout)."
+  }
+ ],
+ "sources": [
+  "NHS: Toe pain",
+  "NHS: Gout",
+  "Cleveland Clinic: Bunions, Gout, Turf Toe, Sesamoiditis",
+  "American Family Physician: Gout, 2020",
+  "Merck Manual: Metatarsophalangeal Joint Pain"
+ ]
+}
