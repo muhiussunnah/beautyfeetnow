@@ -1,0 +1,86 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/do-bunion-correctors-work-infographic.webp",
+ "slug": "do-bunion-correctors-work",
+ "kicker": "Do bunion correctors work?",
+ "title": "Bunion correctors: pain relief, not a new toe",
+ "subtitle": "What splints, spacers and orthoses can and can't do, from published trials.",
+ "hero": {
+  "value": "46%",
+  "label": "given foot orthoses felt improved at 1 year",
+  "note": "vs 83% after surgery. Torkki and colleagues, JAMA 2001, 209 people with painful bunions"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Who felt improved after 1 year",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {"label": "Surgery", "value": 83, "text": "83%", "tone": "navy"},
+    {"label": "Foot orthoses", "value": 46, "text": "46%", "tone": "blue"},
+    {"label": "No treatment (waiting list)", "value": 24, "text": "24%", "tone": "amber"}
+   ],
+   "note": "One randomized trial of 209 people. Orthoses gave short-term relief; surgery eased pain more at 1 year."
+  },
+  {
+   "type": "compare",
+   "title": "What a corrector can and can't do",
+   "icon": "layers",
+   "left": {
+    "title": "Can",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Ease pain for some people", "Hold the toe straighter while worn", "Stop shoes from rubbing (pads)"]
+   },
+   "right": {
+    "title": "Can't",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["Remove the bony bump", "Reshape the bone", "Stop a bunion getting worse"]
+   },
+   "note": "Hurn 2022 review; Cleveland Clinic; NHS; Fuhrmann 2017."
+  },
+  {
+   "type": "stats",
+   "title": "How thin the evidence is",
+   "icon": "info",
+   "items": [
+    {"value": "18", "label": "Studies in a 2022 review, mostly small, with low certainty", "icon": "layers", "tone": "blue"},
+    {"value": "16-69", "label": "People with hallux valgus per study in a 2021 orthosis review", "icon": "eye", "tone": "amber"},
+    {"value": "3.3°", "label": "Average angle drop with a custom spacer worn nightly for 12 months", "icon": "clock", "tone": "navy"}
+   ],
+   "note": "Hurn 2022; Kwan 2021; Chadchavalpanichaya 2018."
+  },
+  {
+   "type": "steps",
+   "title": "If you try a splint or spacer",
+   "icon": "shield",
+   "items": [
+    {"title": "Check first", "text": "Diabetes, numbness or poor circulation: see a clinician before you start.", "icon": "alert"},
+    {"title": "Shoes come first", "text": "A wide, deep toe box, a low heel and a soft sole.", "icon": "check"},
+    {"title": "Night splints out of shoes", "text": "They are meant for times when you are not in shoes.", "icon": "moon"},
+    {"title": "Watch your skin", "text": "Stop if it rubs, blisters or causes new pain or numbness.", "icon": "eye"}
+   ],
+   "note": "NHS and Cleveland Clinic. The skin check is general safety advice."
+  },
+  {
+   "type": "fact",
+   "title": "The only fix for the bump",
+   "icon": "info",
+   "tone": "navy",
+   "text": "Surgery is the only way to get rid of a bunion. It is for pain that limits daily life, and most people return to usual activities in 2 to 3 months.",
+   "note": "NHS (only way; not for looks). Cleveland Clinic (2 to 3 months)."
+  }
+ ],
+ "sources": [
+  "Torkki et al., JAMA, 2001",
+  "Hurn et al., Arthritis Care & Research, 2022",
+  "Kwan et al., BMJ Open, 2021",
+  "Chadchavalpanichaya et al., Prosthet Orthot Int, 2018",
+  "Fuhrmann et al., Der Orthopade, 2017",
+  "Cleveland Clinic: Bunions (Hallux Valgus)",
+  "NHS: Bunions"
+ ]
+}

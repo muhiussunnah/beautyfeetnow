@@ -1,0 +1,88 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/what-is-a-bunion-infographic.webp",
+ "slug": "what-is-a-bunion",
+ "kicker": "What is a bunion?",
+ "title": "Bunions: what they are and what helps",
+ "subtitle": "A bony bump at the base of the big toe, known medically as hallux valgus.",
+ "hero": {
+  "value": "1/3",
+  "label": "of Americans have bunions, experts estimate",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Bunion facts in numbers",
+   "icon": "info",
+   "items": [
+    {"value": "70%+", "label": "Share of people with bunions whose parent also had them", "icon": "layers", "tone": "amber"},
+    {"value": "15°", "label": "Big toe angle on a standing X-ray that points to hallux valgus", "icon": "eye", "tone": "blue"},
+    {"value": "100+", "label": "Different bunion operations that surgeons use", "icon": "tool", "tone": "navy"}
+   ],
+   "note": "Cleveland Clinic (family history). HSS (X-ray angle). MedlinePlus (operations)."
+  },
+  {
+   "type": "table",
+   "title": "Bunion, hallux rigidus or gout?",
+   "icon": "eye",
+   "columns": ["", "Bunion", "Hallux rigidus", "Gout"],
+   "rows": [
+    ["Sign", "Bump on the inside edge of the big toe joint", "Stiff big toe, bump on top", "Red, hot swelling"],
+    ["Pattern", "Builds over years, worse in shoes", "Worse with standing and tight shoes", "Attacks that come and go"]
+   ],
+   "note": "Cleveland Clinic (bunions, hallux rigidus). NHS (gout)."
+  },
+  {
+   "type": "steps",
+   "title": "Easing a bunion at home",
+   "icon": "check",
+   "items": [
+    {"title": "Wide shoes", "text": "A low heel, a soft sole and a wide, deep toe box.", "icon": "shield"},
+    {"title": "Bunion pads", "text": "Soft pads that stop shoes from rubbing.", "icon": "layers"},
+    {"title": "Ice", "text": "Wrapped in a towel, up to 5 minutes at a time.", "icon": "drop"},
+    {"title": "Short pain relief", "text": "NSAIDs, not more than 10 days in a row without a provider.", "icon": "clock"}
+   ],
+   "note": "NHS and Cleveland Clinic. Home care eases pain but does not reverse the bump."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is usually fine",
+    "icon": "check",
+    "tone": "green",
+    "points": ["Mild ache in tight shoes", "Pain eases in wide shoes", "No diabetes or numbness"]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["No better after a few weeks", "Pain stops normal activities", "Red, hot or swollen joint", "Diabetes or numbness"]
+   },
+   "note": "NHS, Merck Manual, Cleveland Clinic."
+  },
+  {
+   "type": "table",
+   "title": "If you need surgery: typical recovery",
+   "icon": "clock",
+   "columns": ["Milestone", "Typical time"],
+   "rows": [
+    ["Rest with the foot raised", "At least 2 weeks"],
+    ["No driving", "6 to 8 weeks"],
+    ["Time off work", "2 to 12 weeks"],
+    ["No sport", "3 to 6 months"]
+   ],
+   "note": "NHS. Surgery is for pain that limits daily life, not for looks alone."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Bunions (Hallux Valgus)",
+  "Cleveland Clinic: Hallux Rigidus",
+  "NHS: Bunions",
+  "MedlinePlus: Bunions",
+  "HSS: Bunions",
+  "Merck Manual: Bunion"
+ ]
+}

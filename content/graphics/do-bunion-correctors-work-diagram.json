@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/do-bunion-correctors-work-diagram.webp",
+ "slug": "do-bunion-correctors-work",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Do bunion correctors work?",
+ "title": "Correctors ease pain more often than they move the toe",
+ "subtitle": "What randomized trials found for pain and for the big toe angle on X-ray",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Device and trial", "Pain", "Big toe angle"],
+   "rows": [
+    ["Night splint, 30 women, 3 months", "No significant change", "No significant change"],
+    ["Insole with toe separator, same trial", "Less pain", "No significant change"],
+    ["Hinged (dynamic) splint, 70 people", "Some relief", "No change"],
+    ["Custom silicone toe spacer, 90 people, 12 months", "Less pain", "3.3 degrees smaller"]
+   ],
+   "highlight": [3]
+  },
+  {
+   "type": "callout",
+   "label": "Review verdict:",
+   "text": "18 studies, mostly small. Pain relief is more likely than a better toe angle, and certainty is low.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Tehraninasr 2008; Plaass 2020; Chadchavalpanichaya 2018; Hurn 2022 (review)"
+}

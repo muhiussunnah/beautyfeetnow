@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/what-is-a-bunion-diagram.webp",
+ "slug": "what-is-a-bunion",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "What is a bunion?",
+ "title": "Bunions get more common with age and in women",
+ "subtitle": "Share of people with hallux valgus (bunions), pooled from 76 surveys",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": "%",
+   "max": 40,
+   "items": [
+    {"label": "Under 18", "value": 7.8, "text": "7.8%", "tone": "teal"},
+    {"label": "Adults 18 to 65", "value": 23, "text": "23%", "tone": "teal"},
+    {"label": "Adults over 65", "value": 35.7, "text": "35.7%", "tone": "warn"},
+    {"label": "Women, all ages", "value": 30, "text": "30%", "tone": "warn"},
+    {"label": "Men, all ages", "value": 13, "text": "13%", "tone": "gray"}
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Runs in families:",
+   "text": "More than 70% of people with bunions have a parent who had them.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Nix, Smith and Vicenzino, J Foot Ankle Res 2010 (pooled estimates); Cleveland Clinic (family history)"
+}
