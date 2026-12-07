@@ -80,7 +80,6 @@ HEADER = """<header class="site-header">
       <a href="/foot-creams-and-lotions/"{a2}>Creams &amp; Lotions</a>
       <a href="/foot-massagers-and-spas/"{a3}>Massagers &amp; Spas</a>
       <a href="/orthotics-and-insoles/"{a4}>Orthotics &amp; Insoles</a>
-      <a href="/how-we-test/">How We Research</a>
     </nav>
   </div>
 </header>"""
