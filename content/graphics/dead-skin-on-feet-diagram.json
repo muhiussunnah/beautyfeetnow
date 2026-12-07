@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/dead-skin-on-feet-diagram.webp",
+ "slug": "dead-skin-on-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Dead skin on feet",
+ "title": "Find the cause before you scrub",
+ "subtitle": "Dry, flaky soles have several causes, and each one needs different care.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["What you notice", "Likely cause", "What helps"],
+   "rows": [
+    ["Dry, flaky soles, worse in winter", "Dry skin: cold, dry air, long hot showers", "Short showers, cream on damp skin"],
+    ["Thick, hard patch where shoes press", "Callus from pressure and friction", "Soak, file gently, roomier shoes"],
+    ["Scaly, itchy sole and heel edges", "Athlete's foot (moccasin type)", "Antifungal cream, not scrubbing"],
+    ["Cracks around the heel rim", "Very dry heel skin", "Urea cream, socks over it at night"],
+    ["Dry, cracked feet and diabetes", "Diabetes can dry the skin", "Daily checks, see a clinician"]
+   ],
+   "highlight": [4]
+  },
+  {
+   "type": "callout",
+   "label": "Don't:",
+   "text": "Cut, tear or shave off peeling skin. Broken skin raises the risk of infection.",
+   "tone": "bad"
+  }
+ ],
+ "source": "AAD (dry skin, cracked heels, diabetes), Cleveland Clinic (dry skin, athlete's foot)"
+}

@@ -1,0 +1,90 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-remove-calluses-from-feet-infographic.webp",
+ "slug": "how-to-remove-calluses-from-feet",
+ "kicker": "How to remove calluses",
+ "title": "Soften, file a little, repeat",
+ "subtitle": "Every safe method thins a callus a little at a time. None of them cuts it off.",
+ "hero": {
+  "value": "30%+",
+  "label": "Urea strength that a dermatology review groups as keratolytic: it breaks down thick skin such as calluses and corns",
+  "note": "Piquero-Casals et al., Dermatology and Therapy, 2021"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The basic routine",
+   "icon": "tool",
+   "items": [
+    {"title": "Soak 5 to 10 minutes", "text": "Warm water softens the hard skin first.", "icon": "drop"},
+    {"title": "File with a wet pumice or foot file", "text": "Use gentle circular or sideways strokes.", "icon": "tool"},
+    {"title": "Stop while a thin layer remains", "text": "Taking off too much skin can cause bleeding and infection.", "icon": "alert"},
+    {"title": "Moisturize every day", "text": "Pick urea, salicylic acid or ammonium lactate.", "icon": "check"}
+   ],
+   "note": "American Academy of Dermatology."
+  },
+  {
+   "type": "table",
+   "title": "Urea strength and what it does",
+   "icon": "percent",
+   "columns": ["Urea strength", "Main job"],
+   "rows": [
+    ["2% to 10%", "Moisturizes dry skin"],
+    ["10% to 30%", "Moisturizes and softens"],
+    ["30% or more", "Breaks down thick skin"]
+   ],
+   "note": "Piquero-Casals et al., Dermatology and Therapy, 2021."
+  },
+  {
+   "type": "stats",
+   "title": "OTC salicylic acid callus removers",
+   "icon": "clock",
+   "items": [
+    {"value": "40%", "label": "Top salicylic acid strength allowed in a callus plaster", "icon": "percent", "tone": "blue"},
+    {"value": "48 h", "label": "How long one plaster stays on before you remove it", "icon": "clock", "tone": "cyan"},
+    {"value": "14", "label": "Days: the longest the label allows you to keep using it", "icon": "alert", "tone": "amber"}
+   ],
+   "note": "FDA rules, 21 CFR 358.510 and 358.550. Not for diabetes or poor circulation."
+  },
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "shield",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Soak before you file",
+     "File a little, then repeat another day",
+     "Wear socks and shoes that fit"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Cut or shave it with a blade",
+     "File until the skin is sore",
+     "Use acid pads on red or broken skin"
+    ]
+   },
+   "note": "AAD, Cleveland Clinic and the FDA label warning."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, numbness or poor circulation?",
+   "text": "Do not remove calluses yourself. The CDC says over-the-counter removers could burn your skin. See a podiatrist or doctor."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology",
+  "Cleveland Clinic: Corns and Calluses",
+  "Dermatology and Therapy (2021): urea review",
+  "21 CFR 358.510 and 358.550",
+  "CDC: Diabetes and Your Feet"
+ ]
+}

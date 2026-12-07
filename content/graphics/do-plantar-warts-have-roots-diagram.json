@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/do-plantar-warts-have-roots-diagram.webp",
+ "slug": "do-plantar-warts-have-roots",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Do plantar warts have roots?",
+ "title": "Plantar warts have no roots",
+ "subtitle": "What looks like a root is tiny clotted blood vessels in a wart that walking has pressed inward.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Myth", "What it really is"],
+   "rows": [
+    ["The wart has a root", "No root. A wart grows in the top layer of skin"],
+    ["The black dots are seeds", "Clotted capillaries (tiny blood vessels)"],
+    ["It grows deep like a plant", "Walking pushes it inward and thick skin covers it"],
+    ["Pull the root out and it is gone", "Pulling or cutting can bleed and spread the virus"],
+    ["It is just a hard callus", "Skin lines break at a wart's edge, not a callus"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "Pinpoint bleeding:",
+   "text": "When a clinician shaves the top, a wart bleeds in tiny dots. Corns and calluses do not.",
+   "tone": "gray"
+  }
+ ],
+ "source": "AAD, Merck Manual, Cleveland Clinic, AAFP 2011"
+}

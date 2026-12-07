@@ -1,0 +1,90 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/blister-on-bottom-of-foot-infographic.webp",
+ "slug": "blister-on-bottom-of-foot",
+ "kicker": "Blister on bottom of foot",
+ "title": "Leave the roof on, pad around it",
+ "subtitle": "The skin over a blister protects the raw skin under it. Most friction blisters heal on their own if you keep them clean and covered.",
+ "hero": {
+  "value": "1-2",
+  "label": "Weeks: how long most blisters take to heal on their own",
+  "note": "American Academy of Dermatology"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Do and don't",
+   "icon": "shield",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Wash gently and pat dry",
+     "Cover with a soft or padded dressing",
+     "Pad around it on the sole"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Burst it yourself",
+     "Peel off the loose skin",
+     "Wear the shoes that caused it"
+    ]
+   },
+   "note": "NHS, AAD."
+  },
+  {
+   "type": "steps",
+   "title": "Only if it is large and very painful",
+   "icon": "tool",
+   "items": [
+    {"title": "Sterilize a small needle", "text": "A clean, sterile needle lowers the risk of infection.", "icon": "shield"},
+    {"title": "Pierce one edge", "text": "Let the fluid drain out. Leave the roof of skin in place.", "icon": "drop"},
+    {"title": "Wash with soap and water", "text": "Then apply petroleum jelly.", "icon": "check"},
+    {"title": "Cover it", "text": "A loose bandage, with the middle slightly raised.", "icon": "layers"}
+   ],
+   "note": "American Academy of Dermatology. Do not drain it yourself if you have diabetes or numbness."
+  },
+  {
+   "type": "stats",
+   "title": "Stop the rubbing",
+   "icon": "layers",
+   "items": [
+    {"value": "2", "label": "Pairs of moisture-wicking socks if one pair does not stop the rubbing", "icon": "layers", "tone": "blue"},
+    {"value": "Fit", "label": "Shoes that are neither too tight nor too loose; break new ones in slowly", "icon": "check", "tone": "cyan"},
+    {"value": "Stop", "label": "Pause the activity once the skin hurts or reddens", "icon": "alert", "tone": "amber"}
+   ],
+   "note": "AAD and NHS."
+  },
+  {
+   "type": "table",
+   "title": "See a doctor if you notice",
+   "icon": "alert",
+   "columns": ["Sign", "Why it matters"],
+   "rows": [
+    ["Pus, warmth or red streaks", "Possible infection"],
+    ["More pain or swelling", "Possible infection"],
+    ["Blisters with no clear cause", "May be a skin condition"],
+    ["Blisters that keep coming back", "The cause needs a check"]
+   ],
+   "note": "AAD, Cleveland Clinic, NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes or numbness in your feet?",
+   "text": "Check your feet every day, including the soles, for blisters and sores. Ask a clinician before you treat a foot blister yourself."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: How to prevent and treat blisters",
+  "NHS: Blisters",
+  "Cleveland Clinic: Blisters",
+  "CDC: Diabetes and Your Feet"
+ ]
+}

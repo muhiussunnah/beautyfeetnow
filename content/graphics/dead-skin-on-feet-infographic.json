@@ -1,0 +1,137 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/dead-skin-on-feet-infographic.webp",
+ "slug": "dead-skin-on-feet",
+ "kicker": "Dead skin on feet",
+ "title": "Soften first, scrub gently, seal it in",
+ "subtitle": "Most dry, flaky skin on the soles comes off with gentle filing and a daily cream. Harsh scrubbing and blades make it worse.",
+ "hero": {
+  "value": "5",
+  "label": "Minutes: the AAD's window for putting on foot cream after a bath or shower, while the skin is still damp",
+  "note": "American Academy of Dermatology"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "A gentle routine",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Keep showers short and warm",
+     "text": "Limit baths and showers to 5 to 10 minutes.",
+     "icon": "drop"
+    },
+    {
+     "title": "File gently on soft skin",
+     "text": "Use a damp pumice stone or foot file. Stop when the skin feels smooth.",
+     "icon": "tool"
+    },
+    {
+     "title": "Moisturize while damp",
+     "text": "Pick a cream with urea, an alpha hydroxy acid or salicylic acid.",
+     "icon": "check"
+    },
+    {
+     "title": "Seal it in at night",
+     "text": "Petroleum jelly under cotton socks before bed.",
+     "icon": "moon"
+    }
+   ],
+   "note": "American Academy of Dermatology (dry skin and cracked heels)."
+  },
+  {
+   "type": "compare",
+   "title": "Dry skin or athlete's foot?",
+   "icon": "eye",
+   "left": {
+    "title": "Dry skin",
+    "icon": "sun",
+    "tone": "blue",
+    "points": [
+     "Rough, tight or flaky",
+     "Often worse in cold, dry weather",
+     "Gets better with moisturizer"
+    ]
+   },
+   "right": {
+    "title": "Athlete's foot",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Itchy, scaly soles and heel edges",
+     "Skin thickens and cracks",
+     "Needs an antifungal, not a scrub"
+    ]
+   },
+   "note": "Cleveland Clinic (dry skin; athlete's foot, moccasin type)."
+  },
+  {
+   "type": "table",
+   "title": "What to look for in a foot cream",
+   "icon": "drop",
+   "columns": [
+    "Ingredient",
+    "What it does"
+   ],
+   "rows": [
+    [
+     "Urea, 10% to 25%",
+     "Softens dry, cracked heel skin"
+    ],
+    [
+     "Urea, 30% or more",
+     "Breaks down thick, hard skin"
+    ],
+    [
+     "Lactic acid (an AHA)",
+     "Exfoliates and moisturizes"
+    ],
+    [
+     "Petroleum jelly",
+     "Seals in moisture overnight"
+    ]
+   ],
+   "note": "AAD (cracked heels, dry skin); Piquero-Casals et al., Dermatology and Therapy, 2021."
+  },
+  {
+   "type": "stats",
+   "title": "Chemical foot peels",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "1 h",
+     "label": "Time the peel booties stay on (Baby Foot)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "5-7",
+     "label": "Days before peeling usually starts; it can take up to 14",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "1 wk",
+     "label": "Keep using sun protection after an AHA product",
+     "icon": "sun",
+     "tone": "amber"
+    }
+   ],
+   "note": "Baby Foot FAQ (maker); FDA on alpha hydroxy acids. Other brands differ; follow your label."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes, pregnancy or broken skin?",
+   "text": "With diabetes, check your feet daily and ask a clinician before peels or filing. Baby Foot says not to use its peel if pregnant or nursing, or on open cuts or sores."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: dry skin, cracked heels, diabetes skin care",
+  "Cleveland Clinic: Dry Skin; Athlete's Foot",
+  "Dermatology and Therapy (2021): urea review",
+  "FDA: Alpha Hydroxy Acids",
+  "Baby Foot FAQ (maker)"
+ ]
+}

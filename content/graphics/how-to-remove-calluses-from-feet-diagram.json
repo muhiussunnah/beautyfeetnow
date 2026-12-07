@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-remove-calluses-from-feet-diagram.webp",
+ "slug": "how-to-remove-calluses-from-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "How to remove calluses",
+ "title": "Match the removal method to the spot",
+ "subtitle": "Check what the hard spot is before you file it. Some spots need a clinician, not a file.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["What you see or have", "Start with", "Skip"],
+   "rows": [
+    ["Light, rough patch", "Soak, pumice or glass file, daily cream", "Electric roller"],
+    ["Wide, thick heel callus", "Soak, short filing sessions, urea cream", "Long sessions on one spot"],
+    ["Small, sore spot with a hard center", "Likely a corn: pad it, file gently", "Digging it out"],
+    ["Black dots or broken skin lines", "Possible wart: wart care, own tools", "Callus files and pads"],
+    ["Diabetes, numbness, poor circulation", "A podiatrist or doctor", "All home removal"]
+   ],
+   "highlight": [4]
+  },
+  {
+   "type": "callout",
+   "label": "Never:",
+   "text": "Cut or shave a callus with a razor, blade or scissors. It can cause bleeding and infection.",
+   "tone": "bad"
+  }
+ ],
+ "source": "AAD, Cleveland Clinic, CDC (diabetes), Merck Manual (warts)"
+}

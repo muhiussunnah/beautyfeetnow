@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/blister-on-bottom-of-foot-diagram.webp",
+ "slug": "blister-on-bottom-of-foot",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Blister on bottom of foot",
+ "title": "How long a sole blister lasts depends on the cause",
+ "subtitle": "Typical time to clear, from published guidance. Leave a friction blister intact while it heals.",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " wk",
+   "min": 0,
+   "max": 8,
+   "items": [
+    {"label": "Friction blister (AAD)", "lo": 1, "hi": 2, "tone": "ok"},
+    {"label": "Dyshidrotic eczema blisters (AAD)", "lo": 3, "hi": 4, "tone": "warn"},
+    {"label": "Athlete's foot, with treatment (Cleveland Clinic)", "lo": 1, "hi": 8, "tone": "teal"}
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Diabetes or numbness:",
+   "text": "Check your feet every day, and ask a clinician before you treat a foot blister yourself.",
+   "tone": "bad"
+  }
+ ],
+ "source": "AAD (blisters; dyshidrotic eczema), Cleveland Clinic (athlete's foot), CDC (diabetes)"
+}

@@ -1,0 +1,89 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/do-plantar-warts-have-roots-infographic.webp",
+ "slug": "do-plantar-warts-have-roots",
+ "kicker": "Plantar wart roots",
+ "title": "No roots to pull out",
+ "subtitle": "A plantar wart is a virus-driven growth in the top layer of skin. Treat it gently, or let a clinician remove it.",
+ "hero": {
+  "value": "0",
+  "label": "Roots in a plantar wart. The dark dots that look like roots are clotted capillaries.",
+  "note": "AAD, Merck Manual"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Pulling it out vs treating it",
+   "icon": "alert",
+   "left": {
+    "title": "Pull, dig or shave",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Cuts into small blood vessels",
+     "Tiny tears can spread the virus",
+     "Open skin raises infection risk"
+    ]
+   },
+   "right": {
+    "title": "Treat or wait",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Salicylic acid wears it down slowly",
+     "A clinician can freeze or remove it",
+     "Many warts clear on their own"
+    ]
+   },
+   "note": "AAD, Merck Manual, Cleveland Clinic, AAFP 2011."
+  },
+  {
+   "type": "stats",
+   "title": "How skin warts clear",
+   "icon": "clock",
+   "items": [
+    {"value": "1/2", "label": "Of skin warts go away on their own within 1 year", "icon": "clock", "tone": "blue"},
+    {"value": "2/3", "label": "Go away on their own within 2 years", "icon": "clock", "tone": "cyan"},
+    {"value": "73%", "label": "Cure rate with salicylic acid over 6 to 12 weeks, vs 48% with placebo", "icon": "percent", "tone": "navy"}
+   ],
+   "note": "American Family Physician review, 2011 (observational studies and 5 trials)."
+  },
+  {
+   "type": "steps",
+   "title": "Gentle home care, the AAD way",
+   "icon": "tool",
+   "items": [
+    {"title": "Soak 5 minutes", "text": "Warm water softens the wart first.", "icon": "drop"},
+    {"title": "Sand gently every few days", "text": "Use a disposable emery board or pumice on the wart only.", "icon": "tool"},
+    {"title": "Apply salicylic acid", "text": "Repeat daily. Pause for a few days if the skin gets very sore.", "icon": "check"},
+    {"title": "Wash your hands", "text": "Do this right after you touch or treat the wart.", "icon": "shield"}
+   ],
+   "note": "American Academy of Dermatology."
+  },
+  {
+   "type": "stats",
+   "title": "OTC wart removers: the FDA label rules",
+   "icon": "info",
+   "items": [
+    {"value": "40%", "label": "Top salicylic acid strength in a wart plaster", "icon": "percent", "tone": "blue"},
+    {"value": "17%", "label": "Top strength in a liquid wart remover", "icon": "drop", "tone": "cyan"},
+    {"value": "12", "label": "Weeks: the longest the label allows you to keep using it", "icon": "clock", "tone": "amber"}
+   ],
+   "note": "21 CFR 358.110 and 358.150."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Diabetes or poor circulation?",
+   "text": "The FDA label says not to use OTC wart removers. See a doctor or podiatrist instead of treating the wart yourself."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: Warts overview and self-care",
+  "Merck Manual Professional: Warts",
+  "Cleveland Clinic: Plantar Warts",
+  "American Family Physician (2011): Treatment of Nongenital Cutaneous Warts",
+  "21 CFR 358.110 and 358.150"
+ ]
+}
