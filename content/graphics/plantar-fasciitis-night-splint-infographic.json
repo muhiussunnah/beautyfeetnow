@@ -1,0 +1,108 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/plantar-fasciitis-night-splint-infographic.webp",
+ "slug": "plantar-fasciitis-night-splint",
+ "kicker": "Plantar fasciitis night splints",
+ "title": "Should you try a night splint for plantar fasciitis?",
+ "subtitle": "A night splint holds the ankle at about a right angle while you sleep. It may help some people, but the research is mixed.",
+ "hero": {
+  "value": "80%",
+  "label": "Share of people with plantar fasciitis who improve within 12 months without surgery",
+  "note": "American Family Physician, 2019"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Posterior or anterior splint?",
+   "icon": "layers",
+   "left": {
+    "title": "Posterior (boot style)",
+    "icon": "shield",
+    "tone": "blue",
+    "points": [
+     "Runs behind the calf and under the sole",
+     "Ankle flexed up, toes extended",
+     "Less well tolerated than anterior splints"
+    ]
+   },
+   "right": {
+    "title": "Anterior (dorsal)",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Sits on the front of the shin and foot",
+     "Holds the foot near a neutral right angle",
+     "Seems to be better tolerated"
+    ]
+   },
+   "note": "American Family Physician reviews, 2005 and 2011."
+  },
+  {
+   "type": "steps",
+   "title": "How to give one a fair try",
+   "icon": "moon",
+   "items": [
+    {
+     "title": "Confirm the diagnosis",
+     "text": "Have a clinician check that the pain is plantar fasciitis.",
+     "icon": "eye"
+    },
+    {
+     "title": "Wear it consistently",
+     "text": "Every night for 2 to 4 weeks; stop once the pain is gone.",
+     "icon": "clock"
+    },
+    {
+     "title": "Start short if needed",
+     "text": "30 minutes to a few hours while resting with the foot raised.",
+     "icon": "moon"
+    },
+    {
+     "title": "Keep stretching",
+     "text": "Calf and arch stretches, 15 to 30 seconds, 2 to 3 sets, 3 times a day.",
+     "icon": "spark"
+    },
+    {
+     "title": "Pair it with insoles",
+     "text": "Insoles plus a splint beat insoles alone in a small trial.",
+     "icon": "layers"
+    }
+   ],
+   "note": "Yale Medicine (steps 1 to 4); American Family Physician 2019 (step 5)."
+  },
+  {
+   "type": "stats",
+   "title": "Daytime support has steadier evidence",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "135",
+     "label": "Patients in a trial where custom and store-bought orthoses both cut pain at 3 months",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "19",
+     "label": "Studies in a review: orthoses eased pain more than sham inserts at 7 to 12 weeks",
+     "icon": "layers",
+     "tone": "cyan"
+    }
+   ],
+   "note": "American Family Physician, 2019."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Who should ask first",
+   "text": "With diabetes, numbness or poor circulation, ask a clinician before you wear any splint or brace. Sudden, severe heel pain with swelling can mean a torn fascia (Merck Manual)."
+  }
+ ],
+ "sources": [
+  "American Family Physician: Plantar Fasciitis (2019)",
+  "American Family Physician: Diagnosis and Treatment of Plantar Fasciitis (2011)",
+  "American Family Physician: Plantar Fasciitis, Evidence-Based Review (2005)",
+  "Yale Medicine: 3 Simple Steps to Beat Plantar Fasciitis Heel Pain",
+  "Merck Manual Professional: Plantar Fasciosis"
+ ]
+}

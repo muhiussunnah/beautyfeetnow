@@ -1,0 +1,32 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/plantar-fasciitis-night-splint-diagram.webp",
+ "slug": "plantar-fasciitis-night-splint",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Plantar fasciitis night splints",
+ "title": "Night splints: the evidence is mixed",
+ "subtitle": "How American Family Physician reviews rated night splints, and what two trials found",
+ "blocks": [
+  {
+   "title": "What the AAFP reviews concluded",
+   "type": "steps",
+   "items": [
+    {"title": "2005: consider custom", "text": "Custom-made splints helped; prefabricated ones did not (Cochrane)"},
+    {"title": "2011: can ease pain", "text": "Anterior splints can help; poor sleep and discomfort limit use"},
+    {"title": "2019: inconclusive", "text": "Studies are inconsistent and of limited quality"}
+   ]
+  },
+  {
+   "title": "Two trials cited in the 2019 review",
+   "type": "table",
+   "columns": ["What was compared", "Patients", "Result"],
+   "rows": [
+    ["Splint added to NSAIDs and Achilles stretching", "116", "No added improvement"],
+    ["Insoles plus splint vs insoles alone", "28", "Lower pain at 2 and 8 weeks"]
+   ],
+   "highlight": [1]
+  }
+ ],
+ "source": "American Family Physician: Cole et al. 2005; Goff and Crawford 2011; Trojian and Tucker 2019"
+}

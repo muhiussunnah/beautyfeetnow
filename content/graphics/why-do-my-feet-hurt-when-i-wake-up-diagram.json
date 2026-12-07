@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/why-do-my-feet-hurt-when-i-wake-up-diagram.webp",
+ "slug": "why-do-my-feet-hurt-when-i-wake-up",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Morning foot pain",
+ "title": "Five common reasons your feet hurt when you wake up",
+ "subtitle": "Where each one hurts and the morning clue that points to it",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "Where it hurts", "Morning clue"],
+   "rows": [
+    ["Plantar fasciitis", "Bottom of the heel and arch", "Sharp first steps; eases after a few minutes"],
+    ["Achilles tendinitis", "Back of the heel", "Stiff, tender tendon on waking"],
+    ["Osteoarthritis", "Foot and ankle joints", "Stiffness usually gone within 30 minutes"],
+    ["Rheumatoid arthritis", "Small joints of the feet", "Stiffness often lasts longer than 30 minutes"],
+    ["Gout", "Most often the big toe joint", "Hot, red, swollen joint; often starts overnight"]
+   ],
+   "highlight": [0]
+  },
+  {
+   "type": "callout",
+   "label": "See a doctor soon:",
+   "text": "tingling or numbness, diabetes, or a warm, swollen or discolored foot.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic (plantar fasciitis; morning foot pain; gout); NHS (rheumatoid arthritis; heel pain)"
+}

@@ -1,0 +1,116 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/severs-disease-infographic.webp",
+ "slug": "severs-disease",
+ "kicker": "Sever's disease",
+ "title": "Sever's disease: heel pain in growing kids",
+ "subtitle": "An irritated growth plate at the back of the heel. It is common in active kids, it is temporary, and simple care usually helps.",
+ "hero": {
+  "value": "16%",
+  "label": "Upper estimate of children's outpatient musculoskeletal conditions that are Sever's disease",
+  "note": "American Family Physician, 2025"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Cut back on running and jumping",
+     "text": "Walking and swimming are usually fine.",
+     "icon": "shield"
+    },
+    {
+     "title": "Ice the heel",
+     "text": "15 minutes at a time, with a towel between the pack and the skin.",
+     "icon": "drop"
+    },
+    {
+     "title": "Stretch the calf",
+     "text": "Hold a wall stretch for 30 seconds, 4 times, 3 times a day.",
+     "icon": "spark"
+    },
+    {
+     "title": "Cushion the heel",
+     "text": "A heel cup or supportive insert eases stress on the heel.",
+     "icon": "layers"
+    },
+    {
+     "title": "Return when pain-free",
+     "text": "Go back to sports once the activity no longer hurts.",
+     "icon": "check"
+    }
+   ],
+   "note": "Nemours KidsHealth (steps 1, 2, 4, 5); Merck Manual (step 3)."
+  },
+  {
+   "type": "bars",
+   "title": "Heel cup trial: pain during activity",
+   "icon": "percent",
+   "unit": "",
+   "max": 10,
+   "items": [
+    {
+     "label": "Before treatment",
+     "value": 7,
+     "text": "7",
+     "tone": "amber"
+    },
+    {
+     "label": "No treatment, week 4",
+     "value": 5,
+     "text": "5",
+     "tone": "red"
+    },
+    {
+     "label": "Shoes only, week 4",
+     "value": 3,
+     "text": "3",
+     "tone": "blue"
+    },
+    {
+     "label": "With heel cup, week 4",
+     "value": 0.5,
+     "text": "0.5",
+     "tone": "green"
+    }
+   ],
+   "note": "Pain on a 0 to 10 scale in 35 young athletes aged 9 to 14. \"Shoes only\" and \"with heel cup\" are the heel cup group. Small trial with no statistical comparison (American Family Physician, 2017)."
+  },
+  {
+   "type": "stats",
+   "title": "What the wider evidence says",
+   "icon": "info",
+   "items": [
+    {
+     "value": "77%",
+     "label": "Of children preferred a heel cup over a cork heel wedge in a 44-patient crossover trial",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "3",
+     "label": "Months: by then, kids improved about equally with or without inserts",
+     "icon": "clock",
+     "tone": "cyan"
+    }
+   ],
+   "note": "American Family Physician, 2017."
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Good news, and a caution",
+   "text": "Sever's disease does not cause lasting problems, and it cannot return once the heel bone is solid, usually by age 15 (Cleveland Clinic). The insoles we list do not show kids' sizes, so ask your child's doctor or podiatrist."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Sever's Disease (Calcaneal Apophysitis)",
+  "Nemours KidsHealth: Sever Disease",
+  "Merck Manual: Sever Disease",
+  "American Family Physician: Treatment for Calcaneal Apophysitis (2017)",
+  "American Family Physician: Heel Pain (2025)"
+ ]
+}

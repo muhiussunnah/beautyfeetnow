@@ -1,0 +1,119 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/achilles-tendonitis-infographic.webp",
+ "slug": "achilles-tendonitis",
+ "kicker": "Achilles tendonitis",
+ "title": "Achilles tendonitis: what helps and how long it takes",
+ "subtitle": "An overuse injury of the tendon that links the calf to the heel. Most people recover without surgery, but it takes months, not days.",
+ "hero": {
+  "value": "24%",
+  "label": "Share of athletes who develop an Achilles tendon injury in their lifetime",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Cut back",
+     "text": "Reduce the activity that hurts. Swim or cycle instead.",
+     "icon": "shield"
+    },
+    {
+     "title": "Ice it",
+     "text": "15 to 20 minutes, 2 to 3 times a day. Stop if the skin goes numb.",
+     "icon": "drop"
+    },
+    {
+     "title": "Short-term heel lift",
+     "text": "Lowers tension on the tendon. Remove it once the first pain settles.",
+     "icon": "layers"
+    },
+    {
+     "title": "Strengthen slowly",
+     "text": "Calf raises with a slow lowering phase. Keep pain at 4 out of 10 or lower.",
+     "icon": "spark"
+    },
+    {
+     "title": "Return gradually",
+     "text": "Avoid hills until the tendon no longer hurts.",
+     "icon": "check"
+    }
+   ],
+   "note": "MedlinePlus (ice), Merck Manual (heel lift, hills), RNOH (pain limit), Cleveland Clinic."
+  },
+  {
+   "type": "stats",
+   "title": "How long recovery takes",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "2-3",
+     "label": "Months, at least, for the pain to resolve (MedlinePlus)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "3",
+     "label": "Months a structured exercise program typically runs (Merck Manual)",
+     "icon": "spark",
+     "tone": "cyan"
+    },
+    {
+     "value": "6",
+     "label": "Months of nonsurgical care before surgery is considered (Cleveland Clinic)",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "1",
+     "label": "Month: longest to take NSAIDs without asking a clinician (Cleveland Clinic)",
+     "icon": "info",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "While the tendon heals",
+   "icon": "info",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Low-impact exercise",
+     "Slow calf strengthening",
+     "Shoes that fit and support"
+    ]
+   },
+   "right": {
+    "title": "Avoid",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Going barefoot",
+     "Steep hills and inclines",
+     "Hard overstretching"
+    ]
+   },
+   "note": "Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Medicines that can weaken the tendon",
+   "text": "Fluoroquinolone antibiotics raise the risk of tendinopathy and rupture (Merck Manual). Steroid injections can weaken the tendon (MedlinePlus). With diabetes, numbness or poor circulation, see a clinician first."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Achilles Tendinitis",
+  "MedlinePlus: Achilles tendinitis",
+  "Merck Manual Professional: Achilles Tendinopathy",
+  "Royal National Orthopaedic Hospital (NHS): Achilles tendinopathy",
+  "American Family Physician: Heel Pain, 2025"
+ ]
+}

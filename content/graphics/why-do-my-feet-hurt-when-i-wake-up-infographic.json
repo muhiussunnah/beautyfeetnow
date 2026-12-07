@@ -1,0 +1,120 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/why-do-my-feet-hurt-when-i-wake-up-infographic.webp",
+ "slug": "why-do-my-feet-hurt-when-i-wake-up",
+ "kicker": "Morning foot pain",
+ "title": "Why your feet hurt when you wake up, and what helps",
+ "subtitle": "Sharp heel pain with your first steps is the classic sign of plantar fasciitis. Stiff joints, a sore Achilles tendon or gout can also make mornings hard.",
+ "hero": {
+  "value": "1/10",
+  "label": "People who develop plantar fasciitis, the most common cause of morning heel pain",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Before and after your first steps",
+   "icon": "sun",
+   "items": [
+    {
+     "title": "Stretch in bed",
+     "text": "Loop a towel around the ball of the foot and pull gently. Hold 20 seconds, 5 to 10 times.",
+     "icon": "spark"
+    },
+    {
+     "title": "Put shoes on first",
+     "text": "Skip bare feet, flip-flops and backless slippers on hard floors.",
+     "icon": "shield"
+    },
+    {
+     "title": "Ice later in the day",
+     "text": "Roll the sole over a frozen water bottle for 10 to 15 minutes, twice a day.",
+     "icon": "drop"
+    },
+    {
+     "title": "Ease the load",
+     "text": "Avoid long periods of standing and walking while it heals.",
+     "icon": "clock"
+    },
+    {
+     "title": "Sleep with feet flat",
+     "text": "Avoid sleeping on your stomach, and let your feet lie flat.",
+     "icon": "moon"
+    }
+   ],
+   "note": "Cleveland Clinic (stretch, ice, sleep position); NHS (shoes, load)."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "30",
+     "label": "Minutes: osteoarthritis stiffness usually wears off within this; rheumatoid arthritis stiffness often lasts longer (NHS)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "2",
+     "label": "Weeks of self-care without improvement means it is time to see a doctor (NHS)",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "6-9",
+     "label": "Months: how often to replace sneakers, or every 250 to 500 miles (Cleveland Clinic)",
+     "icon": "check",
+     "tone": "cyan"
+    },
+    {
+     "value": "10",
+     "label": "Days in a row: longest to take OTC NSAIDs without asking a provider (Cleveland Clinic)",
+     "icon": "info",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor's visit?",
+   "icon": "alert",
+   "left": {
+    "title": "Usually fine at home",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Pain eases after a few minutes of walking",
+     "No recent injury",
+     "Getting better with self-care"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Tingling or loss of feeling",
+     "Diabetes",
+     "Warmth, swelling or a color change",
+     "No better after 2 weeks"
+    ]
+   },
+   "note": "NHS; Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "moon",
+   "tone": "amber",
+   "title": "Woke up with a hot, swollen big toe?",
+   "text": "Gout attacks often develop overnight and most often hit the big toe joint (Cleveland Clinic). Sudden joint pain with a fever needs urgent care (NHS)."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Why Your Feet Hurt When You Wake Up",
+  "Cleveland Clinic: Plantar Fasciitis",
+  "Cleveland Clinic: Gout",
+  "NHS: Plantar fasciitis",
+  "NHS: Rheumatoid arthritis symptoms"
+ ]
+}

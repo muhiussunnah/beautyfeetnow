@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/achilles-tendonitis-diagram.webp",
+ "slug": "achilles-tendonitis",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Achilles tendonitis",
+ "title": "Two types of Achilles tendonitis, two different sore spots",
+ "subtitle": "Where each type hurts, who tends to get it, and the signs that need urgent care",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Type",
+    "Where it hurts",
+    "More common in"
+   ],
+   "rows": [
+    [
+     "Mid-portion (noninsertional)",
+     "Along the tendon, 2 to 6 cm above the heel bone",
+     "Active people who run or jump"
+    ],
+    [
+     "Insertional",
+     "Where the tendon attaches to the heel bone",
+     "Older, less athletic or overweight people"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Usually fine to start at home",
+    "tone": "ok",
+    "points": [
+     "Ache that builds after activity",
+     "Morning stiffness that eases as you move",
+     "You can still walk and push off"
+    ]
+   },
+   "right": {
+    "title": "Get urgent care",
+    "tone": "bad",
+    "points": [
+     "A pop or snap at the back of the ankle",
+     "Sudden, severe pain",
+     "You cannot push off or bear weight"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Taking a fluoroquinolone antibiotic?",
+   "text": "These drugs raise the risk of tendon damage and rupture (Merck Manual).",
+   "tone": "warn"
+  }
+ ],
+ "source": "RNOH (NHS) Achilles tendinopathy guide; Cleveland Clinic; Merck Manual; MedlinePlus"
+}

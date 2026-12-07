@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/severs-disease-diagram.webp",
+ "slug": "severs-disease",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Sever's disease",
+ "title": "Sever's disease is a growth-spurt problem",
+ "subtitle": "It strikes while the heel's growth plate is still open, then stops for good once it fuses",
+ "blocks": [
+  {
+   "title": "When it happens",
+   "type": "timeline",
+   "start": 6,
+   "end": 17,
+   "format": "Age {v}",
+   "items": [
+    {
+     "at": 8,
+     "to": 14,
+     "label": "Most cases: ages 8 to 14",
+     "tone": "warn"
+    },
+    {
+     "at": 15,
+     "to": 17,
+     "label": "Heel bone solid by about 15",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Typical Sever's signs",
+    "tone": "ok",
+    "points": [
+     "Pain at the back or sides of the heel",
+     "Worse with running, jumping or tiptoes",
+     "Hurts when the heel is squeezed",
+     "Eases with rest"
+    ]
+   },
+   "right": {
+    "title": "See a doctor promptly",
+    "tone": "bad",
+    "points": [
+     "Pain at rest or at night",
+     "Fever, or a hot, red, swollen heel",
+     "Cannot put weight on the foot",
+     "Pain after a fall or injury"
+    ]
+   }
+  }
+ ],
+ "source": "Cleveland Clinic; Merck Manual; Nemours KidsHealth; American Family Physician 2025"
+}
