@@ -1,0 +1,147 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/accessory-navicular-infographic.webp",
+ "slug": "accessory-navicular",
+ "kicker": "Accessory navicular",
+ "title": "Accessory navicular syndrome at a glance",
+ "subtitle": "An extra bone on the inner side of the foot that many people have and most never feel. When it hurts, care usually starts at home.",
+ "hero": {
+  "value": "1/10",
+  "label": "of people have an accessory navicular, an extra bone just above the inner arch",
+  "note": "Lurie Children's: about 1 in 10. HSS: 10% to 14% of feet."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Who it affects",
+   "icon": "info",
+   "items": [
+    {
+     "value": "Half",
+     "label": "of people with one have it in both feet (AboutKidsHealth)",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "Teens",
+     "label": "Pain usually starts as the extra bone hardens (HSS)",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "11.8",
+     "label": "Average age at diagnosis (years)",
+     "icon": "info",
+     "tone": "amber"
+    },
+    {
+     "value": "78%",
+     "label": "of the patients were girls",
+     "icon": "percent",
+     "tone": "navy"
+    }
+   ],
+   "note": "Review: Iowa Orthopaedic Journal 2019, 169 patients at Cincinnati Children's."
+  },
+  {
+   "type": "steps",
+   "title": "First-line care",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest",
+     "text": "Pause running, jumping and other activities that set off the pain.",
+     "icon": "moon"
+    },
+    {
+     "title": "Ice and elevate",
+     "text": "Ease swelling after activity.",
+     "icon": "drop"
+    },
+    {
+     "title": "Wider shoes",
+     "text": "Less pressure on the bump. Padding adds cushion.",
+     "icon": "shield"
+    },
+    {
+     "title": "Arch support",
+     "text": "Soft orthotics, gel inserts or arch supports.",
+     "icon": "layers"
+    },
+    {
+     "title": "Boot if needed",
+     "text": "A walking boot or short cast for 4 to 6 weeks.",
+     "icon": "tool"
+    }
+   ],
+   "note": "HSS and SickKids AboutKidsHealth."
+  },
+  {
+   "type": "bars",
+   "title": "How nonsurgical care went in one review",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Complete pain relief",
+     "value": 28,
+     "text": "28%",
+     "tone": "green"
+    },
+    {
+     "label": "Partial relief, no surgery",
+     "value": 41,
+     "text": "41%",
+     "tone": "cyan"
+    },
+    {
+     "label": "Went on to surgery",
+     "value": 30,
+     "text": "30%",
+     "tone": "amber"
+    }
+   ],
+   "note": "Iowa Orthopaedic Journal 2019, 226 painful feet. Shares add to 99% because of rounding."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor visit?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care is a fair start",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Mild ache after activity",
+     "You can walk normally",
+     "No diabetes or numbness"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "A child or teen with a painful bump",
+     "Limping or cannot bear weight",
+     "Pain after a sprain or fall"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Surgery is rarely needed",
+   "text": "It is considered when pain lasts after months of care. The extra bone is removed, then the foot rests in a cast or boot for about 4 to 6 weeks (HSS, AboutKidsHealth)."
+  }
+ ],
+ "sources": [
+  "HSS: Accessory Navicular",
+  "Cleveland Clinic: Accessory Navicular Bone",
+  "SickKids AboutKidsHealth: Accessory navicular",
+  "Lurie Children's: Accessory Navicular",
+  "Iowa Orthopaedic Journal 2019 (Cincinnati Children's review)"
+ ]
+}

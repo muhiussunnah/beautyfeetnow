@@ -1,0 +1,131 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/carbon-fiber-insoles-infographic.webp",
+ "slug": "carbon-fiber-insoles",
+ "kicker": "Carbon fiber insoles",
+ "title": "Carbon fiber insoles at a glance",
+ "subtitle": "A stiff plate that keeps the big toe joint from bending too far. It helps a sore or injured big toe, not a flat arch.",
+ "hero": {
+  "value": "2x",
+  "label": "your body weight: the force on the big toe joint per step",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Turf toe: grade, recovery and the plate's role",
+   "icon": "layers",
+   "columns": [
+    "Grade",
+    "Typical recovery",
+    "Stiff plate"
+   ],
+   "rows": [
+    [
+     "1: stretched",
+     "About 1 week",
+     "Stiff shoe with turf toe plate"
+    ],
+    [
+     "2: partial tear",
+     "2 to 3 weeks",
+     "Turf toe plate or Morton's extension"
+    ],
+    [
+     "3: complete tear",
+     "2 to 6 months",
+     "After immobilization or surgery"
+    ]
+   ],
+   "note": "Recovery: Cleveland Clinic. Plate use: Sports Health 2010 review."
+  },
+  {
+   "type": "bars",
+   "title": "Still wearing the insole at 12 weeks",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Flexible carbon insole",
+     "value": 100,
+     "text": "100%",
+     "tone": "green"
+    },
+    {
+     "label": "Rigid Morton's extension",
+     "value": 50,
+     "text": "50%",
+     "tone": "amber"
+    }
+   ],
+   "note": "Foot and Ankle Orthopaedics 2022 meeting abstract, 13 adults with big toe arthritis. Early evidence."
+  },
+  {
+   "type": "compare",
+   "title": "Carbon plate or firm-arch insole?",
+   "icon": "info",
+   "left": {
+    "title": "Carbon plate",
+    "icon": "shield",
+    "tone": "blue",
+    "points": [
+     "Stiffens the forefoot",
+     "Limits big toe bending",
+     "Turf toe, hallux rigidus"
+    ]
+   },
+   "right": {
+    "title": "Firm-arch insole",
+    "icon": "layers",
+    "tone": "green",
+    "points": [
+     "Shaped to hold the arch",
+     "Controls foot motion",
+     "Flat feet, heel and arch pain"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "By the numbers",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1 in 40",
+     "label": "adults over 50 have hallux rigidus, or big toe arthritis",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "3 mo+",
+     "label": "an OTC stiffening insert may help hallux rigidus",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "~1%",
+     "label": "energy saved by runners with carbon plates in the midsole (13 runners)",
+     "icon": "spark",
+     "tone": "amber"
+    }
+   ],
+   "note": "Hallux rigidus: Cleveland Clinic, AAFP. Running: Medicine and Science in Sports and Exercise 2006."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor first",
+   "text": "Get a big toe injury checked if you felt a pop, the joint feels loose, the toe looks out of place or you cannot bear weight. With diabetes or numb feet, ask before using a rigid insert."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Turf Toe; Hallux Rigidus; Hallux Limitus",
+  "Sports Health 2010: Turf toe review",
+  "AAFP 2018: Common Foot Problems",
+  "Foot and Ankle Orthopaedics 2022",
+  "Med Sci Sports Exerc 2006",
+  "Merck Manual"
+ ]
+}

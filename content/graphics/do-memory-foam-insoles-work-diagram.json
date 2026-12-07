@@ -1,0 +1,68 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/do-memory-foam-insoles-work-diagram.webp",
+  "slug": "do-memory-foam-insoles-work",
+  "size": "wide",
+  "brand_name": "Beauty Feet Now",
+  "site": "beautyfeetnow.com",
+  "kicker": "Memory foam insoles",
+  "title": "Memory foam adds comfort; a firm arch adds support",
+  "subtitle": "What each insole type does, and what a 135-person plantar fasciitis trial found",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "compare",
+          "left": {
+            "title": "Cushioning (memory foam)",
+            "tone": "ok",
+            "points": [
+              "Soft foam molds to the sole",
+              "Softens impact, spreads pressure",
+              "Little arch control"
+            ]
+          },
+          "right": {
+            "title": "Support (firm arch)",
+            "tone": "warn",
+            "points": [
+              "Arch that does not easily give",
+              "Controls how the foot moves",
+              "Up to a month to adjust"
+            ]
+          }
+        },
+        {
+          "title": "Extra function points vs soft foam at 3 months",
+          "type": "bars",
+          "unit": " pts",
+          "max": 20,
+          "items": [
+            {
+              "label": "Firm foam",
+              "value": 8.4,
+              "text": "+8.4",
+              "tone": "teal"
+            },
+            {
+              "label": "Custom plastic",
+              "value": 7.5,
+              "text": "+7.5",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "gray",
+      "label": "At 12 months:",
+      "text": "No significant difference between the soft foam, firm foam and custom insoles."
+    }
+  ],
+  "source": "Cleveland Clinic (orthotics); Archives of Internal Medicine 2006 trial, function on a 0-100 scale"
+}

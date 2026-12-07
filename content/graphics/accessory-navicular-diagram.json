@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/accessory-navicular-diagram.webp",
+  "slug": "accessory-navicular", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Accessory navicular",
+  "title": "Type 2 is the accessory navicular most likely to hurt",
+  "subtitle": "The three types of extra bone, and their share of 226 painful feet in one children's hospital review",
+  "blocks": [
+    {"row": [
+      {"title": "The three types", "type": "table",
+       "columns": ["Type", "What it is", "Size"],
+       "rows": [
+         ["Type 1", "Small bone inside the tendon", "2 to 3 mm"],
+         ["Type 2", "Joined by a cartilage bridge", "About 12 mm"],
+         ["Type 3", "Joined by bone, biggest bump", "Not listed"]
+       ], "highlight": [1]},
+      {"title": "Share of 226 painful feet", "type": "bars", "unit": "%", "max": 100,
+       "items": [
+         {"label": "Type 1", "value": 9.7, "text": "9.7%", "tone": "gray"},
+         {"label": "Type 2", "value": 72.7, "text": "72.7%", "tone": "warn"},
+         {"label": "Type 3", "value": 17.4, "text": "17.4%", "tone": "teal"}
+       ]}
+    ], "widths": [3, 2]},
+    {"type": "callout", "tone": "ok", "label": "Good to know:", "text": "Most people with an accessory navicular never have symptoms."}
+  ],
+  "source": "Cleveland Clinic and HSS (types, sizes); Iowa Orthopaedic Journal 2019, Cincinnati Children's review (shares)"
+}

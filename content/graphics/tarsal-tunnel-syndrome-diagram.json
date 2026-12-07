@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/tarsal-tunnel-syndrome-diagram.webp",
+  "slug": "tarsal-tunnel-syndrome", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Tarsal tunnel syndrome",
+  "title": "Nerve pain or heel pain? Three causes compared",
+  "subtitle": "How tarsal tunnel syndrome differs from plantar fasciitis and diabetic nerve damage",
+  "blocks": [
+    {"type": "table",
+     "columns": ["", "Tarsal tunnel syndrome", "Plantar fasciitis", "Diabetic neuropathy"],
+     "rows": [
+       ["Where", "Inner ankle, sole, toes", "Bottom of the heel", "Feet, often both sides"],
+       ["Feels like", "Burning, tingling, numbness", "Sharp, stabbing heel pain", "Burning, tingling, numbness"],
+       ["Worse when", "Standing, walking; later at rest", "First steps after rest", "Often at night"],
+       ["Clue", "Tapping the nerve sets it off", "Eases as you keep walking", "Linked to diabetes"]
+     ]},
+    {"type": "callout", "tone": "bad", "label": "See a doctor soon:", "text": "Numbness or weakness that lasts, or symptoms that came on suddenly."}
+  ],
+  "source": "Merck Manual, AAFP (heel pain), ACFAS, NIDDK (peripheral neuropathy), NHS"
+}

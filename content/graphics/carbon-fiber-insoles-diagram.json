@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/carbon-fiber-insoles-diagram.webp",
+  "slug": "carbon-fiber-insoles", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Carbon fiber insoles",
+  "title": "A carbon plate limits big toe bending; it is not arch support",
+  "subtitle": "Where a stiff carbon plate fits, what it does, and what the published guidance says",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Use", "What the plate does", "What the source says"],
+     "rows": [
+       ["Turf toe, grade I-II", "Stops the big toe bending back too far", "Stiff shoe plus turf toe plate (Sports Health)"],
+       ["Hallux rigidus", "Cuts motion at the arthritic joint", "Stiffening insert eases pain (AAFP, grade C)"],
+       ["Functional hallux limitus", "Limits painful bending when walking", "Custom orthotic or carbon insole (Cleveland Clinic)"],
+       ["Running", "Stiffens the forefoot of the shoe", "About 1% energy saved, 13 runners (MSSE)"]
+     ]},
+    {"type": "callout", "tone": "bad", "label": "Not arch support:", "text": "A flat carbon plate has no arch shape. Flat feet and heel pain usually need a firm-arch insole."}
+  ],
+  "source": "Sports Health 2010 (turf toe); AAFP 2018; Cleveland Clinic (hallux limitus); Med Sci Sports Exerc 2006"
+}

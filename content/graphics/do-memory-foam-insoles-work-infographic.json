@@ -1,0 +1,129 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/do-memory-foam-insoles-work-infographic.webp",
+ "slug": "do-memory-foam-insoles-work",
+ "kicker": "Memory foam insoles",
+ "title": "Do memory foam insoles work?",
+ "subtitle": "Yes, for comfort. Memory foam cushions and spreads pressure, but it gives little arch support. Sore heels and arches usually need both.",
+ "hero": {
+  "value": "1966",
+  "label": "Year memory foam was developed, under a NASA contract, to cushion airplane seats",
+  "note": "NASA Spinoff"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "What the research found",
+   "icon": "info",
+   "items": [
+    {
+     "value": "5.4-20.1%",
+     "label": "Extra peak-pressure drop at ulcer sites, viscoelastic vs stock insoles",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "9.5%",
+     "label": "Further forefoot peak-pressure drop when arch support was added to foam",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "12 wk",
+     "label": "How long foot orthoses may ease heel pain",
+     "icon": "clock",
+     "tone": "amber"
+    }
+   ],
+   "note": "Diabetes Care 1997 and J Foot Ankle Res 2013 (people with diabetic nerve damage); AAFP 2019."
+  },
+  {
+   "type": "steps",
+   "title": "How to choose",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Name the problem",
+     "text": "Tired, achy feet: cushioning. Heel or arch pain: support.",
+     "icon": "info"
+    },
+    {
+     "title": "Press the arch",
+     "text": "Pick an arch that does not easily give if you need support.",
+     "icon": "shield"
+    },
+    {
+     "title": "Read the layers",
+     "text": "A foam top over a firm shell gives some of both.",
+     "icon": "layers"
+    },
+    {
+     "title": "Check the fit",
+     "text": "Remove the shoe's liner if the insole is thick.",
+     "icon": "tool"
+    },
+    {
+     "title": "Allow time",
+     "text": "Feet may take up to a month to adjust to a firm insole.",
+     "icon": "clock"
+    }
+   ],
+   "note": "Cleveland Clinic (orthotics)."
+  },
+  {
+   "type": "table",
+   "title": "Insoles in our product data, by maker specs",
+   "icon": "layers",
+   "columns": [
+    "Insole",
+    "Key maker spec",
+    "Leans toward"
+   ],
+   "rows": [
+    [
+     "Dr. Scholl's PF",
+     "Flexible thermoplastic arch",
+     "Cushioning"
+    ],
+    [
+     "Physix Gear Sport",
+     "Dual-layer EVA, slim cut",
+     "Cushioning"
+    ],
+    [
+     "Powerstep Pinnacle",
+     "Semi-rigid polypropylene shell",
+     "Both"
+    ],
+    [
+     "WalkHero",
+     "Contoured TPU arch",
+     "Both"
+    ],
+    [
+     "Superfeet GREEN",
+     "Rigid stabilizer cap",
+     "Support"
+    ]
+   ],
+   "note": "None of these lists memory foam as its main material. Our grouping, from maker specs."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Check with a clinician first",
+   "text": "If you have diabetes, numbness or poor circulation, ask before you change insoles. See a doctor for heel pain that has not improved after 2 weeks of self-care (NHS)."
+  }
+ ],
+ "sources": [
+  "NASA Spinoff 2005",
+  "Cleveland Clinic: Orthotics",
+  "Archives of Internal Medicine 2006",
+  "AAFP: Plantar Fasciitis (2019)",
+  "J Foot Ankle Res 2013",
+  "Diabetes Care 1997",
+  "NHS: Plantar fasciitis",
+  "Maker specs"
+ ]
+}

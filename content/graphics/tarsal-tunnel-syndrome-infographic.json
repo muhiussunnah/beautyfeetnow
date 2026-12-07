@@ -1,0 +1,116 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/tarsal-tunnel-syndrome-infographic.webp",
+ "slug": "tarsal-tunnel-syndrome",
+ "kicker": "Tarsal tunnel syndrome",
+ "title": "Tarsal tunnel syndrome at a glance",
+ "subtitle": "A squeezed nerve on the inner ankle that causes burning, tingling and numbness in the sole. Nerve symptoms need a doctor's check.",
+ "hero": {
+  "value": "2/5",
+  "label": "of people with tarsal tunnel syndrome have had an injury such as an ankle sprain",
+  "note": "Cleveland Clinic: more than 2 in 5"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What can press on the nerve",
+   "icon": "layers",
+   "columns": [
+    "Cause",
+    "How it adds pressure"
+   ],
+   "rows": [
+    [
+     "Flat feet",
+     "A collapsed arch tilts the heel and strains the nerve"
+    ],
+    [
+     "Ankle sprain or fracture",
+     "Swelling crowds the tunnel"
+    ],
+    [
+     "Cyst, varicose vein, bone spur",
+     "Takes up space inside the tunnel"
+    ],
+    [
+     "Diabetes, arthritis, thyroid",
+     "Swelling or nerve damage"
+    ]
+   ],
+   "note": "ACFAS, MedlinePlus."
+  },
+  {
+   "type": "steps",
+   "title": "Treatment, from first steps up",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Rest",
+     "text": "Stay off the foot for a few days or weeks.",
+     "icon": "moon"
+    },
+    {
+     "title": "Ice",
+     "text": "Up to 20 minutes through a thin towel. Wait at least 40 minutes before the next round.",
+     "icon": "drop"
+    },
+    {
+     "title": "Support",
+     "text": "Supportive shoes and arch-supporting orthotics.",
+     "icon": "layers"
+    },
+    {
+     "title": "Doctor care",
+     "text": "Brace, cast, steroid injection or nerve-pain medicine.",
+     "icon": "shield"
+    },
+    {
+     "title": "Surgery",
+     "text": "Only if symptoms stay severe. It frees the nerve.",
+     "icon": "tool"
+    }
+   ],
+   "note": "Cleveland Clinic, ACFAS, MedlinePlus, AAFP."
+  },
+  {
+   "type": "compare",
+   "title": "Do orthotics help?",
+   "icon": "info",
+   "left": {
+    "title": "They can help",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Flat feet add to the pressure",
+     "Arch support limits motion that squeezes the nerve",
+     "A slightly inward foot position eases nerve tension"
+    ]
+   },
+   "right": {
+    "title": "They cannot fix",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "A cyst or mass in the tunnel",
+     "A bone spur or varicose vein",
+     "Nerve damage that has already set in"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Do not wait it out",
+   "text": "Untreated, tarsal tunnel syndrome can cause permanent nerve damage (ACFAS). Get urgent care if numbness or weakness came on suddenly, or a foot wound is not healing (NHS)."
+  }
+ ],
+ "sources": [
+  "ACFAS FootHealthFacts: Tarsal Tunnel Syndrome",
+  "Cleveland Clinic: Tarsal Tunnel Syndrome",
+  "MedlinePlus: Tibial nerve dysfunction",
+  "Merck Manual: Tarsal Tunnel Syndrome",
+  "AAFP: Heel Pain",
+  "NHS: Peripheral neuropathy"
+ ]
+}
