@@ -1,0 +1,118 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/do-detox-foot-baths-work-infographic.webp",
+ "slug": "do-detox-foot-baths-work",
+ "kicker": "Foot detox",
+ "title": "Do detox foot baths work? What the evidence says",
+ "subtitle": "Brown water and dark foot pads look convincing. The research and the chemistry tell a different story.",
+ "hero": {
+  "value": "150",
+  "label": "Quarts of blood your kidneys filter each day. Your kidneys and liver do the real detox work.",
+  "note": "NIDDK"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Inside the 2012 ionic footbath study",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "6",
+     "label": "Healthy adults took part",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "4",
+     "label": "Weekly 30-minute footbaths each",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "28",
+     "label": "Elements tracked in water",
+     "icon": "drop",
+     "tone": "navy"
+    }
+   ],
+   "note": "Kennedy et al., J Environ Public Health 2012. Result: no evidence of toxic elements leaving through the feet, urine or hair."
+  },
+  {
+   "type": "compare",
+   "title": "Where the color really comes from",
+   "icon": "eye",
+   "left": {
+    "title": "Ionic bath water",
+    "icon": "drop",
+    "tone": "amber",
+    "points": [
+     "Changes color with no feet in it",
+     "Rust from the metal electrodes",
+     "Salt and current speed corrosion"
+    ]
+   },
+   "right": {
+    "title": "Detox foot pads",
+    "icon": "layers",
+    "tone": "amber",
+    "points": [
+     "Contain wood vinegar",
+     "Darken when it meets sweat",
+     "No studies show they work"
+    ]
+   },
+   "note": "Cleveland Clinic; Science-Based Medicine; Kennedy et al. 2012; WebMD; McGill OSS."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Skip ionic foot baths if you have",
+   "text": "A pacemaker or other implanted electrical device, open sores on your feet, or diabetes with nerve damage. Many makers also advise against use in pregnancy and by children (Cleveland Clinic)."
+  },
+  {
+   "type": "steps",
+   "title": "What actually supports your body",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Drink plenty of water",
+     "text": "Plain water is the first tip on Cleveland Clinic's list.",
+     "icon": "drop"
+    },
+    {
+     "title": "Eat more plants",
+     "text": "Fruits, vegetables and whole grains.",
+     "icon": "spark"
+    },
+    {
+     "title": "Move regularly",
+     "text": "Exercise regularly, as Cleveland Clinic suggests.",
+     "icon": "clock"
+    },
+    {
+     "title": "Enjoy a plain warm soak",
+     "text": "Warm, not hot. Skip it with diabetes or open sores.",
+     "icon": "thermo"
+    }
+   ],
+   "note": "Cleveland Clinic (foot detox); NIDDK (diabetes and foot problems)."
+  },
+  {
+   "type": "fact",
+   "icon": "law",
+   "tone": "navy",
+   "title": "Regulators stepped in",
+   "text": "The FTC charged the marketers of Kinoki detox foot pads with deceptive advertising in 2009. In 2010 they agreed to a $14.5 million judgment, about their total revenue from the pads."
+  }
+ ],
+ "sources": [
+  "Kennedy et al., J Environ Public Health 2012",
+  "Cleveland Clinic: Foot detox",
+  "Science-Based Medicine",
+  "WebMD: Detox foot pads",
+  "McGill OSS: Foot pad nonsense",
+  "FTC press releases 2009 and 2010",
+  "NIDDK: Kidneys"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/do-detox-foot-baths-work-diagram.webp",
+ "slug": "do-detox-foot-baths-work",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Foot detox",
+ "title": "Detox foot baths and pads: the claims vs the evidence",
+ "subtitle": "From a 2012 ionic footbath study, Cleveland Clinic, WebMD and FTC records.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Claim", "What the evidence shows", "Source"],
+   "rows": [
+    ["Brown water = toxins out", "Color changes with no feet in the tub", "Cleveland Clinic"],
+    ["Ionic bath pulls metals out", "No extra toxic elements via feet, urine, hair", "Kennedy et al. 2012"],
+    ["Metals in the water came from you", "Iron, nickel, chromium rose with or without feet", "Kennedy et al. 2012"],
+    ["Dark foot pads = toxins", "Wood vinegar darkens with sweat", "WebMD, McGill OSS"],
+    ["Pads proven to treat disease", "Claims false or unsupported", "FTC (Kinoki)"]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Skip ionic foot baths with:",
+   "text": "a pacemaker or other implanted device, open sores, or diabetes with nerve damage (Cleveland Clinic).",
+   "tone": "warn"
+  }
+ ],
+ "source": "Kennedy et al., J Environ Public Health 2012 (PMC3228292); Cleveland Clinic (foot detox); WebMD and McGill OSS (detox foot pads); FTC press releases 2009 and 2010"
+}

@@ -1,0 +1,30 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/smelly-feet-diagram.webp",
+ "slug": "smelly-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Smelly feet",
+ "title": "Smelly feet: common causes and the clues",
+ "subtitle": "From NHS, Cleveland Clinic and NIDDK guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "Clues", "First step"],
+   "rows": [
+    ["Sweat and bacteria", "Damp feet; smell fades after washing", "Wash daily, dry shoes (NHS)"],
+    ["Athlete's foot", "Itchy, peeling skin between toes", "OTC antifungal (CC)"],
+    ["Pitted keratolysis", "Tiny pits on soles; smell stays", "Doctor: antibiotic cream (CC)"],
+    ["Hyperhidrosis", "Heavy sweat even when cool", "Doctor: stronger antiperspirant"],
+    ["Infected cut or nail", "Red, swollen, painful, pus", "See a doctor (CC)"]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "With diabetes:",
+   "text": "have your feet checked regularly, since unnoticed wounds can become smelly infections (Cleveland Clinic). Don't soak your feet (NIDDK).",
+   "tone": "warn"
+  }
+ ],
+ "source": "NHS (smelly feet), Cleveland Clinic (why feet smell; pitted keratolysis), NIDDK (diabetes and foot problems)"
+}

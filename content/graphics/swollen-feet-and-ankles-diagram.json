@@ -1,0 +1,54 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/swollen-feet-and-ankles-diagram.webp",
+ "slug": "swollen-feet-and-ankles",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Swollen feet",
+ "title": "Swollen feet and ankles: routine or urgent?",
+ "subtitle": "From NHS, MedlinePlus, Cleveland Clinic and AHA guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "What you notice",
+    "Could be",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Swelling plus short of breath or chest pain",
+     "Clot in lung, heart problem",
+     "Call 911"
+    ],
+    [
+     "One painful, swollen calf or thigh",
+     "Blood clot (DVT)",
+     "Urgent care today"
+    ],
+    [
+     "Pregnant: sudden swollen face, hands, feet",
+     "Pre-eclampsia",
+     "Call midwife or doctor now"
+    ],
+    [
+     "Red, hot skin or a fever",
+     "Infection",
+     "Urgent care"
+    ],
+    [
+     "Both ankles, mild, after a long day",
+     "Fluid build-up (edema)",
+     "Raise legs, walk, less salt"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "See a doctor if:",
+   "text": "swelling in both feet is no better after a few days, gets worse, or you have a heart, kidney or leg vein condition (NHS).",
+   "tone": "warn"
+  }
+ ],
+ "source": "NHS (oedema; DVT; pre-eclampsia), MedlinePlus (foot, leg and ankle swelling), Cleveland Clinic (edema), American Heart Association (heart failure warning signs)"
+}

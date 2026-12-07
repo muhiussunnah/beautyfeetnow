@@ -1,0 +1,124 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/swollen-feet-and-ankles-infographic.webp",
+ "slug": "swollen-feet-and-ankles",
+ "kicker": "Swollen feet",
+ "title": "Swollen feet and ankles: red flags first, then relief",
+ "subtitle": "Most swelling is fluid that eases with simple steps. A few patterns need help right away.",
+ "hero": {
+  "value": "911",
+  "label": "Call it if swollen feet come with shortness of breath or chest pain or pressure",
+  "note": "MedlinePlus; NHS"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "One leg or both?",
+   "icon": "eye",
+   "left": {
+    "title": "Both ankles, mild",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Often fluid after a long day or trip",
+     "Salt, pregnancy, some medicines",
+     "Try home care; see a doctor if no better in a few days"
+    ]
+   },
+   "right": {
+    "title": "One leg, painful",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Can be a blood clot (DVT)",
+     "Throbbing calf or thigh pain",
+     "Red or darker skin, swollen veins",
+     "Get urgent care the same day"
+    ]
+   },
+   "note": "NHS (oedema; DVT)."
+  },
+  {
+   "type": "steps",
+   "title": "Ease everyday swelling at home",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Raise your legs",
+     "text": "On pillows, above heart level, when you lie down.",
+     "icon": "layers"
+    },
+    {
+     "title": "Walk gently",
+     "text": "Moving your legs helps pump fluid back up.",
+     "icon": "spark"
+    },
+    {
+     "title": "Move every hour or so",
+     "text": "Don't sit or stand still for long periods.",
+     "icon": "clock"
+    },
+    {
+     "title": "Cut back on salt",
+     "text": "Chips, canned soup and fast food are high in sodium.",
+     "icon": "info"
+    },
+    {
+     "title": "Loose shoes and socks",
+     "text": "Wide shoes with a low heel and a soft sole.",
+     "icon": "shield"
+    }
+   ],
+   "note": "MedlinePlus; NHS (oedema; DVT); Cleveland Clinic (edema)."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {
+     "value": "4 hr+",
+     "label": "Journeys this long by plane, car or train raise DVT risk",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "6 wk",
+     "label": "Having a baby within this time raises DVT risk",
+     "icon": "alert",
+     "tone": "cyan"
+    },
+    {
+     "value": "20 wk",
+     "label": "Pre-eclampsia is most likely from this week on",
+     "icon": "info",
+     "tone": "navy"
+    }
+   ],
+   "note": "NHS (DVT; pre-eclampsia)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Foot massagers: a comfort aid, not a treatment",
+   "text": "RENPHO says its massager is not for treating disease, and to ask a doctor first if you are pregnant or have a heart condition, diabetes or a higher clot risk. HoMedics says never to use its massager directly on swollen or inflamed areas."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Pregnant with sudden swelling?",
+   "text": "Call your midwife or doctor now if your face, hands or feet swell suddenly, or you have a severe headache, vision problems or pain below the ribs. These can be signs of pre-eclampsia (NHS)."
+  }
+ ],
+ "sources": [
+  "NHS: Swollen ankles, feet and legs (oedema)",
+  "NHS: Deep vein thrombosis (DVT)",
+  "NHS: Pre-eclampsia",
+  "MedlinePlus: Foot, leg and ankle swelling",
+  "Cleveland Clinic: Edema",
+  "AHA: Warning signs of heart failure",
+  "HoMedics and RENPHO manuals"
+ ]
+}

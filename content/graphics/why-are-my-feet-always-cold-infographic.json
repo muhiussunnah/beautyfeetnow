@@ -1,0 +1,115 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/why-are-my-feet-always-cold-infographic.webp",
+ "slug": "why-are-my-feet-always-cold",
+ "kicker": "Cold feet",
+ "title": "Always-cold feet: warm them safely, know when to worry",
+ "subtitle": "Cold feet are often harmless. Some causes need a doctor, and numb feet need extra care with heat.",
+ "hero": {
+  "value": "1/2",
+  "label": "Up to half of people with diabetes have nerve damage, which can make it hard to sense temperature in the feet",
+  "note": "NIDDK"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Warm cold feet the safe way",
+   "icon": "thermo",
+   "items": [
+    {
+     "title": "Thick wool socks",
+     "text": "The safest way to warm cold feet. Socks in bed help too.",
+     "icon": "shield"
+    },
+    {
+     "title": "Dry your feet fully",
+     "text": "Damp skin loses heat as the water evaporates.",
+     "icon": "drop"
+    },
+    {
+     "title": "Get moving",
+     "text": "Walk around and wiggle your toes instead of sitting all day.",
+     "icon": "spark"
+    },
+    {
+     "title": "Warm, not hot, water",
+     "text": "Rewarm gradually. Test the water with your elbow.",
+     "icon": "thermo"
+    }
+   ],
+   "note": "Cleveland Clinic (cold feet; cold hands and feet); NIDDK (foot problems)."
+  },
+  {
+   "type": "steps",
+   "title": "What a Raynaud's attack can look like",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "White",
+     "text": "Blood flow to the toes drops. They may feel cold and numb.",
+     "icon": "info"
+    },
+    {
+     "title": "Blue or purple",
+     "text": "The skin is short of oxygen.",
+     "icon": "info"
+    },
+    {
+     "title": "Red",
+     "text": "Blood returns. Toes may throb or tingle as they rewarm.",
+     "icon": "info"
+    }
+   ],
+   "note": "Cleveland Clinic; NHS. Not everyone has all 3 stages. On brown or black skin, toes may just look paler."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "info",
+   "items": [
+    {
+     "value": "20 min",
+     "label": "Typical length of a Raynaud's attack; it can be shorter or longer",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "~1/2",
+     "label": "Of people with an underactive thyroid have cold intolerance",
+     "icon": "percent",
+     "tone": "cyan"
+    },
+    {
+     "value": "90-95°F",
+     "label": "Wash water NIDDK calls safe for people with diabetes",
+     "icon": "thermo",
+     "tone": "navy"
+    }
+   ],
+   "note": "Cleveland Clinic (Raynaud's; cold hands and feet); NIDDK (foot problems)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Numb feet and heat don't mix",
+   "text": "The HoMedics and RENPHO manuals warn that heated surfaces may cause serious burns, and say not to use heat over skin that can't feel it or with poor circulation. With diabetes or numb feet, skip heating pads and ask a clinician before using a heated massager or foot spa."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Get care right away if",
+   "text": "A foot suddenly turns very cold, pale or painful, color does not return when you warm up, or you have numbness or sores that won't heal (Cleveland Clinic). If you have PAD and a foot suddenly feels very cold, call 911."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Cold feet",
+  "Cleveland Clinic: Why are my hands and feet always cold?",
+  "Cleveland Clinic: Raynaud's syndrome",
+  "NHS: Raynaud's",
+  "NIDDK: Peripheral neuropathy",
+  "NIDDK: Diabetes and foot problems",
+  "HoMedics and RENPHO manuals"
+ ]
+}

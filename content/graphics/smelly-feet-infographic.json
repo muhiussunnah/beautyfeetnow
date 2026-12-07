@@ -1,0 +1,81 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/smelly-feet-infographic.webp",
+ "slug": "smelly-feet",
+ "kicker": "Smelly feet",
+ "title": "How to get rid of smelly feet",
+ "subtitle": "Foot odor comes from bacteria feeding on sweat. Less sweat and drier shoes mean less smell.",
+ "hero": {
+  "value": "250k",
+  "label": "Sweat glands in the average foot (over 250,000), which is why all feet smell a little",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "A daily routine that cuts odor",
+   "icon": "check",
+   "items": [
+    {"title": "Wash at least once a day", "text": "Use soap, ideally antibacterial. Scrub between the toes.", "icon": "drop"},
+    {"title": "Dry completely", "text": "Dry between the toes after washing, soaking or swimming.", "icon": "sun"},
+    {"title": "Powder or antiperspirant", "text": "Powder absorbs wetness. An antiperspirant lists an aluminum ingredient.", "icon": "shield"},
+    {"title": "Fresh socks daily", "text": "Twice a day or more if you have hyperhidrosis.", "icon": "layers"},
+    {"title": "Give shoes a day off", "text": "Don't wear the same pair 2 days in a row.", "icon": "clock"}
+   ],
+   "note": "NHS (smelly feet); AAD (hyperhidrosis self-care; whole-body deodorant); Cleveland Clinic."
+  },
+  {
+   "type": "table",
+   "title": "Two soaks Cleveland Clinic suggests",
+   "icon": "drop",
+   "columns": ["Soak", "Mix", "Time"],
+   "rows": [
+    ["Epsom salt", "1/2 cup in a tub of warm water", "10-20 min"],
+    ["Vinegar", "2 parts water to 1 part vinegar", "15-20 min, weekly"]
+   ],
+   "note": "Skip the vinegar soak on cuts or sores. With diabetes, NIDDK says not to soak your feet."
+  },
+  {
+   "type": "compare",
+   "title": "Everyday odor or something more?",
+   "icon": "eye",
+   "left": {
+    "title": "Everyday odor",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Fades after a wash and fresh socks",
+     "No rash, pits or wound",
+     "Improves with dry shoes and powder"
+    ]
+   },
+   "right": {
+    "title": "Get it checked",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Smell stays right after washing",
+     "Tiny pits, itchy peeling or a wound",
+     "Heavy sweat even when cool"
+    ]
+   },
+   "note": "Cleveland Clinic (why feet smell; pitted keratolysis); NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor if",
+   "text": "Self-care hasn't helped, or the smell affects daily life (NHS). With diabetes, have your feet checked regularly. A foot infection that turns black and smelly needs a call to your provider right away (NIDDK)."
+  }
+ ],
+ "sources": [
+  "NHS: Smelly feet",
+  "Cleveland Clinic: Why do my feet smell?",
+  "Cleveland Clinic: How to get rid of smelly feet",
+  "Cleveland Clinic: Pitted keratolysis",
+  "AAD: Hyperhidrosis self-care",
+  "AAD: Whole-body deodorant",
+  "NIDDK: Diabetes and foot problems"
+ ]
+}

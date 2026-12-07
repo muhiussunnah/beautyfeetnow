@@ -1,0 +1,31 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/why-are-my-feet-always-cold-diagram.webp",
+ "slug": "why-are-my-feet-always-cold",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Cold feet",
+ "title": "Always-cold feet: common causes and the clues",
+ "subtitle": "From Cleveland Clinic, NHS, MedlinePlus and NIDDK guidance. Not a diagnosis.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": ["Cause", "Clues", "Next step"],
+   "rows": [
+    ["Normal cold feet", "Cold in cool rooms, warm with socks", "Wool socks, move (CC)"],
+    ["Raynaud's", "Toes turn white, blue, then red", "See a doctor (NHS)"],
+    ["Poor circulation (PAD)", "Cool skin, calf pain when walking", "Doctor, ABI test (CC)"],
+    ["Underactive thyroid", "Always cold, tired, dry skin", "Blood test (MedlinePlus)"],
+    ["Anemia", "Cold plus tired, dizzy, headaches", "Blood test (CC)"],
+    ["Nerve damage", "Numb or tingling, hard to sense heat", "Doctor; no heat pads (NIDDK)"]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Get care now:",
+   "text": "a foot that suddenly turns very cold, pale or painful, or color that does not return when you warm up (Cleveland Clinic).",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic (cold feet; cold hands and feet; Raynaud's), NHS (Raynaud's; PAD), MedlinePlus (hypothyroidism), NIDDK (peripheral neuropathy; foot problems)"
+}
