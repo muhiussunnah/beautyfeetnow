@@ -295,7 +295,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-12T14:49:07Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-electric-callus-removers"
   },
   {
     "id": 2,
@@ -306,7 +307,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "VS Comparison",
     "scheduled_publish_utc": "2026-12-29T22:01:19Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 4,
@@ -317,7 +319,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Diagnostic / Safety Guide",
     "scheduled_publish_utc": "2026-12-20T13:45:03Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 6,
@@ -328,7 +331,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Informational Protocol",
     "scheduled_publish_utc": "2026-12-09T21:08:30Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 7,
@@ -339,7 +343,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Specialty Roundup",
     "scheduled_publish_utc": "2026-11-24T18:59:12Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-electric-callus-removers"
   },
   {
     "id": 8,
@@ -350,7 +355,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Troubleshooting Guide",
     "scheduled_publish_utc": "2026-12-17T17:02:49Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 9,
@@ -361,7 +367,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Informational Guide",
     "scheduled_publish_utc": "2026-12-23T20:37:50Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 10,
@@ -372,7 +379,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Clinical Medical Protocol",
     "scheduled_publish_utc": "2026-12-18T20:42:41Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 11,
@@ -383,7 +391,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Maintenance Guide",
     "scheduled_publish_utc": "2026-11-27T08:56:16Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 13,
@@ -394,7 +403,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-03T09:31:55Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-electric-callus-removers"
   },
   {
     "id": 15,
@@ -417,7 +427,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Product Deep Dive",
     "scheduled_publish_utc": "2026-12-11T17:20:19Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 17,
@@ -428,7 +439,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Head-to-Head Showdown",
     "scheduled_publish_utc": "2026-12-25T16:39:19Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 18,
@@ -439,7 +451,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Myths & Biomechanics",
     "scheduled_publish_utc": "2026-12-08T16:48:12Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 19,
@@ -450,7 +463,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Specialty Roundup",
     "scheduled_publish_utc": "2026-12-14T08:40:49Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 21,
@@ -461,7 +475,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Clinical Comparison",
     "scheduled_publish_utc": "2026-12-21T15:50:07Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 22,
@@ -472,7 +487,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Sanitation & Hygiene",
     "scheduled_publish_utc": "2026-12-03T20:28:47Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 23,
@@ -483,7 +499,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Hardware Guide",
     "scheduled_publish_utc": "2026-12-15T08:41:30Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 24,
@@ -494,7 +511,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Pre-Treatment Protocol",
     "scheduled_publish_utc": "2026-12-26T21:28:57Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 25,
@@ -505,7 +523,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Specialty Roundup",
     "scheduled_publish_utc": "2026-12-06T09:41:29Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-electric-callus-removers"
   },
   {
     "id": 26,
@@ -516,7 +535,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Ingredient Showdown",
     "scheduled_publish_utc": "2026-12-29T15:09:37Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 28,
@@ -527,7 +547,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Formulation Chemistry Guide",
     "scheduled_publish_utc": "2026-11-28T09:32:51Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 29,
@@ -538,7 +559,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Usage Protocol Guide",
     "scheduled_publish_utc": "2026-12-23T15:05:32Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 30,
@@ -549,7 +571,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-11-28T20:10:27Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-cracked-heel-creams-with-urea"
   },
   {
     "id": 31,
@@ -560,7 +583,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Ingredient Showdown",
     "scheduled_publish_utc": "2026-12-12T21:03:58Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 32,
@@ -571,7 +595,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Clinical Diagnostic",
     "scheduled_publish_utc": "2026-12-18T08:43:53Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 34,
@@ -582,7 +607,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Timeline & Protocol Guide",
     "scheduled_publish_utc": "2026-11-25T14:18:39Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 35,
@@ -593,7 +619,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Ingredient Review Guide",
     "scheduled_publish_utc": "2026-12-26T14:35:07Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "ammonium-lactate-lotion-for-feet"
   },
   {
     "id": 36,
@@ -604,7 +631,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Diagnostic / Best Roundup",
     "scheduled_publish_utc": "2026-12-09T09:04:06Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "peeling-skin-between-toes"
   },
   {
     "id": 38,
@@ -615,7 +643,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "At-Home Clinical Protocol",
     "scheduled_publish_utc": "2026-12-19T20:44:07Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 39,
@@ -626,7 +655,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Product Review & Analysis",
     "scheduled_publish_utc": "2026-11-22T09:03:41Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 40,
@@ -637,7 +667,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-11T10:38:25Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-cracked-heel-creams-with-urea"
   },
   {
     "id": 42,
@@ -648,7 +679,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Technique Guide",
     "scheduled_publish_utc": "2026-11-30T14:40:08Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 43,
@@ -659,7 +691,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Tool Comparison",
     "scheduled_publish_utc": "2026-11-21T16:11:20Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 44,
@@ -670,7 +703,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-01T17:58:11Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 45,
@@ -681,7 +715,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Informational Guide",
     "scheduled_publish_utc": "2026-12-19T10:50:27Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "electric-callus-remover-vs-chemical-foot-peel"
   },
   {
     "id": 46,
@@ -692,7 +727,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Biological Etiology Guide",
     "scheduled_publish_utc": "2026-12-30T15:23:17Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 48,
@@ -703,7 +739,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Diagnostic & Treatment Guide",
     "scheduled_publish_utc": "2026-12-12T08:50:32Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 49,
@@ -714,7 +751,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Protocol Safety Matrix",
     "scheduled_publish_utc": "2026-12-02T10:28:53Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 50,
@@ -725,7 +763,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Head-to-Head Brand Review",
     "scheduled_publish_utc": "2026-12-22T09:10:05Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 52,
@@ -736,7 +775,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "VS Comparison",
     "scheduled_publish_utc": "2026-12-13T14:25:23Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "shiatsu-vs-air-compression-foot-massager"
   },
   {
     "id": 53,
@@ -747,7 +787,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Safety & Medical Guide",
     "scheduled_publish_utc": "2026-12-14T18:20:46Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 55,
@@ -758,7 +799,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-11-25T22:11:04Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-heated-foot-massagers-for-plantar-fasciitis"
   },
   {
     "id": 57,
@@ -769,7 +811,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "VS Comparison",
     "scheduled_publish_utc": "2026-12-28T20:12:27Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 58,
@@ -780,7 +823,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Head-to-Head Comparison",
     "scheduled_publish_utc": "2026-12-02T17:15:53Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 60,
@@ -791,7 +835,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Clinical Evidence Guide",
     "scheduled_publish_utc": "2026-12-06T15:28:37Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "foot-massager-for-neuropathy"
   },
   {
     "id": 61,
@@ -802,7 +847,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Maintenance Guide",
     "scheduled_publish_utc": "2026-12-20T08:54:20Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 62,
@@ -813,7 +859,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Clinical Treatment Showdown",
     "scheduled_publish_utc": "2026-12-07T18:57:06Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 63,
@@ -824,7 +871,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Specialty Roundup",
     "scheduled_publish_utc": "2026-11-20T17:56:44Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-heated-foot-massagers-for-plantar-fasciitis"
   },
   {
     "id": 64,
@@ -835,7 +883,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Device Guide & Medical Analysis",
     "scheduled_publish_utc": "2026-12-24T10:52:15Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "poor-circulation-in-feet"
   },
   {
     "id": 65,
@@ -846,7 +895,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Safety & Biomechanics",
     "scheduled_publish_utc": "2026-12-06T20:34:18Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 66,
@@ -857,7 +907,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Single Product Teardown",
     "scheduled_publish_utc": "2026-12-05T08:54:03Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 67,
@@ -868,7 +919,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "VS Comparison",
     "scheduled_publish_utc": "2026-12-20T21:49:47Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 70,
@@ -879,7 +931,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-11-22T15:05:16Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 71,
@@ -890,7 +943,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Technology Showdown",
     "scheduled_publish_utc": "2026-12-03T15:26:41Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 72,
@@ -901,7 +955,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Physiotherapy Protocol",
     "scheduled_publish_utc": "2026-12-29T10:01:58Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "plantar-fasciitis-stretches"
   },
   {
     "id": 73,
@@ -912,7 +967,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Anatomical Diagnostic",
     "scheduled_publish_utc": "2026-12-09T13:10:09Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "foot-cramps"
   },
   {
     "id": 74,
@@ -923,7 +979,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Hardware Technical Guide",
     "scheduled_publish_utc": "2026-11-20T08:54:56Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 78,
@@ -934,7 +991,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Patient Timeline Guide",
     "scheduled_publish_utc": "2026-11-26T13:23:08Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 79,
@@ -945,7 +1003,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Cost vs Value Showdown",
     "scheduled_publish_utc": "2026-11-24T10:10:04Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "signs-you-need-custom-orthotics-vs-otc-insoles"
   },
   {
     "id": 80,
@@ -956,7 +1015,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Diagnostic Checklist",
     "scheduled_publish_utc": "2026-12-22T18:27:22Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 82,
@@ -967,7 +1027,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Kinetic Chain Biomechanics",
     "scheduled_publish_utc": "2026-12-05T21:12:42Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 83,
@@ -978,7 +1039,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Self-Assessment Guide",
     "scheduled_publish_utc": "2026-11-28T14:42:53Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "how-to-tell-if-you-have-flat-feet-or-high-arches"
   },
   {
     "id": 84,
@@ -989,7 +1051,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Head-to-Head Showdown",
     "scheduled_publish_utc": "2026-12-01T10:23:43Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 85,
@@ -1000,7 +1063,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Workplace Best Roundup",
     "scheduled_publish_utc": "2026-12-07T09:06:44Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-orthotic-insoles-for-flat-feet"
   },
   {
     "id": 89,
@@ -1011,7 +1075,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Brand Comparison",
     "scheduled_publish_utc": "2026-11-22T19:57:20Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 90,
@@ -1022,7 +1087,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Biomechanics Tutorial",
     "scheduled_publish_utc": "2026-12-15T21:52:42Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "metatarsal-pads"
   },
   {
     "id": 91,
@@ -1033,7 +1099,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Athletic Roundup",
     "scheduled_publish_utc": "2026-12-15T13:33:23Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-orthotic-insoles-for-flat-feet"
   },
   {
     "id": 92,
@@ -1044,7 +1111,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Quick Fix Tutorial",
     "scheduled_publish_utc": "2026-12-26T09:14:55Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 93,
@@ -1055,7 +1123,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Head-to-Head Comparison",
     "scheduled_publish_utc": "2026-12-23T10:44:05Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 94,
@@ -1066,7 +1135,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Gait Analysis Guide",
     "scheduled_publish_utc": "2026-11-25T10:27:48Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 95,
@@ -1077,7 +1147,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-11-27T20:21:09Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-orthotic-insoles-for-flat-feet"
   },
   {
     "id": 97,
@@ -1088,7 +1159,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Step-by-Step Tutorial",
     "scheduled_publish_utc": "2026-12-28T11:28:24Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
   },
   {
     "id": 98,
@@ -1099,7 +1171,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Specialty Fashion Roundup",
     "scheduled_publish_utc": "2026-12-04T15:38:37Z",
-    "status": "needs_draft"
+    "status": "merged",
+    "merged_into": "best-orthotic-insoles-for-flat-feet"
   },
   {
     "id": 99,
@@ -1110,6 +1183,843 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Pediatric Podiatry Guide",
     "scheduled_publish_utc": "2026-12-31T13:53:02Z",
-    "status": "needs_draft"
+    "status": "dropped",
+    "drop_reason": "no measurable search demand (Ubersuggest US, checked 2026-12-07)"
+  },
+  {
+    "id": 101,
+    "keyword": "plantar fasciitis treatment",
+    "title": "Plantar Fasciitis Treatment: What Works at Home and When to See a Doctor",
+    "slug": "plantar-fasciitis-treatment",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Treatment Guide",
+    "scheduled_publish_utc": "2026-12-10T23:21:37Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 102,
+    "keyword": "plantar fasciitis symptoms",
+    "title": "Plantar Fasciitis Symptoms: Signs, Causes and How It Is Diagnosed",
+    "slug": "plantar-fasciitis-symptoms",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-11T15:31:34Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 103,
+    "keyword": "how to use a pumice stone",
+    "title": "How to Use a Pumice Stone on Calluses Safely",
+    "slug": "how-to-use-a-pumice-stone",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2026-12-12T19:26:41Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 104,
+    "keyword": "heel spur",
+    "title": "Heel Spur: Symptoms, Causes, Treatment and How It Differs From Plantar Fasciitis",
+    "slug": "heel-spur",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-12T23:08:39Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 105,
+    "keyword": "how to remove a corn",
+    "title": "How to Remove a Corn on Your Toe Safely at Home",
+    "slug": "how-to-remove-a-corn",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2026-12-13T15:10:39Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 106,
+    "keyword": "when to see a podiatrist for heel pain",
+    "title": "When to See a Podiatrist for Heel Pain",
+    "slug": "when-to-see-a-podiatrist-for-heel-pain",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Decision Guide",
+    "scheduled_publish_utc": "2026-12-13T17:46:18Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 107,
+    "keyword": "what are corns on feet",
+    "title": "What Are Corns on Feet? Types, Causes and Treatment",
+    "slug": "what-are-corns-on-feet",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-13T19:50:41Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 108,
+    "keyword": "haglund's deformity",
+    "title": "Haglund's Deformity (Pump Bump): Causes, Symptoms and Treatment",
+    "slug": "haglunds-deformity",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-14T13:12:43Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 109,
+    "keyword": "how to get rid of a plantar wart",
+    "title": "How to Get Rid of a Plantar Wart: Home and Doctor Treatments",
+    "slug": "how-to-get-rid-of-plantar-warts",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "Condition Treatment Guide",
+    "scheduled_publish_utc": "2026-12-14T19:27:54Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 110,
+    "keyword": "heel bursitis",
+    "title": "Heel Bursitis: Symptoms, Causes and Treatment",
+    "slug": "heel-bursitis",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-14T21:47:52Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 111,
+    "keyword": "blood blister on foot",
+    "title": "Blood Blister on Foot: Causes, Treatment and Whether to Pop It",
+    "slug": "blood-blister-on-foot",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-15T13:02:31Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 112,
+    "keyword": "back of heel pain",
+    "title": "Back of Heel Pain: Common Causes and What Helps",
+    "slug": "back-of-heel-pain",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Hub",
+    "scheduled_publish_utc": "2026-12-15T16:04:20Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 113,
+    "keyword": "plantar fasciitis stretches",
+    "title": "Plantar Fasciitis Stretches: Simple Moves That Ease Heel Pain",
+    "slug": "plantar-fasciitis-stretches",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2026-12-15T18:28:24Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 114,
+    "keyword": "corn on pinky toe",
+    "title": "Corn on Pinky Toe: Causes and How to Get Rid of It",
+    "slug": "corn-on-pinky-toe",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-16T13:58:37Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 115,
+    "keyword": "achilles tendonitis",
+    "title": "Achilles Tendonitis: Where It Hurts, Causes and Treatment",
+    "slug": "achilles-tendonitis",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-16T17:22:35Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 116,
+    "keyword": "callus on toe",
+    "title": "Callus on Toe: Big Toe Pinch Callus Causes and Treatment",
+    "slug": "callus-on-toe",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-16T22:55:55Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 117,
+    "keyword": "why do my feet hurt when i wake up",
+    "title": "Why Do My Feet Hurt When I Wake Up? Causes and Relief",
+    "slug": "why-do-my-feet-hurt-when-i-wake-up",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-17T14:17:50Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 118,
+    "keyword": "painful callus",
+    "title": "Painful Callus: Why It Hurts and How to Relieve It",
+    "slug": "painful-callus",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-17T17:52:08Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 119,
+    "keyword": "plantar fasciitis night splint",
+    "title": "Do Plantar Fasciitis Night Splints Work? What the Evidence Says",
+    "slug": "plantar-fasciitis-night-splint",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Evidence Explainer",
+    "scheduled_publish_utc": "2026-12-17T19:46:08Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 120,
+    "keyword": "how to remove calluses from feet",
+    "title": "How to Remove Calluses From Feet: Safe Methods Compared",
+    "slug": "how-to-remove-calluses-from-feet",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2026-12-18T15:04:30Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 121,
+    "keyword": "sever's disease",
+    "title": "Sever's Disease: Heel Pain in Kids, Causes and Treatment",
+    "slug": "severs-disease",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-18T19:28:02Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 122,
+    "keyword": "do plantar warts have roots",
+    "title": "Do Plantar Warts Have Roots? Why You Shouldn't Pull Them Out",
+    "slug": "do-plantar-warts-have-roots",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "Myth Explainer",
+    "scheduled_publish_utc": "2026-12-18T23:31:29Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 123,
+    "keyword": "fallen arches",
+    "title": "Fallen Arches: Causes, Symptoms and Treatment",
+    "slug": "fallen-arches",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-19T15:56:55Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 124,
+    "keyword": "dead skin on feet",
+    "title": "Dead Skin on Feet: Causes and How to Remove It Safely",
+    "slug": "dead-skin-on-feet",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2026-12-19T18:33:35Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 125,
+    "keyword": "high arches",
+    "title": "High Arches (Pes Cavus): Problems, Causes and Treatment",
+    "slug": "high-arches",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-19T23:24:35Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 126,
+    "keyword": "arch pain",
+    "title": "Arch Pain: Why the Arch of Your Foot Hurts and How to Treat It",
+    "slug": "arch-pain",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Hub",
+    "scheduled_publish_utc": "2026-12-20T15:09:10Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 127,
+    "keyword": "blister on bottom of foot",
+    "title": "Blister on Bottom of Foot: Causes, Treatment and Prevention",
+    "slug": "blister-on-bottom-of-foot",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Callus Removers and Tools",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-20T19:43:13Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 128,
+    "keyword": "plantar fibroma",
+    "title": "Plantar Fibroma: What That Lump in Your Arch Is and How It's Treated",
+    "slug": "plantar-fibroma",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-20T23:08:35Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 129,
+    "keyword": "dry feet",
+    "title": "Dry Feet: Causes and How to Moisturize Dry, Rough Feet",
+    "slug": "dry-feet",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Foot Creams and Lotions",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-21T13:27:39Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 130,
+    "keyword": "accessory navicular",
+    "title": "Accessory Navicular Syndrome: Symptoms, Causes and Treatment",
+    "slug": "accessory-navicular",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-21T19:00:17Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 131,
+    "keyword": "peeling skin on feet",
+    "title": "Peeling Skin on Feet: Causes and Treatment",
+    "slug": "peeling-skin-on-feet",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Foot Creams and Lotions",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-21T22:41:47Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 132,
+    "keyword": "tarsal tunnel syndrome",
+    "title": "Tarsal Tunnel Syndrome: Symptoms, Treatment and Whether Orthotics Help",
+    "slug": "tarsal-tunnel-syndrome",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-22T13:52:30Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 133,
+    "keyword": "peeling skin between toes",
+    "title": "Peeling Skin Between Toes: Causes and Treatment",
+    "slug": "peeling-skin-between-toes",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Foot Creams and Lotions",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-22T15:42:15Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 134,
+    "keyword": "do memory foam insoles work",
+    "title": "Do Memory Foam Insoles Work? Comfort vs Support Explained",
+    "slug": "do-memory-foam-insoles-work",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Explainer",
+    "scheduled_publish_utc": "2026-12-22T19:36:01Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 135,
+    "keyword": "itchy feet",
+    "title": "Itchy Feet: Causes of Itchy Soles and How to Get Relief",
+    "slug": "itchy-feet",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Foot Creams and Lotions",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-23T13:45:48Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 136,
+    "keyword": "carbon fiber insoles",
+    "title": "Carbon Fiber Insoles: What They Do and Who Needs Them",
+    "slug": "carbon-fiber-insoles",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Explainer",
+    "scheduled_publish_utc": "2026-12-23T18:42:43Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 137,
+    "keyword": "what does athlete's foot look like",
+    "title": "What Does Athlete's Foot Look Like? Types and Signs",
+    "slug": "what-does-athletes-foot-look-like",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Foot Creams and Lotions",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-23T21:57:22Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 138,
+    "keyword": "metatarsalgia",
+    "title": "Ball of Foot Pain (Metatarsalgia): Causes, Symptoms and Treatment",
+    "slug": "ball-of-foot-pain-metatarsalgia",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-24T18:46:19Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 139,
+    "keyword": "morton's neuroma",
+    "title": "Morton's Neuroma: Symptoms, Causes and Treatment",
+    "slug": "mortons-neuroma",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-24T20:59:43Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 140,
+    "keyword": "ammonium lactate lotion for feet",
+    "title": "Ammonium Lactate Lotion for Feet: How It Works and How to Use It",
+    "slug": "ammonium-lactate-lotion-for-feet",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Foot Creams and Lotions",
+    "archetype": "Ingredient Guide",
+    "scheduled_publish_utc": "2026-12-24T23:21:31Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 141,
+    "keyword": "metatarsal pads",
+    "title": "Metatarsal Pads: What They Do and Where to Place Them",
+    "slug": "metatarsal-pads",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2026-12-25T13:38:34Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 142,
+    "keyword": "sweaty feet",
+    "title": "Sweaty Feet (Plantar Hyperhidrosis): Causes and Treatment",
+    "slug": "sweaty-feet",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Foot Creams and Lotions",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-25T17:10:29Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 143,
+    "keyword": "plantar plate tear",
+    "title": "Plantar Plate Tear: Symptoms, Causes and Treatment",
+    "slug": "plantar-plate-tear",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-25T19:43:04Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 144,
+    "keyword": "rash on feet",
+    "title": "Rash on Feet: Common Causes and How to Treat Them",
+    "slug": "rash-on-feet",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Foot Creams and Lotions",
+    "archetype": "Symptom Hub",
+    "scheduled_publish_utc": "2026-12-26T13:18:29Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 145,
+    "keyword": "sesamoiditis",
+    "title": "Sesamoiditis: Pain Under the Big Toe Joint, Causes and Treatment",
+    "slug": "sesamoiditis",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-26T20:42:34Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 146,
+    "keyword": "epsom salt foot soak",
+    "title": "Epsom Salt Foot Soak: Benefits, How to Do It and Who Should Skip It",
+    "slug": "epsom-salt-foot-soak",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2026-12-26T23:08:33Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 147,
+    "keyword": "top of foot pain",
+    "title": "Top of Foot Pain: Common Causes and How to Treat It",
+    "slug": "top-of-foot-pain",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Hub",
+    "scheduled_publish_utc": "2026-12-27T17:38:23Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 148,
+    "keyword": "apple cider vinegar foot soak",
+    "title": "Apple Cider Vinegar Foot Soak: Uses, Recipe and Safety",
+    "slug": "apple-cider-vinegar-foot-soak",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2026-12-27T20:20:48Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 149,
+    "keyword": "bottom of foot pain",
+    "title": "Bottom of Foot Pain: Why the Soles of Your Feet Hurt",
+    "slug": "bottom-of-foot-pain",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Hub",
+    "scheduled_publish_utc": "2026-12-27T22:15:44Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 150,
+    "keyword": "hydrogen peroxide foot soak",
+    "title": "Hydrogen Peroxide Foot Soak: Is It Safe and Does It Work?",
+    "slug": "hydrogen-peroxide-foot-soak",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Safety Explainer",
+    "scheduled_publish_utc": "2026-12-28T14:32:00Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 151,
+    "keyword": "pain on outside of foot",
+    "title": "Pain on the Outside of the Foot: Causes and Treatment",
+    "slug": "pain-on-outside-of-foot",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Hub",
+    "scheduled_publish_utc": "2026-12-28T20:20:36Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 152,
+    "keyword": "extensor tendonitis foot",
+    "title": "Extensor Tendonitis in the Foot: Symptoms, Causes and Treatment",
+    "slug": "extensor-tendonitis-foot",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-28T23:16:58Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 153,
+    "keyword": "foot reflexology chart",
+    "title": "Foot Reflexology Chart: Pressure Points on the Feet Explained",
+    "slug": "foot-reflexology-chart",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Explainer",
+    "scheduled_publish_utc": "2026-12-29T13:42:54Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 154,
+    "keyword": "lump on top of foot",
+    "title": "Lump on Top of Foot: Bone Spur, Ganglion Cyst or Something Else?",
+    "slug": "lump-on-top-of-foot",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-29T17:04:45Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 155,
+    "keyword": "why are my feet always cold",
+    "title": "Why Are My Feet Always Cold? Causes and When to Worry",
+    "slug": "why-are-my-feet-always-cold",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-29T21:31:57Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 156,
+    "keyword": "cuboid syndrome",
+    "title": "Cuboid Syndrome: Symptoms, Causes and Treatment",
+    "slug": "cuboid-syndrome",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-30T13:39:36Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 157,
+    "keyword": "smelly feet",
+    "title": "Smelly Feet: Causes and How to Get Rid of Foot Odor",
+    "slug": "smelly-feet",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-30T16:43:12Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 158,
+    "keyword": "turf toe",
+    "title": "Turf Toe: What It Is, Symptoms, Grades and Treatment",
+    "slug": "turf-toe",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-30T21:09:42Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 159,
+    "keyword": "swollen feet and ankles",
+    "title": "Swollen Feet and Ankles: Causes, Relief and When to Worry",
+    "slug": "swollen-feet-and-ankles",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2026-12-31T16:05:51Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 160,
+    "keyword": "hallux rigidus",
+    "title": "Hallux Rigidus: Stiff Big Toe Causes, Symptoms and Treatment",
+    "slug": "hallux-rigidus",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2026-12-31T20:45:33Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 161,
+    "keyword": "do detox foot baths work",
+    "title": "Do Detox Foot Baths Work? Ionic Baths and Foot Pads Examined",
+    "slug": "do-detox-foot-baths-work",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Evidence Explainer",
+    "scheduled_publish_utc": "2026-12-31T23:09:02Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 162,
+    "keyword": "big toe joint pain",
+    "title": "Big Toe Joint Pain: Common Causes and Treatment",
+    "slug": "big-toe-joint-pain",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Hub",
+    "scheduled_publish_utc": "2027-01-01T14:13:41Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 163,
+    "keyword": "diy foot soak",
+    "title": "DIY Foot Soak Recipes: Simple Soaks for Tired, Dry or Smelly Feet",
+    "slug": "diy-foot-soak-recipes",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2027-01-01T16:14:45Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 164,
+    "keyword": "tailor's bunion",
+    "title": "Tailor's Bunion (Bunionette): Bunion on the Pinky Toe Explained",
+    "slug": "tailors-bunion",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2027-01-01T23:19:52Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 165,
+    "keyword": "hammer toe",
+    "title": "Hammer Toe: Causes, Symptoms and How to Fix It",
+    "slug": "hammer-toe",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2027-01-02T16:35:13Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 166,
+    "keyword": "foot massager benefits",
+    "title": "Foot Massager Benefits: What the Research Shows",
+    "slug": "foot-massager-benefits",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Evidence Explainer",
+    "scheduled_publish_utc": "2027-01-02T19:19:09Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 167,
+    "keyword": "what is a bunion",
+    "title": "What Is a Bunion? Causes, Symptoms and Treatment",
+    "slug": "what-is-a-bunion",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Condition Guide",
+    "scheduled_publish_utc": "2027-01-02T23:29:41Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 168,
+    "keyword": "foot massager for neuropathy",
+    "title": "Foot Massager for Neuropathy: Is It Safe and Does It Help?",
+    "slug": "foot-massager-for-neuropathy",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Safety Explainer",
+    "scheduled_publish_utc": "2027-01-03T18:51:25Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 169,
+    "keyword": "do bunion correctors work",
+    "title": "Do Bunion Correctors Work? What Splints and Spacers Can and Can't Do",
+    "slug": "do-bunion-correctors-work",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Evidence Explainer",
+    "scheduled_publish_utc": "2027-01-03T21:10:33Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 170,
+    "keyword": "poor circulation in feet",
+    "title": "Poor Circulation in Feet: Signs, Causes and What Helps",
+    "slug": "poor-circulation-in-feet",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2027-01-03T23:15:12Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 171,
+    "keyword": "toe pain",
+    "title": "Toe Pain: Common Causes and When to See a Doctor",
+    "slug": "toe-pain",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Hub",
+    "scheduled_publish_utc": "2027-01-04T14:12:18Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 172,
+    "keyword": "foot cramps",
+    "title": "Foot Cramps: Causes of Arch and Toe Cramps and Quick Relief",
+    "slug": "foot-cramps",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2027-01-04T19:28:32Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 173,
+    "keyword": "broken toe symptoms",
+    "title": "Broken Toe Symptoms: How to Tell If Your Toe Is Broken or Jammed",
+    "slug": "broken-toe-symptoms",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2027-01-04T23:11:14Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 174,
+    "keyword": "how to massage feet",
+    "title": "How to Massage Feet: A Step-by-Step Foot Massage Guide",
+    "slug": "how-to-massage-feet",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "How-To",
+    "scheduled_publish_utc": "2027-01-05T17:22:31Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 175,
+    "keyword": "how long does a broken toe take to heal",
+    "title": "How Long Does a Broken Toe Take to Heal? Recovery and Care",
+    "slug": "broken-toe-healing-time",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Orthotics and Insoles",
+    "archetype": "Recovery Guide",
+    "scheduled_publish_utc": "2027-01-05T19:47:37Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 176,
+    "keyword": "swollen feet during pregnancy",
+    "title": "Swollen Feet During Pregnancy: What Is Normal and What Helps",
+    "slug": "swollen-feet-during-pregnancy",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Foot Massagers and Spas",
+    "archetype": "Symptom Guide",
+    "scheduled_publish_utc": "2027-01-05T22:15:12Z",
+    "status": "scheduled"
   }
 ]

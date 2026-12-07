@@ -6,7 +6,7 @@ It is the plan that every new article must fit into. It is not served, because .
 
 ## 1. Source context
 
-Beauty Feet Now helps US adults fix rough, hard, cracked or tired feet at home. It explains what causes each problem,
+Beauty Feet Now helps US adults fix rough, hard, cracked, tired or sore feet at home. It explains what causes each problem,
 using published dermatology and podiatry guidance. It then compares the home tools and products that help, and
 earns from Amazon affiliate links. We research products from maker specs, Amazon listings and published guidance.
 We do not lab-test or hands-on test products, and pages never claim that we do.
@@ -14,6 +14,9 @@ We do not lab-test or hands-on test products, and pages never claim that we do.
 ## 2. Central entity and central search intent
 
 - **Central entity:** the skin and comfort of the human foot (sole skin, heel, toes and arch).
+- **Outer expansion (2026-12-07):** common foot pain conditions (heel, arch, forefoot, toes, top and sides of the foot),
+  skin conditions, foot soaks and circulation. Each one bridges back to a core or money page through insoles, creams,
+  callus tools or massagers, and ends with a when-to-see-a-doctor section.
 - **Central search intent:** understand, treat, soften, remove and prevent foot skin and comfort problems at home, then
   choose the right tool or product.
 - **Sitewide n-grams:** foot care, calluses, corns, cracked heels, foot creams, foot massagers, insoles.
@@ -48,10 +51,6 @@ Bridges between sections:
 | /corn-vs-callus-vs-plantar-wart/ | corn callus vs wart (8.1k/mo, SD 13); wart or corn on foot (12.1k) | live |
 | /why-do-foot-calluses-keep-coming-back/ | why do calluses keep coming back | live |
 | /how-to-safely-remove-calluses-between-toes/ | soft corn / callus between toes | live |
-| next: soft corn between toes | soft corn between toes | to research |
-| next: hard corn on pinky toe | corn on pinky toe | to research |
-| next: corn pads vs corn plasters | corn remover pads | to research |
-| next: diabetic callus care (manifest id 10) | safe callus removal with diabetic neuropathy | needs draft |
 
 **Cluster `callus-tools`.** The tools.
 
@@ -63,7 +62,6 @@ Bridges between sections:
   - electric vs chemical foot peel (scheduled)
   - friction burns (scheduled)
   - cleaning roller heads (scheduled)
-- Manifest ids 1-25 that still need drafts belong here.
 
 ### foot-creams-and-lotions (pillar)
 
@@ -79,7 +77,6 @@ Bridges between sections:
   - urea on open fissures
   - CeraVe SA vs Ebanel
   - organic heel balm
-- Manifest ids 26-50 that still need drafts belong here.
 
 ### orthotics-and-insoles (pillar)
 
@@ -92,7 +89,6 @@ Bridges between sections:
   - deep heel cup
   - flat feet or high arches test
   - custom vs OTC signs
-- Manifest ids 78-99 that still need drafts belong here.
 
 ### foot-massagers-and-spas (pillar)
 
@@ -105,7 +101,144 @@ Bridges between sections:
   - burning feet at night
   - itchy or hot feet after massage
   - quiet under-desk massager
-- Manifest ids 52-74 that still need drafts belong here.
+
+## 4b. Gem expansion, Dec 10 2026 to Jan 5 2027 (added 2026-12-07)
+
+The 74 old `needs_draft` manifest items had no measurable search demand (Ubersuggest US). 23 were marked `merged`
+into a live or new page and 51 `dropped`. They were replaced by 76 new nodes, each picked for search volume, low SD
+and a weak top-10 SERP (forums and small clinic sites in the top 5). Three go live a day at varied times (manifest ids
+101-176). Ratings: *** = goldmine, ** = good, * = weaker or no stored SERP.
+
+**Cluster `heel-pain`** (orthotics-and-insoles). Heel pain conditions; bridge to insoles and massagers.
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-10 | /plantar-fasciitis-treatment/ | plantar fasciitis therapies 246k SD11 | *** |
+| 2026-12-11 | /plantar-fasciitis-symptoms/ | plantar fasciitis symptoms 40.5k SD15 | *** |
+| 2026-12-12 | /heel-spur/ | heel spur 8.1k SD13; heel spur treatment 14.8k SD23; heel spur vs plantar fasciitis | *** |
+| 2026-12-13 | /when-to-see-a-podiatrist-for-heel-pain/ | when to see a podiatrist for heel pain 12.1k SD8; heel pain foot doctor 5.4k SD6 | *** |
+| 2026-12-14 | /haglunds-deformity/ | pump bump / haglund deformity 33.1k SD12 | *** |
+| 2026-12-14 | /heel-bursitis/ | heel bursitis 9.9k SD10 | *** |
+| 2026-12-15 | /back-of-heel-pain/ | back of the heel pain 14.8k SD23; back of heel pain walking 2.9k | ** |
+| 2026-12-15 | /plantar-fasciitis-stretches/ | plantar fasciitis stretches 60.5k SD21 | ** |
+| 2026-12-16 | /achilles-tendonitis/ | where is achilles tendonitis 5.4k SD7; heel lift for achilles 3.6k SD18; treatment achilles heel pain 6.6k SD21 | ** |
+| 2026-12-17 | /why-do-my-feet-hurt-when-i-wake-up/ | feet hurt in morning 4.4k SD11; wake up with sore feet 2.9k SD8; sore feet in the morning 2.9k SD19 | ** |
+| 2026-12-17 | /plantar-fasciitis-night-splint/ | night splint plantar fasciitis 27.1k SD22 | * |
+| 2026-12-18 | /severs-disease/ | heel cup for sever's disease 6.6k SD13 | * |
+
+**Cluster `arch-pain`** (orthotics-and-insoles). Arch shape and arch pain; bridge to insoles.
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-19 | /fallen-arches/ | fallen arches 49.5k SD9 | *** |
+| 2026-12-19 | /high-arches/ | high arches 9.9k SD9 | *** |
+| 2026-12-20 | /arch-pain/ | arch pain feet 27.1k SD13; arch in feet hurt 27.1k SD14 | *** |
+| 2026-12-20 | /plantar-fibroma/ | plantar fibroma 27.1k SD9 | *** |
+| 2026-12-21 | /accessory-navicular/ | accessory navicular 5.4k SD8 | *** |
+| 2026-12-22 | /tarsal-tunnel-syndrome/ | tarsal tunnel syndrome orthotics 5.4k SD14; treatment for tarsal tunnel syndrome 9.9k SD36 | ** |
+| 2026-12-22 | /do-memory-foam-insoles-work/ | memory foam insoles 6.6k SD17 | ** |
+| 2026-12-23 | /carbon-fiber-insoles/ | carbon fiber insoles 6.6k SD15 | * |
+
+**Cluster `forefoot-pain`** (orthotics-and-insoles). Ball of foot and forefoot nerve or joint pain; bridge to insoles.
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-24 | /ball-of-foot-pain-metatarsalgia/ | metatarsalgia 60.5k SD10; ball of foot pain 33.1k SD13 | *** |
+| 2026-12-24 | /mortons-neuroma/ | morton neuroma 90.5k SD19; morton neuroma treatment 14.8k SD13 | *** |
+| 2026-12-25 | /metatarsal-pads/ | metatarsal pads 27.1k SD23; metatarsal pad placement | ** |
+| 2026-12-25 | /plantar-plate-tear/ | plantar plate tear 6.6k SD12 | ** |
+| 2026-12-26 | /sesamoiditis/ | sesamoiditis therapy 12.1k SD22 | * |
+
+**Cluster `foot-pain-areas`** (orthotics-and-insoles). Symptom hubs by location (top, bottom, outside) plus their conditions.
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-27 | /top-of-foot-pain/ | top of foot pain 60.5k SD21; sore feet on top 60.5k SD26 | *** |
+| 2026-12-27 | /bottom-of-foot-pain/ | bottoms of feet hurt 33.1k SD13 | *** |
+| 2026-12-28 | /pain-on-outside-of-foot/ | feet hurt on sides 12.1k SD12 | *** |
+| 2026-12-28 | /extensor-tendonitis-foot/ | treat extensor tendonitis 18.1k SD14 | *** |
+| 2026-12-29 | /lump-on-top-of-foot/ | lump on top of foot 8.1k SD7; bone spur on top of foot 8.1k SD11 | ** |
+| 2026-12-30 | /cuboid-syndrome/ | cuboid syndrome 14.8k SD22 | * |
+
+**Cluster `toe-problems`** (orthotics-and-insoles). Big toe, bunions, hammer toes, toe injuries; bridge to insoles and corns.
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-30 | /turf-toe/ | turf toe 135k SD13; what is turf toe 40.5k SD14 | *** |
+| 2026-12-31 | /hallux-rigidus/ | hallux rigidus 22.2k SD25 | *** |
+| 2027-01-01 | /big-toe-joint-pain/ | joint big toe pain 14.8k SD13 | *** |
+| 2027-01-01 | /tailors-bunion/ | bunion on small toe 9.9k SD11 | *** |
+| 2027-01-02 | /hammer-toe/ | how to fix hammer toe 5.4k SD10; claw toe | *** |
+| 2027-01-02 | /what-is-a-bunion/ | what is a bunion 40.5k SD18 | ** |
+| 2027-01-03 | /do-bunion-correctors-work/ | does bunion corrector work 3.6k SD12 | ** |
+| 2027-01-04 | /toe-pain/ | toe pain 12.1k SD16; large toe pain 18.1k SD20 | ** |
+| 2027-01-04 | /broken-toe-symptoms/ | symptoms of broken toe 8.1k SD13; broken toe big toe 9.9k SD12; signs of broken toe 6.6k SD15; broken toe vs jammed toe 4.4k SD12; what does a broken toe look like 5.4k SD11 | ** |
+| 2027-01-05 | /broken-toe-healing-time/ | how long does it take a broken toe to heal 5.4k SD14; buddy tape for broken toe 12.1k SD27; broken toe recovery 3.6k SD18 | ** |
+
+**Cluster `corns-calluses`** (callus-removers-and-tools). Corns, calluses, warts and friction blisters (core).
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-13 | /how-to-remove-a-corn/ | corn removal 12.1k SD15; how to get rid of corn on toe 12.1k SD18 | *** |
+| 2026-12-13 | /what-are-corns-on-feet/ | corns on feet 18.1k SD15 | *** |
+| 2026-12-14 | /how-to-get-rid-of-plantar-warts/ | how to get rid of a plantar wart 14.8k SD21; plantar wart podiatrist 9.9k SD11; are plantar warts contagious 5.4k SD15; plantar wart cause 3.6k SD12 | *** |
+| 2026-12-15 | /blood-blister-on-foot/ | blood blister on foot 8.1k SD17 | *** |
+| 2026-12-16 | /corn-on-pinky-toe/ | corn on pinky toe 5.4k SD11 | ** |
+| 2026-12-16 | /callus-on-toe/ | callus on toe 27.1k SD20; pinch callus big toe | ** |
+| 2026-12-17 | /painful-callus/ | painful callus 5.4k-6.6k | ** |
+| 2026-12-18 | /do-plantar-warts-have-roots/ | pulling out plantar wart root 27.1k SD25; plantar wart pulling out root 22.2k SD19 | ** |
+| 2026-12-20 | /blister-on-bottom-of-foot/ | blister on bottom of foot 8.1k SD19 | ** |
+
+**Cluster `callus-tools`** (callus-removers-and-tools). How to remove hard and dead skin (core).
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-12 | /how-to-use-a-pumice-stone/ | pumice stone for callus 60.5k SD25; pumice stone callus 49.5k SD20 | *** |
+| 2026-12-18 | /how-to-remove-calluses-from-feet/ | how to remove calluses from feet 33.1k SD21 | ** |
+| 2026-12-19 | /dead-skin-on-feet/ | dead skin on feet 4.4k SD16 | ** |
+
+**Cluster `skin-conditions`** (foot-creams-and-lotions). Dry, peeling, itchy, sweaty skin and rashes; bridge to creams (core).
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-21 | /dry-feet/ | moisturize dry feet 9.9k SD17 | *** |
+| 2026-12-21 | /peeling-skin-on-feet/ | peeling skin on feet 6.6k SD19 | *** |
+| 2026-12-22 | /peeling-skin-between-toes/ | peeling skin between toes 8.1k SD11; cracked skin between toes 2.4k SD13 | *** |
+| 2026-12-23 | /itchy-feet/ | itchy feet 14.8k SD14; itchy feet on bottom 12.1k SD16 | *** |
+| 2026-12-23 | /what-does-athletes-foot-look-like/ | what does athlete's foot look like 27.1k SD19 | *** |
+| 2026-12-24 | /ammonium-lactate-lotion-for-feet/ | ammonium lactate lotion 14.8k SD20 | ** |
+| 2026-12-25 | /sweaty-feet/ | sweaty feet 9.9k SD33 | ** |
+| 2026-12-26 | /rash-on-feet/ | skin rash on feet 9.9k SD11; rash on feet 6.6k SD13 | * |
+
+**Cluster `foot-soaks`** (foot-massagers-and-spas). Soaks and foot odor; bridge to the foot spa.
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-26 | /epsom-salt-foot-soak/ | epsom salt foot soak 40.5k SD23 | *** |
+| 2026-12-27 | /apple-cider-vinegar-foot-soak/ | ACV foot soak 9.9k; ACV for foot soak 8.1k SD8 | *** |
+| 2026-12-28 | /hydrogen-peroxide-foot-soak/ | hydrogen peroxide foot soak 9.9k SD24 | *** |
+| 2026-12-30 | /smelly-feet/ | smelly feet 6.6k SD17 | *** |
+| 2026-12-31 | /do-detox-foot-baths-work/ | ionic foot bath 5.4k SD12; detox foot pads | ** |
+| 2027-01-01 | /diy-foot-soak-recipes/ | diy foot soak 6.6k SD14 | ** |
+
+**Cluster `foot-massagers`** (foot-massagers-and-spas). Massage how-tos and evidence; bridge to massagers.
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-29 | /foot-reflexology-chart/ | pressure points on feet 18.1k SD13; foot reflexology chart | *** |
+| 2027-01-02 | /foot-massager-benefits/ | foot massage benefit 3.6k SD24; foot massager benefits | ** |
+| 2027-01-03 | /foot-massager-for-neuropathy/ | neuropathy foot massage 8.1k SD46 (commercial); does foot massage help neuropathy | ** |
+| 2027-01-05 | /how-to-massage-feet/ | how to massage feet 2.9k SD31 (weak SERP) | ** |
+
+**Cluster `circulation`** (foot-massagers-and-spas). Cold, cramping and swollen feet; bridge to compression massagers.
+
+| Publishes (UTC) | Node | Canonical query and demand | Rating |
+|---|---|---|---|
+| 2026-12-29 | /why-are-my-feet-always-cold/ | constant cold feet 4.4k SD12; raynaud's | *** |
+| 2026-12-31 | /swollen-feet-and-ankles/ | swollen feet or ankles 22.2k SD14; how to help swollen feet 9.9k SD19 | *** |
+| 2027-01-03 | /poor-circulation-in-feet/ | poor circulation in feet 5.4k SD14 | ** |
+| 2027-01-04 | /foot-cramps/ | what causes foot cramps 8.1k SD16; foot cramps in arch 4.4k SD8; what causes toe cramps 2.9k SD10 | ** |
+| 2027-01-05 | /swollen-feet-during-pregnancy/ | pregnant with swollen feet 14.8k SD14; pregnant swollen feet 12.1k SD26 | ** |
 
 ## 5. Consolidation log
 
@@ -115,6 +248,8 @@ Bridges between sections:
 | 2026-12-06 | best heated foot massager for severe morning plantar fasciitis (manifest 51) | merged, not published | /best-heated-foot-massagers-for-plantar-fasciitis/ |
 | 2026-12-06 | best orthotic insoles for severe flat feet and heavy weight (manifest 77) | merged, not published | /best-orthotic-insoles-for-flat-feet/ |
 | 2026-12-06 | how to remove deep seed corn on bottom of foot (manifest 15) | merged, not written | /seed-corn-on-foot/ |
+| 2026-12-07 | 23 zero-demand manifest drafts (ids in schedule_manifest.json, `merged_into`) | merged, not written | the matching live or new page |
+| 2026-12-07 | 51 zero-demand manifest drafts | dropped, not written | none |
 
 ## 6. Rules for every new page
 
