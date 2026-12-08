@@ -129,7 +129,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Informational How-To",
     "scheduled_publish_utc": "2026-12-07T19:13:10Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-08T05:01:48Z"
   },
   {
     "id": 33,
@@ -140,7 +141,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Brand Comparison",
     "scheduled_publish_utc": "2026-12-07T23:34:03Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-08T05:01:48Z"
   },
   {
     "id": 96,
