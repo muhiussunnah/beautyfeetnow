@@ -165,7 +165,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Best Roundup",
     "scheduled_publish_utc": "2026-12-08T17:47:19Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-09T02:37:45Z"
   },
   {
     "id": 5,
@@ -176,7 +177,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "VS Comparison",
     "scheduled_publish_utc": "2026-12-08T22:33:08Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-09T02:37:45Z"
   },
   {
     "id": 37,
