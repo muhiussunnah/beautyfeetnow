@@ -189,7 +189,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Clinical Showdown",
     "scheduled_publish_utc": "2026-12-09T14:46:49Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-09T16:43:27Z"
   },
   {
     "id": 100,
