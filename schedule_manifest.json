@@ -201,7 +201,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Buying Guide Showdown",
     "scheduled_publish_utc": "2026-12-09T17:04:16Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-10T06:53:35Z"
   },
   {
     "id": 54,
@@ -212,7 +213,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Dosage & Protocol Guide",
     "scheduled_publish_utc": "2026-12-09T22:16:54Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-10T06:53:35Z"
   },
   {
     "id": 14,
