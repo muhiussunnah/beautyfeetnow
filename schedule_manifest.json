@@ -225,7 +225,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "3-Way Comparison",
     "scheduled_publish_utc": "2026-12-10T14:26:03Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-11T00:11:01Z"
   },
   {
     "id": 47,
@@ -236,7 +237,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Specialty Roundup",
     "scheduled_publish_utc": "2026-12-10T16:47:25Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-11T00:11:01Z"
   },
   {
     "id": 77,
@@ -1204,7 +1206,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Condition Treatment Guide",
     "scheduled_publish_utc": "2026-12-10T23:21:37Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-11T00:11:01Z"
   },
   {
     "id": 102,
