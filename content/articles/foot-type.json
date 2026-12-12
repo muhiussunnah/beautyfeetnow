@@ -1,0 +1,239 @@
+{
+ "slug": "foot-type",
+ "type": "info",
+ "status": "published",
+ "title": "Foot Type Test: Find Your Toe Shape, Arch and Width",
+ "card_title": "Foot Type Test: Find Your Toe Shape, Arch and Width",
+ "meta_description": "Foot type test: find your toe shape (Egyptian, Greek or Roman), your arch with the wet test, and your width, then see which shoes and insoles fit.",
+ "category": "orthotics-and-insoles",
+ "cluster": "arch-pain",
+ "role": "support",
+ "kicker": "Interactive tool",
+ "centerpiece": "quiz",
+ "date_published": "2026-12-12T13:35:00+00:00",
+ "date_modified": "2026-12-12T13:35:00+00:00",
+ "answer": "<p><strong>Your foot type is the mix of three things: your toe line (Egyptian, Greek or Roman), your arch (flat, neutral or high) and the width of your forefoot.</strong> A wet footprint on cardboard shows your arch (Mayo Clinic Health System). Toe shape helps you choose a shoe, but no evidence ties it to ancestry (Healthline). If your feet hurt or feel numb, or you have diabetes, see a podiatrist.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>A wet footprint shows your arch: a full print suggests a flat arch, a half-filled arch is neutral, and very little print suggests a high arch (Mayo Clinic Health System).</li><li>A second toe longer than the big toe is called Morton's toe, and about 10% to 30% of people have it (Henry Ford Health).</li><li>There is no evidence that toe shape reveals your ancestry or your personality (Healthline).</li><li>Flexible flat feet, where an arch shows when the foot is off the ground, are the most common type of flat foot; rigid flat feet are rare (Cleveland Clinic).</li><li>In three military trials, picking running shoes by arch height had little influence on injury risk (Knapik and colleagues, 2014).</li></ul>",
+ "tools": {
+  "quiz": {
+   "type": "quiz",
+   "intro": "Answer 4 quick questions with bare feet. Your result builds below as you go.",
+   "questions": [
+    {
+     "id": "toes",
+     "q": "Look down at your bare feet. Which toe line matches yours?",
+     "help": "Stand with your feet flat and look at where each toe tip ends.",
+     "options": [
+      {
+       "id": "egyptian",
+       "label": "Big toe is longest, the others slope down",
+       "icon": "toes-egyptian",
+       "title": "Egyptian (tapered) toe line",
+       "result": "<p>Your big toe is your longest toe, so it sets your shoe length. Leave about a half inch of space between its tip and the end of the shoe (UMass Memorial Health). A toe box that slopes down toward the little toe follows this shape. Trace your foot while standing and check that the shoe covers the outline.</p>"
+      },
+      {
+       "id": "greek",
+       "label": "Second toe is longer than the big toe",
+       "icon": "toes-greek",
+       "title": "Greek toe line (Morton's toe)",
+       "result": "<p>A second toe that reaches past the big toe is called Morton's toe, and about 10% to 30% of people have it (Henry Ford Health). It usually comes from a short first metatarsal bone, which can overload the joint at the base of the second toe. Henry Ford Health suggests a stiffer sole and room for the second toe, and avoiding very flexible flats and flip-flops. It also mentions a carbon fiber footplate under the insole to stiffen the footbed, the idea behind {{link:carbon-fiber-insoles|carbon fiber insoles}}.</p>"
+      },
+      {
+       "id": "roman",
+       "label": "First two or three toes are about level",
+       "icon": "toes-roman",
+       "title": "Roman (square) toe line",
+       "result": "<p>Your first two or three toes end at about the same line, so the front of your foot is square. A pointed toe box squeezes a square forefoot, so look for a round or square toe box instead. Trace your foot while standing and check that the shoe covers the whole outline (UMass Memorial Health).</p>"
+      }
+     ]
+    },
+    {
+     "id": "arch",
+     "q": "Do the wet test: wet your sole, step on cardboard, step off. What does the print show?",
+     "help": "Look at the inner edge between the heel and the ball of the foot.",
+     "options": [
+      {
+       "id": "flat",
+       "label": "Almost the whole sole prints",
+       "icon": "print-flat",
+       "title": "Flat (low) arch",
+       "result": "<p>A print that looks like a complete foot suggests a flat arch (Mayo Clinic Health System). Mayo Clinic Health System suggests a walking shoe with a straight last and motion control. Flat feet are common and often no cause for concern (Cleveland Clinic). If your arches ache, read our guide to {{link:arch-pain|arch pain}}.</p>"
+      },
+      {
+       "id": "normal",
+       "label": "About half of the arch shows",
+       "icon": "print-normal",
+       "title": "Neutral (medium) arch",
+       "result": "<p>A print with the middle of the arch about half filled points to a neutral arch (Mayo Clinic Health System). A neutral arch supports your weight and rolls in a normal amount as you walk. Mayo Clinic Health System suggests firm midsoles, a straight to semi-curved last and moderate rear-foot stability.</p>"
+      },
+      {
+       "id": "high",
+       "label": "Only a thin outer band joins heel and ball",
+       "icon": "print-high",
+       "title": "High arch",
+       "result": "<p>A print that shows little of your foot suggests a high arch (Mayo Clinic Health System). Most of your weight then rests on the heel and the ball of the foot, and shoes can be harder to fit (MedlinePlus). Mayo Clinic Health System suggests cushioned shoes with a curved last, because high arches may not absorb shock well. Read more about {{link:high-arches|high arches}}.</p>"
+      }
+     ]
+    },
+    {
+     "id": "flex",
+     "q": "Sit down and look at your arch, then rise onto your tiptoes. Does an arch appear?",
+     "help": "If your print showed a neutral or high arch, choose the first answer.",
+     "options": [
+      {
+       "id": "flexible",
+       "label": "Yes, an arch shows when I sit or rise on tiptoe",
+       "title": "Flexible arch",
+       "result": "<p>An arch that shows off the ground and flattens when you stand is the flexible type, the most common kind of flat foot (Cleveland Clinic). MedlinePlus says a flexible flat foot that does not hurt needs no treatment. If it aches, an arch support, supportive shoes and calf stretches are the usual first steps (MedlinePlus).</p>"
+      },
+      {
+       "id": "rigid",
+       "label": "No, my foot stays flat either way",
+       "title": "Possibly a rigid flat foot",
+       "result": "<p>A foot with no arch whether you sit or stand, and that is hard to flex, fits the rigid type, which is rare (Cleveland Clinic). A provider may order an X-ray, a CT scan or an MRI to look for a cause, such as foot bones that have grown together (MedlinePlus). Have it checked by a podiatrist before you rely on insoles.</p>"
+      },
+      {
+       "id": "unsure",
+       "label": "Not sure",
+       "title": "Flexibility unclear",
+       "result": "<p>Try again barefoot on a hard floor in good light. Watch the inner edge of each foot as you sit, stand and rise on tiptoe. If you still cannot tell, or only one foot is flat, see a GP or podiatrist (NHS).</p>"
+      }
+     ]
+    },
+    {
+     "id": "width",
+     "q": "How do standard-width shoes feel across the ball of your foot?",
+     "help": "Think of shoes in your usual size, late in the day.",
+     "options": [
+      {
+       "id": "narrow",
+       "label": "Loose: my foot slides or the sides gape",
+       "title": "Narrow foot",
+       "result": "<p>Standard widths feel loose on you, so your foot may slide forward and rub. Have both feet measured for length and width, late in the day and while standing (UMass Memorial Health). Try shoes made in narrow widths rather than a smaller size, and keep about a half inch in front of your longest toe (UMass Memorial Health).</p>"
+      },
+      {
+       "id": "standard",
+       "label": "Snug but comfortable",
+       "title": "Standard width",
+       "result": "<p>Your forefoot fits standard widths as they are made. Feet can still widen with age, weight gain or pregnancy, so get fitted again every so often (Cleveland Clinic).</p>"
+      },
+      {
+       "id": "wide",
+       "label": "Tight: pressure on the sides or the little toe",
+       "title": "Wide foot",
+       "result": "<p>Standard widths press on the sides of your forefoot. Trace your foot while standing and set the shoe on top: a good fit covers the outline (UMass Memorial Health). Look for wide widths, and for a wider toe box if you have a bunion (Cleveland Clinic). If a bump at the big toe joint is the tight spot, read {{link:what-is-a-bunion|what is a bunion}}.</p>"
+      }
+     ]
+    }
+   ],
+   "note": "<p>This home test is a rough guide, not a diagnosis. If you have foot pain, numbness or diabetes, or only one foot is flat, see a podiatrist.</p>"
+  }
+ },
+ "body": "<h2>What is a foot type?</h2>\n<p>A foot type is a short description of three parts of your foot: the line your toe tips make, the height of your arch and the width of your forefoot. Each part changes which shoes and insoles fit you well. Most foot type charts cover only one part, such as arch type or toe shape. The test above asks about all three, plus whether a flat arch is flexible or rigid.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Main types</th><th scope=\"col\">How to check at home</th><th scope=\"col\">Why it matters for shoes</th><th scope=\"col\">Sources</th></tr></thead><tbody><tr><td>Toe line</td><td>Egyptian, Greek (Morton's toe), Roman</td><td>Look down at your bare toes</td><td>Shapes the toe box you need</td><td>Henry Ford Health; UMass Memorial Health</td></tr><tr><td>Arch</td><td>Flat (low), neutral (medium), high</td><td>Wet footprint on cardboard</td><td>Guides the shoe shape, stability and cushioning</td><td>Mayo Clinic Health System; MedlinePlus</td></tr><tr><td>Arch flexibility</td><td>Flexible, rigid</td><td>Sit, stand, then rise on tiptoe</td><td>A rigid flat foot needs a medical check first</td><td>Cleveland Clinic; MedlinePlus</td></tr><tr><td>Width</td><td>Narrow, standard, wide</td><td>Trace your foot while standing</td><td>Sets the shoe width and toe-box room</td><td>UMass Memorial Health; Cleveland Clinic</td></tr></tbody></table></div>\n<p>This table is our own mapping of the sources named in it. With 3 answers for each of the 4 questions, the test can give 81 combinations (our count: 3 x 3 x 3 x 3). It is a sorting aid for shoe shopping. It does not diagnose any condition.</p>\n\n<h2>How do you do the wet test for feet?</h2>\n<p>The wet test shows your arch type from the print a wet foot leaves on a piece of cardboard (Mayo Clinic Health System).</p>\n{{figure:diagram}}\n<ol>\n<li><strong>Wet the sole.</strong> Dip your bare foot in a shallow pan of water, or wet the whole sole.</li>\n<li><strong>Step on cardboard.</strong> Lay a sheet of cardboard on a hard floor and step onto it with your normal standing weight.</li>\n<li><strong>Step straight off.</strong> Lift the foot without sliding it, so the print stays sharp.</li>\n<li><strong>Read the print.</strong> Look at the inner edge, between the heel and the ball, before the water dries.</li>\n<li><strong>Repeat with the other foot.</strong> Your two feet can differ.</li>\n</ol>\n<p>Mayo Clinic Health System reads the print this way:</p>\n<ul>\n<li><strong>Flat arch:</strong> the print looks like a complete foot.</li>\n<li><strong>Neutral arch:</strong> the middle part of the arch is about half filled.</li>\n<li><strong>High arch:</strong> you see little of the footprint. Cleveland Clinic says a high-arch print has no middle part.</li>\n</ul>\n<p>The print is a clue, not a diagnosis. Our guide on {{link:how-to-tell-if-you-have-flat-feet-or-high-arches|how to tell if you have flat feet or high arches}} adds three more home checks, including the wear on your old shoes.</p>\n\n<h2>What are the Egyptian, Greek and Roman foot types?</h2>\n<p>Egyptian, Greek and Roman are popular names for three toe lines, sorted by which toe reaches furthest forward. They are not medical terms. Doctors call the Greek pattern Morton's toe (Henry Ford Health).</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Toe line</th><th scope=\"col\">What you see</th><th scope=\"col\">Shoe-fit point</th></tr></thead><tbody><tr><td>Egyptian (tapered)</td><td>The big toe is longest and the others slope down</td><td>Shoe length is set by the big toe</td></tr><tr><td>Greek (Morton's toe)</td><td>The second toe reaches past the big toe</td><td>Needs room at the second toe and a firmer sole</td></tr><tr><td>Roman (square)</td><td>The first two or three toes end at about the same line</td><td>Needs a round or square toe box, not a pointed one</td></tr></tbody></table></div>\n<p>Many websites claim that your toe line reveals your ancestry or even your personality. A medically reviewed Healthline article says there is no evidence that ancestry determines the shape of your foot. It also says no research links foot shape to personality. Use your toe line to choose a toe box and nothing more.</p>\n<p>No medical source we found counts how many people have an Egyptian or a Roman toe line. Henry Ford Health puts Morton's toe at about 10% to 30% of people.</p>\n<h3>What is Morton's toe?</h3>\n<p>Morton's toe is a second toe that looks longer than the big toe. People are born with it, and it normally affects both feet (Henry Ford Health). The second toe is usually a normal length. The first metatarsal, the long bone behind the big toe, is shorter than the second one, so the second toe sticks out.</p>\n<p>When it causes trouble, Henry Ford Health lists these problems:</p>\n<ul>\n<li>Pain and swelling at the joint at the base of the second toe, from extra load.</li>\n<li>A callus or a stress fracture under the second metatarsal.</li>\n<li>A bent middle joint, or {{link:hammer-toe|hammer toe}}, if shoes keep rubbing the second toe.</li>\n</ul>\n<p>Henry Ford Health suggests shoes with a stiffer sole and cushioned sneakers with little height difference between heel and forefoot. It advises avoiding very flexible shoes such as ballet flats and flip-flops, and limiting high heels and going barefoot. See a foot specialist if the pain goes on despite rest and ice.</p>\n\n<h2>What is the difference between flexible and rigid flat feet?</h2>\n<p>A flexible flat foot has an arch when it carries no weight, and a rigid flat foot has no arch at all. Cleveland Clinic says flexible flat feet are the most common type and rigid flat feet are rare.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Check</th><th scope=\"col\">Flexible flat foot</th><th scope=\"col\">Rigid flat foot</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><td>Sitting</td><td>An arch shows</td><td>No arch</td><td>Cleveland Clinic</td></tr><tr><td>Standing</td><td>The arch disappears</td><td>No arch</td><td>Cleveland Clinic</td></tr><tr><td>Rising on tiptoe</td><td>An arch forms</td><td>No arch forms</td><td>MedlinePlus</td></tr><tr><td>Next step</td><td>No treatment needed if it does not hurt</td><td>See a provider; imaging may be needed</td><td>MedlinePlus</td></tr></tbody></table></div>\n<p>A rigid flat foot may also be hard to flex up and down or side to side (Cleveland Clinic). MedlinePlus says a provider checks the type by asking you to stand on your toes. If an arch forms, the flat foot is flexible. A flexible flat foot that does not hurt needs no further tests or treatment. A rigid or painful flat foot may need an X-ray, a CT scan or an MRI. One rare cause in children is tarsal coalition, where two or more foot bones grow together (MedlinePlus).</p>\n<p>Children are a special case. All babies have flat feet, and children with flat feet usually develop arches by about age 10 (Cleveland Clinic). A child with foot or lower leg pain should be checked by a pediatrician or podiatrist (MedlinePlus).</p>\n\n<h2>How do you measure your foot width at home?</h2>\n<p>You measure foot width by tracing your foot while you stand, then setting a shoe over the outline (UMass Memorial Health).</p>\n<ol>\n<li><strong>Wait until late in the day.</strong> Your feet are slightly bigger then (UMass Memorial Health).</li>\n<li><strong>Stand on paper.</strong> Put your full weight on a sheet of paper, in the socks you plan to wear.</li>\n<li><strong>Trace the outline.</strong> Hold the pen upright and trace close around the foot.</li>\n<li><strong>Set the shoe on top.</strong> A good fit covers your foot outline (UMass Memorial Health). If the tracing spills past the sides, the shoe is too narrow.</li>\n<li><strong>Do both feet.</strong> If they differ, fit the larger foot (UMass Memorial Health).</li>\n<li><strong>Check the length.</strong> Leave about a half inch of space in front of your longest toe (UMass Memorial Health).</li>\n</ol>\n<p>In a store, a foot-measuring tool called a Brannock device gives your length and width. Cleveland Clinic suggests getting fitted every so often, because feet change. The test above asks how standard-width shoes feel across the ball of your foot. Shoes that feel loose or slip point to a narrow foot. Pressure on the sides points to a wide foot.</p>\n\n<h2>Which shoes and insoles suit your foot type?</h2>\n<p>The right shoe matches your arch, your toe line and your width, and Mayo Clinic Health System says comfort and fit matter most.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Foot type</th><th scope=\"col\">Shoe features to look for</th><th scope=\"col\">Insole style (our pairing)</th><th scope=\"col\">Source for the shoe advice</th></tr></thead><tbody><tr><td>Flat, flexible</td><td>Walking shoe with a straight last and motion control; wide, with a low heel</td><td>Firm or semi-rigid arch support if your feet ache</td><td>Mayo Clinic Health System; NHS</td></tr><tr><td>Flat, rigid</td><td>Get the foot checked before you buy special shoes</td><td>Ask a podiatrist</td><td>Cleveland Clinic; MedlinePlus</td></tr><tr><td>Neutral arch</td><td>Firm midsole, straight to semi-curved last, moderate rear-foot stability</td><td>Often none needed</td><td>Mayo Clinic Health System</td></tr><tr><td>High arch</td><td>Cushioned shoe with a curved last</td><td>Cushioned insole that touches the whole arch</td><td>Mayo Clinic Health System; Cleveland Clinic</td></tr><tr><td>Greek (Morton's toe)</td><td>Stiffer sole, room for the second toe, little heel-to-toe drop</td><td>Stiff footplate under the insole</td><td>Henry Ford Health</td></tr><tr><td>Wide forefoot</td><td>A wide width; a wider toe box if you have bunions</td><td>Slim insole that saves room</td><td>Cleveland Clinic; UMass Memorial Health</td></tr></tbody></table></div>\n<p>The insole column is our pairing of the published shoe advice with insole styles. It is not a recommendation from those sources. Insoles do not change the shape of your feet, but they can help with pain or stiffness (NHS). For flat feet that ache, compare our {{link:best-orthotic-insoles-for-flat-feet|best orthotic insoles for flat feet}}, or browse the <a href=\"/orthotics-and-insoles/\">orthotics and insoles</a> hub.</p>\n{{product:powerstep-pinnacle|A full-length insole with a semi-rigid polypropylene arch shell and dual-layer foam cushioning (maker specs). It fits a flexible flat or neutral arch that wants moderate support. On very flat feet the arch can feel prominent at first.}}\n{{product:sole-active-thick|A thick cork and EVA footbed with a full-contact arch that you heat in the oven and then stand on, so it molds to your feet (maker specs). The molded, cushioned fit suits a high arch, which may not absorb shock well. It needs shoes with a removable insole and room in the toe box.}}\n{{product:samurai-insoles-ninjas|An ultra-slim 3/4 polypropylene shell that goes under the shoe's removable insole and stops before the toes (maker specs). It adds arch support and leaves the toe box free, which can suit a wide forefoot or a long second toe. It gives less heel control than a rigid full-length insole.}}\n<h3>Should you pick running shoes by foot type?</h3>\n<p>Arch type alone is a weak guide for running shoes. A 2014 summary of 3 randomized military trials covered 7,203 recruits (our sum of the trial counts). It found that assigning running shoes by arch height had little influence on injury risk (Knapik and colleagues, Journal of Orthopaedic and Sports Physical Therapy). Start with the pair that fits and feels best, then check it against your arch and width.</p>\n\n<h2>Can your foot type change?</h2>\n<p>Yes. Your arch and your foot width can change over time. A long second toe, by contrast, is something you are born with (Henry Ford Health).</p>\n<ul>\n<li><strong>Age:</strong> the ligaments and tendons that hold up the arch wear with use, so the arch can slowly drop and the foot can get longer or wider (Cleveland Clinic). The fat pads under the feet also thin with age.</li>\n<li><strong>Weight:</strong> extra body weight presses on those supporting tissues and changes the way you walk (Cleveland Clinic). The NHS lists being overweight among the causes of stretched foot tissues.</li>\n<li><strong>Pregnancy:</strong> the hormone relaxin loosens ligaments, which can flatten the arches (Cleveland Clinic). In a study of 49 women, arch height and arch rigidity fell between the first trimester and about 19 weeks after birth, while foot length grew (Segal and colleagues, 2013). The authors linked pregnancy to a lasting loss of arch height, with the largest change in a first pregnancy.</li>\n<li><strong>Injury and illness:</strong> Cleveland Clinic names posterior tibial tendon dysfunction as the most common cause of flat feet that develop in adults. Arthritis, injuries and diabetes-related Charcot foot are other causes.</li>\n</ul>\n<p>An arch that drops in adulthood is often called {{link:fallen-arches|fallen arches}}. If yours is new, see a doctor, and read about {{link:can-over-the-counter-insoles-cure-posterior-tibial-tendon-dysfunction|over-the-counter insoles for posterior tibial tendon dysfunction}}. Redo the test above every few years, and have both feet measured each time you buy shoes (UMass Memorial Health).</p>\n\n<h2>When should you see a podiatrist about your foot type?</h2>\n<p>See a podiatrist or doctor when your foot type comes with symptoms or a change, not because of its shape alone. The NHS advises seeing a GP if you have flat feet and:</p>\n<ul>\n<li>your feet are painful, stiff, weak or numb</li>\n<li>you often injure your feet or ankles</li>\n<li>you have problems with walking or balance</li>\n<li>you did not have flat feet before</li>\n<li>only one foot is affected</li>\n</ul>\n<p>Also get checked in these cases:</p>\n<ul>\n<li>Your flat foot stays flat when you rise on tiptoe, or it is hard to move (MedlinePlus, Cleveland Clinic).</li>\n<li>Your high arches hurt or seem to be changing. Cleveland Clinic says high arches can be a sign of a nerve or muscle condition.</li>\n<li>A child has foot or leg pain or trouble walking (MedlinePlus, Cleveland Clinic).</li>\n<li>A long second toe still hurts after rest and ice (Henry Ford Health).</li>\n</ul>\n<p>If you have diabetes, numbness or poor circulation, see a podiatrist before you try new insoles or shoe styles. A podiatrist can also tell you whether an off-the-shelf insole is enough. See the {{link:signs-you-need-custom-orthotics-vs-otc-insoles|signs you need custom orthotics vs OTC insoles}}.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/foot-type-diagram.webp",
+   "alt": "Foot type chart: three toe lines (Egyptian, where the big toe is longest and the others slope down; Greek or Morton's toe, where the second toe is longest; Roman, where the first two or three toes are about level) and three wet footprints (flat arch, where almost the whole sole prints; neutral arch, where about half the arch shows; high arch, where only a thin outer band joins the heel and the ball)",
+   "caption": "Figure 1: The three toe lines and the three wet-footprint arch types used in the foot type test. Sources: Henry Ford Health, Mayo Clinic Health System, Cleveland Clinic.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/foot-type-infographic.webp",
+   "alt": "Infographic: foot types at a glance. In 3 military trials with 7,203 recruits, picking running shoes by arch height barely changed injury risk (Knapik 2014). The wet test in 4 steps: wet the sole, step on cardboard, step off and read the print; a full print suggests a flat arch, a half-filled arch a neutral one and little print a high arch. Shoe features by arch: straight last and motion control for flat feet, firm midsole and moderate stability for neutral arches, cushioning and a curved last for high arches (Mayo Clinic Health System). About 10% to 30% of people have a long second toe (Henry Ford Health); a study of 49 women found pregnancy lowered arch height; kids with flat feet usually get arches by about age 10 (Cleveland Clinic). Flexible flat feet show an arch off-load and are the most common type; rigid flat feet are rare and need a check. See a GP or podiatrist if your feet are painful, stiff, weak or numb, a flat foot is new or only one foot is affected, or high arches hurt or change; with diabetes, see a podiatrist first.",
+   "caption": "Infographic: foot types at a glance. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3560
+  }
+ },
+ "rail": [
+  "powerstep-pinnacle",
+  "sole-active-thick",
+  "samurai-insoles-ninjas"
+ ],
+ "related": [
+  "how-to-tell-if-you-have-flat-feet-or-high-arches",
+  "fallen-arches",
+  "high-arches",
+  "best-orthotic-insoles-for-flat-feet"
+ ],
+ "faqs": [
+  {
+   "q": "What is my foot type?",
+   "a": "Your foot type is your toe line, your arch type and your foot width taken together. Check the toe line by looking down at your bare toes, and the arch with a wet footprint on cardboard (Mayo Clinic Health System). Check the width by tracing your foot while you stand (UMass Memorial Health). The 4-question test at the top of this page combines all three."
+  },
+  {
+   "q": "What is the most common foot type?",
+   "a": "No medical source we found gives a reliable share for each foot type. Cleveland Clinic says flat feet are common, and that flexible flat feet are the most common kind of flat foot. MedlinePlus says high arches are much less common than flat feet. Henry Ford Health puts a long second toe at about 10% to 30% of people."
+  },
+  {
+   "q": "Does the Egyptian or Greek foot type reveal your ancestry?",
+   "a": "No. A medically reviewed Healthline article says there is no evidence that ancestry determines the shape of your foot, and no research that links foot shape to personality. Egyptian, Greek and Roman are popular names for toe lines. They are useful for choosing a shoe toe box, not for tracing your family tree."
+  },
+  {
+   "q": "What is Morton's foot type?",
+   "a": "Morton's foot type, or Morton's toe, means the second toe looks longer than the big toe. The usual cause is a short first metatarsal bone, and about 10% to 30% of people have it (Henry Ford Health). It can overload the joint at the base of the second toe. Shoes with a stiffer sole and room for that toe can help."
+  },
+  {
+   "q": "Should I buy running shoes for my foot type?",
+   "a": "Use your foot type as a starting point, not a rule. A 2014 summary of 3 military trials found that choosing running shoes by arch height had little influence on injury risk (Knapik and colleagues). Mayo Clinic Health System says comfort and fit matter most, so pick the pair that fits and feels best."
+  },
+  {
+   "q": "Is a flat foot type bad?",
+   "a": "No, not usually. Cleveland Clinic says flat feet are common and often no cause for concern, and the NHS says you do not need to do anything if they cause no problems. See a GP or podiatrist if your feet hurt or feel stiff or numb, the flat foot is new, or only one foot is affected (NHS)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mayo Clinic Health System: How to determine your foot arch type",
+   "url": "https://www.mayoclinichealthsystem.org/hometown-health/speaking-of-health/how-to-determine-foot-arch-type"
+  },
+  {
+   "title": "Cleveland Clinic: Flat feet (pes planus)",
+   "url": "https://my.clevelandclinic.org/health/diseases/flat-feet-pes-planus"
+  },
+  {
+   "title": "Cleveland Clinic: High arch feet (pes cavus)",
+   "url": "https://my.clevelandclinic.org/health/diseases/21719-high-arch-feet"
+  },
+  {
+   "title": "Cleveland Clinic Health Essentials: Shoes getting tight? Why your feet change size over time",
+   "url": "https://health.clevelandclinic.org/shoes-getting-tight-feet-change-size-time"
+  },
+  {
+   "title": "MedlinePlus: Flat feet",
+   "url": "https://medlineplus.gov/ency/article/001262.htm"
+  },
+  {
+   "title": "MedlinePlus: High arch",
+   "url": "https://medlineplus.gov/ency/article/001261.htm"
+  },
+  {
+   "title": "NHS: Flat feet",
+   "url": "https://www.nhs.uk/conditions/flat-feet/"
+  },
+  {
+   "title": "Henry Ford Health: Have a long second toe that's causing pain? (2022)",
+   "url": "https://www.henryford.com/blog/2022/12/long-second-toe"
+  },
+  {
+   "title": "Healthline: Types of feet and what they mean (medically reviewed)",
+   "url": "https://www.healthline.com/health/types-of-feet"
+  },
+  {
+   "title": "UMass Memorial Health: Choosing the right shoes for comfort",
+   "url": "https://www.ummhealth.org/health-library/choosing-the-right-shoes-for-comfort"
+  },
+  {
+   "title": "Segal NA et al. (2013): Pregnancy leads to lasting changes in foot structure. Am J Phys Med Rehabil",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23117270/"
+  },
+  {
+   "title": "Knapik JJ et al. (2014): Injury-reduction effectiveness of prescribing running shoes on the basis of foot arch height. J Orthop Sports Phys Ther",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25155917/"
+  }
+ ],
+ "about": "This guide and its foot type test summarize published guidance from Mayo Clinic Health System, Cleveland Clinic, MedlinePlus, the NHS, Henry Ford Health and UMass Memorial Health, plus two peer-reviewed studies, and product details from maker and Amazon listings. We did not test these products ourselves. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>."
+}

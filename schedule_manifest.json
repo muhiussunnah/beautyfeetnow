@@ -2036,5 +2036,29 @@
     "archetype": "Symptom Guide",
     "scheduled_publish_utc": "2027-01-05T22:15:12Z",
     "status": "scheduled"
+  },
+  {
+    "id": 177,
+    "keyword": "foot pain diagram",
+    "title": "Foot Pain Diagram: Tap Where It Hurts to See Likely Causes",
+    "slug": "foot-pain-diagram",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Interactive pain map hub for the foot-pain-areas cluster (non-commodity tool)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2026-12-12T13:32:00Z",
+    "status": "published",
+    "published_at_utc": "2026-12-12T13:32:00Z"
+  },
+  {
+    "id": 178,
+    "keyword": "foot type",
+    "title": "Foot Type Test: Find Your Toe Shape, Arch and Width",
+    "slug": "foot-type",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Interactive foot type quiz for the arch-pain cluster (non-commodity tool)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2026-12-12T13:35:00Z",
+    "status": "published",
+    "published_at_utc": "2026-12-12T13:35:00Z"
   }
 ]

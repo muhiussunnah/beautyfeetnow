@@ -240,6 +240,15 @@ and a weak top-10 SERP (forums and small clinic sites in the top 5). Three go li
 | 2027-01-04 | /foot-cramps/ | what causes foot cramps 8.1k SD16; foot cramps in arch 4.4k SD8; what causes toe cramps 2.9k SD10 | ** |
 | 2027-01-05 | /swollen-feet-during-pregnancy/ | pregnant with swollen feet 14.8k SD14; pregnant swollen feet 12.1k SD26 | ** |
 
+## 4c. Non-commodity tool hubs (added 2026-12-12)
+
+These are interactive pages, published by hand. The plan is in NON_COMMODITY_PLAN.md.
+
+| Published | Node | Canonical query and demand | Role |
+|---|---|---|---|
+| 2026-12-12 | foot-pain-diagram | foot pain diagram, 22,200, SD 23; long tail: top 2,900, outer side 1,900, bottom 1,600 | Pillar for foot-pain-areas. Its painmap tool links one cause to each guide through `{{link:}}` markers. A marker turns into a link once that guide goes live. |
+| 2026-12-12 | foot-type | foot type, 9,900, SD 14; arch type 1,000, wet test 210 | Quiz hub for arch-pain. Bridges to the insoles money page. |
+
 ## 5. Consolidation log
 
 | Date | URL or item | Action | Into |

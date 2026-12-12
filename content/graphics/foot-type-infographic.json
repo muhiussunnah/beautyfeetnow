@@ -1,0 +1,136 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-type-infographic.webp",
+ "slug": "foot-type",
+ "kicker": "Foot type",
+ "title": "Know your foot type: toes, arch and width",
+ "subtitle": "What the wet test, your toe line and the evidence say about choosing shoes.",
+ "hero": {
+  "value": "7,203",
+  "label": "military recruits in 3 trials: picking running shoes by arch height barely changed injury risk",
+  "note": "Knapik et al., JOSPT 2014. The total is our own sum."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The wet test in 4 steps",
+   "icon": "drop",
+   "items": [
+    {
+     "title": "Wet the sole",
+     "text": "Dip your bare foot in a shallow pan of water.",
+     "icon": "drop"
+    },
+    {
+     "title": "Step on cardboard",
+     "text": "Stand on it with your normal weight.",
+     "icon": "layers"
+    },
+    {
+     "title": "Step straight off",
+     "text": "Lift the foot without sliding it.",
+     "icon": "check"
+    },
+    {
+     "title": "Read the print",
+     "text": "Full print: flat. Half-filled arch: neutral. Little print: high.",
+     "icon": "eye"
+    }
+   ],
+   "note": "Mayo Clinic Health System. A print is a clue, not a diagnosis."
+  },
+  {
+   "type": "table",
+   "title": "Shoe features by arch type",
+   "icon": "tool",
+   "columns": [
+    "Arch",
+    "Look for"
+   ],
+   "rows": [
+    [
+     "Flat",
+     "Straight last, motion control"
+    ],
+    [
+     "Neutral",
+     "Firm midsole, moderate stability"
+    ],
+    [
+     "High",
+     "Cushioning, curved last"
+    ]
+   ],
+   "note": "Mayo Clinic Health System, which says comfort and fit matter most."
+  },
+  {
+   "type": "stats",
+   "title": "Facts about toes and changing arches",
+   "icon": "info",
+   "items": [
+    {
+     "value": "10-30%",
+     "label": "of people have a long second toe (Morton's toe)",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "49",
+     "label": "women in a study where pregnancy lowered arch height",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "10",
+     "label": "age by which kids with flat feet usually get arches",
+     "icon": "clock",
+     "tone": "green"
+    }
+   ],
+   "note": "Henry Ford Health; Segal and colleagues 2013; Cleveland Clinic. No evidence links toe shape to ancestry (Healthline)."
+  },
+  {
+   "type": "compare",
+   "title": "Flexible or rigid flat feet?",
+   "icon": "layers",
+   "left": {
+    "title": "Flexible",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Arch shows when you sit or rise on tiptoe",
+     "The most common type",
+     "No treatment needed if it does not hurt"
+    ]
+   },
+   "right": {
+    "title": "Rigid",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "No arch sitting or standing",
+     "Rare; may be hard to flex",
+     "Needs a check; imaging may help"
+    ]
+   },
+   "note": "Cleveland Clinic and MedlinePlus."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a GP or podiatrist if",
+   "text": "Your feet are painful, stiff, weak or numb, a flat foot is new, or only one foot is affected (NHS). High arches that hurt or change can signal a nerve condition (Cleveland Clinic). With diabetes, see a podiatrist first."
+  }
+ ],
+ "sources": [
+  "Mayo Clinic Health System",
+  "Henry Ford Health",
+  "Cleveland Clinic",
+  "MedlinePlus",
+  "NHS: Flat feet",
+  "Healthline",
+  "Segal et al. 2013 (Am J Phys Med Rehabil)",
+  "Knapik et al. 2014 (JOSPT)"
+ ]
+}

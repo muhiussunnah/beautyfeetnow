@@ -1,0 +1,269 @@
+# -*- coding: utf-8 -*-
+"""Interactive tools drawn inside article pages (the "centerpiece" field).
+
+An article sets  "centerpiece": "<name>"  and  "tools": {"<name>": {"type": ...}}.
+Types:
+  painmap  clickable top and sole views of a right foot, 13 fixed zones, symptom filter
+  quiz     multiple-choice questions; each answer shows a pre-written result block
+
+All result text is rendered into the HTML (crawlable, works without JS); the script only
+shows and hides it. Text may hold {{link:slug|anchor}} markers, which render.py resolves.
+"""
+import html as html_lib
+
+esc = lambda s: html_lib.escape(str(s), quote=True)
+
+# ---------------------------------------------------------------------------
+# Foot drawing (right foot, top view; the sole view is its mirror image)
+# ---------------------------------------------------------------------------
+FOOT_BODY = ('M110 428 C74 420 66 395 68 370 C70 340 66 300 63 260 C60 220 52 180 52 150 '
+             'C52 128 56 112 62 104 C90 96 140 106 180 140 C186 150 186 190 182 230 '
+             'C180 250 184 262 178 280 C172 320 160 360 158 390 C156 418 136 430 110 428 Z')
+TOES = [(78, 70, 20, 32, -6), (113, 74, 12, 21, 4), (136, 86, 11, 19, 10),
+        (157, 102, 10, 17, 18), (175, 122, 9, 14, 28)]
+
+# zone id -> (view, svg shape)
+ZONES = {
+    'top-toes':          ('top', '<ellipse cx="133" cy="98" rx="27" ry="12" transform="rotate(32 133 98)"/>'),
+    'top-big-toe-joint': ('top', '<circle cx="58" cy="150" r="16"/>'),
+    'pinky-toe':         ('top', '<circle cx="180" cy="138" r="14"/>'),
+    'top-midfoot':       ('top', '<ellipse cx="118" cy="228" rx="34" ry="42"/>'),
+    'outer-midfoot':     ('top', '<ellipse cx="177" cy="272" rx="11" ry="30"/>'),
+    'inner-ankle':       ('top', '<circle cx="72" cy="352" r="15"/>'),
+    'outer-ankle':       ('top', '<circle cx="154" cy="364" r="15"/>'),
+    'back-heel':         ('top', '<ellipse cx="110" cy="421" rx="26" ry="10"/>'),
+    'big-toe':           ('sole', '<ellipse cx="162" cy="72" rx="18" ry="28" transform="rotate(6 162 72)"/>'),
+    'toes':              ('sole', '<ellipse cx="97" cy="96" rx="42" ry="13" transform="rotate(-38 97 96)"/>'),
+    'ball':              ('sole', '<ellipse cx="122" cy="154" rx="56" ry="19" transform="rotate(-14 122 154)"/>'),
+    'arch':              ('sole', '<ellipse cx="160" cy="256" rx="19" ry="46" transform="rotate(-4 160 256)"/>'),
+    'heel-bottom':       ('sole', '<ellipse cx="128" cy="390" rx="32" ry="27"/>'),
+}
+ZONE_ORDER = ['top-toes', 'top-big-toe-joint', 'pinky-toe', 'top-midfoot', 'outer-midfoot', 'inner-ankle',
+              'outer-ankle', 'back-heel', 'big-toe', 'toes', 'ball', 'arch', 'heel-bottom']
+TAGS = [('morning', 'Worst with first steps'), ('activity', 'During or after activity'),
+        ('rest-night', 'At rest or at night'), ('nerve', 'Burning, tingling or numb'),
+        ('injury', 'Started with an injury'), ('bump', 'Swelling, redness or a bump'),
+        ('skin', 'Hard skin, corn or wart')]
+
+
+def _zone_center(shape):
+    import re
+    m = re.search(r'cx="([\d.]+)" cy="([\d.]+)"', shape)
+    return float(m.group(1)), float(m.group(2))
+
+
+def foot_svg(view, numbers, interactive=True, labels=True):
+    """One view as an inline SVG. numbers: zone id -> marker number."""
+    toes = ''.join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" transform="rotate({r} {x} {y})"/>'
+                   for x, y, rx, ry, r in TOES)
+    outline = f'<g class="bf-pm-skin">{toes}<path d="{FOOT_BODY}"/></g>'
+    if view == 'sole':
+        outline = f'<g transform="translate(240 0) scale(-1 1)">{outline}</g>'
+        extra = ''
+        inner_x, outer_x = 214, 26
+    else:
+        extra = ''
+        outline += '<ellipse class="bf-pm-leg" cx="112" cy="362" rx="34" ry="22"/>'
+        inner_x, outer_x = 26, 214
+    zones = []
+    for zid in ZONE_ORDER:
+        v, shape = ZONES[zid]
+        if v != view:
+            continue
+        n = numbers.get(zid, '')
+        cx, cy = _zone_center(shape)
+        attrs = (f' tabindex="0" role="button" aria-label="{esc(n)}. {esc(LABELS.get(zid, zid))}"'
+                 if interactive else '')
+        zones.append(f'<g class="bf-pm-z" data-zone="{zid}"{attrs}>{shape}'
+                     f'<circle class="bf-pm-n" cx="{cx}" cy="{cy}" r="9"/>'
+                     f'<text x="{cx}" y="{cy + 3.6}">{n}</text></g>')
+    side = ''
+    if labels:
+        side = (f'<text class="bf-pm-side" x="{inner_x}" y="250" transform="rotate(-90 {inner_x} 250)">inner side</text>'
+                f'<text class="bf-pm-side" x="{outer_x}" y="250" transform="rotate(90 {outer_x} 250)">outer side</text>')
+    title = 'Top of the right foot' if view == 'top' else 'Sole of the right foot, seen from below'
+    return (f'<svg class="bf-pm-svg" viewBox="0 0 240 445" role="group" aria-label="{title}" '
+            f'xmlns="http://www.w3.org/2000/svg">{extra}{outline}{side}{"".join(zones)}</svg>')
+
+
+LABELS = {
+    'top-toes': 'Tops of the smaller toes', 'top-big-toe-joint': 'Big toe joint (inner edge)',
+    'pinky-toe': 'Little toe and outer forefoot', 'top-midfoot': 'Top of the foot',
+    'outer-midfoot': 'Outer edge of the foot', 'inner-ankle': 'Inner ankle and inner edge',
+    'outer-ankle': 'Outer ankle', 'back-heel': 'Back of the heel', 'big-toe': 'Under the big toe',
+    'toes': 'Under the smaller toes', 'ball': 'Ball of the foot', 'arch': 'Arch',
+    'heel-bottom': 'Bottom of the heel',
+}
+
+
+def painmap(t, slug):
+    zones = t['zones']
+    missing = [z for z in ZONE_ORDER if z not in zones]
+    if missing:
+        raise KeyError(f'{slug}: painmap zones missing {missing}')
+    nums = {z: i for i, z in enumerate(ZONE_ORDER, 1)}
+    for z in ZONE_ORDER:
+        LABELS[z] = zones[z].get('label') or LABELS[z]
+    btn = lambda z: (f'<button type="button" class="bf-pm-b" data-zone="{z}" aria-pressed="false">'
+                     f'<span>{nums[z]}</span>{esc(zones[z]["label"])}</button>')
+    top_btns = ''.join(btn(z) for z in ZONE_ORDER if ZONES[z][0] == 'top')
+    sole_btns = ''.join(btn(z) for z in ZONE_ORDER if ZONES[z][0] == 'sole')
+    chips = ''.join(f'<button type="button" class="bf-pm-chip" data-tag="{k}" aria-pressed="false">{esc(v)}</button>'
+                    for k, v in TAGS)
+    panels = []
+    valid = {k for k, _ in TAGS}
+    for z in ZONE_ORDER:
+        d = zones[z]
+        items = []
+        for i, c in enumerate(d['causes']):
+            bad = [x for x in c.get('tags', []) if x not in valid]
+            if bad:
+                raise KeyError(f'{slug}: painmap {z} unknown tags {bad}')
+            name = f'{{{{link:{c["slug"]}|{c["name"]}}}}}' if c.get('slug') else esc(c['name'])
+            items.append(f'<li class="bf-pm-cause" data-i="{i}" data-tags="{" ".join(c.get("tags", []))}">'
+                         f'<p class="bf-pm-cn"><strong>{name}</strong><span class="bf-pm-m">Matches your answers</span></p>'
+                         f'<p>{c["clue"]}</p></li>')
+        panels.append(f'<div class="bf-pm-panel" data-zone="{z}">'
+                      f'<p class="bf-pm-ph"><span>{nums[z]}</span>{esc(d["label"])}</p>'
+                      f'<p class="bf-pm-sub">Common causes, most likely first</p>'
+                      f'<ul class="bf-pm-causes">{"".join(items)}</ul>'
+                      f'<p class="bf-pm-try"><strong>Try first:</strong> {d["try"]}</p>'
+                      f'<p class="bf-pm-doc"><strong>See a doctor if:</strong> {d["doctor"]}</p></div>')
+    return f"""<section class="bf-tool bf-pm" aria-label="Interactive foot pain diagram">
+<p class="bf-tool-h">Where does your foot hurt?</p>
+<p class="bf-tool-lead">Tap the area on the foot, or pick it from the list. Then tick what the pain is like to move the best matches to the top.</p>
+<div class="bf-pm-views">
+<figure><figcaption>Top and sides</figcaption>{foot_svg('top', nums)}</figure>
+<figure><figcaption>Sole (bottom)</figcaption>{foot_svg('sole', nums)}</figure>
+</div>
+<div class="bf-pm-list"><p class="bf-pm-lh">Top and sides</p>{top_btns}<p class="bf-pm-lh">Sole</p>{sole_btns}</div>
+<div class="bf-pm-chips" role="group" aria-label="What is the pain like?"><p class="bf-pm-lh">What is the pain like? (optional)</p>{chips}</div>
+<div class="bf-pm-out" aria-live="polite">
+<p class="bf-pm-empty">Pick an area to see its common causes, what to try first and the warning signs.</p>
+{''.join(panels)}
+</div>
+<p class="bf-tool-note">Built by the Beauty Feet Now team from the published guidance listed under Sources. It points you to likely causes; it cannot diagnose you.</p>
+</section>"""
+
+
+# ---------------------------------------------------------------------------
+# Quiz
+# ---------------------------------------------------------------------------
+def _toes_icon(tops):
+    xs = [(20, 11, 15), (41, 8.5, 12), (58, 8, 11), (73, 7.5, 10), (86, 6.5, 9)]
+    toes = ''.join(f'<ellipse cx="{x}" cy="{t + ry}" rx="{rx}" ry="{ry}"/>' for (x, rx, ry), t in zip(xs, tops))
+    return (f'<svg class="bf-qz-ic" viewBox="0 0 100 92" aria-hidden="true">{toes}'
+            f'<path d="M8 40 C10 32 92 36 94 50 L92 92 L10 92 Z"/></svg>')
+
+
+def _print_icon(cx):
+    """Wet footprint of a right foot; cx sets how far the inner arch edge curves in (flat 12, high 50)."""
+    d = (f'M32 17 C46 17 54 28 53 40 C52 52 47 60 47 72 C47 84 48 92 45 102 C42 112 26 114 21 104 '
+         f'C17 96 19 86 21 80 C{cx} 70 {cx} 58 13 48 C10 36 15 18 32 17 Z')
+    return (f'<svg class="bf-qz-ic" viewBox="0 0 60 116" aria-hidden="true">'
+            f'<circle cx="17" cy="8" r="5"/><circle cx="28" cy="5.5" r="3.6"/><circle cx="37" cy="7.5" r="3.3"/>'
+            f'<circle cx="45" cy="11.5" r="3"/><circle cx="51" cy="17.5" r="2.7"/><path d="{d}"/></svg>')
+
+
+ICONS = {
+    'toes-egyptian': lambda: _toes_icon([6, 14, 21, 28, 35]),
+    'toes-greek': lambda: _toes_icon([10, 3, 14, 23, 32]),
+    'toes-roman': lambda: _toes_icon([7, 7, 9, 22, 31]),
+    'print-flat': lambda: _print_icon(12),
+    'print-normal': lambda: _print_icon(34),
+    'print-high': lambda: _print_icon(50),
+}
+
+
+def quiz(t, slug):
+    qs, res = [], []
+    n = len(t['questions'])
+    for qi, q in enumerate(t['questions'], 1):
+        opts = []
+        for o in q['options']:
+            icon = o.get('icon')
+            if icon and icon not in ICONS:
+                raise KeyError(f'{slug}: quiz unknown icon {icon}')
+            ic = ICONS[icon]() if icon else ''
+            opts.append(f'<button type="button" class="bf-qz-opt" data-q="{q["id"]}" data-o="{o["id"]}" '
+                        f'data-t="{esc(o["title"])}" aria-pressed="false">{ic}<span>{esc(o["label"])}</span></button>')
+            res.append(f'<div class="bf-qz-res" data-q="{q["id"]}" data-o="{o["id"]}">'
+                       f'<p class="bf-qz-rh">{esc(o["title"])}</p>{o["result"]}</div>')
+        help_ = f'<p class="bf-qz-help">{q["help"]}</p>' if q.get('help') else ''
+        qs.append(f'<fieldset class="bf-qz-q" data-q="{q["id"]}"><legend><span>{qi}/{n}</span>{esc(q["q"])}</legend>'
+                  f'{help_}<div class="bf-qz-opts">{"".join(opts)}</div></fieldset>')
+    return f"""<section class="bf-tool bf-qz" aria-label="Foot type test">
+<p class="bf-tool-h">Find your foot type</p>
+<p class="bf-tool-lead">{t.get('intro', '')}</p>
+{''.join(qs)}
+<div class="bf-qz-out" aria-live="polite">
+<p class="bf-qz-sum"><strong>Your foot type so far:</strong> <span class="bf-qz-sumt">answer a question above</span></p>
+{''.join(res)}
+<button type="button" class="bf-qz-reset">Start again</button>
+</div>
+{t.get('note', '')}
+<p class="bf-tool-note">Built by the Beauty Feet Now team from the published guidance listed under Sources. A home test is a rough guide, not a diagnosis.</p>
+</section>"""
+
+
+def render_tool(a):
+    name = a.get('centerpiece')
+    if not name:
+        return ''
+    t = (a.get('tools') or {}).get(name)
+    if not t:
+        raise KeyError(f'{a["slug"]}: centerpiece {name} has no tools entry')
+    if t['type'] == 'painmap':
+        return painmap(t, a['slug'])
+    if t['type'] == 'quiz':
+        return quiz(t, a['slug'])
+    raise KeyError(f'{a["slug"]}: unknown tool type {t["type"]}')
+
+
+TOOL_JS = """<script>
+(function(){
+  document.querySelectorAll('.bf-pm').forEach(function(root){
+    root.classList.add('js');
+    var panels = root.querySelectorAll('.bf-pm-panel'), hits = root.querySelectorAll('[data-zone]:not(.bf-pm-panel)');
+    var chips = root.querySelectorAll('.bf-pm-chip'), empty = root.querySelector('.bf-pm-empty'), out = root.querySelector('.bf-pm-out');
+    panels.forEach(function(p){ p.hidden = true; });
+    function apply(){
+      var on = []; chips.forEach(function(c){ if (c.getAttribute('aria-pressed') === 'true') on.push(c.dataset.tag); });
+      root.querySelectorAll('.bf-pm-causes').forEach(function(ul){
+        var lis = Array.prototype.slice.call(ul.children);
+        lis.forEach(function(li){ var t = li.dataset.tags.split(' '); li.classList.toggle('match', on.some(function(x){ return t.indexOf(x) > -1; })); });
+        lis.sort(function(a, b){ return (b.classList.contains('match') - a.classList.contains('match')) || (a.dataset.i - b.dataset.i); });
+        lis.forEach(function(li){ ul.appendChild(li); });
+      });
+    }
+    function pick(z, scroll){
+      panels.forEach(function(p){ p.hidden = p.dataset.zone !== z; });
+      hits.forEach(function(h){ var s = h.dataset.zone === z; h.classList.toggle('on', s); if (h.tagName === 'BUTTON') h.setAttribute('aria-pressed', s); });
+      if (empty) empty.hidden = true;
+      apply();
+      if (scroll) { var r = out.getBoundingClientRect(); if (r.top > window.innerHeight - 160 || r.top < 0) out.scrollIntoView({behavior: 'smooth', block: 'start'}); }
+    }
+    hits.forEach(function(h){
+      h.addEventListener('click', function(){ pick(h.dataset.zone, true); });
+      h.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(h.dataset.zone, true); } });
+    });
+    chips.forEach(function(c){ c.addEventListener('click', function(){ c.setAttribute('aria-pressed', c.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); apply(); }); });
+  });
+  document.querySelectorAll('.bf-qz').forEach(function(root){
+    root.classList.add('js');
+    var res = root.querySelectorAll('.bf-qz-res'), opts = root.querySelectorAll('.bf-qz-opt');
+    var sum = root.querySelector('.bf-qz-sumt'), out = root.querySelector('.bf-qz-out'), qs = root.querySelectorAll('.bf-qz-q');
+    var picked = {};
+    function draw(){
+      res.forEach(function(r){ r.hidden = picked[r.dataset.q] !== r.dataset.o; });
+      opts.forEach(function(o){ o.setAttribute('aria-pressed', picked[o.dataset.q] === o.dataset.o); });
+      var parts = []; qs.forEach(function(q){ var id = q.dataset.q; if (picked[id]) { var b = root.querySelector('.bf-qz-opt[data-q="' + id + '"][data-o="' + picked[id] + '"]'); parts.push(b.dataset.t); } });
+      sum.textContent = parts.length ? parts.join(' \\u00b7 ') : 'answer a question above';
+      out.classList.toggle('has', parts.length > 0);
+    }
+    opts.forEach(function(o){ o.addEventListener('click', function(){ picked[o.dataset.q] = o.dataset.o; draw(); }); });
+    root.querySelector('.bf-qz-reset').addEventListener('click', function(){ picked = {}; draw(); root.scrollIntoView({behavior: 'smooth'}); });
+    draw();
+  });
+})();
+</script>"""

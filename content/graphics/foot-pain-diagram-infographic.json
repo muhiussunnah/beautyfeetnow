@@ -1,0 +1,109 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-pain-diagram-infographic.webp",
+ "slug": "foot-pain-diagram",
+ "kicker": "Foot pain diagram",
+ "title": "Where your foot hurts, and what it usually means",
+ "subtitle": "We mapped 44 conditions to 13 areas of the foot from HSS, Cleveland Clinic, NHS, AAFP and Merck Manual guidance. A guide, not a diagnosis.",
+ "hero": {
+  "value": "26",
+  "label": "bones in each foot, plus 33 joints and more than 100 muscles, tendons and ligaments",
+  "note": "Hospital for Special Surgery (HSS)"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Causes in our map, by area",
+   "icon": "layers",
+   "unit": "",
+   "max": 5,
+   "items": [
+    {"label": "Tops of the smaller toes", "value": 5, "text": "5", "tone": "blue"},
+    {"label": "Big toe joint", "value": 3, "text": "3", "tone": "blue"},
+    {"label": "Little toe and outer forefoot", "value": 3, "text": "3", "tone": "blue"},
+    {"label": "Top of the foot", "value": 5, "text": "5", "tone": "blue"},
+    {"label": "Outer edge of the foot", "value": 4, "text": "4", "tone": "blue"},
+    {"label": "Inner ankle and inner edge", "value": 3, "text": "3", "tone": "blue"},
+    {"label": "Outer ankle", "value": 4, "text": "4", "tone": "blue"},
+    {"label": "Back of the heel", "value": 5, "text": "5", "tone": "blue"},
+    {"label": "Under the big toe", "value": 3, "text": "3", "tone": "cyan"},
+    {"label": "Under the smaller toes", "value": 4, "text": "4", "tone": "cyan"},
+    {"label": "Ball of the foot", "value": 5, "text": "5", "tone": "cyan"},
+    {"label": "Arch", "value": 3, "text": "3", "tone": "cyan"},
+    {"label": "Bottom of the heel", "value": 5, "text": "5", "tone": "cyan"}
+   ],
+   "note": "Our own tally: 52 entries, 44 distinct conditions. Dark bars = top and sides, light bars = sole."
+  },
+  {
+   "type": "table",
+   "title": "What the type of pain points to",
+   "icon": "eye",
+   "columns": ["If the pain is...", "Think of"],
+   "rows": [
+    ["Worst with the first steps after rest", "Plantar fasciitis, Achilles tendinitis"],
+    ["Building with activity, tender at one spot on a bone", "Stress fracture"],
+    ["Burning, tingling or numb", "Morton's neuroma, tarsal tunnel syndrome, neuropathy"],
+    ["A sudden hot, swollen joint", "Gout, or an infection"],
+    ["Started with a twist, fall or stub", "Sprain, fracture, Lisfranc injury, turf toe"],
+    ["Hard skin with a black dot", "Plantar wart"]
+   ],
+   "note": "AAFP, HSS, Cleveland Clinic and NHS."
+  },
+  {
+   "type": "steps",
+   "title": "First steps at home",
+   "icon": "check",
+   "items": [
+    {"title": "Rest and raise", "text": "Cut back on the activity that hurts and on long spells of standing.", "icon": "moon"},
+    {"title": "Ice", "text": "Up to 20 minutes every 2 to 3 hours, wrapped in a towel.", "icon": "drop"},
+    {"title": "Roomy shoes", "text": "A low heel and a soft sole. Skip high heels and tight, pointed shoes.", "icon": "shield"},
+    {"title": "Soft insoles or pads", "text": "Heel pads for the heel, metatarsal pads for the ball of the foot.", "icon": "layers"},
+    {"title": "Gentle stretches", "text": "Stretch the foot and ankle regularly.", "icon": "spark"}
+   ],
+   "note": "NHS foot pain pages; metatarsal pads from Cleveland Clinic. With diabetes or numbness, see a clinician first."
+  },
+  {
+   "type": "compare",
+   "title": "Home care or a doctor?",
+   "icon": "shield",
+   "left": {
+    "title": "Fine to start at home",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Pain came on slowly, with no injury",
+     "You can walk on the foot",
+     "No numbness or tingling",
+     "It is easing within 2 weeks"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "No better after 2 weeks of home care",
+     "Tingling or loss of feeling",
+     "You have diabetes",
+     "Redness, swelling or a fever"
+    ]
+   },
+   "note": "NHS and Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "When to get urgent help",
+   "text": "You cannot walk, the foot looks misshapen, you heard a snap or pop at the injury, or the foot is hot and swollen and you feel shivery.",
+   "note": "NHS."
+  }
+ ],
+ "sources": [
+  "Hospital for Special Surgery: Foot pain causes",
+  "Cleveland Clinic: Foot pain and condition pages",
+  "NHS: Foot pain pages (heel, sole, ball, top, toes, ankle)",
+  "American Family Physician: Heel pain (2018, 2025)",
+  "Merck Manual: Ankle sprains; Plantar fibromatosis"
+ ]
+}

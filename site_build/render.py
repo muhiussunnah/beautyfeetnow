@@ -15,6 +15,8 @@ Info pages: answer box, intro, product boxes placed in the text, diagram,
 infographic, FAQ, sources.
 
 Body markers:  {{product:key}}  {{product:key|text}}  {{figure:name}}  {{top3}}
+               {{link:slug|anchor}}  (a link once the target page is live, plain text before)
+Interactive tools: "centerpiece": name + "tools": {name: {...}}, see site_build/tools.py
 """
 import html as html_lib
 import datetime
@@ -26,8 +28,9 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (ROOT, SITE_URL, BRAND, CATEGORIES, esc, strip_tags, slugify,  # noqa: E402
                     amazon_url, load_products, load_articles)
+import tools as site_tools  # noqa: E402
 
-CSS_VERSION = '2'
+CSS_VERSION = '3'
 REL = 'nofollow sponsored noopener'
 
 
@@ -416,6 +419,27 @@ def expand_markers(h, a, P, picks):
     return h
 
 
+LINK_RE = re.compile(r'\{\{link:([a-z0-9\-]+)\|([^}]*)\}\}')
+
+
+def expand_links(h, A, slug):
+    """{{link:target|anchor}} -> <a> when the target is live, else the bare anchor (it switches on
+    by itself when the publisher re-renders pages after the target goes live)."""
+    def f(m):
+        t, text = m.group(1), m.group(2)
+        if t not in A:
+            raise KeyError(f'{slug}: link to unknown article {t}')
+        x = A[t]
+        if x.get('status', 'published') == 'published' and not x.get('noindex'):
+            return f'<a href="/{t}/">{text}</a>'
+        return text
+    return LINK_RE.sub(f, h)
+
+
+def unmark_links(h):
+    return LINK_RE.sub(lambda m: m.group(2), h)
+
+
 def add_h2_ids(h):
     seen = set()
 
@@ -446,11 +470,12 @@ def toc_from(h):
     return items
 
 
-def build_body(a, P):
+def build_body(a, P, A=None):
     picks = a.get('picks') or []
     parts = []
     if a.get('answer'):
         parts.append(f'<div class="bf-answer">{a["answer"]}</div>')
+    parts.append(site_tools.render_tool(a))
     parts.append(f'<div class="bf-intro">{a.get("intro", "")}</div>')
     if a['type'] == 'best':
         parts.append(glance(picks, P))
@@ -483,6 +508,7 @@ def build_body(a, P):
     parts.append(sources_block(a.get('sources')))
     h = '\n'.join(x for x in parts if x)
     h = expand_markers(h, a, P, picks)
+    h = expand_links(h, A or {}, a['slug'])
     h = add_h2_ids(h)
     return h, picks
 
@@ -518,7 +544,7 @@ def json_ld(a, P, canonical, og_image, picks):
         blocks.append({
             '@context': 'https://schema.org', '@type': 'FAQPage',
             'mainEntity': [{'@type': 'Question', 'name': f['q'],
-                            'acceptedAnswer': {'@type': 'Answer', 'text': strip_tags(f['a'])}} for f in a['faqs']]})
+                            'acceptedAnswer': {'@type': 'Answer', 'text': strip_tags(unmark_links(f['a']))}} for f in a['faqs']]})
     return '\n'.join('<script type="application/ld+json">\n' + json.dumps(b, indent=2, ensure_ascii=False) + '\n</script>'
                      for b in blocks)
 
@@ -526,7 +552,7 @@ def json_ld(a, P, canonical, og_image, picks):
 def render(a, P, A):
     slug = a['slug']
     canonical = f'{SITE_URL}/{slug}/'
-    body, picks = build_body(a, P)
+    body, picks = build_body(a, P, A)
     toc = toc_from(body)
     if a['type'] == 'best':
         og = f'{SITE_URL}{P[picks[0]["product"]]["img"]}'
@@ -576,7 +602,7 @@ def render(a, P, A):
 </div>
 {mobile_bar(a, P, picks)}
 {FOOTER}
-{SCRIPT}
+{SCRIPT}{site_tools.TOOL_JS if a.get('centerpiece') else ''}
 </body>
 </html>
 """
