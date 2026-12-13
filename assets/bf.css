@@ -303,3 +303,28 @@
 .bf-qz.js .bf-qz-sum { display: block; }
 .bf-qz:not(.js) .bf-qz-sum { display: none; }
 @media (max-width: 600px) { .bf-qz-opts { grid-template-columns: 1fr; } .bf-qz-opt { flex-direction: row; text-align: left; } .bf-qz-ic { width: 48px; height: 44px; flex: none; } }
+/* soak calculator */
+.bf-sc-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.bf-sc-in { background: var(--bf-card); border: 1px solid var(--bf-line); border-radius: 8px; padding: 12px 14px; }
+.bf-sc-in .bf-pm-lh { margin: 10px 0 6px; }
+.bf-sc-in .bf-pm-lh:first-child { margin-top: 0; }
+.bf-sc-row { display: flex; gap: 8px; }
+.bf-sc-v, .bf-sc-u { font: inherit; font-size: 1rem; padding: 7px 10px; border: 1px solid var(--bf-line); border-radius: 7px; background: #fff; color: var(--bf-ink); }
+.bf-sc-v { width: 110px; }
+.bf-sc-u { flex: 1; }
+.bf-sc-help { font-size: .82rem; color: var(--bf-muted); margin: 6px 0 0; }
+.bf-sc-goal, .bf-sc-chk { display: flex; gap: 8px; align-items: flex-start; font-size: .9rem; margin: 0 0 6px; cursor: pointer; line-height: 1.35; }
+.bf-sc-goal input, .bf-sc-chk input { margin-top: 3px; accent-color: var(--bf-act); }
+.bf-sc-out { background: var(--bf-card); border: 1px solid var(--bf-line); border-radius: 8px; padding: 14px 16px; }
+.bf-sc-lab { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--bf-muted); margin: 0; }
+.bf-sc-amt { font-size: 1.7rem; font-weight: 700; color: var(--bf-act); margin: 2px 0 4px; line-height: 1.2; }
+.bf-sc-src { font-size: .8rem; color: var(--bf-muted); margin: 0 0 10px; }
+.bf-sc-out p { font-size: .92rem; }
+.bf-sc-time, .bf-sc-temp { margin: 0 0 8px; }
+.bf-sc-note { border-radius: 6px; padding: 7px 10px; margin: 0 0 8px; }
+.bf-sc-stop { background: #FBEAE6; border: 1px solid #D98C7A; }
+.bf-sc-caution { background: #FBF3E6; border: 1px solid var(--bf-amber); }
+.bf-sc.js .bf-sc-note[hidden], .bf-sc.js .bf-sc-time[hidden] { display: none; }
+.bf-sc.stop .bf-sc-amt { color: var(--bf-muted); text-decoration: line-through; text-decoration-thickness: 2px; }
+.bf-sc-tbl { margin: 14px 0 0; }
+@media (max-width: 760px) { .bf-sc-grid { grid-template-columns: 1fr; } }

@@ -33,7 +33,7 @@
 <meta property="article:modified_time" content="2026-12-12T13:35:00+00:00">
 <meta property="article:section" content="Orthotics and Insoles">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="stylesheet" href="/assets/bf.css?v=3">
+<link rel="stylesheet" href="/assets/bf.css?v=4">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
@@ -495,6 +495,32 @@ document.getElementById('navToggle').addEventListener('click', function() {
     opts.forEach(function(o){ o.addEventListener('click', function(){ picked[o.dataset.q] = o.dataset.o; draw(); }); });
     root.querySelector('.bf-qz-reset').addEventListener('click', function(){ picked = {}; draw(); root.scrollIntoView({behavior: 'smooth'}); });
     draw();
+  });
+  document.querySelectorAll('.bf-sc').forEach(function(root){
+    root.classList.add('js');
+    var per = parseFloat(root.dataset.per), toGal = {cup: 1 / 16, qt: 0.25, gal: 1, l: 0.264172};
+    var v = root.querySelector('.bf-sc-v'), u = root.querySelector('.bf-sc-u'), amt = root.querySelector('.bf-sc-amt');
+    var fr = ['', '1/8', '1/4', '3/8', '1/2', '5/8', '3/4', '7/8'];
+    function fmt(c){
+      var tb = c * 16;
+      if (!(c > 0)) return 'Enter the amount of water';
+      if (c < 0.25) { var t = Math.round(tb * 2) / 2; return t + ' tablespoon' + (t === 1 ? '' : 's'); }
+      var e = Math.round(c * 8), w = Math.floor(e / 8), r = e % 8;
+      var a = w && r ? w + ' ' + fr[r] : (w ? String(w) : fr[r]);
+      return a + ' cup' + (c > 1 ? 's' : '') + ' (' + Math.round(tb) + ' tbsp)';
+    }
+    function upd(){
+      amt.textContent = fmt(parseFloat(v.value) * toGal[u.value] * per);
+      var g = root.querySelector('input[type=radio]:checked');
+      root.querySelectorAll('.bf-sc-time').forEach(function(p){ p.hidden = !g || p.dataset.goal !== g.value; });
+      var stop = false;
+      root.querySelectorAll('.bf-sc-chk input').forEach(function(c){
+        var n = root.querySelector('.bf-sc-note[data-check="' + c.value + '"]'); if (n) n.hidden = !c.checked;
+        if (c.checked && c.dataset.level === 'stop') stop = true;
+      });
+      root.classList.toggle('stop', stop);
+    }
+    root.addEventListener('input', upd); root.addEventListener('change', upd); upd();
   });
 })();
 </script>

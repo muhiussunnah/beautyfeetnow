@@ -62,7 +62,7 @@ So we may only use non-commodity levers that are true:
 |---|---|---|---|
 | Foot pain areas (all pain clusters) | Foot pain diagram (A + C) | 22,200 + ~10k long tail | LIVE |
 | Arch / foot type | Foot type test (A) | 9,900 + long tail | LIVE |
-| Foot soaks | Soak calculator inside `epsom-salt-foot-soak` (A): water volume → salt amount, with each maker's label directions | "how much epsom salt for foot soak" 3,600, SD 11 | Add before that page goes live on Dec 26 |
+| Foot soaks | Soak calculator inside `epsom-salt-foot-soak` (A): water volume → salt amount, with each maker's label directions | "how much epsom salt for foot soak" 3,600, SD 11 | Done 2026-12-13 (tool type `soakcalc`, Dr Teal's label ratio, 1/2 cup per gallon); goes live with the page Dec 26 |
 | Heel creams | Urea cream label dataset (B): urea %, other actives, size, price per ounce, "last checked" date, each value taken from the maker's label | Supports best-cracked-heel-creams-with-urea and urea-cream-20-vs-40 | Next |
 | Massagers | Maker-manual warnings dataset (B): what each manual says about diabetes, pregnancy, pacemakers, session minutes and heat. Plus a "can I use a foot massager?" safety checker (A). | Safety plus money page; "foot massager for diabetics" 390 | Next |
 | Insoles | Insole finder quiz (A): arch, condition, shoe type → insole type → catalog picks. Insole spec sheet from maker pages (B), which also fixes the unverified products.json specs. | Conversion tool for best-orthotic-insoles-for-flat-feet (low search volume, high money value) | Planned |

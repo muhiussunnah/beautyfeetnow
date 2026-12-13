@@ -5,6 +5,8 @@ An article sets  "centerpiece": "<name>"  and  "tools": {"<name>": {"type": ...}
 Types:
   painmap  clickable top and sole views of a right foot, 13 fixed zones, symptom filter
   quiz     multiple-choice questions; each answer shows a pre-written result block
+  soakcalc water amount -> salt amount from a sourced per-gallon ratio, plus goal (soak time)
+           and health checks that turn into stop or caution notes
 
 All result text is rendered into the HTML (crawlable, works without JS); the script only
 shows and hides it. Text may hold {{link:slug|anchor}} markers, which render.py resolves.
@@ -205,6 +207,66 @@ def quiz(t, slug):
 <p class="bf-tool-note">Built by the Beauty Feet Now team from the published guidance listed under Sources. A home test is a rough guide, not a diagnosis.</p>
 </section>"""
 
+# ---------------------------------------------------------------------------
+# Soak calculator
+# ---------------------------------------------------------------------------
+UNITS = [('cup', 'cups', 1 / 16), ('qt', 'quarts', 1 / 4), ('gal', 'gallons', 1.0), ('l', 'liters', 0.264172)]
+FRAC = {0: '', 1: '1/8', 2: '1/4', 3: '3/8', 4: '1/2', 5: '5/8', 6: '3/4', 7: '7/8'}
+
+
+def fmt_cups(c):
+    """Cups as a kitchen amount: tablespoons below 1/4 cup, else eighths of a cup."""
+    tbsp = c * 16
+    if c < 0.25:
+        t = round(tbsp * 2) / 2
+        t = int(t) if t == int(t) else t
+        return f'{t} tablespoon' + ('' if t == 1 else 's')
+    e = round(c * 8)
+    whole, rem = divmod(e, 8)
+    amount = (f'{whole} {FRAC[rem]}' if whole and rem else (str(whole) if whole else FRAC[rem]))
+    return f'{amount} cup' + ('s' if c > 1 else '') + f' ({round(tbsp)} tbsp)'
+
+
+def soakcalc(t, slug):
+    r = t['ratio']
+    per = float(r['cups_per_gallon'])
+    units = ''.join(f'<option value="{k}"{" selected" if k == t.get("default_unit", "gal") else ""}>{n}</option>'
+                    for k, n, _ in UNITS)
+    goals = ''.join(f'<label class="bf-sc-goal"><input type="radio" name="bf-sc-goal-{slug}" value="{g["id"]}"'
+                    f'{" checked" if i == 0 else ""}> {esc(g["label"])}</label>' for i, g in enumerate(t['goals']))
+    goal_txt = ''.join(f'<p class="bf-sc-time" data-goal="{g["id"]}"><strong>{esc(g["label"])}:</strong> {g["time"]}</p>'
+                       for g in t['goals'])
+    checks = ''.join(f'<label class="bf-sc-chk"><input type="checkbox" value="{c["id"]}" data-level="{c["level"]}"> '
+                     f'{esc(c["label"])}</label>' for c in t['checks'])
+    notes = ''.join(f'<p class="bf-sc-note bf-sc-{c["level"]}" data-check="{c["id"]}">'
+                    f'<strong>{"Ask first" if c["level"] == "stop" else "Check first"}:</strong> {c["text"]}</p>'
+                    for c in t['checks'])
+    rows = ''.join(f'<tr><td>{esc(lbl)}</td><td>{fmt_cups(gal * per)}</td></tr>' for lbl, gal in t['table'])
+    return f"""<section class="bf-tool bf-sc" aria-label="{esc(t['heading'])}" data-per="{per}">
+<p class="bf-tool-h">{esc(t['heading'])}</p>
+<p class="bf-tool-lead">{t['lead']}</p>
+<div class="bf-sc-grid">
+<div class="bf-sc-in">
+<p class="bf-pm-lh">1. How much warm water is in your basin?</p>
+<div class="bf-sc-row"><input class="bf-sc-v" type="number" inputmode="decimal" min="0" step="0.25" value="{t.get('default_value', 1)}" aria-label="Amount of water">
+<select class="bf-sc-u" aria-label="Unit">{units}</select></div>
+<p class="bf-sc-help">{t['measure_tip']}</p>
+<p class="bf-pm-lh">2. What is the soak for?</p>{goals}
+<p class="bf-pm-lh">3. Tick anything that applies to you</p>{checks}
+</div>
+<div class="bf-sc-out" aria-live="polite">
+<p class="bf-sc-lab">Epsom salt for your water</p>
+<p class="bf-sc-amt">{fmt_cups(float(t.get('default_value', 1)) * dict((k, g) for k, _, g in UNITS)[t.get('default_unit', 'gal')] * per)}</p>
+<p class="bf-sc-src">Based on {esc(r['label'])} ({esc(r['source'])}). If your package says something different, follow your package.</p>
+{notes}
+{goal_txt}
+<p class="bf-sc-temp">{t['temp']}</p>
+</div>
+</div>
+<div class="bf-table bf-sc-tbl"><table><thead><tr><th scope="col">Water in the basin</th><th scope="col">Epsom salt (at {esc(r['short'])})</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="bf-tool-note">Built by the Beauty Feet Now team from the label directions and guidance listed under Sources. It is a kitchen-measure guide, not medical advice.</p>
+</section>"""
+
 
 def render_tool(a):
     name = a.get('centerpiece')
@@ -217,6 +279,8 @@ def render_tool(a):
         return painmap(t, a['slug'])
     if t['type'] == 'quiz':
         return quiz(t, a['slug'])
+    if t['type'] == 'soakcalc':
+        return soakcalc(t, a['slug'])
     raise KeyError(f'{a["slug"]}: unknown tool type {t["type"]}')
 
 
@@ -264,6 +328,32 @@ TOOL_JS = """<script>
     opts.forEach(function(o){ o.addEventListener('click', function(){ picked[o.dataset.q] = o.dataset.o; draw(); }); });
     root.querySelector('.bf-qz-reset').addEventListener('click', function(){ picked = {}; draw(); root.scrollIntoView({behavior: 'smooth'}); });
     draw();
+  });
+  document.querySelectorAll('.bf-sc').forEach(function(root){
+    root.classList.add('js');
+    var per = parseFloat(root.dataset.per), toGal = {cup: 1 / 16, qt: 0.25, gal: 1, l: 0.264172};
+    var v = root.querySelector('.bf-sc-v'), u = root.querySelector('.bf-sc-u'), amt = root.querySelector('.bf-sc-amt');
+    var fr = ['', '1/8', '1/4', '3/8', '1/2', '5/8', '3/4', '7/8'];
+    function fmt(c){
+      var tb = c * 16;
+      if (!(c > 0)) return 'Enter the amount of water';
+      if (c < 0.25) { var t = Math.round(tb * 2) / 2; return t + ' tablespoon' + (t === 1 ? '' : 's'); }
+      var e = Math.round(c * 8), w = Math.floor(e / 8), r = e % 8;
+      var a = w && r ? w + ' ' + fr[r] : (w ? String(w) : fr[r]);
+      return a + ' cup' + (c > 1 ? 's' : '') + ' (' + Math.round(tb) + ' tbsp)';
+    }
+    function upd(){
+      amt.textContent = fmt(parseFloat(v.value) * toGal[u.value] * per);
+      var g = root.querySelector('input[type=radio]:checked');
+      root.querySelectorAll('.bf-sc-time').forEach(function(p){ p.hidden = !g || p.dataset.goal !== g.value; });
+      var stop = false;
+      root.querySelectorAll('.bf-sc-chk input').forEach(function(c){
+        var n = root.querySelector('.bf-sc-note[data-check="' + c.value + '"]'); if (n) n.hidden = !c.checked;
+        if (c.checked && c.dataset.level === 'stop') stop = true;
+      });
+      root.classList.toggle('stop', stop);
+    }
+    root.addEventListener('input', upd); root.addEventListener('change', upd); upd();
   });
 })();
 </script>"""
