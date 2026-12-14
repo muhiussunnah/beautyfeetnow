@@ -1293,7 +1293,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2026-12-14T13:12:43Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-14T22:39:24Z"
   },
   {
     "id": 109,
@@ -1304,7 +1305,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Condition Treatment Guide",
     "scheduled_publish_utc": "2026-12-14T19:27:54Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-14T22:39:24Z"
   },
   {
     "id": 110,
@@ -1315,7 +1317,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2026-12-14T21:47:52Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-14T22:39:24Z"
   },
   {
     "id": 111,
