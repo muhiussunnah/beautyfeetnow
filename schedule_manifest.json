@@ -1257,7 +1257,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "How-To",
     "scheduled_publish_utc": "2026-12-13T15:10:39Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-14T05:05:01Z"
   },
   {
     "id": 106,
@@ -1268,7 +1269,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Decision Guide",
     "scheduled_publish_utc": "2026-12-13T17:46:18Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-14T05:05:01Z"
   },
   {
     "id": 107,
@@ -1279,7 +1281,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2026-12-13T19:50:41Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-14T05:05:01Z"
   },
   {
     "id": 108,
