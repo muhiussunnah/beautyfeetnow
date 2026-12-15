@@ -1329,7 +1329,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2026-12-15T13:02:31Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-15T16:49:32Z"
   },
   {
     "id": 112,
@@ -1340,7 +1341,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Symptom Hub",
     "scheduled_publish_utc": "2026-12-15T16:04:20Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-15T16:49:32Z"
   },
   {
     "id": 113,
