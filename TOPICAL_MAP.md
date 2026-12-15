@@ -248,6 +248,8 @@ These are interactive pages, published by hand. The plan is in NON_COMMODITY_PLA
 |---|---|---|---|
 | 2026-12-12 | foot-pain-diagram | foot pain diagram, 22,200, SD 23; long tail: top 2,900, outer side 1,900, bottom 1,600 | Pillar for foot-pain-areas. Its painmap tool links one cause to each guide through `{{link:}}` markers. A marker turns into a link once that guide goes live. |
 | 2026-12-12 | foot-type | foot type, 9,900, SD 14; arch type 1,000, wet test 210 | Quiz hub for arch-pain. Bridges to the insoles money page. |
+| 2026-12-15 | over-the-counter-athletes-foot-treatment | athlete's foot treatment over the counter, 14,800, SD 14; otc athlete's foot cream 8,100; clotrimazole 6,600, SD 16 | Label dataset (`datatable`, 7 DailyMed labels) for skin-conditions. Links to what-does-athletes-foot-look-like and the skin guides via `{{link:}}`. Amazon search links stand in for products (the catalog has no antifungal). |
+| 2026-12-15 | over-the-counter-plantar-wart-treatment | over the counter plantar wart treatment, 14,800, SD 19; foot wart remover 22,200 | Label dataset (`datatable`, 7 DailyMed labels + 2 Compound W leaflets) for corns-calluses. Links to how-to-get-rid-of-plantar-warts and do-plantar-warts-have-roots. |
 
 ## 5. Consolidation log
 

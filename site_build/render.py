@@ -30,7 +30,7 @@ from common import (ROOT, SITE_URL, BRAND, CATEGORIES, esc, strip_tags, slugify,
                     amazon_url, load_products, load_articles)
 import tools as site_tools  # noqa: E402
 
-CSS_VERSION = '4'
+CSS_VERSION = '5'
 REL = 'nofollow sponsored noopener'
 
 

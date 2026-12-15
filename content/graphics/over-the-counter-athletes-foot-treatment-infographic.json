@@ -1,0 +1,149 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/over-the-counter-athletes-foot-treatment-infographic.webp",
+ "slug": "over-the-counter-athletes-foot-treatment",
+ "kicker": "OTC athlete's foot treatment",
+ "title": "What the athlete's foot labels tell you",
+ "subtitle": "How to use an over-the-counter antifungal, what the labels warn, and what the evidence says.",
+ "hero": {
+  "value": "4",
+  "label": "weeks, twice a day: the label course for 4 of 6 ingredients",
+  "note": "Clotrimazole, miconazole, tolnaftate and undecylenic acid labels on DailyMed; 21 CFR 333.250."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Use it the way the label says",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Read your label",
+     "text": "Courses run from 1 to 4 weeks, by ingredient and form.",
+     "icon": "info"
+    },
+    {
+     "title": "Wash and dry",
+     "text": "Soap and water, then dry fully, between the toes too.",
+     "icon": "drop"
+    },
+    {
+     "title": "Thin layer",
+     "text": "Usually twice a day, morning and night.",
+     "icon": "layers"
+    },
+    {
+     "title": "Shoes and socks",
+     "text": "Change them at least daily. Wear ventilated shoes.",
+     "icon": "sun"
+    },
+    {
+     "title": "Finish the course",
+     "text": "Stopping early can let it come back (Cleveland Clinic).",
+     "icon": "clock"
+    }
+   ],
+   "note": "Drug Facts labels on DailyMed, checked December 15, 2026."
+  },
+  {
+   "type": "table",
+   "title": "What the labels say about who and where",
+   "icon": "law",
+   "columns": [
+    "Question",
+    "What the labels say"
+   ],
+   "rows": [
+    [
+     "Toenails?",
+     "Not effective on nails, or do not use there (all 7 labels)"
+    ],
+    [
+     "Bottom or sides of the foot?",
+     "Lamisil AT cream: 2 weeks. Terbinafine spray, butenafine: effectiveness unknown"
+    ],
+    [
+     "Child under 12?",
+     "Terbinafine and butenafine labels: ask a doctor"
+    ],
+    [
+     "Child under 2?",
+     "Other 4 labels: only if a doctor directs"
+    ],
+    [
+     "Prevention?",
+     "Only tolnaftate may claim it (21 CFR 333.250)"
+    ]
+   ],
+   "note": "Lamisil AT, Lotrimin Ultra, Lotrimin, Lotrimin AF, Tinactin and Chemco labels."
+  },
+  {
+   "type": "stats",
+   "title": "What the evidence says",
+   "icon": "info",
+   "items": [
+    {
+     "value": "67",
+     "label": "trials in a Cochrane review of topical treatments for foot fungus (2007)",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "0.63",
+     "label": "risk ratio of treatment failure, allylamines vs azoles (favors allylamines)",
+     "icon": "percent",
+     "tone": "cyan"
+    },
+    {
+     "value": "93.5%",
+     "label": "fungus cleared at week 4 with 1 week of terbinafine cream; 73.1% with 4 weeks of clotrimazole",
+     "icon": "check",
+     "tone": "green"
+    }
+   ],
+   "note": "Crawford and Hollis, Cochrane 2007; Evans et al., BMJ 1993 (211 patients, study creams, not retail products)."
+  },
+  {
+   "type": "compare",
+   "title": "Label course at home, or a doctor?",
+   "icon": "alert",
+   "left": {
+    "title": "Follow the label",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Itch and peeling between the toes",
+     "No diabetes, healthy immune system",
+     "Getting better within the course"
+    ]
+   },
+   "right": {
+    "title": "See a doctor",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Diabetes or a weak immune system",
+     "Hot, red, swollen foot, pus or fever",
+     "No better within 4 weeks, or spreading"
+    ]
+   },
+   "note": "NHS, MedlinePlus, American Diabetes Association, monograph labels."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Stop if it irritates",
+   "text": "Every label we read says to stop and ask a doctor if irritation occurs or gets worse. Keep these products out of your eyes."
+  }
+ ],
+ "sources": [
+  "DailyMed Drug Facts labels (7), checked Dec 15, 2026",
+  "FDA, 21 CFR 333.210 and 333.250",
+  "Crawford and Hollis, Cochrane Database Syst Rev 2007",
+  "Evans et al., BMJ 1993",
+  "Cleveland Clinic: Athlete's Foot",
+  "NHS: Athlete's foot",
+  "MedlinePlus: Athlete's foot",
+  "American Diabetes Association"
+ ]
+}

@@ -328,3 +328,33 @@
 .bf-sc.stop .bf-sc-amt { color: var(--bf-muted); text-decoration: line-through; text-decoration-thickness: 2px; }
 .bf-sc-tbl { margin: 14px 0 0; }
 @media (max-width: 760px) { .bf-sc-grid { grid-template-columns: 1fr; } }
+/* data table (compiled dataset) */
+.bf-dt .bf-dt-chips { margin-top: 0; }
+.bf-dt-stop { background: #FBEAE6; border: 1px solid #D98C7A; border-radius: 6px; padding: 8px 12px; margin: 0 0 10px; font-size: .92rem; }
+.bf-dt-stop p { margin: 0 0 4px; }
+.bf-dt-stop p:last-child { margin-bottom: 0; }
+.bf-dt.js .bf-dt-stop[hidden] { display: none; }
+.bf-dt-count { font-size: .85rem; color: var(--bf-muted); margin: 0 0 6px; }
+.bf-dt .bf-dt-wrap { margin: 0 0 8px; background: #fff; }
+.bf-dt.stop .bf-dt-wrap { opacity: .35; }
+.bf-dt table { font-size: .86rem; }
+.bf-dt th, .bf-dt td { min-width: 92px; }
+.bf-dt th[data-sort] { padding: 0; }
+.bf-dt-sort { all: unset; display: block; box-sizing: border-box; width: 100%; padding: 10px 12px; cursor: pointer; font-weight: 700; }
+.bf-dt-sort:focus-visible { outline: 2px solid var(--bf-act); outline-offset: -2px; }
+.bf-dt-ar::after { content: " \2195"; color: var(--bf-muted); font-weight: 400; }
+.bf-dt th[aria-sort="ascending"] .bf-dt-ar::after { content: " \2191"; color: var(--bf-act); }
+.bf-dt th[aria-sort="descending"] .bf-dt-ar::after { content: " \2193"; color: var(--bf-act); }
+.bf-dt tbody th { font-weight: 700; background: #fff; min-width: 130px; }
+.bf-dt thead th:first-child, .bf-dt tbody th { position: sticky; left: 0; z-index: 1; box-shadow: 1px 0 0 var(--bf-line); }
+.bf-dt tr[hidden] { display: none; }
+.bf-dt-src a, .bf-dt-amz { white-space: nowrap; }
+.bf-dt-amz { font-weight: 700; color: var(--bf-act); }
+.bf-dt-empty { font-size: .9rem; margin: 6px 0; }
+.bf-dt-meta, .bf-dt-cite { font-size: .8rem; color: var(--bf-muted); margin: 8px 0 0; }
+.bf-dt-csv { font: inherit; font-size: .8rem; margin-left: 4px; padding: 2px 10px; border: 1px solid var(--bf-line); border-radius: 999px; background: var(--bf-card); color: var(--bf-ink); cursor: pointer; }
+.bf-dt-csv:hover { border-color: var(--bf-act); }
+.bf-dt-hint { font-size: .82rem; color: var(--bf-act); font-weight: 700; margin: 0 0 6px; }
+.bf-dt.js .bf-dt-hint[hidden] { display: none; }
+.bf-dt-wrap:focus-visible { outline: 2px solid var(--bf-act); outline-offset: 2px; }
+.bf-dt td, .bf-dt thead th { min-width: 110px; }

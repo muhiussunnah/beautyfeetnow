@@ -2069,5 +2069,29 @@
     "scheduled_publish_utc": "2026-12-12T13:35:00Z",
     "status": "published",
     "published_at_utc": "2026-12-12T13:35:00Z"
+  },
+  {
+    "id": 179,
+    "keyword": "athlete's foot treatment over the counter",
+    "title": "Over-the-Counter Athlete's Foot Treatment: What Each Label Says",
+    "slug": "over-the-counter-athletes-foot-treatment",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "OTC antifungal label dataset for the skin-conditions cluster (non-commodity data page)",
+    "archetype": "data",
+    "scheduled_publish_utc": "2026-12-15T01:16:00Z",
+    "status": "published",
+    "published_at_utc": "2026-12-15T01:16:00Z"
+  },
+  {
+    "id": 180,
+    "keyword": "over the counter plantar wart treatment",
+    "title": "Over-the-Counter Plantar Wart Treatment: What Each Label Says",
+    "slug": "over-the-counter-plantar-wart-treatment",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "OTC wart remover label dataset for the corns-calluses cluster (non-commodity data page)",
+    "archetype": "data",
+    "scheduled_publish_utc": "2026-12-15T01:19:00Z",
+    "status": "published",
+    "published_at_utc": "2026-12-15T01:19:00Z"
   }
 ]

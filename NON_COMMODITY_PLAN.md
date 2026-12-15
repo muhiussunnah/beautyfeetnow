@@ -53,6 +53,7 @@ So we may only use non-commodity levers that are true:
 
 **How the tool system works**
 - The tools are reusable. An article sets `"centerpiece": "<name>"` and `"tools": {...}`. The code is in `site_build/tools.py`.
+- Type `datatable` (2026-12-15) shows our own compiled dataset: filter chips and stop chips, sortable columns, a Label source link and an Amazon search link per row, a CSV download, and a "last checked" plus cite line. The Figure 1 chart for a data page comes from scratchpad bar_chart.py (colors #00866A / #D2691E, checked with the dataviz validator).
 - Body text can use `{{link:slug|anchor}}` markers. A marker becomes a link once its target is live, and stays plain text before that.
 - So a hub page can point to scheduled guides, and its links switch on by themselves.
 
@@ -63,8 +64,10 @@ So we may only use non-commodity levers that are true:
 | Foot pain areas (all pain clusters) | Foot pain diagram (A + C) | 22,200 + ~10k long tail | LIVE |
 | Arch / foot type | Foot type test (A) | 9,900 + long tail | LIVE |
 | Foot soaks | Soak calculator inside `epsom-salt-foot-soak` (A): water volume → salt amount, with each maker's label directions | "how much epsom salt for foot soak" 3,600, SD 11 | Done 2026-12-13 (tool type `soakcalc`, Dr Teal's label ratio, 1/2 cup per gallon); goes live with the page Dec 26 |
-| Heel creams | Urea cream label dataset (B): urea %, other actives, size, price per ounce, "last checked" date, each value taken from the maker's label | Supports best-cracked-heel-creams-with-urea and urea-cream-20-vs-40 | Next |
-| Massagers | Maker-manual warnings dataset (B): what each manual says about diabetes, pregnancy, pacemakers, session minutes and heat. Plus a "can I use a foot massager?" safety checker (A). | Safety plus money page; "foot massager for diabetics" 390 | Next |
+| Heel creams | Urea cream label dataset (B): urea %, other actives, size, price per ounce, "last checked" date, each value taken from the maker's label | Supports best-cracked-heel-creams-with-urea and urea-cream-20-vs-40 | Parked 2026-12-15: every urea query is SD 25-50 with Amazon, Target and Walmart in the top 5, so no gem to carry it. Revisit as a section inside best-cracked-heel-creams-with-urea. |
+| Massagers | Maker-manual warnings dataset (B): what each manual says about diabetes, pregnancy, pacemakers, session minutes and heat. Plus a "can I use a foot massager?" safety checker (A). | Safety plus money page; "foot massager for diabetics" 390 | Parked 2026-12-15: the safety queries have almost no demand ("foot massager side effects" 10). Better as a data section inside foot-massager-for-neuropathy (scheduled Jan 3). |
+| Skin conditions | OTC athlete's foot label dataset (B): 7 DailyMed labels, course per area, prevention claim, age line, CSV download | "athlete's foot treatment over the counter" 14,800, SD 14 | LIVE 2026-12-15 (`datatable`) |
+| Corns, calluses, warts | OTC plantar wart remover label dataset (B): 7 DailyMed labels + 2 freeze-kit leaflets, how often, limit, plantar on label, stop chips | "over the counter plantar wart treatment" 14,800, SD 19 | LIVE 2026-12-15 (`datatable`) |
 | Insoles | Insole finder quiz (A): arch, condition, shoe type → insole type → catalog picks. Insole spec sheet from maker pages (B), which also fixes the unverified products.json specs. | Conversion tool for best-orthotic-insoles-for-flat-feet (low search volume, high money value) | Planned |
 | Callus tools | Callus tool chooser (A): skin thickness, area and health flags → file vs electric vs urea, with a STOP for diabetes or neuropathy | Supports best-electric-callus-removers | Planned |
 | Plantar fasciitis | Printable stretch-plan generator (A) plus an evidence scoreboard from systematic reviews (C) | Supports a strong live cluster | Planned |

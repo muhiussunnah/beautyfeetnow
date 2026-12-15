@@ -7,11 +7,23 @@ Types:
   quiz     multiple-choice questions; each answer shows a pre-written result block
   soakcalc water amount -> salt amount from a sourced per-gallon ratio, plus goal (soak time)
            and health checks that turn into stop or caution notes
+  datatable our own compiled dataset (one row per product or ingredient, each with its source),
+           with filter chips (or stop chips), sortable columns, Amazon search links, CSV download
+           and a "last checked" + cite line
 
 All result text is rendered into the HTML (crawlable, works without JS); the script only
 shows and hides it. Text may hold {{link:slug|anchor}} markers, which render.py resolves.
 """
+import datetime
 import html as html_lib
+from urllib.parse import quote_plus
+
+try:
+    from common import AMAZON_TAG
+except ImportError:  # tools.py loaded outside site_build
+    AMAZON_TAG = 'beautyfeetnow-20'
+REL = 'nofollow sponsored noopener'
+SITE = 'https://beautyfeetnow.com'
 
 esc = lambda s: html_lib.escape(str(s), quote=True)
 
@@ -268,6 +280,98 @@ def soakcalc(t, slug):
 </section>"""
 
 
+# ---------------------------------------------------------------------------
+# Data table (compiled dataset)
+# ---------------------------------------------------------------------------
+def _cell(c):
+    return (c.get('t', ''), c.get('v')) if isinstance(c, dict) else (c, None)
+
+
+def _long_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f'{d.strftime("%B")} {d.day}, {d.year}'
+
+
+def datatable(t, slug):
+    cols, rows = t['columns'], list(t['rows'])
+    chips = (t.get('filters') or {}).get('chips', [])
+    tags_ok = {c['tag'] for c in chips if not c.get('stop')}
+    for r in rows:
+        bad = set(r.get('tags', [])) - tags_ok
+        if bad:
+            raise KeyError(f'{slug}: row {r.get("id")} has tags without a chip: {sorted(bad)}')
+        if not (r.get('source') or {}).get('url'):
+            raise KeyError(f'{slug}: row {r.get("id")} has no source url')
+    keys = [c['key'] for c in cols]
+    sort_key = t.get('sort')
+    if sort_key:
+        col = cols[keys.index(sort_key)]
+        num = col.get('sort') == 'num'
+
+        def k(r):
+            txt, v = _cell(r['cells'].get(sort_key, ''))
+            return (v is None, v if num and v is not None else str(txt).lower())
+        rows.sort(key=k)
+    has_amz = any(r.get('amazon') for r in rows)
+
+    ths = []
+    for i, c in enumerate(cols):
+        if c.get('sort'):
+            aria = ' aria-sort="ascending"' if c['key'] == sort_key else ''
+            ths.append(f'<th scope="col" data-sort="{c["sort"]}" data-col="{i}"{aria}><button type="button" '
+                       f'class="bf-dt-sort">{esc(c["label"])}<span class="bf-dt-ar" aria-hidden="true"></span></button></th>')
+        else:
+            ths.append(f'<th scope="col">{esc(c["label"])}</th>')
+    ths.append('<th scope="col">Label</th>')
+    if has_amz:
+        ths.append('<th scope="col" class="bf-dt-shop">Shop</th>')
+
+    trs = []
+    for n, r in enumerate(rows):
+        tds = []
+        for i, c in enumerate(cols):
+            txt, v = _cell(r['cells'].get(c['key'], ''))
+            dv = f' data-v="{v}"' if v is not None else ''
+            tag = 'th scope="row"' if i == 0 else 'td'
+            tds.append(f'<{tag}{dv}>{txt}</{tag.split()[0]}>')
+        src = r['source']
+        tds.append(f'<td class="bf-dt-src"><a href="{esc(src["url"])}" target="_blank" rel="noopener">'
+                   f'{esc(src.get("label", "Label"))}</a></td>')
+        if has_amz:
+            q = r.get('amazon')
+            link = (f'<a class="bf-dt-amz" href="{esc(f"https://www.amazon.com/s?k={quote_plus(q)}&tag={AMAZON_TAG}")}" '
+                    f'target="_blank" rel="{REL}">See options</a>') if q else ''
+            tds.append(f'<td class="bf-dt-shop">{link}</td>')
+        trs.append(f'<tr data-i="{n}" data-tags="{esc(" ".join(r.get("tags", [])))}">{"".join(tds)}</tr>')
+
+    chip_html = ''
+    stop_html = ''
+    if chips:
+        flabel = esc((t.get('filters') or {}).get('label', 'Show me'))
+        chip_html = (f'<div class="bf-pm-chips bf-dt-chips"><p class="bf-pm-lh">{flabel}</p>' + ''.join(
+            f'<button type="button" class="bf-pm-chip bf-dt-chip" data-tag="{esc(c["tag"])}"'
+            f'{" data-stop=" + chr(34) + "1" + chr(34) if c.get("stop") else ""} aria-pressed="false">{esc(c["label"])}</button>'
+            for c in chips) + '</div>')
+        stop_html = ''.join(f'<div class="bf-dt-stop" data-tag="{esc(c["tag"])}"><p class="bf-dt-stoph">'
+                            f'<strong>{esc(c["label"])}:</strong></p>{c["stop"]}</div>' for c in chips if c.get('stop'))
+    when = _long_date(t['checked'])
+    heading = t['heading']
+    total = len(rows)
+    return f"""<section class="bf-tool bf-dt" aria-label="{esc(heading)}" data-file="{esc(slug)}-label-data">
+<p class="bf-tool-h">{esc(heading)}</p>
+<p class="bf-tool-lead">{t['lead']}</p>
+{chip_html}
+{stop_html}
+<p class="bf-dt-count" aria-live="polite">Showing all {total} rows</p>
+<p class="bf-dt-hint" hidden>Scroll the table sideways to see every column &rarr;</p>
+<div class="bf-table bf-dt-wrap" tabindex="0" role="region" aria-label="{esc(heading)}, scrollable table"><table><thead><tr>{''.join(ths)}</tr></thead><tbody>{''.join(trs)}</tbody></table></div>
+<p class="bf-dt-empty" hidden>No row has every chip you picked. Turn one chip off.</p>
+<p class="bf-dt-meta"><strong>Last checked:</strong> {when}. Compiled by the Beauty Feet Now team from {esc(t['compiled_from'])}. Each row links to the label we read. <button type="button" class="bf-dt-csv">Download CSV</button></p>
+<p class="bf-dt-cite">Cite this table: Beauty Feet Now, "{esc(heading)}", last checked {when}, {SITE}/{esc(slug)}/</p>
+{t.get('note', '')}
+</section>"""
+
+
 def render_tool(a):
     name = a.get('centerpiece')
     if not name:
@@ -281,6 +385,8 @@ def render_tool(a):
         return quiz(t, a['slug'])
     if t['type'] == 'soakcalc':
         return soakcalc(t, a['slug'])
+    if t['type'] == 'datatable':
+        return datatable(t, a['slug'])
     raise KeyError(f'{a["slug"]}: unknown tool type {t["type"]}')
 
 
@@ -354,6 +460,60 @@ TOOL_JS = """<script>
       root.classList.toggle('stop', stop);
     }
     root.addEventListener('input', upd); root.addEventListener('change', upd); upd();
+  });
+  document.querySelectorAll('.bf-dt').forEach(function(root){
+    root.classList.add('js');
+    var tbody = root.querySelector('tbody'), rows = Array.prototype.slice.call(tbody.rows), total = rows.length;
+    var chips = root.querySelectorAll('.bf-dt-chip'), stops = root.querySelectorAll('.bf-dt-stop');
+    var count = root.querySelector('.bf-dt-count'), empty = root.querySelector('.bf-dt-empty');
+    function pressed(c){ return c.getAttribute('aria-pressed') === 'true'; }
+    function apply(){
+      var on = [], stop = false, n = 0;
+      chips.forEach(function(c){ if (pressed(c)) { if (c.dataset.stop) stop = true; else on.push(c.dataset.tag); } });
+      stops.forEach(function(s){ var c = root.querySelector('.bf-dt-chip[data-tag="' + s.dataset.tag + '"]'); s.hidden = !(c && pressed(c)); });
+      rows.forEach(function(r){
+        var t = r.dataset.tags.split(' '), ok = on.every(function(x){ return t.indexOf(x) > -1; });
+        r.hidden = !ok; if (ok) n++;
+      });
+      root.classList.toggle('stop', stop);
+      empty.hidden = n > 0;
+      count.textContent = n === total ? 'Showing all ' + total + ' rows' : 'Showing ' + n + ' of ' + total + ' rows';
+    }
+    chips.forEach(function(c){ c.addEventListener('click', function(){ c.setAttribute('aria-pressed', pressed(c) ? 'false' : 'true'); apply(); }); });
+    root.querySelectorAll('th[data-sort]').forEach(function(th){
+      th.querySelector('button').addEventListener('click', function(){
+        var col = +th.dataset.col, num = th.dataset.sort === 'num';
+        var dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+        root.querySelectorAll('th[data-sort]').forEach(function(h){ h.removeAttribute('aria-sort'); });
+        th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+        function key(r){ var c = r.cells[col]; return num ? parseFloat(c.dataset.v) : c.textContent.trim().toLowerCase(); }
+        rows.sort(function(a, b){
+          var x = key(a), y = key(b);
+          if (num) { var nx = isNaN(x), ny = isNaN(y); if (nx || ny) return (nx - ny) || (a.dataset.i - b.dataset.i); }
+          return ((x > y) - (x < y)) * dir || (a.dataset.i - b.dataset.i);
+        });
+        rows.forEach(function(r){ tbody.appendChild(r); });
+      });
+    });
+    var csv = root.querySelector('.bf-dt-csv');
+    if (csv) csv.addEventListener('click', function(){
+      function q(s){ return '"' + String(s).replace(/\\s+/g, ' ').trim().replace(/"/g, '""') + '"'; }
+      var keep = Array.prototype.map.call(root.querySelectorAll('thead th'), function(th){ return !th.classList.contains('bf-dt-shop'); });
+      var lines = [Array.prototype.filter.call(root.querySelectorAll('thead th'), function(th, i){ return keep[i]; }).map(function(th){ return q(th.innerText); }).join(',')];
+      Array.prototype.slice.call(tbody.rows).forEach(function(r){
+        lines.push(Array.prototype.filter.call(r.cells, function(c, i){ return keep[i]; }).map(function(c){
+          var a = c.classList.contains('bf-dt-src') && c.querySelector('a'); return q(a ? a.href : c.innerText);
+        }).join(','));
+      });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([lines.join('\\r\\n')], {type: 'text/csv'}));
+      a.download = root.dataset.file + '.csv'; document.body.appendChild(a); a.click(); a.remove();
+    });
+    var wrap = root.querySelector('.bf-dt-wrap'), hint = root.querySelector('.bf-dt-hint');
+    function fit(){ hint.hidden = wrap.scrollWidth <= wrap.clientWidth + 2; }
+    window.addEventListener('resize', fit);
+    stops.forEach(function(s){ s.hidden = true; });
+    apply(); fit();
   });
 })();
 </script>"""

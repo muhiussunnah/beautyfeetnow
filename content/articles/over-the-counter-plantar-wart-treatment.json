@@ -1,0 +1,447 @@
+{
+ "slug": "over-the-counter-plantar-wart-treatment",
+ "type": "info",
+ "status": "published",
+ "title": "Over-the-Counter Plantar Wart Treatment: What Each Label Says",
+ "card_title": "Over-the-Counter Plantar Wart Treatment: What Each Label Says",
+ "meta_description": "Over the counter plantar wart treatment, label by label: salicylic acid liquids, gels, pads, discs and sticks plus freeze kits, with dosing and warnings.",
+ "category": "callus-removers-and-tools",
+ "cluster": "corns-calluses",
+ "role": "support",
+ "kicker": "Label dataset",
+ "centerpiece": "labdata",
+ "date_published": "2026-12-15T01:19:00+00:00",
+ "date_modified": "2026-12-15T01:19:00+00:00",
+ "answer": "<p><strong>Over-the-counter plantar wart treatments come in two kinds: salicylic acid wart removers, sold as 17% liquids and gels or 40% pads, discs, strips and sticks, and home freeze kits.</strong> Every salicylic acid label we read allows use for up to 12 weeks. The freeze kits allow no more than 3 treatments per wart. All of them say not to use them if you have diabetes or poor blood circulation.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>All 7 salicylic acid wart remover labels in our table allow use for up to 12 weeks.</li><li>Liquids and gels go on once or twice a day, the 40% stick once a day, and 40% pads, discs and strips every 48 hours.</li><li>Compound W's freeze kits allow up to 3 treatments per wart, at least 2 weeks apart, and are not for children under 4.</li><li>Every label and leaflet in our table says not to use the product if you have diabetes or poor blood circulation.</li><li>In the EVerT trial, home salicylic acid and clinic freezing each cleared all plantar warts in 14% of people at 12 weeks.</li></ul>",
+ "tools": {
+  "labdata": {
+   "type": "datatable",
+   "heading": "OTC plantar wart treatments: what each label says",
+   "lead": "Each row is one over-the-counter wart remover type and what its US label or maker leaflet says. Tap a chip to filter the rows, or tap a column heading to sort.",
+   "checked": "2026-12-15",
+   "compiled_from": "the Drug Facts labels on DailyMed (US National Library of Medicine) and Compound W's freeze-kit instruction leaflets",
+   "columns": [
+    {
+     "key": "type",
+     "label": "Type",
+     "sort": "text"
+    },
+    {
+     "key": "active",
+     "label": "Active ingredient",
+     "sort": "text"
+    },
+    {
+     "key": "brand",
+     "label": "Example brand"
+    },
+    {
+     "key": "often",
+     "label": "How often",
+     "sort": "num"
+    },
+    {
+     "key": "limit",
+     "label": "Label limit"
+    },
+    {
+     "key": "plantar",
+     "label": "Plantar warts on label",
+     "sort": "text"
+    },
+    {
+     "key": "age",
+     "label": "Age line"
+    }
+   ],
+   "rows": [
+    {
+     "id": "freeze-dmep-kit",
+     "cells": {
+      "type": "Freeze kit (foam applicators)",
+      "active": "Dimethyl ether and propane (freezing agent)",
+      "brand": "Compound W Freeze Off (also sold as a Plantar Kit)",
+      "often": {
+       "v": 0.5,
+       "t": "One treatment; repeat only if the wart is still there 2 weeks later"
+      },
+      "limit": "No more than 3 treatments per wart",
+      "plantar": "Yes, common and plantar<br>Up to 40 seconds on heel or ball, 20 on arch or toes",
+      "age": "Not for children under 4"
+     },
+     "tags": [
+      "plantar",
+      "once"
+     ],
+     "source": {
+      "label": "Compound W Freeze Off leaflet",
+      "url": "https://www.compoundw.com/sites/compoundw/files/2022-03/CPW_FreezeOffInsert.pdf"
+     },
+     "amazon": "freeze wart remover kit plantar"
+    },
+    {
+     "id": "freeze-nitrous-pen",
+     "cells": {
+      "type": "Freeze pen (foam tips)",
+      "active": "Nitrous oxide (freezing agent)",
+      "brand": "Compound W NitroFreeze",
+      "often": {
+       "v": 0.5,
+       "t": "One treatment; repeat only if the wart is still there 2 weeks later"
+      },
+      "limit": "No more than 3 treatments per wart<br>Pen expires 6 weeks after first activation",
+      "plantar": "Yes, common and plantar<br>Up to 40 seconds on heel or ball, 20 on arch or toes",
+      "age": "Adults and children 4 and up"
+     },
+     "tags": [
+      "plantar",
+      "once"
+     ],
+     "source": {
+      "label": "Compound W NitroFreeze leaflet",
+      "url": "https://www.compoundw.com/sites/compoundw/files/2022-03/CPW_NitroFreezeInsert.pdf"
+     },
+     "amazon": "nitrous oxide wart remover pen"
+    },
+    {
+     "id": "sa-40-plantar-pads",
+     "cells": {
+      "type": "Medicated pads",
+      "active": "Salicylic acid 40%",
+      "brand": "Compound W One Step Plantar Foot Pads",
+      "often": {
+       "v": 3.5,
+       "t": "Every 48 hours"
+      },
+      "limit": "Up to 12 weeks",
+      "plantar": "Yes, plantar only",
+      "age": "Not stated on label"
+     },
+     "tags": [
+      "plantar",
+      "once"
+     ],
+     "source": {
+      "label": "Compound W One Step Plantar Foot Pads label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee70ef4e-b58b-4bf7-9852-1ecbf5c828b2"
+     },
+     "amazon": "salicylic acid 40% plantar wart pads"
+    },
+    {
+     "id": "sa-40-plantar-discs",
+     "cells": {
+      "type": "Medicated discs with cushions",
+      "active": "Salicylic acid 40%",
+      "brand": "Dr. Scholl's Clear Away Plantar (Scholl's Wellness Co.)",
+      "often": {
+       "v": 3.5,
+       "t": "Every 48 hours<br>Cut disc to fit; cover with the cushion"
+      },
+      "limit": "Up to 12 weeks",
+      "plantar": "Yes, plantar only",
+      "age": "Not stated on label"
+     },
+     "tags": [
+      "plantar",
+      "once"
+     ],
+     "source": {
+      "label": "Clear Away Plantar label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b727c0cb-7259-4aca-e053-2a95a90a76bc"
+     },
+     "amazon": "plantar wart remover discs with cushions"
+    },
+    {
+     "id": "sa-40-common-discs",
+     "cells": {
+      "type": "Medicated discs with cushions",
+      "active": "Salicylic acid 40%",
+      "brand": "Dr. Scholl's Clear Away, regular (Scholl's Wellness Co.)",
+      "often": {
+       "v": 3.5,
+       "t": "Every 48 hours<br>Cut disc to fit; cover with the cushion"
+      },
+      "limit": "Up to 12 weeks",
+      "plantar": "<strong>No</strong>, common warts only",
+      "age": "Not stated on label"
+     },
+     "tags": [
+      "once"
+     ],
+     "source": {
+      "label": "Clear Away (common warts) label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc9c4996-302e-2ad8-e053-6294a90a5f38"
+     },
+     "amazon": "salicylic acid 40% wart remover discs"
+    },
+    {
+     "id": "sa-40-kids-strips",
+     "cells": {
+      "type": "Medicated strips (kids pack)",
+      "active": "Salicylic acid 40%",
+      "brand": "Compound W for Kids One Step Strips",
+      "often": {
+       "v": 3.5,
+       "t": "Every 48 hours"
+      },
+      "limit": "Up to 12 weeks",
+      "plantar": "Yes, common and plantar",
+      "age": "Adults and children 3 and up; under 3, ask a doctor"
+     },
+     "tags": [
+      "plantar",
+      "once"
+     ],
+     "source": {
+      "label": "Compound W for Kids One Step Strips label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5701f643-9ec7-4a65-a808-a65b9a684b3a"
+     },
+     "amazon": "salicylic acid wart remover strips for kids"
+    },
+    {
+     "id": "sa-40-stick",
+     "cells": {
+      "type": "Solid stick",
+      "active": "Salicylic acid 40%",
+      "brand": "WartStick Plantar",
+      "often": {
+       "v": 7,
+       "t": "Once a day<br>Cover with a clean bandage"
+      },
+      "limit": "Up to 12 weeks",
+      "plantar": "Yes, plantar only",
+      "age": "Not stated on label"
+     },
+     "tags": [
+      "plantar",
+      "once"
+     ],
+     "source": {
+      "label": "WartStick Plantar label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe2aa35-d780-4ae8-b230-019ec2e1a5c7"
+     },
+     "amazon": "salicylic acid 40% wart remover stick"
+    },
+    {
+     "id": "sa-17-gel",
+     "cells": {
+      "type": "Gel",
+      "active": "Salicylic acid 17%",
+      "brand": "Compound W Gel",
+      "often": {
+       "v": 14,
+       "t": "Once or twice a day"
+      },
+      "limit": "Up to 12 weeks",
+      "plantar": "Yes, common and plantar",
+      "age": "Not stated on label"
+     },
+     "tags": [
+      "plantar"
+     ],
+     "source": {
+      "label": "Compound W Gel label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b25a21a-d843-49f7-a2cc-11958fd66ac4"
+     },
+     "amazon": "salicylic acid 17% gel wart remover"
+    },
+    {
+     "id": "sa-17-liquid",
+     "cells": {
+      "type": "Liquid",
+      "active": "Salicylic acid 17%",
+      "brand": "Compound W Maximum Strength Fast Acting Liquid",
+      "often": {
+       "v": 14,
+       "t": "Once or twice a day"
+      },
+      "limit": "Up to 12 weeks",
+      "plantar": "Yes, common and plantar",
+      "age": "Not stated on label"
+     },
+     "tags": [
+      "plantar"
+     ],
+     "source": {
+      "label": "Compound W Fast Acting Liquid label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70ca420d-b491-4f47-a994-374769619352"
+     },
+     "amazon": "salicylic acid 17% liquid wart remover"
+    }
+   ],
+   "filters": {
+    "label": "Show me",
+    "mode": "all",
+    "chips": [
+     {
+      "tag": "plantar",
+      "label": "Labeled for plantar warts"
+     },
+     {
+      "tag": "once",
+      "label": "Used once a day or less often"
+     },
+     {
+      "tag": "diabetes",
+      "label": "I have diabetes or poor circulation",
+      "stop": "<p><strong>Do not use these products.</strong> Every salicylic acid label and freeze-kit leaflet in this table says not to use it if you have diabetes or poor blood circulation. The AAD also says to talk with a dermatologist first if you have nerve damage in the area. See a doctor or podiatrist about the wart instead.</p>"
+     },
+     {
+      "tag": "face",
+      "label": "Wart on my face or genitals, or a mole",
+      "stop": "<p><strong>Do not use these products there.</strong> The labels say not to use them on moles, birthmarks, warts with hair growing from them, genital warts, or warts on the face or mucous membranes. The freeze-kit leaflets add other thin-skin areas, such as the armpits. See a doctor about these spots.</p>"
+     },
+     {
+      "tag": "pregnant",
+      "label": "I am pregnant or breastfeeding",
+      "stop": "<p><strong>Ask your midwife or doctor first.</strong> Both freeze-kit leaflets say not to use the kits if you are pregnant or breastfeeding. The FDA wart remover monograph has no pregnancy warning for salicylic acid, so ask before you use any wart treatment.</p>"
+     }
+    ]
+   },
+   "sort": "often",
+   "note": "<p>Labels change, so read the Drug Facts or the leaflet on the box you buy and follow it. This table is general information, not medical advice.</p>"
+  }
+ },
+ "body": "<h2>What over-the-counter plantar wart treatments can you buy?</h2>\n<p>You can buy two kinds of over-the-counter plantar wart treatment in the US: salicylic acid wart removers and home freeze kits. Salicylic acid removers are OTC drugs, so every box carries a Drug Facts label. The FDA's wart remover monograph sets their strengths, uses, warnings and directions (FDA monograph M028). Our DailyMed search found no Drug Facts label for freeze kits. Their rules come from the maker's instruction leaflet.</p>\n<p>The monograph allows salicylic acid in three forms (FDA monograph M028, 21 CFR 358.110):</p>\n<ul>\n<li><strong>A plaster</strong> with 12% to 40% salicylic acid. The 40% pads, discs and strips in our table follow the plaster directions.</li>\n<li><strong>A collodion-like liquid</strong> with 5% to 17% salicylic acid. It dries on the skin to a clear film.</li>\n<li><strong>A karaya gum, glycol plaster</strong> with 15% salicylic acid. It goes on at bedtime and stays on for at least 8 hours.</li>\n</ul>\n<p>We compiled this table from the Drug Facts labels on DailyMed (US National Library of Medicine), last checked December 15, 2026. The two freeze-kit rows come from Compound W's instruction leaflets. We read the labels and leaflets. We did not try any of these products ourselves.</p>\n<p>Make sure the spot is a wart before you treat it. Our guide to {{link:corn-vs-callus-vs-plantar-wart|corn vs callus vs plantar wart}} compares the signs. The Compound W Freeze Off leaflet warns that treating a spot that is not a wart can delay the right treatment.</p>\n\n<h2>What does each wart remover label say about how often and how long?</h2>\n<p>Every salicylic acid label in our table allows use for up to 12 weeks, but how often you apply it depends on the form.</p>\n{{figure:diagram}}\n<ul>\n<li><strong>17% liquids and gels:</strong> once or twice a day (Compound W liquid and gel labels).</li>\n<li><strong>40% pads, discs and strips:</strong> every 48 hours (Compound W and Clear Away labels).</li>\n<li><strong>40% stick:</strong> once a day, then cover the wart with a clean bandage (WartStick Plantar label).</li>\n<li><strong>Freeze kits:</strong> one treatment. Treat again only if the wart is still there 2 weeks later, and no more than 3 times in total per wart (Compound W Freeze Off and NitroFreeze leaflets).</li>\n</ul>\n<p>The plaster and liquid labels match the FDA monograph on how often to apply and on the 12-week limit (FDA monograph M028). The 40% stick is the exception. The monograph names only a plaster, a collodion-like liquid and the 15% karaya plaster, and a solid stick is none of these. The stick's DailyMed listing still cites monograph M028, and its label says to apply it daily. Our table shows what the label says.</p>\n<p>The \"How often\" column sorts by the most applications a label allows in one week. That number is our arithmetic from the label wording: 14 for twice a day, 7 for once a day, 3.5 for every 48 hours and 0.5 for one freeze every 2 weeks.</p>\n\n<h2>Which over-the-counter wart removers are labeled for plantar warts?</h2>\n<p>Eight of the 9 products in our table are labeled for plantar warts. The exception is the regular Dr. Scholl's Clear Away disc, whose label lists common warts only.</p>\n<ul>\n<li><strong>Plantar warts only:</strong> Compound W One Step Plantar Foot Pads, Clear Away Plantar and WartStick Plantar.</li>\n<li><strong>Common and plantar warts:</strong> Compound W Maximum Strength Fast Acting Liquid, Compound W gel, Compound W for Kids One Step Strips and both freeze kits.</li>\n<li><strong>Common warts only:</strong> the regular Clear Away discs.</li>\n</ul>\n<p>The labels describe a plantar wart in the words of the FDA monograph. It sits only on the bottom of the foot, it is tender, and it interrupts the footprint pattern (FDA monograph M028).</p>\n<p>The same strength does not mean the same use. The regular and the plantar Clear Away discs both hold 40% salicylic acid, and both are changed every 48 hours. Only the plantar label lists plantar warts, so check the Uses line on the box before you buy.</p>\n\n<h2>How do you use a salicylic acid wart remover the right way?</h2>\n<p>Use it exactly as the Drug Facts directions say. The steps below follow the labels in our table, with two tips from the American Academy of Dermatology (AAD).</p>\n<ol>\n<li><strong>Wash the area.</strong> The labels allow an optional 5-minute soak in warm water first.</li>\n<li><strong>Dry it thoroughly.</strong> The labels list this step before you apply anything.</li>\n<li><strong>Smooth the wart only with its own file.</strong> The AAD says to sand it gently with an emery board or pumice stone that you do not use anywhere else on your body. Keep it apart from the stone in our guide on {{link:how-to-use-a-pumice-stone|how to use a pumice stone}} for calluses.</li>\n<li><strong>Apply it to the wart only.</strong> Put on liquids and gels one drop at a time. Peel a pad from the center of its backing. Cut a disc to fit if needed and cover it with the enclosed cushion. Spread a thin layer of the stick, keep it off the skin around the wart, and cover it with a clean bandage.</li>\n<li><strong>Repeat on the label schedule.</strong> That is once or twice a day for liquids and gels, once a day for the stick, and every 48 hours for pads, discs and strips.</li>\n<li><strong>Stop when the wart is gone, or at 12 weeks.</strong> No salicylic acid label in our table allows more than 12 weeks.</li>\n<li><strong>Stop and ask a doctor if discomfort persists.</strong> The labels say this. The AAD adds that pain, bleeding or blisters mean you should stop and see a dermatologist.</li>\n</ol>\n<p>Liquid and gel removers are flammable. Their labels say to keep them capped and away from heat, and to avoid breathing the vapors (Compound W liquid and gel labels).</p>\n<p>Cushioning can make a plantar wart less sore while you treat it. Cleveland Clinic suggests shoe inserts with a hole cut around the wart, and doughnut-shaped pads, to take pressure off it.</p>\n{{product:powerstep-pinnacle|A full-length insole with dual-layer foam cushioning and a semi-rigid arch shell (maker specs). It adds cushioning under the heel and the ball of the foot while a wart is treated. It does not treat the wart.}}\n\n<h2>How do freeze kits for plantar warts compare with salicylic acid?</h2>\n<p>A freeze kit treats the wart in one short session that you may repeat twice, while a salicylic acid remover is applied again and again for up to 12 weeks. The table compares what the labels and leaflets in our dataset say.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">What the label says</th><th scope=\"col\">Salicylic acid remover</th><th scope=\"col\">Freeze kit</th></tr></thead><tbody><tr><td>Active part</td><td>Salicylic acid: 17% liquids and gels; 40% pads, discs, strips and stick</td><td>Dimethyl ether and propane (Freeze Off) or nitrous oxide (NitroFreeze)</td></tr><tr><td>How often</td><td>Once or twice a day, once a day, or every 48 hours</td><td>Once; again only if the wart is still there 2 weeks later</td></tr><tr><td>Limit</td><td>Up to 12 weeks</td><td>No more than 3 treatments per wart</td></tr><tr><td>Plantar wart prep</td><td>Optional 5-minute warm soak</td><td>5-minute warm soak, then file the wart</td></tr><tr><td>Hold time on the sole</td><td>Not applicable</td><td>Up to 40 seconds on the heel or ball; up to 20 seconds on the arch or toes</td></tr><tr><td>Age</td><td>Ages 3 and up on the kids strips; not stated on the others</td><td>Not for children under 4</td></tr><tr><td>Extra warnings</td><td>Liquids and gels are flammable</td><td>Extremely flammable; do not use if pregnant or breastfeeding</td></tr><tr><td>Diabetes or poor circulation</td><td>Do not use</td><td>Do not use</td></tr></tbody></table></div>\n<p>The Freeze Off leaflet says the frozen skin falls off after about 10 to 14 days. It says aching after a plantar wart treatment may last 24 hours, and to talk to a doctor if it lasts longer. Both Compound W leaflets say to treat warts that are closer than 1 inch apart one at a time, 2 weeks apart.</p>\n<p>The two kits differ in what comes in the box. Freeze Off includes 8 single-use foam applicators (Freeze Off leaflet). The NitroFreeze pen holds 7.5 grams of nitrous oxide and 6 foam tips, and it expires 6 weeks after first activation (NitroFreeze leaflet).</p>\n<p>The AAD says home freezing products are not the same as the freezing a dermatologist does. It adds that they may still help a small wart if you follow the package directions.</p>\n\n<h2>Does over-the-counter treatment work on plantar warts?</h2>\n<p>Salicylic acid has the most consistent evidence for warts, but its benefit is modest, and it looks smaller on the feet than on the hands (Cochrane review, 2012).</p>\n<ul>\n<li><strong>Cochrane review (2012).</strong> The review covered 85 randomized trials with 8,815 participants. Salicylic acid cleared more warts than a placebo at all sites (risk ratio 1.56). The effect was smaller for foot warts (risk ratio 1.29) than for hand warts (risk ratio 2.67). Cryotherapy was not significantly better than a placebo or than salicylic acid overall.</li>\n<li><strong>EVerT trial (BMJ, 2011).</strong> This trial in the UK and Ireland enrolled 240 people aged 12 and over with a plantar wart. One group applied 50% salicylic acid (Verrugon) at home every day for up to 8 weeks. The other group had liquid nitrogen freezing from a health professional, up to 4 times, 2 to 3 weeks apart. At 12 weeks, all plantar warts had cleared in 14% of each group: 17 of 119 with salicylic acid and 15 of 110 with freezing. At 6 months, 31% with salicylic acid and 34% with freezing reported clearance, with no clear difference.</li>\n<li><strong>Home freeze devices (Dermatology and Therapy, 2017).</strong> In this trial, dermatologists applied three home-use freeze products to common and plantar warts. After up to 3 treatments, a nitrous oxide device, sold in the US as Compound W Nitro-Freeze according to the study, cured 70.7% of people (41 of 58). A dimethyl ether and propane device (Wartner) cured 46.2% (18 of 39). The maker of the nitrous oxide device funded the study, and the authors note that home use may give lower cure rates.</li>\n</ul>\n<p>Three limits apply to these results. The 50% salicylic acid in EVerT is stronger than any US OTC wart remover, which tops out at 40% (FDA monograph M028). The EVerT freezing was liquid nitrogen given by health professionals, not a home kit. The 2017 study did not include Compound W Freeze Off. For what a dermatologist or podiatrist can do when home treatment fails, see our guide on {{link:how-to-get-rid-of-plantar-warts|how to get rid of a plantar wart}}.</p>\n\n<h2>How did we build this table?</h2>\n<p>We built the table by reading one US label per product type and recording what each label states, with nothing filled in from memory.</p>\n<ul>\n<li><strong>Sources.</strong> Seven rows come from Drug Facts labels on DailyMed (US National Library of Medicine), last checked December 15, 2026. The two freeze-kit rows come from Compound W's instruction leaflets on compoundw.com. Each row links to the page we read.</li>\n<li><strong>What we recorded.</strong> The active ingredient and strength, the Uses line, how often and for how long, any age line, and the \"Do not use\" warnings.</li>\n<li><strong>Brand labels.</strong> We used a brand label for each product type. We also read the Compound W One Step Pads and Clear Away liquid labels. Their strengths and directions match rows already in the table.</li>\n<li><strong>Cross-check.</strong> We compared each label with FDA monograph M028 and 21 CFR 358.110 and 358.150. Where they differ, as with the 40% stick, the table shows the label.</li>\n<li><strong>Left out.</strong> The monograph allows a 15% karaya gum plaster, but we found no current label for one on DailyMed. Dr. Scholl's freeze products are not in the table, because the maker's pages did not load for us and we chose not to guess.</li>\n<li><strong>Reading the columns.</strong> \"Not stated on label\" means the Drug Facts give no age line beyond \"keep out of reach of children.\" \"How often\" sorts by the most applications a week (our arithmetic).</li>\n</ul>\n<p>Labels change. Read the Drug Facts or the leaflet on the box you buy, and follow it over this table.</p>\n\n<h2>When should you see a doctor instead of treating a plantar wart yourself?</h2>\n<p>See a doctor or podiatrist before you use any OTC wart remover if one of the label warnings applies to you, or if you are not sure the spot is a wart.</p>\n<ul>\n<li><strong>Diabetes or poor blood circulation.</strong> Every label and leaflet in our table says not to use the product. The AAD also says to talk with a dermatologist first if you have nerve damage (neuropathy) in the area. Read more about {{link:poor-circulation-in-feet|poor circulation in feet}}.</li>\n<li><strong>Irritated, infected or red skin.</strong> The labels rule out these areas.</li>\n<li><strong>Moles, birthmarks, warts with hair growing from them, and warts on the face, genitals or mucous membranes.</strong> The labels rule these out too.</li>\n<li><strong>A weakened immune system,</strong> for example from cancer, HIV or an organ transplant (AAD).</li>\n<li><strong>A wart that changes, hurts, itches, burns or bleeds</strong> (AAD).</li>\n<li><strong>Discomfort that persists</strong> with salicylic acid (labels), or aching that lasts beyond 24 hours after freezing a plantar wart (Freeze Off leaflet).</li>\n<li><strong>No improvement</strong> after 3 freeze treatments (Compound W leaflets), or a wart that home treatment has not cleared (AAD).</li>\n<li><strong>A child's wart.</strong> The kids strips label says to ask a doctor for children under 3, and the freeze leaflets say not to use the kits under age 4. See a pediatrician or podiatrist.</li>\n<li><strong>Pregnancy or breastfeeding.</strong> Both freeze leaflets say not to use the kits. Ask your midwife or doctor before you use any wart treatment.</li>\n</ul>\n<p>Do not pick or scratch a treated wart, because the Freeze Off leaflet warns that this may lead to infection. Our guide answers {{link:do-plantar-warts-have-roots|do plantar warts have roots}}, and explains why you should not pull one out. For more corn, callus and wart guides, browse <a href=\"/callus-removers-and-tools/\">callus removers and tools</a>.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/over-the-counter-plantar-wart-treatment-diagram.webp",
+   "alt": "Bar chart of the most applications a week that each over-the-counter plantar wart product label allows: 14 for 17% salicylic acid liquids and gels, 7 for the 40% stick, 3.5 for 40% pads, discs and strips, and 0.5 for freeze kits",
+   "caption": "Figure 1: How often each label has you apply it, as the most applications a week (our arithmetic from the label directions). Sources: DailyMed Drug Facts labels, Compound W instruction leaflets.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/over-the-counter-plantar-wart-treatment-infographic.webp",
+   "alt": "Infographic: over-the-counter plantar wart treatment, label by label. In the EVerT trial, 14% of people were clear of plantar warts at 12 weeks with home 50% salicylic acid or clinic freezing. All 7 salicylic acid labels allow up to 12 weeks, at up to 40% strength, and 8 of 9 products are labeled for plantar warts. Label steps: wash, dry, file with a separate emery board, apply to the wart only, repeat on schedule, stop at 12 weeks. Freeze kits: soak and file, hold up to 40 seconds on the heel or ball and 20 on the arch or toes, repeat after 2 weeks, at most 3 treatments, not under age 4 or in pregnancy. Every label says do not use with diabetes or poor circulation.",
+   "caption": "Infographic: over-the-counter plantar wart treatment at a glance. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 4291
+  }
+ },
+ "rail": [
+  "powerstep-pinnacle"
+ ],
+ "related": [
+  "how-to-get-rid-of-plantar-warts",
+  "do-plantar-warts-have-roots",
+  "corn-vs-callus-vs-plantar-wart",
+  "best-electric-callus-removers"
+ ],
+ "faqs": [
+  {
+   "q": "What is the best over-the-counter treatment for plantar warts?",
+   "a": "No single product is best, but salicylic acid has the most consistent evidence. A 2012 Cochrane review found it cleared more warts than a placebo, with a smaller effect on feet than on hands. Pick a product whose label lists plantar warts, and use it as directed for up to 12 weeks."
+  },
+  {
+   "q": "Does Dr. Scholl's wart remover work on plantar warts?",
+   "a": "Only the plantar version is labeled for them. The Clear Away Plantar label lists plantar warts, while the regular Clear Away discs list common warts only. Both contain 40% salicylic acid and are changed every 48 hours, according to their DailyMed labels."
+  },
+  {
+   "q": "Is a freeze wart remover better than salicylic acid for plantar warts?",
+   "a": "Not clearly. In the EVerT trial, clinic freezing with liquid nitrogen and daily 50% salicylic acid each cleared all plantar warts in 14% of people at 12 weeks. The AAD says home freezing products are not the same as the freezing a dermatologist does, and the Compound W kits allow at most 3 treatments per wart."
+  },
+  {
+   "q": "How long can you use salicylic acid on a plantar wart?",
+   "a": "Up to 12 weeks. Every salicylic acid wart remover label in our table sets that limit, and so does the FDA monograph. Stop sooner if the wart is gone, and ask a doctor if discomfort persists."
+  },
+  {
+   "q": "Can kids use over-the-counter wart removers?",
+   "a": "Some labels allow it from a set age. The Compound W for Kids strips label covers ages 3 and up, and both Compound W freeze-kit leaflets say not to use the kits under age 4. Most other labels we read state no age, so ask a pediatrician or podiatrist about a child's wart."
+  },
+  {
+   "q": "Can you use a wart remover if you have diabetes?",
+   "a": "No. Every label and leaflet in our table says not to use the product if you have diabetes or poor blood circulation. See a doctor or podiatrist about the wart instead."
+  }
+ ],
+ "sources": [
+  {
+   "title": "DailyMed (NLM): Compound W Maximum Strength Fast Acting Liquid, Drug Facts label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70ca420d-b491-4f47-a994-374769619352"
+  },
+  {
+   "title": "DailyMed (NLM): Compound W gel, Drug Facts label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b25a21a-d843-49f7-a2cc-11958fd66ac4"
+  },
+  {
+   "title": "DailyMed (NLM): Compound W One Step Plantar Foot Pads, Drug Facts label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee70ef4e-b58b-4bf7-9852-1ecbf5c828b2"
+  },
+  {
+   "title": "DailyMed (NLM): Compound W One Step Pads, Drug Facts label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=47464116-cc21-46ef-b8cf-81e9f5a88436"
+  },
+  {
+   "title": "DailyMed (NLM): Clear Away Plantar Wart Remover discs (Scholl's Wellness Company), Drug Facts label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b727c0cb-7259-4aca-e053-2a95a90a76bc"
+  },
+  {
+   "title": "DailyMed (NLM): Clear Away Wart Remover discs (Scholl's Wellness Company), Drug Facts label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc9c4996-302e-2ad8-e053-6294a90a5f38"
+  },
+  {
+   "title": "DailyMed (NLM): Clear Away Liquid Wart Remover (Scholl's Wellness Company), Drug Facts label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b7285951-65cb-0ca4-e053-2a95a90a44af"
+  },
+  {
+   "title": "DailyMed (NLM): Compound W for Kids One Step Strips, Drug Facts label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5701f643-9ec7-4a65-a808-a65b9a684b3a"
+  },
+  {
+   "title": "DailyMed (NLM): WartStick Plantar, Drug Facts label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe2aa35-d780-4ae8-b230-019ec2e1a5c7"
+  },
+  {
+   "title": "Compound W: Freeze Off Wart Remover information leaflet",
+   "url": "https://www.compoundw.com/sites/compoundw/files/2022-03/CPW_FreezeOffInsert.pdf"
+  },
+  {
+   "title": "Compound W: NitroFreeze information leaflet",
+   "url": "https://www.compoundw.com/sites/compoundw/files/2022-03/CPW_NitroFreezeInsert.pdf"
+  },
+  {
+   "title": "Compound W: Freeze Off Plantar Wart Removal Kit",
+   "url": "https://www.compoundw.com/products/compound-w-freeze-off-plantar-wart-removal-kit"
+  },
+  {
+   "title": "Target: Dr. Scholl's Clear Away Plantar Wart Remover listing",
+   "url": "https://www.target.com/p/dr-scholl-39-s-clear-away-plantar-wart-remover-hydrogel-12ct/-/A-93209679"
+  },
+  {
+   "title": "FDA: OTC Monograph M028, Wart Remover Drug Products for OTC Human Use (final order)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/Order/Final%20Administrative%20Order%20OTC000010_M028-Wart%20Remover%20Drug%20Products%20for%20OTC%20Human%20Use.pdf"
+  },
+  {
+   "title": "eCFR 21 CFR 358.110: Wart remover active ingredients",
+   "url": "https://www.law.cornell.edu/cfr/text/21/358.110"
+  },
+  {
+   "title": "eCFR 21 CFR 358.150: Labeling of wart remover drug products",
+   "url": "https://www.law.cornell.edu/cfr/text/21/358.150"
+  },
+  {
+   "title": "Cochrane Database of Systematic Reviews (2012): Topical treatments for cutaneous warts",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22972052/"
+  },
+  {
+   "title": "BMJ (2011): Cryotherapy versus salicylic acid for the treatment of plantar warts (EVerT)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3109952/"
+  },
+  {
+   "title": "Dermatology and Therapy (2017): Efficacy and safety of three cryotherapy devices for wart treatment",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6002322/"
+  },
+  {
+   "title": "American Academy of Dermatology: Warts, dermatologists' tips for at-home treatment",
+   "url": "https://www.aad.org/public/diseases/a-z/warts-self-care"
+  },
+  {
+   "title": "Cleveland Clinic: Plantar Warts",
+   "url": "https://my.clevelandclinic.org/health/diseases/24899-plantar-warts"
+  }
+ ],
+ "about": "We compiled this table from the Drug Facts labels on DailyMed (US National Library of Medicine), last checked December 15, 2026, plus Compound W's instruction leaflets for the freeze kits. The text also summarizes the FDA wart remover monograph, a Cochrane review, the EVerT trial, and guidance from the American Academy of Dermatology and Cleveland Clinic. We did not test these products ourselves. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>."
+}

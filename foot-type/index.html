@@ -33,7 +33,7 @@
 <meta property="article:modified_time" content="2026-12-12T13:35:00+00:00">
 <meta property="article:section" content="Orthotics and Insoles">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="stylesheet" href="/assets/bf.css?v=4">
+<link rel="stylesheet" href="/assets/bf.css?v=5">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
@@ -521,6 +521,60 @@ document.getElementById('navToggle').addEventListener('click', function() {
       root.classList.toggle('stop', stop);
     }
     root.addEventListener('input', upd); root.addEventListener('change', upd); upd();
+  });
+  document.querySelectorAll('.bf-dt').forEach(function(root){
+    root.classList.add('js');
+    var tbody = root.querySelector('tbody'), rows = Array.prototype.slice.call(tbody.rows), total = rows.length;
+    var chips = root.querySelectorAll('.bf-dt-chip'), stops = root.querySelectorAll('.bf-dt-stop');
+    var count = root.querySelector('.bf-dt-count'), empty = root.querySelector('.bf-dt-empty');
+    function pressed(c){ return c.getAttribute('aria-pressed') === 'true'; }
+    function apply(){
+      var on = [], stop = false, n = 0;
+      chips.forEach(function(c){ if (pressed(c)) { if (c.dataset.stop) stop = true; else on.push(c.dataset.tag); } });
+      stops.forEach(function(s){ var c = root.querySelector('.bf-dt-chip[data-tag="' + s.dataset.tag + '"]'); s.hidden = !(c && pressed(c)); });
+      rows.forEach(function(r){
+        var t = r.dataset.tags.split(' '), ok = on.every(function(x){ return t.indexOf(x) > -1; });
+        r.hidden = !ok; if (ok) n++;
+      });
+      root.classList.toggle('stop', stop);
+      empty.hidden = n > 0;
+      count.textContent = n === total ? 'Showing all ' + total + ' rows' : 'Showing ' + n + ' of ' + total + ' rows';
+    }
+    chips.forEach(function(c){ c.addEventListener('click', function(){ c.setAttribute('aria-pressed', pressed(c) ? 'false' : 'true'); apply(); }); });
+    root.querySelectorAll('th[data-sort]').forEach(function(th){
+      th.querySelector('button').addEventListener('click', function(){
+        var col = +th.dataset.col, num = th.dataset.sort === 'num';
+        var dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+        root.querySelectorAll('th[data-sort]').forEach(function(h){ h.removeAttribute('aria-sort'); });
+        th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+        function key(r){ var c = r.cells[col]; return num ? parseFloat(c.dataset.v) : c.textContent.trim().toLowerCase(); }
+        rows.sort(function(a, b){
+          var x = key(a), y = key(b);
+          if (num) { var nx = isNaN(x), ny = isNaN(y); if (nx || ny) return (nx - ny) || (a.dataset.i - b.dataset.i); }
+          return ((x > y) - (x < y)) * dir || (a.dataset.i - b.dataset.i);
+        });
+        rows.forEach(function(r){ tbody.appendChild(r); });
+      });
+    });
+    var csv = root.querySelector('.bf-dt-csv');
+    if (csv) csv.addEventListener('click', function(){
+      function q(s){ return '"' + String(s).replace(/\s+/g, ' ').trim().replace(/"/g, '""') + '"'; }
+      var keep = Array.prototype.map.call(root.querySelectorAll('thead th'), function(th){ return !th.classList.contains('bf-dt-shop'); });
+      var lines = [Array.prototype.filter.call(root.querySelectorAll('thead th'), function(th, i){ return keep[i]; }).map(function(th){ return q(th.innerText); }).join(',')];
+      Array.prototype.slice.call(tbody.rows).forEach(function(r){
+        lines.push(Array.prototype.filter.call(r.cells, function(c, i){ return keep[i]; }).map(function(c){
+          var a = c.classList.contains('bf-dt-src') && c.querySelector('a'); return q(a ? a.href : c.innerText);
+        }).join(','));
+      });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([lines.join('\r\n')], {type: 'text/csv'}));
+      a.download = root.dataset.file + '.csv'; document.body.appendChild(a); a.click(); a.remove();
+    });
+    var wrap = root.querySelector('.bf-dt-wrap'), hint = root.querySelector('.bf-dt-hint');
+    function fit(){ hint.hidden = wrap.scrollWidth <= wrap.clientWidth + 2; }
+    window.addEventListener('resize', fit);
+    stops.forEach(function(s){ s.hidden = true; });
+    apply(); fit();
   });
 })();
 </script>

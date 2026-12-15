@@ -1,0 +1,88 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/over-the-counter-plantar-wart-treatment-infographic.webp",
+ "slug": "over-the-counter-plantar-wart-treatment",
+ "kicker": "Label dataset",
+ "title": "Over-the-counter plantar wart treatment, label by label",
+ "subtitle": "What 7 US Drug Facts labels and 2 freeze-kit leaflets say about how to use them, for how long, and who should not.",
+ "hero": {
+  "value": "14%",
+  "label": "of people in the EVerT trial were clear of plantar warts at 12 weeks, with home salicylic acid or clinic freezing",
+  "note": "BMJ 2011: 17 of 119 with 50% salicylic acid; 15 of 110 with liquid nitrogen"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "What the 9 labels and leaflets say",
+   "icon": "law",
+   "items": [
+    {"value": "12 wk", "label": "Longest use allowed on each of the 7 salicylic acid labels", "icon": "clock", "tone": "blue"},
+    {"value": "40%", "label": "Highest salicylic acid strength on the labels we read", "icon": "percent", "tone": "cyan"},
+    {"value": "8/9", "label": "Products labeled for plantar warts; one disc lists common warts only", "icon": "check", "tone": "green"},
+    {"value": "3", "label": "Most freeze-kit treatments per wart, at least 2 weeks apart", "icon": "alert", "tone": "amber"}
+   ],
+   "note": "Beauty Feet Now label dataset from DailyMed and Compound W leaflets, checked December 15, 2026 (our count)."
+  },
+  {
+   "type": "steps",
+   "title": "Using a salicylic acid remover, per the labels",
+   "icon": "check",
+   "items": [
+    {"title": "Wash", "text": "Wash the area. A 5-minute warm soak first is optional.", "icon": "drop"},
+    {"title": "Dry", "text": "Dry the area thoroughly before you apply anything.", "icon": "sun"},
+    {"title": "Smooth with its own file", "text": "Use an emery board or pumice you use nowhere else (AAD).", "icon": "tool"},
+    {"title": "Apply to the wart only", "text": "A drop of liquid or gel, a pad, a disc under its cushion, or stick under a bandage.", "icon": "spark"},
+    {"title": "Repeat on schedule", "text": "Liquids and gels 1 to 2 times a day, the stick daily, pads and discs every 48 hours.", "icon": "clock"},
+    {"title": "Stop", "text": "Stop when the wart is gone or at 12 weeks. Ask a doctor if discomfort persists.", "icon": "alert"}
+   ],
+   "note": "Drug Facts labels on DailyMed; filing tip from the American Academy of Dermatology."
+  },
+  {
+   "type": "table",
+   "title": "Freeze kits: what the maker leaflets say",
+   "icon": "thermo",
+   "columns": ["Rule", "Compound W Freeze Off and NitroFreeze"],
+   "rows": [
+    ["Plantar wart prep", "Soak 5 minutes, dry, then file the wart"],
+    ["Heel or ball of the foot", "Hold the tip on for up to 40 seconds"],
+    ["Arch or toes", "Hold the tip on for up to 20 seconds"],
+    ["Repeat", "Only if the wart is still there 2 weeks later"],
+    ["Limit", "No more than 3 treatments per wart"],
+    ["Who should not", "Children under 4; pregnancy or breastfeeding"]
+   ],
+   "note": "Compound W Freeze Off and NitroFreeze instruction leaflets. Both are extremely flammable."
+  },
+  {
+   "type": "compare",
+   "title": "Home treatment or a doctor first?",
+   "icon": "shield",
+   "left": {
+    "title": "Labels allow home use",
+    "icon": "check",
+    "tone": "green",
+    "points": ["You are sure it is a wart", "It is on the sole of the foot", "The skin around it is healthy", "The label's age line fits the user"]
+   },
+   "right": {
+    "title": "See a doctor first",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["Diabetes or poor circulation", "Face, genitals, moles or birthmarks", "A weakened immune system", "A wart that changes or bleeds"]
+   },
+   "note": "Drug Facts labels, Compound W leaflets and the American Academy of Dermatology."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "One warning on every label",
+   "text": "All 7 salicylic acid labels and both freeze-kit leaflets we read say: do not use if you have diabetes or poor blood circulation."
+  }
+ ],
+ "sources": [
+  "DailyMed (US National Library of Medicine): 7 wart remover Drug Facts labels, checked December 15, 2026",
+  "Compound W: Freeze Off and NitroFreeze information leaflets",
+  "FDA: OTC Monograph M028, Wart Remover Drug Products",
+  "Cockayne et al., BMJ 2011: the EVerT trial",
+  "American Academy of Dermatology: Warts, tips for at-home treatment"
+ ]
+}
