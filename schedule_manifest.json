@@ -1365,7 +1365,8 @@
     "macro_context": "Callus Removers and Tools",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2026-12-16T13:58:37Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-16T18:56:55Z"
   },
   {
     "id": 115,
@@ -1376,7 +1377,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2026-12-16T17:22:35Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-16T18:56:55Z"
   },
   {
     "id": 116,
