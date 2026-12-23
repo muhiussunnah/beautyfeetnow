@@ -1617,7 +1617,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Symptom Guide",
     "scheduled_publish_utc": "2026-12-23T13:45:48Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-23T17:16:37Z"
   },
   {
     "id": 136,
