@@ -1689,7 +1689,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "How-To",
     "scheduled_publish_utc": "2026-12-25T13:38:34Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-25T17:45:21Z"
   },
   {
     "id": 142,
@@ -1700,7 +1701,8 @@
     "macro_context": "Foot Creams and Lotions",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2026-12-25T17:10:29Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-25T17:45:21Z"
   },
   {
     "id": 143,
