@@ -1737,7 +1737,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2026-12-26T20:42:34Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-26T20:53:36Z"
   },
   {
     "id": 146,
