@@ -1761,7 +1761,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Symptom Hub",
     "scheduled_publish_utc": "2026-12-27T17:38:23Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-27T19:47:05Z"
   },
   {
     "id": 148,
