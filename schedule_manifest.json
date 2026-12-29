@@ -1833,7 +1833,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Explainer",
     "scheduled_publish_utc": "2026-12-29T13:42:54Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-29T18:00:00Z"
   },
   {
     "id": 154,
@@ -1844,7 +1845,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Symptom Guide",
     "scheduled_publish_utc": "2026-12-29T17:04:45Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-29T18:00:00Z"
   },
   {
     "id": 155,
