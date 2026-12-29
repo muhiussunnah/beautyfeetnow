@@ -1857,7 +1857,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Symptom Guide",
     "scheduled_publish_utc": "2026-12-29T21:31:57Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2026-12-29T23:37:40Z"
   },
   {
     "id": 156,
