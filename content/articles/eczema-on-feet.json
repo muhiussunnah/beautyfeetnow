@@ -1,0 +1,463 @@
+{
+ "slug": "eczema-on-feet",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Eczema on Feet: Is It Eczema, Athlete's Foot or Psoriasis?",
+ "card_title": "Eczema on Feet: Is It Eczema, Athlete's Foot or Psoriasis?",
+ "meta_description": "Eczema on feet, athlete's foot or psoriasis? Match your rash by place, surface and triggers with our checker, and see why steroid cream can backfire.",
+ "category": "foot-creams-and-lotions",
+ "cluster": "skin-conditions",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "rashmatch",
+ "date_published": "2027-01-13T16:26:35+00:00",
+ "date_modified": "2027-01-13T16:26:35+00:00",
+ "answer": "<p><strong>Eczema on feet usually shows as tiny, very itchy blisters on the soles and toe sides, or as a rash where a shoe touches the skin.</strong> Peeling between the toes points to athlete's foot, and thick silvery patches point to psoriasis. Do not use steroid cream until you know which it is. See a doctor for pus, heat or swelling, or if you have diabetes.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Dyshidrotic eczema blisters are about 1 to 2 millimeters wide (Cleveland Clinic).</li><li>Athlete's foot is often uneven or on one foot, while eczema and psoriasis usually affect both (DermNet).</li><li>A flare lasts 2 to 3 weeks (NHS) or 3 to 4 weeks (AAD).</li><li>Steroid cream can hide a fungal rash while it spreads (DermNet).</li><li>Chromium salts are in more than 90% of tanned shoe leather samples and can cause an allergy (DermNet).</li></ul>",
+ "tools": {
+  "rashmatch": {
+   "type": "checker",
+   "heading": "Foot rash match: eczema, athlete's foot or psoriasis?",
+   "lead": "Pick where the rash is, what it looks like and what came before it. You get the closest match, the next closest, and the next step for each.",
+   "made_from": "DermNet, NHS, American Academy of Dermatology, Cleveland Clinic, Merck Manual and National Eczema Association pages",
+   "top": 2,
+   "min": 4,
+   "questions": [
+    {
+     "id": "where",
+     "q": "Where is the rash?",
+     "multi": true,
+     "options": [
+      {
+       "id": "toes",
+       "label": "Between the toes, mostly the outer two",
+       "points": {
+        "tinea": 5
+       }
+      },
+      {
+       "id": "soles",
+       "label": "Soles or the sides of the toes",
+       "points": {
+        "dys": 3,
+        "pso": 2,
+        "tinea": 1
+       }
+      },
+      {
+       "id": "moc",
+       "label": "The whole sole and up the sides, like a slipper",
+       "points": {
+        "tinea": 4,
+        "pso": 1
+       }
+      },
+      {
+       "id": "top",
+       "label": "Top of the foot, or only where a shoe or strap touches",
+       "points": {
+        "con": 6
+       }
+      }
+     ]
+    },
+    {
+     "id": "look",
+     "q": "What does it look like?",
+     "multi": true,
+     "options": [
+      {
+       "id": "tiny",
+       "label": "Tiny, deep blisters the size of a pinhead",
+       "points": {
+        "dys": 6,
+        "con": 1,
+        "tinea": 1
+       }
+      },
+      {
+       "id": "big",
+       "label": "Larger blisters on the inner side of the foot",
+       "points": {
+        "tinea": 3,
+        "dys": 1,
+        "con": 1
+       }
+      },
+      {
+       "id": "soggy",
+       "label": "White, soggy or peeling skin",
+       "points": {
+        "tinea": 4
+       }
+      },
+      {
+       "id": "fine",
+       "label": "Dry, powdery scale without blisters",
+       "points": {
+        "tinea": 3,
+        "pso": 1
+       }
+      },
+      {
+       "id": "plaque",
+       "label": "Thick patches with silvery or white scale",
+       "points": {
+        "pso": 7
+       }
+      },
+      {
+       "id": "spots",
+       "label": "Many small brown, yellow or pus-filled spots",
+       "points": {
+        "pso": 6
+       },
+       "stop": "spots"
+      },
+      {
+       "id": "redraw",
+       "label": "Red, swollen, burning or cracked skin",
+       "points": {
+        "con": 3,
+        "dys": 1,
+        "pso": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "q": "One foot or both?",
+     "options": [
+      {
+       "id": "one",
+       "label": "One foot, or one much worse",
+       "points": {
+        "tinea": 3
+       }
+      },
+      {
+       "id": "both",
+       "label": "Both feet, much the same",
+       "points": {
+        "dys": 2,
+        "con": 2,
+        "pso": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "other",
+     "q": "Do you have any of these too?",
+     "multi": true,
+     "options": [
+      {
+       "id": "hands",
+       "label": "The same itchy blisters on my palms or fingers",
+       "points": {
+        "dys": 4
+       }
+      },
+      {
+       "id": "elbow",
+       "label": "Scaly patches on my elbows, knees or scalp",
+       "points": {
+        "pso": 6
+       }
+      },
+      {
+       "id": "pits",
+       "label": "Small pits or dents in the nails",
+       "points": {
+        "pso": 4
+       }
+      },
+      {
+       "id": "nail",
+       "label": "Yellow, thick or crumbly toenails",
+       "points": {
+        "tinea": 3,
+        "pso": 1
+       }
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {}
+      }
+     ]
+    },
+    {
+     "id": "before",
+     "q": "What came before the rash?",
+     "options": [
+      {
+       "id": "shoe",
+       "label": "New shoes, insoles, socks, glue, spray or cream",
+       "points": {
+        "con": 6
+       }
+      },
+      {
+       "id": "sweat",
+       "label": "Hot weather, sweating or stress",
+       "points": {
+        "dys": 3,
+        "tinea": 1
+       }
+      },
+      {
+       "id": "gym",
+       "label": "Pool, gym or shared shower, or someone near me has athlete's foot",
+       "points": {
+        "tinea": 4
+       }
+      },
+      {
+       "id": "nothing",
+       "label": "Nothing that I can think of",
+       "points": {}
+      }
+     ]
+    },
+    {
+     "id": "tried",
+     "q": "What have you tried on it?",
+     "options": [
+      {
+       "id": "notyet",
+       "label": "Nothing yet",
+       "points": {}
+      },
+      {
+       "id": "ster",
+       "label": "Steroid cream: it calmed down, then came back or spread",
+       "points": {
+        "tinea": 7
+       },
+       "stop": "steroid"
+      },
+      {
+       "id": "afyes",
+       "label": "Antifungal cream, and it is getting better",
+       "points": {
+        "tinea": 5
+       }
+      },
+      {
+       "id": "afno",
+       "label": "Antifungal cream for the full course, with no change",
+       "points": {
+        "tinea": -5,
+        "dys": 1,
+        "con": 1,
+        "pso": 2
+       }
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "dys",
+     "title": "Fits dyshidrotic eczema (pompholyx)",
+     "level": "caution",
+     "html": "<p>Tiny, very itchy blisters on the soles, toe sides or palms fit this type of eczema. Flares often last 2 to 4 weeks, then the skin peels.</p><ul><li>Do not pop the blisters. Use a cool compress for 10 to 15 minutes, then a fragrance-free moisturizer (Cleveland Clinic).</li><li>Have a doctor confirm it. Athlete's foot can look the same, and can also set off this eczema.</li></ul>"
+    },
+    {
+     "id": "con",
+     "title": "Fits contact dermatitis from a shoe or product",
+     "level": "caution",
+     "html": "<p>A rash where a shoe, strap, glue or cream touches the skin fits contact dermatitis.</p><ul><li>Stop wearing or using the new item.</li><li>It should clear once the trigger is gone (DermNet).</li><li>If it returns, ask a dermatologist about a patch test, and bring the shoes.</li><li>One foot that is red, hot, swollen and painful can be an infection instead. Get care the same day.</li></ul>"
+    },
+    {
+     "id": "tinea",
+     "title": "Fits athlete's foot",
+     "level": "ok",
+     "html": "<p>Peeling between the toes, powdery scale or a rash that is worse on one foot fits athlete's foot, a fungal infection.</p><ul><li>Use an antifungal, not a steroid. Our {{link:over-the-counter-athletes-foot-treatment|label-by-label athlete's foot treatments}} show the course for each ingredient.</li><li>See a doctor if a full course does not clear it. A quick skin scraping can confirm the fungus.</li></ul>"
+    },
+    {
+     "id": "pso",
+     "title": "Fits psoriasis",
+     "level": "caution",
+     "html": "<p>Thick, scaly patches, spots on the soles, pitted nails or patches on the elbows and knees fit psoriasis. It is an immune condition, not an infection.</p><ul><li>It needs a doctor's plan. Psoriasis on the feet can be hard to treat, and people may have to try several treatments.</li><li>Tell the doctor about any sore, stiff or swollen joints.</li></ul>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "steroid",
+     "title": "Stop the steroid cream until a doctor has looked",
+     "level": "caution",
+     "html": "<p>Steroid cream can calm a fungal rash while the fungus spreads. DermNet calls this tinea incognito. Ask for a skin scraping a few days after you stop the cream.</p>"
+    },
+    {
+     "id": "spots",
+     "title": "Spots with pus on the soles: see a doctor today",
+     "html": "<p>They can be a type of psoriasis, or an infection. They look alike, so do not treat them on your own. If you have psoriasis and patches on your feet turn yellow-brown and fill with pus, go to the emergency room (NHS).</p>"
+    },
+    {
+     "id": "inf",
+     "label": "Yellow or green pus, a yellow-brown crust, hot swelling or fever",
+     "title": "Signs of infection: get care today",
+     "html": "<p>The NHS lists pus and a yellow-brown crust as signs that eczema blisters are infected. A hot, painful, red foot can be a deeper infection.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes, poor circulation or a weak immune system",
+     "title": "See a clinician before you treat the rash",
+     "html": "<p>Broken skin on the foot can turn serious faster. Do not use steroid, acid or antifungal creams on it until someone has looked.</p>"
+    },
+    {
+     "id": "kid",
+     "label": "This is for a child",
+     "title": "Show a child's foot rash to a pediatrician",
+     "level": "caution",
+     "html": "<p>Shiny, sore, cracked skin on the ball of both feet in a child of 3 to 14 years can be juvenile plantar dermatosis (DermNet), which is linked to sweat and friction. Spots with a fever need a prompt visit.</p>"
+    },
+    {
+     "id": "preg",
+     "label": "I am pregnant or breastfeeding",
+     "title": "Ask your doctor or midwife before any medicated cream",
+     "level": "caution",
+     "html": "<p>That covers steroid and antifungal creams too.</p>"
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "note": "<p>The points behind each match are our own weights, not a diagnosis or a probability. Two of these can be present at once. Only a skin scraping, patch test or biopsy can settle a close call.</p>"
+  }
+ },
+ "body": "<h2>What does eczema on feet look like?</h2>\n<p>Eczema on feet most often looks like tiny, very itchy blisters on the soles and the sides of the toes, or a red, cracked rash where a shoe touches the skin. These are the two types to know:</p>\n<ul>\n<li><strong>Dyshidrotic eczema (pompholyx).</strong> The blisters are about 1 to 2 millimeters wide, like a pinhead (Cleveland Clinic). Some people say they look like tapioca pearls. When they dry, the skin peels and cracks, which is one cause of {{link:peeling-skin-on-feet|peeling skin on the feet}}.</li>\n<li><strong>Contact dermatitis.</strong> The skin reacts to something in a shoe, sock or cream. It can swell, blister, burn or crack.</li>\n</ul>\n<p>On brown or black skin, the blisters may look darker than the skin around them (NHS). Eczema is not contagious. If your rash fits none of this, start with our guide to a {{link:rash-on-feet|rash on the feet}}.</p>\n\n<h2>Is it eczema, athlete's foot or psoriasis on your feet?</h2>\n<p>Look at the spot, the surface and the match between your feet. Eczema and psoriasis usually affect both feet in a similar way, while athlete's foot is often worse on one foot (DermNet).</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Clue</th><th scope=\"col\">Dyshidrotic eczema</th><th scope=\"col\">Contact dermatitis</th><th scope=\"col\">Athlete's foot</th><th scope=\"col\">Psoriasis</th></tr></thead><tbody><tr><td><strong>Where</strong></td><td>Soles, sides of toes, palms</td><td>Top of foot or where the shoe touches; toe webs often spared</td><td>Between toes 4 and 5, or the sole and sides</td><td>Soles, plus elbows, knees or scalp</td></tr><tr><td><strong>Surface</strong></td><td>Tiny, deep blisters</td><td>Red, swollen, sometimes blistered</td><td>Soggy, peeling or powdery scale</td><td>Thick silvery scale, or brown and yellow spots</td></tr><tr><td><strong>One or both feet</strong></td><td>Usually both</td><td>Usually both</td><td>Often one, or uneven</td><td>Usually both</td></tr><tr><td><strong>Nails</strong></td><td>No typical change</td><td>No typical change</td><td>Yellow, lifting, brittle</td><td>Small pits, lifting</td></tr><tr><td><strong>Contagious</strong></td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr><tr><td><strong>Test that settles it</strong></td><td>Scraping to rule out fungus</td><td>Patch test</td><td>Skin scraping</td><td>Exam, sometimes a biopsy</td></tr></tbody></table></div>\n<p>Each type of athlete's foot has its own look. We describe them in {{link:what-does-athletes-foot-look-like|what athlete's foot looks like}}.</p>\n\n<h2>How do you tell dyshidrotic eczema from athlete's foot?</h2>\n<p>Dyshidrotic eczema gives tiny, deep blisters on both soles and often the palms, while athlete's foot usually starts as peeling, soggy skin between the toes. Blisters alone do not settle it, because one form of athlete's foot also blisters, mostly on the inner side of the foot (DermNet).</p>\n<p>They also overlap. Athlete's foot can trigger a dyshidrotic flare (Cleveland Clinic), and the immune system's reaction to the fungus can cause a rash on the hands (Merck Manual). That is why a doctor may scrape the skin even when it looks like eczema.</p>\n<p>Timing helps a little. The NHS says a pompholyx flare usually lasts 2 to 3 weeks. The AAD says 3 to 4 weeks. Athlete's foot tends to stay until it is treated.</p>\n\n<h2>What causes eczema on feet and hands?</h2>\n<p>Doctors do not know the exact cause of eczema on the feet and hands, but genes, sweat, heat, stress and contact with certain materials can set it off.</p>\n<ul>\n<li><strong>Sweat and heat.</strong> Some people flare every spring or summer (AAD). If damp socks are your pattern, see {{link:sweaty-feet|sweaty feet}}.</li>\n<li><strong>Metals.</strong> Nickel and cobalt are known triggers (AAD).</li>\n<li><strong>Shoe leather.</strong> Chromium salts from tanning are in more than 90% of tanned shoe leather samples (DermNet), and some people become allergic to them.</li>\n<li><strong>Shoe rubber and glue.</strong> Rubber chemicals and adhesive resin are common shoe allergens (DermNet).</li>\n<li><strong>A fungal infection.</strong> Treating it can calm the eczema too.</li>\n</ul>\n<p>A shoe allergy can appear after months or years in the same type of shoe. Shoe dermatitis makes up about 10% of people who come for a patch test (DermNet).</p>\n\n<h2>Can steroid cream make a foot rash worse?</h2>\n<p>Yes, if the rash is a fungus. A steroid cream dampens the itch and redness, so the rash looks better, but the fungus keeps spreading. When you stop, the itch comes back stronger. DermNet calls this tinea incognito.</p>\n<p>Steroid cream is a standard treatment for eczema, so the cream is not the problem. The wrong match is. Do not put it on a rash that no one has identified, above all one that peels between the toes or is worse on one foot.</p>\n\n<h2>How do you treat eczema on feet at home?</h2>\n<p>You treat mild eczema on feet at home by removing the trigger, calming the itch and keeping the skin barrier moist. These steps are safe to start while you wait for a visit:</p>\n<ol>\n<li><strong>Stop anything new.</strong> Put aside new shoes, insoles, sprays and creams.</li>\n<li><strong>Wash gently.</strong> Use warm water and a mild, fragrance-free cleanser, then pat dry, also between the toes.</li>\n<li><strong>Cool the itch.</strong> A cool compress for 10 to 15 minutes helps (Cleveland Clinic).</li>\n<li><strong>Leave blisters closed.</strong> Cover open ones with gauze and change it daily.</li>\n<li><strong>Moisturize often.</strong> Pick a plain, fragrance-free cream. Skip acid, peel and high-urea creams until the skin is whole, because urea and salicylic acid can sting on broken skin (bpac NZ).</li>\n<li><strong>Change your footwear.</strong> The NHS suggests cotton or silk socks and leather shoes over plastic or rubber. If leather is your trigger, ask about chrome-free or vegetable-tanned shoes.</li>\n</ol>\n<p>A pharmacist can suggest a low-strength hydrocortisone cream if you already know it is eczema. Stronger creams, light treatment and other medicines are your doctor's decision. If the itch is the main problem and you see no rash, read {{link:itchy-feet|itchy feet}}.</p>\n{{shop}}\n\n<h2>When should you see a doctor about eczema on your feet?</h2>\n<p>See a doctor if you are not sure what the rash is, if it keeps you from walking or sleeping, or if it does not improve after the trigger is gone. Go the same day for:</p>\n<ul>\n<li>yellow or green pus, a yellow-brown crust, or a hot, swollen, painful foot</li>\n<li>a fever with the rash</li>\n<li>any broken skin if you have diabetes, poor circulation or a weak immune system</li>\n</ul>\n<p>Go to the emergency room if you have psoriasis and patches on your feet turn yellow-brown and fill with pus (NHS).</p>\n<p>Ask for a skin scraping if an antifungal failed, and for a patch test if the rash follows the shape of your shoe. Sore or swollen joints with a scaly rash need a check for psoriatic arthritis.</p>\n<h3>How we built this check</h3>\n<p>We listed the signs that these sources give for each condition and gave more points to the signs that separate them, such as toe webs, silvery scale or the outline of a strap. We did not include rarer causes, such as scabies or hand, foot and mouth disease. Find creams and more skin guides in the <a href=\"/foot-creams-and-lotions/\">foot creams and lotions</a> hub.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/eczema-on-feet-diagram.webp",
+   "alt": "Table that compares dyshidrotic eczema, contact dermatitis, athlete's foot and psoriasis on the feet by place, surface and whether one or both feet are affected",
+   "caption": "Figure 1: Four foot rashes side by side: place, surface, and one foot or both. Sources: DermNet, NHS, AAD, Cleveland Clinic, Medical News Today.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/eczema-on-feet-infographic.webp",
+   "alt": "Infographic on eczema on feet: what in a shoe can cause a rash, why steroid cream can hide a fungus, how long a flare lasts, home care steps, and which test settles each rash",
+   "caption": "Infographic: shoe triggers, the steroid cream trap, home care steps and the tests that settle it. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3219
+  }
+ },
+ "rail": [],
+ "related": [
+  "what-does-athletes-foot-look-like",
+  "rash-on-feet",
+  "itchy-feet",
+  "peeling-skin-on-feet"
+ ],
+ "faqs": [
+  {
+   "q": "Can you get eczema only on your feet?",
+   "a": "Yes. Dyshidrotic eczema can show up on the soles and toes alone, and a shoe allergy can stay on the feet. Many people with the dyshidrotic type also get blisters on the hands."
+  },
+  {
+   "q": "Is eczema on feet contagious?",
+   "a": "No. You cannot catch eczema or pass it on. Athlete's foot can look similar and does spread, so use your own towel and wear sandals in shared showers until you know which one it is."
+  },
+  {
+   "q": "How long does eczema on the feet last?",
+   "a": "A dyshidrotic flare usually lasts 2 to 3 weeks (NHS) or 3 to 4 weeks (AAD). Some people have one flare and others get them for years. Contact dermatitis should clear once you avoid the trigger."
+  },
+  {
+   "q": "Should you pop dyshidrotic eczema blisters?",
+   "a": "No. The skin over the blister protects the layers under it from infection (Cleveland Clinic). Use a cool compress for the itch, and cover blisters that open on their own."
+  },
+  {
+   "q": "Will antifungal cream help eczema on feet?",
+   "a": "Not unless a fungus is part of the problem. If you finish the full course on the label and nothing changes, see a doctor. It may be eczema, a shoe allergy or psoriasis."
+  },
+  {
+   "q": "What shoes are good for eczema on feet?",
+   "a": "Shoes that breathe and do not contain your trigger. The NHS suggests leather over plastic or rubber. If tests show a chromium allergy, look for chrome-free or vegetable-tanned leather instead."
+  }
+ ],
+ "sources": [
+  {
+   "title": "NHS: Pompholyx (dyshidrotic eczema)",
+   "url": "https://www.nhs.uk/conditions/pompholyx/"
+  },
+  {
+   "title": "American Academy of Dermatology: Dyshidrotic eczema overview",
+   "url": "https://www.aad.org/public/diseases/eczema/types/dyshidrotic-eczema"
+  },
+  {
+   "title": "American Academy of Dermatology: Contact dermatitis overview",
+   "url": "https://www.aad.org/public/diseases/eczema/types/contact-dermatitis"
+  },
+  {
+   "title": "Cleveland Clinic: Dyshidrotic Eczema",
+   "url": "https://my.clevelandclinic.org/health/diseases/17728-dyshidrotic-eczema"
+  },
+  {
+   "title": "National Eczema Association: Dyshidrotic eczema",
+   "url": "https://nationaleczema.org/types-of-eczema/dyshidrotic-eczema/"
+  },
+  {
+   "title": "DermNet: Shoe contact dermatitis",
+   "url": "https://dermnetnz.org/topics/shoe-contact-dermatitis"
+  },
+  {
+   "title": "DermNet: Tinea pedis",
+   "url": "https://dermnetnz.org/topics/tinea-pedis"
+  },
+  {
+   "title": "DermNet: Tinea incognito",
+   "url": "https://dermnetnz.org/topics/tinea-incognito"
+  },
+  {
+   "title": "DermNet: Juvenile plantar dermatosis",
+   "url": "https://dermnetnz.org/topics/juvenile-plantar-dermatosis"
+  },
+  {
+   "title": "Merck Manual Professional Version: Tinea Pedis (Athlete's Foot)",
+   "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/tinea-pedis-athlete-s-foot"
+  },
+  {
+   "title": "NHS: Psoriasis",
+   "url": "https://www.nhs.uk/conditions/psoriasis/"
+  },
+  {
+   "title": "Healthline: Psoriasis or Athlete's Foot?",
+   "url": "https://www.healthline.com/health/psoriasis/psoriasis-or-athletes-foot"
+  },
+  {
+   "title": "bpac NZ: Cracked heels (urea and salicylic acid on broken skin)",
+   "url": "https://bpac.org.nz/BPJ/2014/December/cracked-heels.aspx"
+  },
+  {
+   "title": "Medical News Today: Psoriasis on feet",
+   "url": "https://www.medicalnewstoday.com/articles/323663"
+  }
+ ],
+ "about": "This page summarizes published guidance from the NHS, the American Academy of Dermatology, DermNet, Cleveland Clinic, the Merck Manual and the National Eczema Association. The rash checker was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Fragrance-free cream with ceramides",
+    "why": "A plain moisturizer for dry, unbroken skin between flares. Choose \"fragrance-free\", not \"unscented\".",
+    "q": "fragrance free ceramide cream eczema"
+   },
+   {
+    "name": "Soft cotton socks",
+    "why": "The NHS suggests cotton or silk socks over nylon when your feet react easily.",
+    "q": "soft cotton socks sensitive feet"
+   },
+   {
+    "name": "Chrome-free leather shoes",
+    "why": "An option if a patch test shows a chromium allergy.",
+    "q": "chrome free leather shoes"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/skin-conditions.webp",
+ "rail_default": "tools"
+}

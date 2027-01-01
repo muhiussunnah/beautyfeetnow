@@ -1,0 +1,467 @@
+{
+ "slug": "trench-foot",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Trench Foot: Stages, Treatment and a Wet-Feet Risk Check",
+ "card_title": "Trench Foot: Stages, Treatment and a Wet-Feet Risk Check",
+ "meta_description": "Trench foot can start after 10 to 14 hours in wet cold. Use our wet-feet risk check, then see the four stages, first aid steps and warning signs.",
+ "category": "foot-creams-and-lotions",
+ "cluster": "skin-conditions",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "feetcheck",
+ "date_published": "2027-01-06T20:25:12+00:00",
+ "date_modified": "2027-01-06T20:25:12+00:00",
+ "answer": "<p><strong>Trench foot is a nerve, blood vessel and skin injury from hours or days in cold, wet shoes or water above freezing.</strong> The foot goes numb and pale, then blotchy, then red and very painful as it warms. Dry it, warm it slowly and get medical care the same day. Hard, waxy or black skin is an emergency.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Most cases need one to three days of wet cold, but 10 to 14 hours can be enough (Cleveland Clinic).</li><li>It can happen at temperatures as high as 60°F if the feet stay wet (NIOSH, OSHA).</li><li>The painful red stage can last up to 10 weeks in severe cases (Zafren review).</li><li>Warm the feet slowly at room temperature, and never rub them.</li><li>Changing into dry socks at least daily is one of the main ways to prevent it.</li></ul>",
+ "tools": {
+  "feetcheck": {
+   "type": "checker",
+   "heading": "Wet-feet risk check: could this be trench foot?",
+   "lead": "Tell us how long your feet were wet, how cold it was, what you wore and how your feet look now. You get the closest match and what to do next.",
+   "made_from": "a 2021 medical review of trench foot (Zafren), the CDC Yellow Book, NIOSH, OSHA, Cleveland Clinic, the Merck Manual and the NHS",
+   "top": 1,
+   "min": 5,
+   "questions": [
+    {
+     "id": "hours",
+     "q": "How long were your feet wet?",
+     "help": "Count all the time in wet socks, boots or water, even with short breaks.",
+     "options": [
+      {
+       "id": "h0",
+       "label": "Less than 1 hour",
+       "points": {
+        "low": 3,
+        "other": 1,
+        "tf": -40,
+        "warm": -40
+       }
+      },
+      {
+       "id": "h1",
+       "label": "1 to 9 hours",
+       "points": {
+        "low": 1,
+        "risk": 2
+       }
+      },
+      {
+       "id": "h10",
+       "label": "10 to 24 hours",
+       "points": {
+        "risk": 3,
+        "tf": 1,
+        "warm": 1
+       }
+      },
+      {
+       "id": "h24",
+       "label": "More than a day, nonstop or on and off",
+       "points": {
+        "risk": 3,
+        "tf": 2,
+        "warm": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "temp",
+     "q": "How cold was the water, mud or air around your feet?",
+     "options": [
+      {
+       "id": "t0",
+       "label": "Below freezing (under 32°F)",
+       "points": {
+        "risk": 1,
+        "frost": 2,
+        "warm": -40
+       }
+      },
+      {
+       "id": "t1",
+       "label": "Cold (32 to 46°F)",
+       "points": {
+        "risk": 2,
+        "tf": 1,
+        "warm": -40
+       }
+      },
+      {
+       "id": "t2",
+       "label": "Cool (47 to 60°F)",
+       "points": {
+        "risk": 1,
+        "tf": 1
+       }
+      },
+      {
+       "id": "t3",
+       "label": "Warmer than 60°F",
+       "points": {
+        "low": 1,
+        "warm": 3
+       }
+      }
+     ]
+    },
+    {
+     "id": "wear",
+     "q": "What was on your feet?",
+     "options": [
+      {
+       "id": "w0",
+       "label": "Dry socks, changed when they got wet",
+       "points": {
+        "low": 3
+       }
+      },
+      {
+       "id": "w1",
+       "label": "Wet shoes or boots, loose enough to move my toes",
+       "points": {
+        "risk": 1
+       }
+      },
+      {
+       "id": "w2",
+       "label": "Wet, tight boots, or boots I could not take off",
+       "points": {
+        "risk": 2,
+        "tf": 1
+       }
+      },
+      {
+       "id": "w3",
+       "label": "Waterproof boots, but my feet were soaked with sweat or water inside",
+       "points": {
+        "risk": 2,
+        "warm": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "move",
+     "q": "Were you moving or still?",
+     "options": [
+      {
+       "id": "m0",
+       "label": "Walking or working most of the time",
+       "points": {
+        "low": 1
+       }
+      },
+      {
+       "id": "m1",
+       "label": "Mostly standing or sitting still",
+       "points": {
+        "risk": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "now",
+     "q": "How do your feet look and feel now?",
+     "multi": true,
+     "options": [
+      {
+       "id": "ok",
+       "label": "Normal color and normal feeling",
+       "points": {
+        "low": 3,
+        "frost": -10
+       }
+      },
+      {
+       "id": "numb",
+       "label": "Numb for 30 minutes or more, or like blocks of wood",
+       "points": {
+        "tf": 8,
+        "other": 3,
+        "low": -9,
+        "risk": -12
+       },
+       "stop": "seen"
+      },
+      {
+       "id": "pale",
+       "label": "Pale or white, cold and clammy",
+       "points": {
+        "tf": 7,
+        "other": 3,
+        "low": -9,
+        "risk": -12
+       },
+       "stop": "seen"
+      },
+      {
+       "id": "mott",
+       "label": "Blotchy or pale blue after coming in from the cold",
+       "points": {
+        "tf": 8,
+        "other": 3,
+        "low": -9,
+        "risk": -12
+       },
+       "stop": "seen"
+      },
+      {
+       "id": "red",
+       "label": "Red, swollen and very painful after warming up",
+       "points": {
+        "tf": 8,
+        "other": 3,
+        "low": -9,
+        "risk": -12
+       },
+       "stop": "seen"
+      },
+      {
+       "id": "wrink",
+       "label": "Warm, but the soles are white, wrinkled and sore",
+       "points": {
+        "warm": 7,
+        "low": -9
+       }
+      },
+      {
+       "id": "wound",
+       "label": "Blisters, open skin, bleeding or dark patches",
+       "points": {
+        "tf": 6,
+        "warm": 3,
+        "other": 3,
+        "low": -9,
+        "risk": -12
+       },
+       "stop": "wound"
+      },
+      {
+       "id": "hard",
+       "label": "Hard, firm or waxy skin",
+       "points": {
+        "frost": 30,
+        "tf": -40,
+        "low": -9,
+        "risk": -12
+       },
+       "stop": "frost"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "low",
+     "title": "Low risk right now",
+     "level": "ok",
+     "html": "<p>Your answers do not match the long, wet, cold exposure behind trench foot. Still, take off wet socks, pat your feet dry and put on a dry pair.</p><p>Check your feet again in a few hours. Numbness, pale skin, blotches or swelling change the answer.</p>"
+    },
+    {
+     "id": "risk",
+     "title": "Rising risk: get your feet dry now",
+     "level": "caution",
+     "html": "<p>Your feet have had the kind of exposure that leads to trench foot, but you did not report the warning signs.</p><ul><li>Get out of the wet and cold, and take off wet boots and socks.</li><li>Pat your feet dry, do not rub, and let them air-dry.</li><li>Raise them, then put on dry socks and dry, roomy footwear.</li><li>Check color and feeling every few hours. Numb, pale, blotchy, swollen or very painful feet need medical care.</li></ul>"
+    },
+    {
+     "id": "tf",
+     "title": "Fits trench foot: get medical care today",
+     "level": "stop",
+     "html": "<p>Numb, pale, blotchy or painfully red feet after long wet cold fit trench foot. If it was below freezing, it could also be frostbite. Then go to the emergency room now.</p><ul><li>Take off wet boots and socks, and dry the feet gently.</li><li>Let them warm slowly at room temperature, raised above your heart. Do not use a heater, hot water or rubbing.</li><li>Stay off your feet, and have someone drive you to care.</li></ul>"
+    },
+    {
+     "id": "warm",
+     "title": "Fits waterlogged skin (warm-water immersion foot)",
+     "level": "caution",
+     "html": "<p>White, wrinkled, sore soles after long hours in warm, wet shoes fit warm-water immersion foot. It is a different problem from trench foot, which needs cold.</p><ul><li>Take off wet shoes and socks, and let your feet air-dry.</li><li>Rest and keep them dry until the skin looks normal.</li><li>See a clinician if the skin splits, smells, blisters or stays painful.</li></ul>"
+    },
+    {
+     "id": "other",
+     "title": "Not a wet-cold pattern: have it checked today",
+     "level": "stop",
+     "html": "<p>Feet that were wet for less than an hour do not fit trench foot. Numb, pale, blotchy, swollen or broken skin then has another cause, such as a blood flow or nerve problem, or frostbite if it was freezing.</p><p>Contact a clinician today. A foot that suddenly turns cold, pale or blue is an emergency.</p>"
+    },
+    {
+     "id": "frost",
+     "title": "Fits frostbite: this is an emergency",
+     "level": "stop",
+     "html": "<p>Hard, firm or waxy skin after freezing cold fits frostbite, not trench foot. Get emergency care.</p><ul><li>Do not rub the skin or warm it with a heater or heating pad.</li><li>Do not walk on the feet unless you must.</li><li>Wrap them loosely in something dry on the way.</li></ul>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "seen",
+     "title": "Numb, pale, blotchy or swollen, painful feet need care today",
+     "html": "<p>OSHA says to seek medical help as soon as possible for trench foot, keep the feet raised and avoid walking on them, because walking can damage the tissue. The CDC also says to get medical attention right away if you suspect it. If your feet were in freezing cold, go to the emergency room, because numb and swollen skin can be frostbite (NHS).</p>"
+    },
+    {
+     "id": "wound",
+     "title": "Blisters, open skin or dark patches: have them seen today",
+     "html": "<p>Broken skin can become infected. Dark red, purple or black skin can mean gangrene, which the NHS treats as an emergency. Cover the skin loosely with a clean, dry dressing. Do not pop blisters or put cream on them. Blisters after freezing cold are a sign of frostbite and need emergency care (NHS).</p>"
+    },
+    {
+     "id": "frost",
+     "title": "Hard or waxy skin: call 911 or go to the emergency room",
+     "html": "<p>Hard, frozen skin is a sign of frostbite. Do not rub it, and do not use direct heat.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes, poor circulation or numb feet",
+     "title": "Call your clinician now, even if your feet look fine",
+     "html": "<p>Diabetes and artery disease may raise the risk of this injury, and numbness can hide it. Ask for a same-day foot check after long wet exposure.</p>"
+    },
+    {
+     "id": "inf",
+     "label": "Fever, pus or spreading redness",
+     "title": "Possible infection: get care today",
+     "html": "<p>Trench foot can lead to a deep skin infection (cellulitis) and sepsis, according to Cleveland Clinic. Do not wait.</p>"
+    },
+    {
+     "id": "hypo",
+     "label": "Shivering hard, confused or very sleepy",
+     "title": "Possible hypothermia: call 911",
+     "html": "<p>Low body temperature comes first, before the feet. Call 911, move to a warm place, take off wet clothing and warm the body with dry layers (OSHA).</p>"
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "note": "<p>The points behind each answer are our own matching weights, not a medical score. The tool cannot see your feet or check blood flow. The hour and temperature bands follow the sources below.</p>"
+  }
+ },
+ "body": "<h2>What is trench foot?</h2>\n<p>Trench foot is an injury to the nerves, small blood vessels and skin of the feet after hours or days in cold, wet conditions that do not freeze the skin. Doctors also call it immersion foot or nonfreezing cold injury.</p>\n<p>It needs moisture. A 2021 medical review by Dr. Ken Zafren found no evidence that dry cold causes it. Water speeds up the damage because wet feet lose heat 25 times faster than dry feet (OSHA).</p>\n<p>Trench foot is not an infection or a contagious disease. People at risk today include hikers, festival-goers, fish and harbor workers, soldiers, and people without housing (Cleveland Clinic).</p>\n\n<h2>What are the stages and symptoms of trench foot?</h2>\n<p>Trench foot usually moves through four stages: cold exposure, early rewarming, a hot and painful stage, and a long recovery stage. The times below come from the Zafren review. Their length varies a lot from person to person.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">When it happens</th><th scope=\"col\">What you see and feel</th><th scope=\"col\">What to do</th></tr></thead><tbody><tr><td><strong>1. Cold exposure</strong></td><td>While the feet are wet and cold</td><td>Numb, heavy, \"like blocks of wood\"; briefly red, then pale or white; usually no pain</td><td>Get out of the wet, take off boots and socks, dry gently</td></tr><tr><td><strong>2. Early rewarming</strong></td><td>A few hours to several days</td><td>Blotchy, pale blue, still cold and numb; may swell</td><td>Medical care, slow warming, no walking</td></tr><tr><td><strong>3. Hot stage</strong></td><td>Days, or up to 10 weeks in severe cases</td><td>Bright red, swollen, very painful, sore to light touch</td><td>Medical care, rest, feet raised, open to cool room air</td></tr><tr><td><strong>4. Recovery</strong></td><td>Weeks to years, sometimes permanent</td><td>Looks normal; cold-sensitive, painful in the cold, sweaty</td><td>Avoid wet cold; ask about nerve pain treatment</td></tr></tbody></table></div>\n<p>Color changes can be hard to see on brown or black skin. Go by numbness, temperature, swelling and pain. Lasting cold or sweating can have other causes too, which our guides on {{link:why-are-my-feet-always-cold|feet that are always cold}} and {{link:sweaty-feet|sweaty feet}} cover.</p>\n\n<h2>How long does it take to get trench foot?</h2>\n<p>Most cases take one to three days of cold, wet exposure, but trench foot can start in as little as 10 to 14 hours (Cleveland Clinic). The colder the water, the shorter the time.</p>\n<ul>\n<li><strong>In very cold water:</strong> 14 to 22 hours in sea water at 32 to 46°F (0 to 8°C) has caused it (Zafren).</li>\n<li><strong>In milder cold:</strong> it takes days at temperatures up to about 59°F (15°C), according to the same review.</li>\n<li><strong>The upper limit:</strong> NIOSH and OSHA say it can happen at temperatures as high as 60°F if the feet stay wet.</li>\n</ul>\n<p>Being still and not being able to dry your socks and boots are likely the biggest risk factors (Zafren). Tight boots, tiredness, too little food, older age, diabetes and artery disease add to the risk.</p>\n<p>Warm water causes a different problem. Warm-water immersion foot gives painful, white, wrinkled soles. In a study of 30 car wash workers in Brazil, 60% had changes on their feet that matched it.</p>\n\n<h3>How we built this check</h3>\n<p>We turned the exposure times, temperatures and signs in these sources into five questions. Each answer adds points toward one of six results, and every serious sign also opens a warning. The check cannot measure skin temperature, pulse or feeling, and a clinician does all three.</p>\n\n<h2>How is trench foot treated?</h2>\n<p>Trench foot is treated with dry feet, slow rewarming, rest and raising the feet, plus medical care for pain, wounds and infection. Take these steps while you get help:</p>\n<ol>\n<li><strong>Get out of the cold and wet.</strong> Treat hypothermia first. Call 911 for confusion, slurred speech or extreme sleepiness.</li>\n<li><strong>Take off wet boots and socks.</strong> Do it gently, because numb skin is easy to hurt.</li>\n<li><strong>Pat the feet dry.</strong> Rubbing can damage the skin and is never advised (Zafren).</li>\n<li><strong>Let them warm slowly at room temperature.</strong> Rapid warming can cause severe pain and more swelling.</li>\n<li><strong>Raise your feet and stay off them.</strong> Walking can damage the tissue (OSHA).</li>\n<li><strong>See a clinician the same day.</strong> You may need wound care, a tetanus booster or medicine for nerve pain.</li>\n</ol>\n<p><strong>Sources differ on warm soaks.</strong> A CDC public notice says to soak affected feet in warm water for 5 minutes. The CDC Yellow Book, the Merck Manual and the Zafren review advise passive warming at room temperature instead. Ask the clinician before you soak numb feet, because you cannot feel water that is too hot.</p>\n<p>Creams do not treat trench foot. Keep them off blistered, numb or open skin. Once the skin has healed and is only dry, a plain foot cream is fine, as our {{link:dry-feet|dry feet}} guide explains.</p>\n\n<h2>Is it trench foot, frostbite, chilblains or gangrene?</h2>\n<p>Trench foot needs hours or days of wet cold, frostbite needs freezing cold, chilblains are small itchy patches, and gangrene is dying tissue.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Condition</th><th scope=\"col\">What sets it off</th><th scope=\"col\">Skin</th><th scope=\"col\">Feeling</th><th scope=\"col\">How urgent</th></tr></thead><tbody><tr><td><strong>Trench foot</strong></td><td>Wet cold above freezing, for hours to days</td><td>Whole foot pale, then blotchy, then red and swollen</td><td>Numb, then very painful</td><td>Same-day care</td></tr><tr><td><strong>Frostbite</strong></td><td>32°F (0°C) or below (NHS)</td><td>Firm, hard or waxy; blisters within 24 hours are typical</td><td>Cold, numb, stinging</td><td>Emergency</td></tr><tr><td><strong>Chilblains</strong></td><td>Repeated damp cold, from just above freezing to 60°F (OSHA)</td><td>Small red or purple patches, mostly on toes</td><td>Itchy, burning or sore</td><td>Doctor if open or not healing</td></tr><tr><td><strong>Gangrene</strong></td><td>Blocked blood flow, infection or a serious injury (NHS)</td><td>Dark red, purple or black; smelly pus or blood</td><td>Numb or cold, or sudden severe pain</td><td>Emergency</td></tr></tbody></table></div>\n<p>Trench foot rarely causes tissue loss on its own. Gangrene can follow when pressure from tight boots or an infection is added (Zafren). Small, itchy toe patches after a cold day are more likely {{link:chilblains-on-feet|chilblains on the feet}}.</p>\n\n<h2>How do you prevent trench foot, and does foot powder help?</h2>\n<p>You prevent trench foot by keeping your feet dry, changing into dry socks at least once a day and keeping your feet moving. Foot powder is a small extra, not a shield.</p>\n<ul>\n<li><strong>Change wet socks and shoes as soon as you can,</strong> and let your feet air-dry (Cleveland Clinic).</li>\n<li><strong>Skip cotton.</strong> It is very cold when wet. Synthetics do better than wool (Zafren).</li>\n<li><strong>Loosen your boots</strong> and keep your toes moving.</li>\n<li><strong>Use powder, not grease.</strong> The Zafren review lists rubber boots with foot powder, instead of oils, among the steps that worked in World War I. It says grease probably raises the risk.</li>\n<li><strong>Sleep with dry, bare, raised feet</strong> (CDC).</li>\n</ul>\n<p>No one has studied these steps in trials. To compare powder types by ingredient, see our {{link:foot-powder-comparison|foot powder comparison}}.</p>\n{{shop}}\n\n<h2>What was trench foot in World War I?</h2>\n<p>Trench foot in World War I was a mass injury among soldiers who stood for hours or days in cold, flooded trenches. It was first described among Napoleon's troops in Russia in 1812, and the name dates from the First World War (Zafren).</p>\n<p>The British army recorded over 20,000 cases in the winter of 1914/15, according to the Western Front Association. Counts for the whole war run from 74,000 (Western Front Association) to about 75,000 admissions with 41 documented deaths (Microbiology Society).</p>\n<p>Dry socks, foot inspections, waterproof boots and drier trench floors brought the numbers down. It came back in later wars. US forces had 11,000 cases in Europe in November 1944 alone (Zafren).</p>\n\n<h2>When should you see a doctor for trench foot?</h2>\n<p>See a doctor the same day if your feet are numb, pale, blotchy, swollen or very painful after hours in the wet and cold. Get emergency care for any of these:</p>\n<ul>\n<li>Hard, frozen or waxy skin.</li>\n<li>Dark red, purple or black skin, or smelly blisters.</li>\n<li>Fever, pus or redness that spreads.</li>\n<li>Confusion, slurred speech or strong shivering.</li>\n</ul>\n<p>If you have diabetes, {{link:poor-circulation-in-feet|poor circulation in your feet}} or numbness, call your clinician after any long wet exposure, even without symptoms. Children and older adults should be seen early too. More skin guides are in our <a href=\"/foot-creams-and-lotions/\">foot creams and lotions</a> hub.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/trench-foot-diagram.webp",
+   "alt": "Table of the four trench foot stages: cold exposure with numb, pale feet; early rewarming with blotchy, pale blue feet for a few hours to several days; a hot stage with red, swollen, very painful feet for days or up to 10 weeks; and recovery with cold-sensitive feet for weeks to years",
+   "caption": "Figure 1: The four stages of trench foot, how long each lasts and what the foot looks like. Source: Zafren 2021 (nonfreezing cold injury review).",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/trench-foot-infographic.webp",
+   "alt": "Infographic on trench foot: most cases need 1 to 3 days of wet cold, some as little as 10 to 14 hours; trench foot and frostbite compared; five first aid steps; and World War I numbers",
+   "caption": "Infographic: how fast trench foot starts, how it differs from frostbite, and what to do first. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3458
+  }
+ },
+ "rail": [],
+ "related": [
+  "chilblains-on-feet",
+  "sweaty-feet",
+  "blister-on-foot",
+  "why-are-my-feet-always-cold"
+ ],
+ "faqs": [
+  {
+   "q": "Is trench foot contagious?",
+   "a": "No. Trench foot is an injury from cold and wet, not an infection, so you cannot catch it from someone. Blisters or open skin can become infected later, and that needs treatment."
+  },
+  {
+   "q": "What does trench foot look like?",
+   "a": "At first the whole foot is pale or white, cold and clammy. After you come in from the cold it turns blotchy and pale blue, then bright red and swollen. Blisters or dark patches mean the skin is damaged and needs care today. Color changes are harder to see on dark skin."
+  },
+  {
+   "q": "Can trench foot go away on its own?",
+   "a": "Do not count on it. Most people recover fully when it is found and treated early (Cleveland Clinic), so numb, blotchy or painful feet need same-day care. In severe cases the painful stage lasts up to 10 weeks, and cold sensitivity can last for years (Zafren)."
+  },
+  {
+   "q": "Can sweaty feet cause trench foot?",
+   "a": "Yes, in some cases. Cleveland Clinic lists very sweaty feet as a cause, because sweat keeps socks wet inside the boot. Cold is still part of the injury. Change damp socks and let your boots dry between uses."
+  },
+  {
+   "q": "Can you get trench foot in summer or in warm water?",
+   "a": "Not true trench foot, according to the Zafren review, which found no good evidence for it in warm conditions. Long hours in warm, wet shoes can cause warm-water immersion foot instead, with white, wrinkled, sore soles."
+  },
+  {
+   "q": "Should you put your feet in hot water for trench foot?",
+   "a": "No hot water. Numb feet can burn without you feeling it, and fast warming can cause severe pain and swelling. The CDC public notice allows a 5-minute soak in warm water, while the CDC Yellow Book and the Merck Manual advise slow warming at room temperature."
+  }
+ ],
+ "sources": [
+  {
+   "title": "International Journal of Environmental Research and Public Health: Nonfreezing Cold Injury (Trench Foot), Zafren 2021",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8508462/"
+  },
+  {
+   "title": "CDC: Preventing Trench Foot or Immersion Foot",
+   "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/preventing-trench-foot-or-immersion-foot.html"
+  },
+  {
+   "title": "CDC Yellow Book: Heat and Cold Illness in Travelers",
+   "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html"
+  },
+  {
+   "title": "NIOSH: Protecting Yourself from Cold Stress (fast facts card)",
+   "url": "https://www.cdc.gov/niosh/docs/2010-115/pdfs/2010-115.pdf"
+  },
+  {
+   "title": "OSHA: Winter Weather, Cold Stress",
+   "url": "https://www.osha.gov/winter-weather/cold-stress"
+  },
+  {
+   "title": "Cleveland Clinic: Trench Foot",
+   "url": "https://my.clevelandclinic.org/health/diseases/24392-trench-foot"
+  },
+  {
+   "title": "Merck Manual Professional Version: Nonfreezing Tissue Injuries",
+   "url": "https://www.merckmanuals.com/professional/injuries-poisoning/cold-injury/nonfreezing-tissue-injuries"
+  },
+  {
+   "title": "WebMD: Trench Foot",
+   "url": "https://www.webmd.com/a-to-z-guides/trench-foot"
+  },
+  {
+   "title": "NHS: Frostbite",
+   "url": "https://www.nhs.uk/conditions/frostbite/"
+  },
+  {
+   "title": "NHS: Gangrene",
+   "url": "https://www.nhs.uk/conditions/gangrene/"
+  },
+  {
+   "title": "Revista Brasileira de Medicina do Trabalho: Warm-water immersion foot among car wash workers (2017)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7104845/"
+  },
+  {
+   "title": "Western Front Association: Trench Diseases of the First World War",
+   "url": "https://www.westernfrontassociation.com/world-war-i-articles/trench-diseases-of-the-first-world-war/"
+  },
+  {
+   "title": "Microbiology Society: A microbiological cause for trench foot?",
+   "url": "https://microbiologysociety.org/resource/a-microbiological-cause-for-trench-foot.html"
+  }
+ ],
+ "about": "This page summarizes published guidance from the CDC, NIOSH, OSHA, Cleveland Clinic, the Merck Manual and the NHS, and a 2021 medical review of nonfreezing cold injury. The risk check was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Moisture-wicking synthetic liner socks",
+    "why": "A thin layer that moves sweat off the skin. Pack a dry pair for every day out.",
+    "q": "moisture wicking liner socks synthetic"
+   },
+   {
+    "name": "Thick synthetic hiking socks",
+    "why": "The Zafren review prefers synthetics over wool and rules out cotton, which gets very cold when wet.",
+    "q": "thick synthetic hiking socks"
+   },
+   {
+    "name": "Electric boot dryer",
+    "why": "It dries boots between uses, so you do not start the day in wet ones.",
+    "q": "electric boot dryer"
+   },
+   {
+    "name": "Waterproof insulated boots",
+    "why": "NIOSH advises waterproof, insulated boots in cold, wet weather. Leave room to move your toes.",
+    "q": "waterproof insulated boots"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/skin-conditions.webp",
+ "rail_default": "tools"
+}

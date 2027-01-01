@@ -1,0 +1,130 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/chilblains-on-feet-infographic.webp",
+ "slug": "chilblains-on-feet",
+ "kicker": "Chilblains",
+ "title": "Chilblains: how to warm up cold toes the right way",
+ "subtitle": "Itchy red or purple patches after damp cold need slow warmth and dry skin.",
+ "hero": {
+  "value": "24hrs",
+  "label": "Chilblains last longer than this. A color change that fades within hours points to Raynaud's",
+  "note": "DermNet; NHS"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "The chilblain clock",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "Hours",
+     "label": "from the cold to the first itch (NHS)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "1-3 wk",
+     "label": "until most patches clear (Cleveland Clinic)",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "60°F",
+     "label": "chilblains can start in air this mild if it is damp and you are out often (OSHA)",
+     "icon": "thermo",
+     "tone": "cyan"
+    },
+    {
+     "value": "3 wk",
+     "label": "still there? See a doctor (Cleveland Clinic)",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Warming cold toes",
+   "icon": "thermo",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Dry your feet first",
+     "Warm them slowly",
+     "Put on one thick, loose, dry pair of socks",
+     "Use unscented lotion on unbroken skin"
+    ]
+   },
+   "right": {
+    "title": "Do not",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Put feet on a radiator",
+     "Hold them under hot water",
+     "Scratch or pick",
+     "Squeeze into tight sock layers"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Do medicines for chilblains work?",
+   "icon": "table",
+   "columns": [
+    "Treatment",
+    "What the study found"
+   ],
+   "rows": [
+    [
+     "Nifedipine tablets, 32 patients (2016)",
+     "No better than placebo"
+    ],
+    [
+     "Steroid cream, 34 patients (2017)",
+     "No better than placebo"
+    ],
+    [
+     "11 studies, 576 people (2021 review)",
+     "Moderate evidence for nifedipine and pentoxifylline in severe cases"
+    ]
+   ],
+   "note": "Both trials were in chronic chilblains. These are prescription medicines."
+  },
+  {
+   "type": "steps",
+   "title": "See a doctor if",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "You have diabetes",
+     "text": "Any chilblain on the foot needs a check.",
+     "icon": "shield"
+    },
+    {
+     "title": "The skin is open or has pus",
+     "text": "Fever or chills too: go the same day.",
+     "icon": "alert"
+    },
+    {
+     "title": "They keep coming back",
+     "text": "Lupus, Raynaud's or artery disease can be behind it.",
+     "icon": "info"
+    }
+   ],
+   "note": "NHS; Cleveland Clinic; DermNet."
+  }
+ ],
+ "sources": [
+  "NHS: Chilblains; Raynaud's",
+  "DermNet: Chilblains",
+  "Cleveland Clinic: Chilblains (Pernio)",
+  "OSHA: Cold Stress",
+  "WebMD: Chilblains",
+  "Annals of Family Medicine, 2016",
+  "British Journal of General Practice, 2017",
+  "Systematic review of chilblain medicines, 2021"
+ ]
+}

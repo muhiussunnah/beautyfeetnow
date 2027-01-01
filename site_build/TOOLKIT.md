@@ -19,6 +19,7 @@ Fields called `label`, `title`, `heading` and `q` are plain text.
 | `made_from` | Finishes the line "Built by the Beauty Feet Now team from ...". Name the real sources. |
 | `note` | Extra HTML under the tool, for example limits of the tool. |
 | `stops` | `[{"id", "label", "title"?, "html", "level"?}]`. Health flags the reader can tap. `level`: `stop` (default, red) or `caution`. A stop without a `label` shows only when an answer with `"stop": "<id>"` triggers it. |
+| | Not for `datatable`: there a warning is a filter chip with `"stop": "<p>...</p>"`. `--check` refuses `stops` on a datatable. |
 | `stops_label` | Text above the flags. |
 
 Levels for results and bands: `ok`, `caution`, `stop`.
@@ -158,3 +159,8 @@ For product types the catalog (`content/products.json`) lacks. Put `{{shop}}` in
 
 `python -I site_build/bar_chart.py <spec.json> <out.webp>` draws a 1600 x 900 chart. The spec format is at the top of the script.
 Use `#00866A` for one series, plus `#D2691E` for a second. Save the spec in `content/graphics/<slug>-diagram.json`.
+
+## Two article fields outside the tool
+
+- `"rail_default": "tools"`: the sidebar lists our other live tools in place of the default top-rated products. Use it on every medical topic where a default product would be wrong (clots, diabetes, infection, fractures).
+- `"labeled"`: options for `site_build/labeled_map.py`, which draws a labeled picture from a hotmap's own data: `title`, `subtitle`, `caption`, `skip` (view names to leave out), `wide` (one view per row), `color_by` (chip tags that color the areas).

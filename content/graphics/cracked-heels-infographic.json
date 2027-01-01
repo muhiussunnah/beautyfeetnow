@@ -1,0 +1,137 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/cracked-heels-infographic.webp",
+ "slug": "cracked-heels",
+ "kicker": "Cracked heels",
+ "title": "How to heal cracked heels without drying them out",
+ "subtitle": "Short washes, a urea cream and closed shoes do most of the work.",
+ "hero": {
+  "value": "25%",
+  "label": "The top of the urea range the AAD suggests for dry, cracked heels (10% to 25%)",
+  "note": "American Academy of Dermatology"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "How long should you soak? Six sources",
+   "icon": "clock",
+   "columns": [
+    "Source",
+    "Time in water"
+   ],
+   "rows": [
+    [
+     "AAD",
+     "5 to 10 minutes"
+    ],
+    [
+     "MedlinePlus",
+     "5 to 10 minutes, once a day"
+    ],
+    [
+     "Cleveland Clinic",
+     "A few minutes"
+    ],
+    [
+     "Healthline",
+     "10 minutes"
+    ],
+    [
+     "WebMD",
+     "20 minutes"
+    ],
+    [
+     "NIDDK, for diabetes",
+     "Do not soak"
+    ]
+   ],
+   "note": "Our reading: 10 minutes or less, warm water, cream right after."
+  },
+  {
+   "type": "steps",
+   "title": "The daily heel routine",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Wash short and warm",
+     "text": "5 to 10 minutes, fragrance-free cleanser.",
+     "icon": "drop"
+    },
+    {
+     "title": "Smooth the hard rim",
+     "text": "Light strokes. Never on raw or bleeding skin.",
+     "icon": "tool"
+    },
+    {
+     "title": "Cream within 5 minutes",
+     "text": "10% to 25% urea on damp skin.",
+     "icon": "clock"
+    },
+    {
+     "title": "Seal at night",
+     "text": "Petroleum jelly, then socks.",
+     "icon": "moon"
+    },
+    {
+     "title": "Cover cracks by day",
+     "text": "A liquid bandage keeps germs out.",
+     "icon": "shield"
+    }
+   ],
+   "note": "AAD; DermNet."
+  },
+  {
+   "type": "compare",
+   "title": "Shoes and floors matter",
+   "icon": "layers",
+   "left": {
+    "title": "Helps heels heal",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Closed-heel shoes that fit",
+     "Cushioned soles or heel cups",
+     "Breaks from standing"
+    ]
+   },
+   "right": {
+    "title": "Feeds the cracks",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Flip-flops and open backs",
+     "Long hours on hard floors",
+     "Hot baths and harsh soap"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "How long before you see a change?",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "2 wk",
+     "label": "of regular use before urea creams show a response (Cleveland Clinic)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "1 wk",
+     "label": "of self-care with no change: see a podiatrist (DermNet)",
+     "icon": "alert",
+     "tone": "amber"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology: dry, cracked heels",
+  "DermNet: Cracked heel",
+  "Cleveland Clinic",
+  "MedlinePlus",
+  "NIDDK",
+  "WebMD",
+  "Healthline"
+ ]
+}

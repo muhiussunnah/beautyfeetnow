@@ -1,0 +1,130 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/eczema-on-feet-infographic.webp",
+ "slug": "eczema-on-feet",
+ "kicker": "Eczema on feet",
+ "title": "What sets off foot eczema, and what makes it worse",
+ "subtitle": "Shoes, sweat and the wrong cream are the usual traps.",
+ "hero": {
+  "value": "90%+",
+  "label": "of tanned shoe leather samples contain chromium salts, a known cause of shoe allergy",
+  "note": "DermNet"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What in your shoe can cause the rash?",
+   "icon": "layers",
+   "columns": [
+    "Shoe part",
+    "Possible allergen"
+   ],
+   "rows": [
+    [
+     "Leather upper",
+     "Chromium salts from tanning"
+    ],
+    [
+     "Glue",
+     "PTBP resin, colophony"
+    ],
+    [
+     "Rubber sole, straps",
+     "Rubber accelerators"
+    ],
+    [
+     "Neoprene insole",
+     "Thiourea compounds"
+    ],
+    [
+     "Zips and buckles",
+     "Nickel"
+    ]
+   ],
+   "note": "DermNet: Shoe contact dermatitis."
+  },
+  {
+   "type": "steps",
+   "title": "How steroid cream can hide a fungus",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "The rash gets steroid cream",
+     "text": "It is taken for eczema, but it is a fungus.",
+     "icon": "drop"
+    },
+    {
+     "title": "It looks better",
+     "text": "The cream calms the redness and itch.",
+     "icon": "eye"
+    },
+    {
+     "title": "The cream stops, the itch is back",
+     "text": "So the cream goes on again.",
+     "icon": "clock"
+    },
+    {
+     "title": "The fungus spreads",
+     "text": "It gets larger and harder to recognize.",
+     "icon": "alert"
+    }
+   ],
+   "note": "DermNet: Tinea incognito."
+  },
+  {
+   "type": "compare",
+   "title": "Calm a flare",
+   "icon": "check",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Cool compress, 10 to 15 minutes",
+     "Fragrance-free moisturizer",
+     "Cotton or silk socks"
+    ]
+   },
+   "right": {
+    "title": "Do not",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Pop the blisters",
+     "Wear the new shoes again",
+     "Use acid creams on raw skin"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Which test settles it?",
+   "icon": "info",
+   "columns": [
+    "If you suspect",
+    "Ask about"
+   ],
+   "rows": [
+    [
+     "Athlete's foot",
+     "Skin scraping"
+    ],
+    [
+     "Shoe or product allergy",
+     "Patch test"
+    ],
+    [
+     "Psoriasis",
+     "Exam, sometimes a biopsy"
+    ]
+   ],
+   "note": "Get care the same day for pus, a yellow-brown crust, spreading heat or fever."
+  }
+ ],
+ "sources": [
+  "DermNet: Shoe contact dermatitis, Tinea pedis, Tinea incognito",
+  "Cleveland Clinic",
+  "NHS: Pompholyx",
+  "American Academy of Dermatology"
+ ]
+}

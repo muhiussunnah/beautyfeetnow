@@ -251,6 +251,136 @@ These are interactive pages, published by hand. The plan is in NON_COMMODITY_PLA
 | 2026-12-15 | over-the-counter-athletes-foot-treatment | athlete's foot treatment over the counter, 14,800, SD 14; otc athlete's foot cream 8,100; clotrimazole 6,600, SD 16 | Label dataset (`datatable`, 7 DailyMed labels) for skin-conditions. Links to what-does-athletes-foot-look-like and the skin guides via `{{link:}}`. Amazon search links stand in for products (the catalog has no antifungal). |
 | 2026-12-15 | over-the-counter-plantar-wart-treatment | over the counter plantar wart treatment, 14,800, SD 19; foot wart remover 22,200 | Label dataset (`datatable`, 7 DailyMed labels + 2 Compound W leaflets) for corns-calluses. Links to how-to-get-rid-of-plantar-warts and do-plantar-warts-have-roots. |
 
+## 4d. Sixty tool and data pages, Jan 6 to Feb 4 2027 (added 2027-01-01)
+
+Two pages a day at varied times. Every page opens with a working tool or a table we compiled, so none of them is a plain article.
+Volumes and SD are Ubersuggest US, read 2026-12-31 to 2027-01-01. Plan data: content/graphics/plan-60.json. Tool field guide: site_build/TOOLKIT.md.
+
+**Cluster `foot-anatomy`** (new cluster) (orthotics-and-insoles). Names of the parts, bones, tendons and toes. Informational entry pages that link down to every pain page; the closest parent of the whole outer expansion.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /parts-of-the-foot/ | parts of the foot | 49,500 | 14 | tap map | 2027-01-07 |
+| /bones-of-the-foot/ | bones in the foot | 110,000 | 26 | tap map | 2027-01-08 |
+| /ankle-anatomy/ | ankle anatomy | 22,200 | 14 | tap map | 2027-01-11 |
+| /toe-names/ | toe names | 6,600 | 23 | tap map | 2027-01-17 |
+| /foot-tendons-and-ligaments-diagram/ | foot anatomy tendon | 3,600 | 9 | tap map | 2027-01-21 |
+| /second-toe-longer-than-big-toe/ | second toe longer than big toe | 4,400 | 10 | calculator | 2027-01-22 |
+
+**Cluster `foot-injuries`** (new cluster) (orthotics-and-insoles). Breaks, sprains and their recovery. Bridge to insoles after healing and to the pain map.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /broken-foot/ | broken foot | 14,800 | 13 | checker | 2027-01-06 |
+| /sprained-or-broken-ankle/ | ankle sprain versus broken | 27,100 | 15 | checker | 2027-01-11 |
+| /ankle-sprain-grades/ | grades of ankle sprain | 5,400 | 9 | checker | 2027-01-12 |
+| /ankle-sprain-recovery-time/ | how long does it take ankle sprain to heal | 22,200 | 20 | date planner | 2027-01-13 |
+| /ankle-ligaments/ | lateral ankle ligaments | 4,400 | 18 | checker | 2027-01-15 |
+| /broken-foot-recovery-time/ | broken foot recovery time | 3,600 | 14 | date planner | 2027-01-19 |
+| /stress-fracture-foot-signs/ | signs of a stress fracture foot | 5,400 | 15 | checker | 2027-01-28 |
+
+**Cluster `gout`** (new cluster) (orthotics-and-insoles). Gout in the foot: signs and food. Bridge from big toe joint pain.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /gout-in-foot/ | gout foot disease | 49,500 | 13 | calculator | 2027-01-07 |
+| /low-purine-foods-for-gout/ | low purine foods gout | 27,100 | 16 | searchable table | 2027-01-09 |
+
+**Cluster `toenails`** (new cluster) (callus-removers-and-tools). Ingrown, fungal, coloured and lifting nails. Bridge to foot skin care and to the diabetes cautions.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /ingrown-toenail-epsom-salt-soak/ | ingrown toenail epsom salt | 40,500 | 12 | date planner | 2027-01-09 |
+| /how-to-fix-an-ingrown-toenail/ | how to repair ingrown toenail | 14,800 | 11 | checker | 2027-01-10 |
+| /podiatrist-for-toenail-fungus/ | podiatrist and toenail fungus | 27,100 | 10 | checker | 2027-01-12 |
+| /toenail-color/ | toenail and health | 14,800 | 14 | checker | 2027-01-14 |
+| /how-to-cut-toenails/ | how to prevent an ingrown toenail | 6,600 | 9 | tap map | 2027-01-16 |
+| /ingrown-toenail-antibiotic-cream/ | ingrown toenail antibiotic cream | 27,100 | 20 | searchable table | 2027-01-18 |
+| /white-spots-on-toenails/ | white spots on toenails and fingernails | 5,400 | 12 | checker | 2027-01-20 |
+| /toenail-fungus-laser-treatment/ | toenail fungus cure laser | 22,200 | 11 | calculator | 2027-01-23 |
+| /toenail-fungus-home-remedies/ | vicks vapor rub on toenail fungus | 6,600 | 12 | searchable table | 2027-01-26 |
+| /yellow-toenails/ | how to get rid of yellow toenails quickly | 2,400 | 14 | calculator | 2027-01-28 |
+| /toenail-falling-off/ | antibiotic ointment for toenail falling off | 3,600 | 16 | date planner | 2027-01-30 |
+| /ingrown-toenail-removal-healing-time/ | nail surgery for ingrown toenail | 5,400 | 9 | date planner | 2027-02-02 |
+
+**Cluster `compression`** (new cluster) (foot-massagers-and-spas). Who compression socks suit, which pressure and which size. Bridge to circulation and swollen feet.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /compression-socks-for-swelling/ | edema and compression socks | 49,500 | 17 | checker | 2027-01-14 |
+| /compression-socks-for-venous-insufficiency/ | compression socks venous insufficiency | 33,100 | 12 | searchable table | 2027-01-17 |
+| /compression-socks-for-pots/ | compression socks for pots | 22,200 | 12 | searchable table | 2027-01-22 |
+| /compression-socks-during-pregnancy/ | compression socks edema pregnancy | 8,100 | 12 | date planner | 2027-01-29 |
+| /compression-sock-size-chart/ | compression sock size chart | 4,400 | 21 | size matcher | 2027-02-03 |
+
+**Cluster `shoe-fit`** (new cluster) (orthotics-and-insoles). Sizes and widths with a real converter each. Bridge to calluses, corns and insoles, because a wrong fit causes them.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /ski-boot-size-chart/ | ski boot size chart | 14,800 | 21 | size matcher | 2027-01-21 |
+| /mens-to-womens-shoe-size/ | convert mens to womens shoe size | 9,900 | 11 | size matcher | 2027-01-25 |
+| /kids-shoe-size-chart/ | childrens shoe size guide | 49,500 | 22 | size matcher | 2027-01-27 |
+| /eu-to-us-shoe-size/ | eu to us shoe size | 33,100 | 24 | size matcher | 2027-01-29 |
+| /sock-size-chart/ | men's sock size chart | 3,600 | 14 | size matcher | 2027-01-31 |
+| /shoe-width-chart/ | shoe width chart | 6,600 | 25 | size matcher | 2027-02-02 |
+| /diabetic-shoes-medicare/ | diabetic shoes for women | 5,400 | 15 | calculator | 2027-02-04 |
+
+**Cluster `skin-conditions`** (foot-creams-and-lotions). Added to the existing cluster: cold injury, cracked heels, eczema, bites, powders, blisters.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /trench-foot/ | trench foot | 135,000 | 12 | checker | 2027-01-06 |
+| /chilblains-on-feet/ | what is chilblains | 3,600 | 14 | checker | 2027-01-08 |
+| /eczema-on-feet/ | eczema on feet | 9,900 | 12 | checker | 2027-01-13 |
+| /blister-on-foot/ | skin blister on foot | 27,100 | 9 | tap map | 2027-01-15 |
+| /insect-bites-on-feet/ | insect bites on feet | 1,900 | 7 | checker | 2027-01-24 |
+| /diabetic-blister-on-foot/ | blister on foot diabetes | 2,900 | 14 | checker | 2027-01-27 |
+| /foot-powder-comparison/ | gold bond foot powder | 2,900 | 18 | searchable table | 2027-01-31 |
+| /diabetic-foot-cream/ | foot cream diabetes | 2,400 | 20 | searchable table | 2027-02-01 |
+
+**Cluster `foot-pain-areas`** (orthotics-and-insoles). Added to the existing cluster: nerves, pressure points, who to see.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /podiatrist-for-foot-pain/ | podiatrist for foot pain | 14,800 | 14 | checker | 2027-01-20 |
+| /foot-nerves/ | foot nerves | 6,600 | 18 | tap map | 2027-01-23 |
+| /sudden-foot-pain-no-injury/ | sudden foot pain no injury | 4,400 | 12 | checker | 2027-01-25 |
+| /toe-walking/ | toe walking | 6,600 | 18 | checker | 2027-01-30 |
+| /pigeon-toed/ | what is pigeon toed | 2,900 | 17 | checker | 2027-02-01 |
+| /foot-dermatome-map/ | dermatome foot | 2,900 | 16 | tap map | 2027-02-03 |
+
+**Cluster `circulation`** (foot-massagers-and-spas). Added to the existing cluster: one swollen foot, pitting edema.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /pitting-edema-scale/ | pitting edema scale | 9,900 | 15 | calculator | 2027-01-16 |
+| /one-swollen-foot/ | edema in only one foot | 5,400 | 16 | checker | 2027-01-19 |
+
+**Cluster `arch-pain`** (orthotics-and-insoles). Added to the existing cluster: how the foot rolls, exercises.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /overpronation-vs-supination/ | what is overpronation | 6,600 | 14 | checker | 2027-01-18 |
+| /flat-foot-exercises/ | flat foot exercises | 2,400 | 11 | plan builder | 2027-02-04 |
+
+**Cluster `toe-problems`** (orthotics-and-insoles). Added to the existing cluster.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /bunion-surgery-recovery-timeline/ | after bunion surgery recovery | 8,100 | 19 | date planner | 2027-01-26 |
+
+**Cluster `heel-creams`** (foot-creams-and-lotions). Added to the existing cluster.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /cracked-heels/ | cracked heels | 9,900 | 15 | checker | 2027-01-10 |
+
+**Cluster `foot-massagers`** (foot-massagers-and-spas). Added to the existing cluster.
+
+| Node | Canonical query | SV | SD | Tool | Live from |
+|---|---|---|---|---|---|
+| /pressure-points-in-feet/ | pressure points foot | 18,100 | 22 | tap map | 2027-01-24 |
+
 ## 5. Consolidation log
 
 | Date | URL or item | Action | Into |

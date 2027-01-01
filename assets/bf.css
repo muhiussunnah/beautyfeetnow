@@ -216,7 +216,8 @@
 }
 
 /* extras */
-.bf-rail-2 { margin-top: 12px; }
+.bf-rail-2 { margin-top: 12px; } .bf-rail:first-child { margin-top: 0; }
+.bf-rail-t { list-style: none; margin: 0; padding: 0; } .bf-rail-t a { font-weight: 700; font-size: .87rem; line-height: 1.35; color: var(--bf-ink) !important; text-decoration: none !important; } .bf-rail-t a:hover { text-decoration: underline !important; }
 .bf-kt { margin: 0 0 6px; }
 .bf-intro ul { margin-bottom: 1.2em; }
 .bf-video { position: relative; aspect-ratio: 16 / 9; margin: 20px 0; border-radius: 8px; overflow: hidden; background: #000; }

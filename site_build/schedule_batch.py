@@ -13,6 +13,9 @@ man = json.load(open(J('schedule_manifest.json'), encoding='utf-8'))
 have = {m['slug'] for m in man}
 nid = max(m['id'] for m in man) + 1
 KIND = {'datatable': 'data'}
+# beside these topics the sidebar lists our other tools, never default products (a massager beside a possible clot, a 40% urea cream beside diabetes)
+NO_DEFAULT = {'compression', 'circulation', 'toenails', 'skin-conditions', 'foot-injuries', 'gout'}
+NO_DEFAULT_SLUGS = {'diabetic-foot-cream', 'diabetic-shoes-medicare', 'foot-nerves', 'sudden-foot-pain-no-injury', 'podiatrist-for-foot-pain', 'foot-dermatome-map', 'toe-walking', 'pigeon-toed'}
 for s in sorted(sys.argv[1:], key=lambda s: plan[s]['slot']):
     q = plan[s]
     f = J('content/articles', s + '.json')
@@ -22,8 +25,11 @@ for s in sorted(sys.argv[1:], key=lambda s: plan[s]['slot']):
     th = f'/assets/images/thumbs/{q["cluster"]}.webp'
     if not os.path.exists(J(th.lstrip('/'))):
         sys.exit(f'{s}: no thumbnail for cluster {q["cluster"]}')
-    if a.get('thumb') != th:
+    tools_rail = q['cluster'] in NO_DEFAULT or s in NO_DEFAULT_SLUGS
+    if a.get('thumb') != th or (tools_rail and a.get('rail_default') != 'tools'):
         a['thumb'] = th
+        if tools_rail:
+            a['rail_default'] = 'tools'
         with open(f, 'w', encoding='utf-8', newline='\n') as fh:
             json.dump(a, fh, indent=1, ensure_ascii=False)
             fh.write('\n')

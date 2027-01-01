@@ -1,0 +1,585 @@
+{
+ "slug": "insect-bites-on-feet",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Insect Bites on Feet: Find What Bit You",
+ "card_title": "Insect Bites on Feet: Find What Bit You",
+ "meta_description": "Insect bites on feet? Our checker matches the pattern, spot and timing to fleas, chiggers, bed bugs, fire ants or ticks, and shows when to get help.",
+ "category": "foot-creams-and-lotions",
+ "cluster": "skin-conditions",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "bitefinder",
+ "date_published": "2027-01-24T20:41:38+00:00",
+ "date_modified": "2027-01-24T20:41:38+00:00",
+ "answer": "<p><strong>Insect bites on feet are most often from fleas (groups at the ankles), chiggers (a band under the sock line) or mosquitoes (single puffy bumps).</strong> Wash the bite, cool it and do not scratch. Call 911 for trouble breathing or a swollen face. See a doctor for spreading redness, pus, a growing round rash or a dark center.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Flea bites are most often found around the ankles (Healthline).</li><li>Chiggers stop where clothing is tight, such as under socks and shoe straps (Ohio State Extension).</li><li>Bed bug marks can take 1 to 14 days to appear (CDC).</li><li>In a study of 182 emergency patients who blamed a spider, 3.8% had a spider bite and 85.7% had an infection.</li><li>The Lyme disease rash appears 3 to 30 days after a tick bite and seldom itches (CDC).</li></ul>",
+ "tools": {
+  "bitefinder": {
+   "type": "checker",
+   "heading": "What bit my feet?",
+   "lead": "Pick the pattern, the spot on your foot and when it started. You get the most likely biter, the next most likely one, and what to do about each.",
+   "made_from": "CDC, NHS, MedlinePlus, Merck Manual, DermNet, Cleveland Clinic and university extension pages on bites",
+   "top": 2,
+   "min": 5,
+   "result_label": "Most likely biter",
+   "questions": [
+    {
+     "id": "pattern",
+     "q": "How are the bites arranged?",
+     "options": [
+      {
+       "id": "line",
+       "label": "Three or so in a line",
+       "points": {
+        "flea": 4,
+        "bed": 5
+       }
+      },
+      {
+       "id": "cluster",
+       "label": "A tight group of small bumps",
+       "points": {
+        "flea": 4,
+        "chig": 3,
+        "ant": 3,
+        "bed": 2
+       }
+      },
+      {
+       "id": "scatter",
+       "label": "Spread out, no pattern",
+       "points": {
+        "mosq": 5,
+        "bed": 1
+       }
+      },
+      {
+       "id": "one",
+       "label": "Just one",
+       "points": {
+        "mosq": 3,
+        "inf": 2,
+        "tick": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "where",
+     "q": "Where are they?",
+     "multi": true,
+     "options": [
+      {
+       "id": "ankle",
+       "label": "Ankles and lower legs",
+       "points": {
+        "flea": 5,
+        "ant": 2,
+        "mosq": 1
+       }
+      },
+      {
+       "id": "sock",
+       "label": "In a band under the sock line or a tight strap",
+       "points": {
+        "chig": 7
+       }
+      },
+      {
+       "id": "top",
+       "label": "Top of the foot or toes, bare skin",
+       "points": {
+        "mosq": 3,
+        "ant": 2,
+        "bed": 1
+       }
+      },
+      {
+       "id": "also",
+       "label": "Also on my arms, hands, neck or face",
+       "points": {
+        "bed": 5,
+        "mosq": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "look",
+     "q": "What does a bite look like?",
+     "options": [
+      {
+       "id": "halo",
+       "label": "Small red bump with a red ring close around it",
+       "points": {
+        "flea": 4
+       }
+      },
+      {
+       "id": "puffy",
+       "label": "Puffy, soft, raised bump",
+       "points": {
+        "mosq": 5
+       }
+      },
+      {
+       "id": "pust",
+       "label": "Small blister filled with white or yellow fluid",
+       "points": {
+        "ant": 7
+       }
+      },
+      {
+       "id": "plain",
+       "label": "Plain red bumps or welts",
+       "points": {
+        "chig": 2,
+        "bed": 2,
+        "mosq": 1,
+        "flea": 1
+       }
+      },
+      {
+       "id": "dark",
+       "label": "Blister with a bruise around it, or a dark, open center",
+       "points": {
+        "inf": 6,
+        "flea": -60,
+        "bed": -60,
+        "chig": -60,
+        "mosq": -60,
+        "ant": -60
+       },
+       "stop": "dark"
+      },
+      {
+       "id": "ring",
+       "label": "A round rash that has grown over several days",
+       "points": {
+        "tick": 14,
+        "inf": -5,
+        "flea": -60,
+        "bed": -60,
+        "chig": -60,
+        "mosq": -60,
+        "ant": -60
+       },
+       "stop": "ring"
+      }
+     ]
+    },
+    {
+     "id": "start",
+     "q": "When did it start to bother you?",
+     "options": [
+      {
+       "id": "burn",
+       "label": "Burning or stinging at once",
+       "points": {
+        "ant": 6
+       }
+      },
+      {
+       "id": "soon",
+       "label": "Itching within minutes",
+       "points": {
+        "mosq": 4,
+        "flea": 3
+       }
+      },
+      {
+       "id": "late",
+       "label": "Strong itch some hours after I was outdoors",
+       "points": {
+        "chig": 5
+       }
+      },
+      {
+       "id": "woke",
+       "label": "I saw them when I woke up, or days later",
+       "points": {
+        "bed": 5
+       }
+      },
+      {
+       "id": "worse",
+       "label": "It hurts more each day and feels warm or swollen",
+       "points": {
+        "inf": 12,
+        "tick": -6,
+        "flea": -60,
+        "bed": -60,
+        "chig": -60,
+        "mosq": -60,
+        "ant": -60
+       },
+       "stop": "inf"
+      }
+     ]
+    },
+    {
+     "id": "place",
+     "q": "Where had you been?",
+     "multi": true,
+     "options": [
+      {
+       "id": "pet",
+       "label": "At home with a cat or dog, or where one used to live",
+       "points": {
+        "flea": 6
+       }
+      },
+      {
+       "id": "bed",
+       "label": "In a hotel, dorm or on a used mattress",
+       "points": {
+        "bed": 6
+       }
+      },
+      {
+       "id": "grass",
+       "label": "In tall grass, brush or woods",
+       "points": {
+        "chig": 5,
+        "tick": 3
+       }
+      },
+      {
+       "id": "mound",
+       "label": "On a lawn with dirt mounds, in the South",
+       "points": {
+        "ant": 6
+       }
+      },
+      {
+       "id": "out",
+       "label": "Outdoors in the evening or near still water",
+       "points": {
+        "mosq": 4
+       }
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {}
+      }
+     ]
+    },
+    {
+     "id": "saw",
+     "q": "Did you see any of these?",
+     "multi": true,
+     "options": [
+      {
+       "id": "specks",
+       "label": "Tiny dark bugs that jump onto socks",
+       "points": {
+        "flea": 9
+       }
+      },
+      {
+       "id": "spots",
+       "label": "Rusty spots, shed skins or bugs on the mattress",
+       "points": {
+        "bed": 9
+       }
+      },
+      {
+       "id": "tickon",
+       "label": "A tick on my skin",
+       "points": {
+        "tick": 40,
+        "inf": -5,
+        "flea": -20,
+        "bed": -20,
+        "chig": -20,
+        "mosq": -20,
+        "ant": -20
+       }
+      },
+      {
+       "id": "spider",
+       "label": "A spider, and I saw it bite me",
+       "points": {
+        "spider": 40,
+        "tick": -9,
+        "inf": -5,
+        "flea": -20,
+        "bed": -20,
+        "chig": -20,
+        "mosq": -20,
+        "ant": -20
+       }
+      },
+      {
+       "id": "no",
+       "label": "No",
+       "points": {}
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "flea",
+     "title": "Fleas fit your answers",
+     "level": "ok",
+     "html": "<p>Fleas bite low, mostly around the ankles, in small itchy groups or lines.</p><ul><li><strong>Check:</strong> walk around pet beds in knee-high white socks. Fleas jump on and show up as dark specks (UC IPM).</li><li><strong>Do next:</strong> treat the pet and its bed. Ask a vet before you use a product on an animal.</li><li><strong>Skin:</strong> cool cloth and a 1% hydrocortisone cream, as the label says.</li></ul>"
+    },
+    {
+     "id": "bed",
+     "title": "Bed bugs fit your answers",
+     "level": "ok",
+     "html": "<p>Bed bugs bite bare skin at night, so feet outside the blanket are fair game. Marks can take 1 to 14 days to show (CDC).</p><ul><li><strong>Check:</strong> look along mattress seams for rusty spots, shed skins and live bugs. The bite alone cannot prove it (DermNet).</li><li><strong>Do next:</strong> call a pest control company that handles bed bugs.</li></ul>"
+    },
+    {
+     "id": "chig",
+     "title": "Chiggers fit your answers",
+     "level": "ok",
+     "html": "<p>Chiggers climb up from grass and stop where clothing is tight, so the itch sits under the sock line.</p><ul><li><strong>Do next:</strong> shower with soap and wash your clothes on hot. Chiggers do not burrow, so skip nail polish and other folk remedies.</li><li><strong>Expect:</strong> the worst itch in the first 24 to 48 hours, then up to two weeks of fading (Cleveland Clinic).</li></ul>"
+    },
+    {
+     "id": "mosq",
+     "title": "Mosquitoes fit your answers",
+     "level": "ok",
+     "html": "<p>Mosquito bites puff up within minutes and land anywhere the skin is bare.</p><ul><li><strong>Do next:</strong> wash the bite and hold an ice pack on it for 10 minutes (CDC).</li><li><strong>Watch:</strong> see a doctor for a fever, or if the bite gets worse instead of better (CDC).</li></ul>"
+    },
+    {
+     "id": "ant",
+     "title": "Fire ants fit your answers",
+     "level": "caution",
+     "html": "<p>Fire ants sting when a foot disturbs their mound. The sting burns, then turns into small pus-filled blisters that last 3 to 8 days (MedlinePlus).</p><ul><li><strong>Do next:</strong> wash with soap and water. Put wrapped ice on for 10 minutes, then off for 10.</li><li>Leave the blisters closed.</li><li>Many stings can make you ill even without an allergy. Get help if you feel sick.</li></ul>"
+    },
+    {
+     "id": "tick",
+     "title": "Think of a tick",
+     "level": "caution",
+     "html": "<p>Ticks live in grass, brush and woods, and the bite is easy to miss.</p><ul><li><strong>If it is still on:</strong> grip it close to the skin with fine-tipped tweezers and pull straight up. Do not twist, burn or smother it (CDC).</li><li><strong>Then:</strong> wash the spot, note the date, and check the rest of your body.</li><li><strong>Watch:</strong> see a doctor for a rash or fever in the next several weeks.</li></ul>"
+    },
+    {
+     "id": "spider",
+     "title": "A spider bite you saw happen",
+     "level": "caution",
+     "html": "<p>Most spider bites are mild and settle with home care (Cleveland Clinic).</p><ul><li>Wash it, put wrapped ice on it and raise the foot.</li><li>Take a photo of the spider if you can do it safely.</li><li>Call Poison Help at 1-800-222-1222 if you think it was a black widow or brown recluse, or if pain grows.</li><li>Get seen the same day if a blister with a bruise around it or a dark center forms.</li></ul>"
+    },
+    {
+     "id": "inf",
+     "title": "Think of a skin infection before a spider",
+     "level": "stop",
+     "html": "<p>One sore lump that grows, feels warm or has a dark center is often blamed on a spider. In a study of 182 emergency patients who blamed a spider, 85.7% had an infection and 3.8% had a real spider bite.</p><p>Have a doctor look at it today. Do not squeeze or cut it.</p>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "air",
+     "label": "Trouble breathing or swallowing, swollen lips, face or tongue, or faintness",
+     "title": "Call 911 now",
+     "html": "<p>These are signs of a severe allergic reaction. If you carry an epinephrine auto-injector, use it as you were taught.</p>"
+    },
+    {
+     "id": "inf",
+     "label": "Spreading redness, warmth, pus, a red streak or fever",
+     "title": "Signs of infection: get care today",
+     "html": "<p>Scratched bites on the foot can get infected. Do not wait to see if it settles.</p>"
+    },
+    {
+     "id": "ring",
+     "title": "A growing round rash: see a doctor for Lyme disease",
+     "html": "<p>The CDC says this rash appears in about 70% to 80% of people with Lyme disease, 3 to 30 days after the bite. It can reach 12 inches or more and seldom itches. You do not need to have seen a tick.</p>"
+    },
+    {
+     "id": "dark",
+     "title": "Bruised blister or dark center: get it looked at today",
+     "html": "<p>It may be a skin infection, and in some areas a brown recluse bite. Both need an exam.</p>"
+    },
+    {
+     "id": "widow",
+     "label": "Muscle cramps, belly pain, heavy sweating or vomiting after a bite",
+     "title": "Go to the emergency room",
+     "html": "<p>These can be signs of black widow venom. In the US you can also reach Poison Help at 1-800-222-1222 at any hour.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "title": "Have a clinician check any broken bite",
+     "level": "caution",
+     "html": "<p>A scratched bite can turn into a foot wound you do not feel. Do not use ice for long on numb skin.</p>"
+    },
+    {
+     "id": "baby",
+     "label": "The bites are on a baby or small child",
+     "title": "Call the pediatrician",
+     "level": "caution",
+     "html": "<p>The NHS advises a doctor's visit for any bite or sting in a child under 1. Ask before you use hydrocortisone or an antihistamine on a small child.</p>"
+    },
+    {
+     "id": "travel",
+     "label": "I have a fever after a trip abroad or a tick bite",
+     "title": "See a doctor soon and mention the trip or the tick",
+     "html": "<p>Some bites pass on illness, such as malaria from mosquitoes or Lyme disease from ticks (NHS).</p>"
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "note": "<p>The points are our own weights, not a diagnosis. Different bites can look the same, and some people do not react at all. The biter you find is better proof than the bite.</p>"
+  }
+ },
+ "body": "<h2>What do insect bites on feet look like?</h2>\n<p>Insect bites on feet usually look like small, itchy, raised bumps, and the pattern tells you more than the bump itself. A group around the ankles points to fleas. A band under the sock line points to chiggers. One puffy bump on bare skin is most often a mosquito.</p>\n<p>Redness can be hard to see on brown or black skin, but you can usually feel a small lump (NHS). If you have flaking or a rash with no clear bumps, compare it with our guide to a {{link:rash-on-feet|rash on the feet}}.</p>\n\n<h2>What bit my feet?</h2>\n<p>Match three things: the pattern, the exact spot and when the itch or pain began. This table uses the same clues as the checker.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Biter</th><th scope=\"col\">Pattern</th><th scope=\"col\">Where on the foot</th><th scope=\"col\">When you notice</th><th scope=\"col\">Strongest clue</th></tr></thead><tbody><tr><td><strong>Fleas</strong></td><td>Groups or lines of small bumps, often with a red halo</td><td>Ankles and lower legs</td><td>Not given in our sources</td><td>Dark specks that jump onto white socks</td></tr><tr><td><strong>Bed bugs</strong></td><td>Random, or a line of three</td><td>Any bare skin; also arms, neck and face</td><td>1 to 14 days later (CDC)</td><td>Rusty spots or bugs in mattress seams</td></tr><tr><td><strong>Chiggers</strong></td><td>Cluster of very itchy welts</td><td>Under socks and shoe straps</td><td>Hours later, up to 24 by source</td><td>A walk through tall grass</td></tr><tr><td><strong>Mosquitoes</strong></td><td>Single, puffy bumps</td><td>Bare skin on top of the foot and ankle</td><td>Within minutes</td><td>Bites on other bare skin</td></tr><tr><td><strong>Fire ants</strong></td><td>Many stings close together</td><td>Wherever the foot touched the mound</td><td>Burning at once</td><td>Small pus-filled blisters, a dirt mound</td></tr><tr><td><strong>Ticks</strong></td><td>One spot, tick may still be on</td><td>Anywhere on the foot or leg</td><td>Often only when you find the tick</td><td>The tick, or a growing round rash</td></tr></tbody></table></div>\n<p>Sources give different start times for chigger itch: up to three hours (Cleveland Clinic), several hours (Ohio State Extension) or 12 to 24 hours (University of Kentucky). All agree that it is delayed, so think back to where you were the day before.</p>\n\n<h2>Is it a spider bite on your foot?</h2>\n<p>Probably not. Most sore lumps that people call spider bites on feet turn out to be something else, usually a skin infection. In a study of 182 emergency patients who blamed a spider, doctors found a real spider bite in 7 (3.8%) and an infection in 156 (85.7%).</p>\n<p>Spiders do not seek out people. They bite when they are trapped, for example when you push a foot into a shoe they are hiding in. Signs that a bite may be serious:</p>\n<ul>\n<li><strong>Brown recluse.</strong> Pain grows within 30 to 60 minutes, then a blister forms with a bruise around it. This spider lives in the Midwest and south central United States, not along the coasts (Merck Manual).</li>\n<li><strong>Black widow.</strong> A sharp sting at once, then muscle cramps, sweating or belly pain. It is found across the United States.</li>\n</ul>\n<p>If you did not see a spider, treat a hot, growing lump as an infection and have it checked the same day. Two or more sores make a spider even less likely (UC IPM).</p>\n\n<h2>What causes bug bites on feet while sleeping?</h2>\n<p>Bed bugs and fleas are the usual suspects for bites that appear overnight. Mosquitoes in the bedroom are the third.</p>\n<ul>\n<li><strong>Only the ankles and feet?</strong> Think fleas first, above all if a pet sleeps in the room.</li>\n<li><strong>Feet plus arms, neck or face?</strong> Think bed bugs. They feed on whatever skin is uncovered.</li>\n<li><strong>Your partner has no bites?</strong> That proves little. Up to 70% of people do not react to bed bug bites (DermNet).</li>\n</ul>\n<p>Strip the bed and check the seams of the mattress with a flashlight. If your feet itch at night and you find no bumps, read {{link:itchy-feet|what makes feet itchy}}.</p>\n\n<h2>How do you treat insect bites on feet?</h2>\n<p>Most insect bites on feet heal in a few days with washing, cold and an anti-itch cream.</p>\n<ol>\n<li><strong>Remove what is left.</strong> Take out a tick with tweezers. Scrape a bee stinger off sideways with a card, because tweezers can squeeze more venom out (NHS).</li>\n<li><strong>Wash</strong> the bite with soap and water.</li>\n<li><strong>Cool it</strong> with a wrapped ice pack for about 10 minutes (CDC). Repeat as needed.</li>\n<li><strong>Raise the foot</strong> if it is swollen. A foot that stays puffy on one side needs a closer look. See {{link:one-swollen-foot|one swollen foot}}.</li>\n<li><strong>Calm the itch.</strong> A 1% hydrocortisone cream, calamine lotion or an antihistamine can help. Follow the label.</li>\n<li><strong>Do not scratch or pop it.</strong> Broken skin lets germs in. Cover a blister that a shoe will rub, as in our {{link:blister-on-foot|blister on the foot}} guide.</li>\n</ol>\n<p>The CDC also lists a paste of 1 tablespoon of baking soda with just enough water for mosquito bites. Leave it on for 10 minutes, then rinse.</p>\n<p>A bump that keeps coming back in the same place may not be a bite. Tiny, deep blisters on the soles fit {{link:eczema-on-feet|eczema on the feet}} better.</p>\n\n<h2>How do you prevent bug bites on feet and ankles?</h2>\n<p>You prevent most bug bites on feet and ankles with closed shoes, tall socks, pants tucked into the socks, and repellent on the skin that stays bare.</p>\n<ul>\n<li><strong>Repellent:</strong> Ohio State Extension lists DEET, picaridin and oil of lemon eucalyptus for chiggers. The EPA says to put repellent on bare skin or on clothing, but never under clothing. So spray the sock, not the skin below it. Do not use oil of lemon eucalyptus on a child under 3 (CDC).</li>\n<li><strong>After a walk:</strong> shower soon, scrub the ankles and wash your clothes on hot.</li>\n<li><strong>Indoors:</strong> treat pets for fleas and wash their beds often.</li>\n<li><strong>Stored shoes:</strong> shake them out before you put them on (Cleveland Clinic).</li>\n</ul>\n{{shop}}\n\n<h2>When should you see a doctor about bites on your feet?</h2>\n<p>See a doctor about a bite that gets worse instead of better, oozes pus, or comes with a fever. Call 911 for trouble breathing, a swollen face or tongue, or fainting. Get care the same day for:</p>\n<ul>\n<li>redness that spreads, a red streak, or growing warmth and pain</li>\n<li>a round rash that gets bigger, or a fever in the weeks after a tick bite</li>\n<li>a blister that turns dark or opens into a sore</li>\n<li>any broken bite if you have diabetes, numb feet or poor circulation. A blister that shows up with no bite at all can be a {{link:diabetic-blister-on-foot|diabetic blister}}.</li>\n</ul>\n<h3>How we built this checker</h3>\n<p>We listed what each source says about pattern, place, look and timing, and gave more points to clues that only one biter leaves, such as jumping specks or a tight band under the sock. Scabies, midges and horseflies are not in it. Creams for dry, itchy skin are in our <a href=\"/foot-creams-and-lotions/\">foot creams and lotions</a> hub.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/insect-bites-on-feet-diagram.webp",
+   "alt": "Table that matches insect bites on feet to fleas, bed bugs, chiggers, mosquitoes, fire ants and ticks by pattern, place on the foot and timing",
+   "caption": "Figure 1: Match the pattern and the spot to the biter. Sources: CDC, DermNet, MedlinePlus, Cleveland Clinic, Ohio State Extension, Healthline.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/insect-bites-on-feet-infographic.webp",
+   "alt": "Infographic on insect bites on feet: what suspected spider bites turned out to be in 182 emergency patients, how soon each bite shows, first aid steps, where to look for the biter and when to get help",
+   "caption": "Infographic: the spider bite myth, how soon each bite shows, first aid and where to look for proof. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3339
+  }
+ },
+ "rail": [],
+ "related": [
+  "rash-on-feet",
+  "itchy-feet",
+  "eczema-on-feet",
+  "blister-on-foot"
+ ],
+ "faqs": [
+  {
+   "q": "Why do I only get bites on my feet and ankles?",
+   "a": "Fleas are the most common reason, because they live on floors, rugs and pet beds and jump up. Chiggers also start at your shoes and stop at the sock line. Mosquitoes bite low when your feet and ankles are the only bare skin."
+  },
+  {
+   "q": "How long do insect bites on feet last?",
+   "a": "Most get better in a few days (NHS). Chigger bites can itch for up to two weeks, and fire ant blisters last 3 to 8 days. See a doctor if a bite gets worse instead of better."
+  },
+  {
+   "q": "What do spider bites on feet look like?",
+   "a": "Most look like any other bug bite: a small, red, sore bump. A brown recluse bite can form a blister with a bruise around it. A single hot, growing lump is more often a skin infection, so have it checked."
+  },
+  {
+   "q": "Can bed bugs bite only your feet?",
+   "a": "Yes, if your feet are the only skin outside the covers. Bed bugs usually bite the face, neck, arms and hands too (CDC). Look for rusty spots on the mattress before you decide."
+  },
+  {
+   "q": "Should you pop a fire ant blister?",
+   "a": "No. Keep it closed and clean, because open blisters can get infected. They usually dry up within 3 to 8 days (MedlinePlus)."
+  },
+  {
+   "q": "Is a swollen foot after a mosquito bite normal?",
+   "a": "Some swelling around the bite is normal, and feet swell easily. Use cold and raise the foot. Get care if you see a red streak, pus, a fever or swelling that keeps growing."
+  }
+ ],
+ "sources": [
+  {
+   "title": "NHS: Insect bites and stings",
+   "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+  },
+  {
+   "title": "CDC: About Mosquito Bites",
+   "url": "https://www.cdc.gov/mosquitoes/about/about-mosquito-bites.html"
+  },
+  {
+   "title": "CDC: Preventing Mosquito Bites",
+   "url": "https://www.cdc.gov/mosquitoes/prevention/index.html"
+  },
+  {
+   "title": "CDC: About Bed Bugs",
+   "url": "https://www.cdc.gov/bed-bugs/about/index.html"
+  },
+  {
+   "title": "CDC: What to Do After a Tick Bite",
+   "url": "https://www.cdc.gov/ticks/after-a-tick-bite/index.html"
+  },
+  {
+   "title": "CDC: Signs and Symptoms of Untreated Lyme Disease",
+   "url": "https://www.cdc.gov/lyme/signs-symptoms/index.html"
+  },
+  {
+   "title": "MedlinePlus: Fleas",
+   "url": "https://medlineplus.gov/ency/article/001329.htm"
+  },
+  {
+   "title": "MedlinePlus: Fire ants",
+   "url": "https://medlineplus.gov/ency/article/002843.htm"
+  },
+  {
+   "title": "DermNet: Bed bug infestation",
+   "url": "https://dermnetnz.org/topics/bed-bugs"
+  },
+  {
+   "title": "Cleveland Clinic: Chigger Bites",
+   "url": "https://my.clevelandclinic.org/health/diseases/23267-chigger-bites"
+  },
+  {
+   "title": "Ohio State University Extension: Chiggers",
+   "url": "https://ohioline.osu.edu/factsheet/anr-0182-0"
+  },
+  {
+   "title": "University of Kentucky Entomology: Chiggers",
+   "url": "https://entomology.ca.uky.edu/ef630"
+  },
+  {
+   "title": "Merck Manual Professional Version: Spider Bites",
+   "url": "https://www.merckmanuals.com/professional/injuries-poisoning/bites-and-stings/spider-bites"
+  },
+  {
+   "title": "Cleveland Clinic: Spider Bites",
+   "url": "https://my.clevelandclinic.org/health/articles/spider-bites"
+  },
+  {
+   "title": "Suchard (2011): \"Spider bite\" lesions are usually diagnosed as skin and soft-tissue infections",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19939602/"
+  },
+  {
+   "title": "UC IPM: Brown Recluse and Other Recluse Spiders",
+   "url": "https://ipm.ucanr.edu/home-and-landscape/brown-recluse-and-other-recluse-spiders/"
+  },
+  {
+   "title": "UC IPM: Fleas",
+   "url": "https://ipm.ucanr.edu/home-and-landscape/fleas/"
+  },
+  {
+   "title": "Healthline: Flea Bites",
+   "url": "https://www.healthline.com/health/flea-bites"
+  },
+  {
+   "title": "US EPA: Using Insect Repellents Safely and Effectively",
+   "url": "https://www.epa.gov/insect-repellents/using-insect-repellents-safely-and-effectively"
+  }
+ ],
+ "about": "This page summarizes published guidance from the CDC, the NHS, MedlinePlus, the Merck Manual, DermNet, Cleveland Clinic, the EPA and university extension services. The bite checker was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Insect repellent with DEET or picaridin",
+    "why": "For bare feet and ankles outdoors. Check that the label has an EPA registration number.",
+    "q": "picaridin insect repellent spray"
+   },
+   {
+    "name": "Tall white or light socks",
+    "why": "You can tuck pants into them, and fleas are easier to spot (UC IPM).",
+    "q": "tall white crew socks hiking"
+   },
+   {
+    "name": "1% hydrocortisone anti-itch cream",
+    "why": "For itch on unbroken skin. Follow the label and keep it off open sores.",
+    "q": "1% hydrocortisone anti itch cream"
+   },
+   {
+    "name": "Fine-tipped tweezers",
+    "why": "The tool the CDC describes for tick removal. Keep a pair in your hiking bag.",
+    "q": "fine tipped tweezers tick removal"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/skin-conditions.webp",
+ "rail_default": "tools"
+}

@@ -300,6 +300,8 @@ def _long_date(iso):
 
 
 def datatable(t, slug):
+    if t.get('stops'):
+        raise KeyError(f'{slug}: a datatable takes its warnings as filter chips with "stop", not as "stops"')
     cols, rows = t['columns'], list(t['rows'])
     chips = (t.get('filters') or {}).get('chips', [])
     tags_ok = {c['tag'] for c in chips if not c.get('stop')}

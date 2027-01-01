@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/insect-bites-on-feet-diagram.webp",
+ "slug": "insect-bites-on-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Insect bites on feet",
+ "title": "What bit my feet? Match the pattern and the spot",
+ "subtitle": "The arrangement and the place tell you more than one bump does.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Biter",
+    "Pattern",
+    "Where on the foot",
+    "Strongest clue"
+   ],
+   "rows": [
+    [
+     "Fleas",
+     "Small groups or lines",
+     "Ankles, lower legs",
+     "Specks jump onto white socks"
+    ],
+    [
+     "Chiggers",
+     "Cluster, very itchy",
+     "Under socks and straps",
+     "A walk through tall grass"
+    ],
+    [
+     "Bed bugs",
+     "Random, or a line of three",
+     "Bare skin, arms and neck too",
+     "Rusty spots on the mattress"
+    ],
+    [
+     "Mosquitoes",
+     "Single, puffy bumps",
+     "Bare top of foot, ankle",
+     "Itch within minutes"
+    ],
+    [
+     "Fire ants",
+     "Many close together",
+     "Where you touched the mound",
+     "Small pus-filled blisters"
+    ],
+    [
+     "Ticks",
+     "One spot",
+     "Anywhere",
+     "The tick, or a growing ring rash"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "CDC, DermNet, MedlinePlus, Cleveland Clinic, Ohio State Extension, Healthline"
+}

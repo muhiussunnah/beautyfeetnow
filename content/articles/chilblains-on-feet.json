@@ -1,0 +1,468 @@
+{
+ "slug": "chilblains-on-feet",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Chilblains on Feet: Symptom Check and Treatment",
+ "card_title": "Chilblains on Feet: Symptom Check and Treatment",
+ "meta_description": "What is chilblains? Itchy red or purple toe patches a few hours after damp cold. Use our symptom check to tell them from frostbite, Raynaud's and fungus.",
+ "category": "foot-creams-and-lotions",
+ "cluster": "skin-conditions",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "chilcheck",
+ "date_published": "2027-01-08T15:04:05+00:00",
+ "date_modified": "2027-01-08T15:04:05+00:00",
+ "answer": "<p><strong>Chilblains are small, itchy, red or purple patches that appear on toes a few hours after cold, damp air, and usually clear in 1 to 3 weeks.</strong> Warm your feet slowly, keep them dry and do not scratch. See a doctor for open sores, patches that last longer than 3 weeks, or any chilblain if you have diabetes.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Chilblains come from cold that does not freeze the skin, up to 60°F (OSHA).</li><li>They start a few hours after the cold and last more than 24 hours (DermNet).</li><li>Most clear in 1 to 3 weeks without treatment (Cleveland Clinic).</li><li>Do not warm your feet on a radiator or under hot water (NHS).</li><li>In two small trials, nifedipine tablets and a steroid cream did no better than placebo.</li></ul>",
+ "tools": {
+  "chilcheck": {
+   "type": "checker",
+   "heading": "Chilblains symptom check",
+   "lead": "Answer six questions about the cold, the timing and the look of your toes. You get the closest match: chilblains, frostbite, Raynaud's, trench foot, athlete's foot or something else.",
+   "made_from": "NHS, DermNet, Cleveland Clinic, OSHA and Merck Manual guidance, including the Mayo Clinic criteria for chilblains that DermNet lists",
+   "top": 1,
+   "min": 6,
+   "questions": [
+    {
+     "id": "cold",
+     "q": "What happened before it started?",
+     "options": [
+      {
+       "id": "damp",
+       "label": "Hours outside in cold or damp weather, or in a cold, damp room",
+       "points": {
+        "chil": 3,
+        "ray": 1
+       }
+      },
+      {
+       "id": "freeze",
+       "label": "Bare or poorly covered feet in freezing cold (32°F or below)",
+       "points": {
+        "frost": 7,
+        "chil": 1
+       }
+      },
+      {
+       "id": "wet",
+       "label": "Cold, soaking wet shoes or socks for many hours",
+       "points": {
+        "tf": 5,
+        "chil": 1
+       }
+      },
+      {
+       "id": "none",
+       "label": "Nothing cold that I can think of",
+       "points": {
+        "other": 4,
+        "af": 2,
+        "chil": -4
+       }
+      }
+     ]
+    },
+    {
+     "id": "start",
+     "q": "When did you notice it?",
+     "options": [
+      {
+       "id": "during",
+       "label": "While I was still in the cold",
+       "points": {
+        "ray": 3,
+        "frost": 3,
+        "tf": 1
+       }
+      },
+      {
+       "id": "hours",
+       "label": "A few hours later, up to a day",
+       "points": {
+        "chil": 4
+       }
+      },
+      {
+       "id": "days",
+       "label": "Days later, or it has no link to cold",
+       "points": {
+        "other": 3,
+        "af": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "last",
+     "q": "How long does the color or swelling last?",
+     "options": [
+      {
+       "id": "short",
+       "label": "Minutes to a few hours, then it looks normal again",
+       "points": {
+        "ray": 5,
+        "chil": -4
+       }
+      },
+      {
+       "id": "long",
+       "label": "More than 24 hours",
+       "points": {
+        "chil": 3,
+        "af": 1
+       }
+      },
+      {
+       "id": "new",
+       "label": "It just started, so I do not know yet",
+       "points": {}
+      }
+     ]
+    },
+    {
+     "id": "look",
+     "q": "What do your feet or toes look like?",
+     "multi": true,
+     "options": [
+      {
+       "id": "bumps",
+       "label": "Small red, blue or purple swollen patches on the toes",
+       "points": {
+        "chil": 5
+       }
+      },
+      {
+       "id": "white",
+       "label": "Whole toes turn white, then blue, then red",
+       "points": {
+        "ray": 6
+       }
+      },
+      {
+       "id": "hard",
+       "label": "Hard, firm or waxy skin that looks white, gray or blue",
+       "points": {
+        "frost": 30,
+        "chil": -20,
+        "ray": -20,
+        "tf": -20
+       },
+       "stop": "frost"
+      },
+      {
+       "id": "foot",
+       "label": "The whole foot is pale, blotchy or swollen",
+       "points": {
+        "tf": 4,
+        "other": 3,
+        "chil": -20,
+        "ray": -20,
+        "af": -20
+       },
+       "stop": "foot"
+      },
+      {
+       "id": "peel",
+       "label": "Peeling, scaly or white, soggy skin between the toes",
+       "points": {
+        "af": 7
+       }
+      },
+      {
+       "id": "sore",
+       "label": "Blisters, open skin or sores",
+       "points": {
+        "chil": 1,
+        "frost": 2,
+        "other": 1
+       },
+       "stop": "sore"
+      },
+      {
+       "id": "nolook",
+       "label": "None of these",
+       "points": {
+        "other": 3
+       }
+      }
+     ]
+    },
+    {
+     "id": "feel",
+     "q": "How does it feel?",
+     "options": [
+      {
+       "id": "warmitch",
+       "label": "Itchy, burning or sore, and worse as I warm up",
+       "points": {
+        "chil": 4
+       }
+      },
+      {
+       "id": "numb",
+       "label": "Numb, or pins and needles",
+       "points": {
+        "ray": 2,
+        "frost": 2,
+        "tf": 2
+       }
+      },
+      {
+       "id": "itch",
+       "label": "Itchy all the time, warm or cold",
+       "points": {
+        "af": 4
+       }
+      },
+      {
+       "id": "pain",
+       "label": "Mostly painful, not itchy",
+       "points": {
+        "other": 3,
+        "chil": 1,
+        "tf": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "q": "Where is it?",
+     "options": [
+      {
+       "id": "both",
+       "label": "Toes on both feet, or fingers too",
+       "points": {
+        "chil": 1,
+        "ray": 1,
+        "tf": 1
+       }
+      },
+      {
+       "id": "one",
+       "label": "One foot only",
+       "points": {
+        "af": 1,
+        "other": 2
+       }
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "chil",
+     "title": "Fits chilblains",
+     "level": "caution",
+     "html": "<p>Small, itchy or sore patches a few hours after damp cold that last more than a day fit chilblains.</p><ul><li>Warm your feet slowly and keep them dry. No radiator, heating pad or hot water.</li><li>Do not scratch. Use an unscented lotion on unbroken skin.</li><li>Wear warm, dry socks and roomy shoes until the patches clear, usually 1 to 3 weeks.</li><li>See a doctor if they are still there after 3 weeks, or keep coming back.</li></ul>"
+    },
+    {
+     "id": "frost",
+     "title": "Think frostbite: get emergency care",
+     "level": "stop",
+     "html": "<p>Hard, numb or waxy skin after freezing cold is not chilblains. Chilblains come from cold that does not freeze the skin.</p><ul><li>Go indoors and take off wet or tight shoes and socks.</li><li>Do not rub the skin or use direct heat.</li><li>Call 911 or go to the emergency room.</li></ul>"
+    },
+    {
+     "id": "ray",
+     "title": "Think Raynaud's",
+     "level": "caution",
+     "html": "<p>Toes that turn white, then blue, then red in the cold and go back to normal within minutes to a few hours fit Raynaud's phenomenon.</p><ul><li>Warm up gently and keep your whole body warm, not just your feet.</li><li>See a doctor if it is new after age 30, affects one side only, is getting worse, or comes with joint pain, a rash or sores.</li></ul><p>You can have both. Raynaud's raises the risk of chilblains.</p>"
+    },
+    {
+     "id": "tf",
+     "title": "Think trench foot",
+     "level": "stop",
+     "html": "<p>A whole foot that is numb, pale, blotchy or swollen after hours in cold, wet shoes fits trench foot, which needs care the same day. Dry your feet, warm them slowly and stay off them. Use our {{link:trench-foot|trench foot risk check}} for the next steps.</p>"
+    },
+    {
+     "id": "af",
+     "title": "Think athlete's foot",
+     "level": "ok",
+     "html": "<p>Peeling, soggy or flaky skin between the toes that itches in any weather fits athlete's foot, a fungal infection. It needs an antifungal, not just warmth. Compare the types in {{link:what-does-athletes-foot-look-like|what athlete's foot looks like}}.</p>"
+    },
+    {
+     "id": "other",
+     "title": "Not a clear match: ask a doctor",
+     "level": "caution",
+     "html": "<p>Your answers do not fit one cold-weather problem. Patches with no link to cold can come from an infection, a blood vessel problem or an immune disease. Have a doctor look at them, sooner if they are painful or spreading.</p>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "frost",
+     "title": "Hard or waxy skin: call 911 or go to the emergency room",
+     "html": "<p>Hard, frozen skin is a sign of frostbite (NHS). Do not rub it, and do not use a heater, hot water bottle or heating pad.</p>"
+    },
+    {
+     "id": "foot",
+     "title": "A pale, blotchy or swollen foot needs care today",
+     "html": "<p>Call a clinician today. If one foot turned cold, pale or blue <strong>suddenly</strong>, call 911. That can be a blocked artery (Cleveland Clinic).</p>"
+    },
+    {
+     "id": "sore",
+     "title": "Open or blistered skin: show it to a doctor",
+     "html": "<p>Cover it with a clean, dry dressing and keep creams off it. Broken chilblains can become infected. Blisters after freezing cold can be frostbite, so go to the emergency room for those (NHS).</p>"
+    },
+    {
+     "id": "weeks",
+     "label": "It has lasted longer than 3 weeks",
+     "title": "Book a doctor visit",
+     "level": "caution",
+     "html": "<p>Chilblains usually clear in 1 to 3 weeks. Cleveland Clinic says to see a provider if they do not go away after 3 weeks.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "title": "Call your clinician before any home care",
+     "html": "<p>The NHS and Cleveland Clinic both say people with diabetes should have chilblains on the feet checked. Do not soak or heat numb feet.</p>"
+    },
+    {
+     "id": "lupus",
+     "label": "I have lupus, Raynaud's or another immune disease",
+     "title": "Tell your doctor about these patches",
+     "level": "caution",
+     "html": "<p>Chilblains can be a sign of a connective tissue disease, most often lupus (DermNet). Your doctor may want blood tests.</p>"
+    },
+    {
+     "id": "inf",
+     "label": "Pus, fever or chills",
+     "title": "Possible infection: get care today",
+     "html": "<p>Pus, fever or chills with chilblains need medical care right away (Cleveland Clinic).</p>"
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "note": "<p>The points behind each match are our own weights, not a medical score. The check cannot see your skin, and one person can have two of these problems at once.</p>"
+  }
+ },
+ "body": "<h2>What is chilblains?</h2>\n<p>Chilblains are small, itchy or sore patches of swollen skin that appear a few hours after you have been in cold, damp air that is not freezing. Doctors call them pernio. They form when small blood vessels in the skin react badly to cold, and the skin becomes inflamed.</p>\n<p>They are not frostbite, because the skin never freezes. They are not an infection either, so you cannot pass them on. Most clear on their own in 1 to 3 weeks (Cleveland Clinic, DermNet).</p>\n\n<h2>What do chilblains on toes and feet look like?</h2>\n<p>Chilblains on toes look like small red, blue or purple patches or bumps, and the skin may be shiny and swollen. They itch or burn, and often feel worse when you come into a warm room.</p>\n{{figure:diagram}}\n<p>Redness can be harder to see on brown or black skin (NHS), so go by the itch, the swelling and the timing. DermNet lists the Mayo Clinic criteria that doctors can use:</p>\n<ul>\n<li><strong>Must have:</strong> redness and swelling in a spot like the toes or fingers that lasts at least 24 hours.</li>\n<li><strong>Plus at least one of these:</strong> it starts or gets worse in the cooler months, it improves with warming and drying, or a skin sample fits chilblains.</li>\n</ul>\n<p>Severe chilblains can blister or form open sores. Those need a doctor.</p>\n\n<h2>What causes chilblains in feet?</h2>\n<p>Chilblains in feet are caused by on-and-off or long exposure to cold, damp air. Cold makes the small blood vessels tighten. OSHA gives the range as just above freezing to as high as 60°F.</p>\n<p>DermNet says they peak in late winter and early spring, when it is wet and above freezing. You are more likely to get them if you:</p>\n<ul>\n<li>have a low body weight, or smoke</li>\n<li>wear tight shoes in cold, damp weather</li>\n<li>have Raynaud's, lupus or artery disease in the legs</li>\n<li>have a family member who gets them</li>\n</ul>\n<p>If your feet feel cold all year without patches, see {{link:why-are-my-feet-always-cold|why your feet are always cold}}.</p>\n\n<h2>How are chilblains treated?</h2>\n<p>Chilblains are treated by warming the feet slowly, keeping them dry and protecting the skin while it heals. Follow these steps:</p>\n<ol>\n<li><strong>Get warm slowly.</strong> Dry your feet and put on dry socks. Do not put them on a radiator or under hot water (NHS).</li>\n<li><strong>Leave the patches alone.</strong> Scratching and picking can break the skin.</li>\n<li><strong>Soothe unbroken skin.</strong> Cleveland Clinic lists unscented lotion and an anti-inflammatory pain reliever such as ibuprofen. Ask a pharmacist first if you take other medicine.</li>\n<li><strong>Keep blisters clean and covered,</strong> and have them checked.</li>\n<li><strong>Stay out of the damp cold</strong> until the skin clears.</li>\n</ol>\n<p>Sources differ on soaking. Cleveland Clinic allows warm water for short periods, while the NHS only says to dry and slowly warm the skin. Skip soaks if your feet are numb or you have diabetes.</p>\n{{product:okeeffes-healthy-feet|This unscented foot cream suits dry, itchy skin around a healing chilblain, in line with Cleveland Clinic's advice to use an unscented lotion. Use it on unbroken skin only. It does not treat the chilblain itself.}}\n<h3>Do chilblain medicines work?</h3>\n<p>The evidence is mixed, so a doctor weighs it case by case. Here is what the trials we read found:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Treatment</th><th scope=\"col\">Study</th><th scope=\"col\">Result</th></tr></thead><tbody><tr><td>Nifedipine tablets (prescription)</td><td>Randomized trial, 32 patients, 6 weeks (2016)</td><td>No better than placebo for chronic chilblains</td></tr><tr><td>Betamethasone 0.1% cream (prescription steroid)</td><td>Randomized trial, 34 patients, 6 weeks (2017)</td><td>No better than placebo for chronic chilblains</td></tr><tr><td>All drug treatments</td><td>Systematic review of 11 studies, 576 people (2021)</td><td>Moderate evidence for nifedipine and pentoxifylline in severe or stubborn cases; not enough evidence for the rest</td></tr></tbody></table></div>\n<p>OSHA still lists a corticosteroid cream for itching and swelling. Ask a doctor or pharmacist before you use one, above all if the rash could be a fungus.</p>\n\n<h2>Is it chilblains, frostbite, Raynaud's or athlete's foot?</h2>\n<p>Timing separates them best. Chilblains start hours after the cold and last for days, Raynaud's fades within hours, frostbite starts during freezing cold, and athlete's foot has nothing to do with cold.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Problem</th><th scope=\"col\">When it starts</th><th scope=\"col\">What you see</th><th scope=\"col\">How long it lasts</th></tr></thead><tbody><tr><td><strong>Chilblains</strong></td><td>A few hours after damp cold (NHS)</td><td>Small red or purple patches on the toes</td><td>1 to 3 weeks</td></tr><tr><td><strong>Raynaud's</strong></td><td>During cold or stress (NHS)</td><td>Toes turn white, then blue, then red</td><td>A few minutes to a few hours</td></tr><tr><td><strong>Frostbite</strong></td><td>During cold of 32°F (0°C) or below (NHS)</td><td>Firm or hard skin, numb, later blisters</td><td>Needs hospital care</td></tr><tr><td><strong>Trench foot</strong></td><td>After hours or days in cold, wet shoes</td><td>Whole foot pale, blotchy, then red and swollen</td><td>Weeks or longer</td></tr><tr><td><strong>Athlete's foot</strong></td><td>Any season</td><td>Itchy white patches between the toes, flaking</td><td>Until treated with an antifungal</td></tr></tbody></table></div>\n<p>WebMD puts the start a little later, at about 12 to 24 hours after the cold. If your feet were soaked as well as cold, read about {{link:trench-foot|trench foot}} first, because that one cannot wait.</p>\n\n<h2>Do warm socks help prevent chilblains?</h2>\n<p>Yes. Warm, dry socks and roomy, waterproof shoes are the main way to prevent chilblains, along with keeping your whole body warm.</p>\n<ul>\n<li><strong>Choose one thick pair, not many tight layers.</strong> Layers that squeeze can slow blood flow and make feet colder (WebMD). Our {{link:sock-size-chart|sock size chart}} helps you avoid a tight pair.</li>\n<li><strong>Keep them dry.</strong> Change damp socks, and dry your shoes between uses.</li>\n<li><strong>Pick roomy, lined boots</strong> for cold, wet days, and slippers that cover the heel and ankle at home (WebMD).</li>\n<li><strong>Dress the rest of you.</strong> A hat and layers keep the blood flowing to your feet.</li>\n<li><strong>Keep moving,</strong> and keep your rooms warm and dry (DermNet).</li>\n<li><strong>Stop smoking.</strong> Nicotine narrows blood vessels.</li>\n</ul>\n{{shop}}\n\n<h2>When should you see a doctor about chilblains?</h2>\n<p>See a doctor if chilblains are not better after 2 to 3 weeks, keep coming back, or break open. Go sooner if:</p>\n<ul>\n<li>you have diabetes, numb feet or {{link:poor-circulation-in-feet|poor circulation in your feet}}</li>\n<li>you see pus, or have a fever or chills</li>\n<li>they stay after the weather warms up (WebMD), or start for the first time in older age, when DermNet says to look for a cause</li>\n<li>you have lupus or another immune disease</li>\n</ul>\n<p>Call 911 for hard, frozen skin, or for a foot that suddenly turns cold, pale or blue. If you are pregnant, ask your doctor or midwife before you use any medicine for chilblains. Take a child with chilblains to a pediatrician.</p>\n\n<h3>How we built this check</h3>\n<p>We compared what the NHS, DermNet, Cleveland Clinic, OSHA and the Merck Manual say about the trigger, start time, length, color and feel of each problem. Each answer adds points to the match it supports. It cannot rule out a blood vessel or immune disease, which takes an exam and sometimes blood tests. For patches that do not fit any of these, compare them with our {{link:rash-on-feet|foot rash guide}} or browse the <a href=\"/foot-creams-and-lotions/\">foot creams and lotions</a> hub.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/chilblains-on-feet-diagram.webp",
+   "alt": "Table that compares chilblains, Raynaud's, frostbite and athlete's foot by when each starts, what the toes look like and how long it lasts",
+   "caption": "Figure 1: Chilblains compared with Raynaud's, frostbite and athlete's foot. Sources: NHS, DermNet, Cleveland Clinic.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/chilblains-on-feet-infographic.webp",
+   "alt": "Infographic on chilblains: patches last more than 24 hours and clear in 1 to 3 weeks; five care steps; what to do and avoid when warming cold feet; what three studies found about medicines; and when to see a doctor",
+   "caption": "Infographic: chilblain care, warming dos and don'ts, and what the studies found. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3324
+  }
+ },
+ "rail": [
+  "okeeffes-healthy-feet"
+ ],
+ "related": [
+  "trench-foot",
+  "why-are-my-feet-always-cold",
+  "itchy-feet",
+  "rash-on-feet"
+ ],
+ "faqs": [
+  {
+   "q": "What is the meaning of chilblains?",
+   "a": "Chilblains are small, swollen, itchy patches on the skin caused by cold, damp air above freezing. The medical name is pernio. They mostly show up on the toes and fingers, a few hours after the cold."
+  },
+  {
+   "q": "How long do chilblains last on feet?",
+   "a": "Most last 1 to 3 weeks if you keep your feet warm and dry. The NHS says 2 to 3 weeks. See a doctor if they are still there after that, or if they come back each winter."
+  },
+  {
+   "q": "What is the fastest way to get rid of chilblains?",
+   "a": "No quick fix is proven. Warm your feet slowly, keep them dry, do not scratch and stay out of damp cold. In two small trials, nifedipine tablets and a steroid cream did no better than placebo for chronic chilblains."
+  },
+  {
+   "q": "How can you tell chilblains from athlete's foot?",
+   "a": "Chilblains start hours after cold exposure and sit on the toes as red or purple patches. Athlete's foot itches in any weather and causes white, peeling or flaky skin, mostly between the toes. Athlete's foot is a fungus and needs an antifungal."
+  },
+  {
+   "q": "Should you put your feet in hot water for chilblains?",
+   "a": "No. The NHS says not to put your feet under hot water or on a radiator to warm them. Dry them and let them warm up slowly under socks or a blanket."
+  },
+  {
+   "q": "Can chilblains be a sign of something serious?",
+   "a": "Sometimes. Most are harmless, but they can go with lupus, Raynaud's, artery disease or a bone marrow disorder. Ask for a check if they last longer than 3 weeks, return often or come with other symptoms."
+  }
+ ],
+ "sources": [
+  {
+   "title": "NHS: Chilblains",
+   "url": "https://www.nhs.uk/conditions/chilblains/"
+  },
+  {
+   "title": "DermNet: Chilblains (pernio)",
+   "url": "https://dermnetnz.org/topics/chilblains"
+  },
+  {
+   "title": "Cleveland Clinic: Chilblains (Pernio)",
+   "url": "https://my.clevelandclinic.org/health/diseases/21817-chilblains-pernio"
+  },
+  {
+   "title": "OSHA: Winter Weather, Cold Stress",
+   "url": "https://www.osha.gov/winter-weather/cold-stress"
+  },
+  {
+   "title": "Merck Manual Professional Version: Nonfreezing Tissue Injuries",
+   "url": "https://www.merckmanuals.com/professional/injuries-poisoning/cold-injury/nonfreezing-tissue-injuries"
+  },
+  {
+   "title": "NHS: Raynaud's",
+   "url": "https://www.nhs.uk/conditions/raynauds/"
+  },
+  {
+   "title": "NHS: Frostbite",
+   "url": "https://www.nhs.uk/conditions/frostbite/"
+  },
+  {
+   "title": "NHS: Athlete's foot",
+   "url": "https://www.nhs.uk/conditions/athletes-foot/"
+  },
+  {
+   "title": "WebMD: Chilblains",
+   "url": "https://www.webmd.com/skin-problems-and-treatments/chilblains-causes-symptoms-diagnosis-treatment-and-prevention"
+  },
+  {
+   "title": "Cleveland Clinic: Acute Limb Ischemia",
+   "url": "https://my.clevelandclinic.org/health/diseases/acute-limb-ischemia"
+  },
+  {
+   "title": "Annals of Family Medicine: Nifedipine vs placebo for chronic chilblains, randomized trial (2016)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5394377/"
+  },
+  {
+   "title": "British Journal of General Practice: Topical betamethasone for chronic chilblains, randomized trial (2017)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5325660/"
+  },
+  {
+   "title": "Pharmacologic Treatment of Idiopathic Chilblains (Pernio): A Systematic Review (2021)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8474327/"
+  }
+ ],
+ "about": "This page summarizes published guidance from the NHS, DermNet, Cleveland Clinic, OSHA, WebMD and the Merck Manual, and three published studies of chilblain medicines. The symptom check was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Thick thermal socks with a loose cuff",
+    "why": "One warm, roomy pair holds heat without squeezing the toes.",
+    "q": "thermal socks loose fit women men"
+   },
+   {
+    "name": "Fleece-lined waterproof boots",
+    "why": "Lined, waterproof boots keep out the damp cold that sets off chilblains. Leave room to move your toes.",
+    "q": "fleece lined waterproof winter boots"
+   },
+   {
+    "name": "Closed-back warm slippers",
+    "why": "They cover the heel and ankle on cold floors at home.",
+    "q": "warm closed back slippers"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/skin-conditions.webp",
+ "rail_default": "tools"
+}

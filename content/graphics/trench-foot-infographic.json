@@ -1,0 +1,139 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/trench-foot-infographic.webp",
+ "slug": "trench-foot",
+ "kicker": "Trench foot",
+ "title": "How fast wet feet turn into trench foot",
+ "subtitle": "Freezing weather is not needed. Wet socks and cold air are enough.",
+ "hero": {
+  "value": "60°F",
+  "label": "Trench foot can happen at temperatures this high if your feet stay wet",
+  "note": "NIOSH and OSHA"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "How long it takes",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "1-3 days",
+     "label": "of wet cold in most cases",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "10-14 h",
+     "label": "the shortest time Cleveland Clinic gives",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "14-22 h",
+     "label": "in sea water at 32 to 46°F",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "25x",
+     "label": "faster heat loss from wet feet than from dry feet",
+     "icon": "thermo",
+     "tone": "red"
+    }
+   ],
+   "note": "Cleveland Clinic; Zafren 2021; OSHA."
+  },
+  {
+   "type": "compare",
+   "title": "Trench foot or frostbite?",
+   "icon": "eye",
+   "left": {
+    "title": "Trench foot",
+    "icon": "drop",
+    "tone": "blue",
+    "points": [
+     "Wet cold, above freezing",
+     "Skin is pale, soft and clammy",
+     "No blisters at first",
+     "Warm slowly at room temperature"
+    ]
+   },
+   "right": {
+    "title": "Frostbite",
+    "icon": "thermo",
+    "tone": "red",
+    "points": [
+     "32°F (0°C) or below",
+     "Skin is firm, hard or waxy",
+     "Blisters within 24 hours",
+     "Emergency care, no rubbing"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "What to do first",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Get out of the wet",
+     "text": "Take off wet boots and socks.",
+     "icon": "drop"
+    },
+    {
+     "title": "Pat dry, never rub",
+     "text": "Rubbing can damage the skin.",
+     "icon": "shield"
+    },
+    {
+     "title": "Warm slowly",
+     "text": "Room temperature. No heater, no hot water.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Raise and rest",
+     "text": "Keep off your feet. Walking can harm the tissue.",
+     "icon": "layers"
+    },
+    {
+     "title": "Get care the same day",
+     "text": "Sooner for dark, blistered or hard skin.",
+     "icon": "alert"
+    }
+   ],
+   "note": "OSHA; Zafren 2021; Cleveland Clinic; Merck Manual."
+  },
+  {
+   "type": "table",
+   "title": "Trench foot in wartime numbers",
+   "icon": "table",
+   "columns": [
+    "When",
+    "Recorded cases"
+   ],
+   "rows": [
+    [
+     "British army, winter 1914/15",
+     "Over 20,000"
+    ],
+    [
+     "British army, all of World War I",
+     "About 75,000"
+    ],
+    [
+     "US forces in Europe, November 1944",
+     "11,000"
+    ]
+   ],
+   "note": "Western Front Association; Microbiology Society; Zafren 2021."
+  }
+ ],
+ "sources": [
+  "Zafren, Int J Environ Res Public Health, 2021",
+  "NIOSH and OSHA: cold stress guidance",
+  "Cleveland Clinic: Trench Foot",
+  "NHS: Frostbite",
+  "Merck Manual: Nonfreezing Tissue Injuries",
+  "Western Front Association; Microbiology Society"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/eczema-on-feet-diagram.webp",
+ "slug": "eczema-on-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Eczema on feet",
+ "title": "Eczema, athlete's foot or psoriasis?",
+ "subtitle": "Look at the place, the surface, and whether both feet match.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Rash",
+    "Where",
+    "What you see",
+    "One or both feet"
+   ],
+   "rows": [
+    [
+     "Dyshidrotic eczema",
+     "Soles, toe sides, palms",
+     "Tiny, deep, itchy blisters",
+     "Usually both"
+    ],
+    [
+     "Contact dermatitis",
+     "Where the shoe touches",
+     "Red, swollen, burning skin",
+     "Usually both"
+    ],
+    [
+     "Athlete's foot",
+     "Between toes, or the sole",
+     "Soggy, peeling or powdery",
+     "Often one, or uneven"
+    ],
+    [
+     "Psoriasis",
+     "Soles, elbows, knees",
+     "Thick, silvery scale",
+     "Usually both"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Not sure?",
+   "text": "Hold the steroid cream. It can hide a fungus while it spreads. Ask for a skin scraping.",
+   "tone": "bad"
+  }
+ ],
+ "source": "DermNet, NHS, AAD, Cleveland Clinic, Medical News Today"
+}

@@ -31,7 +31,7 @@ from common import (ROOT, SITE_URL, BRAND, CATEGORIES, esc, strip_tags, slugify,
                     amazon_url, load_products, load_articles)
 import tools as site_tools  # noqa: E402
 
-CSS_VERSION = '7'
+CSS_VERSION = '8'
 REL = 'nofollow sponsored noopener'
 
 
@@ -317,7 +317,17 @@ def sources_block(sources):
     return f'<div class="bf-sources"><p class="bf-sources-h">Sources</p><ol>{lis}</ol></div>'
 
 
-def rail(a, P, picks):
+def tool_rail(a, A):
+    """Other live tool pages, same cluster first. Used where a product list would be wrong beside the topic."""
+    live = [x for x in A.values() if x.get('status') == 'published' and x.get('centerpiece') and x['slug'] != a['slug']]
+    live.sort(key=lambda x: (x.get('cluster') != a.get('cluster'), x['category'] != a['category'], x['slug'] not in ('foot-pain-diagram', 'foot-type'), x['slug']))
+    if not live:
+        return ''
+    lis = ''.join(f'<li><a href="/{x["slug"]}/">{esc(x["title"].split(":")[0])}</a></li>' for x in live[:5])
+    return f'<div class="bf-rail bf-rail-2"><p class="bf-rail-h">Free foot tools</p><ul class="bf-rail-t">{lis}</ul></div>'
+
+
+def rail(a, P, picks, A=None):
     if a['type'] == 'best' and picks:
         lis = []
         for i, pk in enumerate(picks[:7], 1):
@@ -337,6 +347,8 @@ def rail(a, P, picks):
     out = ''
     if keys:
         out += f'<div class="bf-rail"><p class="bf-rail-h">Products in this guide</p><ol>{"".join(li(P[k]) for k in keys[:6])}</ol></div>'
+    if a.get('rail_default') == 'tools':      # medical topics: no default product list beside them
+        return out + tool_rail(a, A or {})
     # top-rated products of the same category (from its roundup), not already listed
     more = [p for p in sorted(P.values(), key=lambda p: -p['score'])
             if p['category'] == a['category'] and p['key'] not in keys][:max(0, 4 - min(len(keys), 2))]
@@ -615,7 +627,7 @@ def render(a, P, A):
   </main>
   <aside class="bf-right" aria-label="Products">
     <div class="bf-sticky">
-      {rail(a, P, picks)}
+      {rail(a, P, picks, A)}
     </div>
   </aside>
 </div>

@@ -1,0 +1,52 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/trench-foot-diagram.webp",
+ "slug": "trench-foot",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Trench foot",
+ "title": "The 4 stages of trench foot",
+ "subtitle": "How long each stage lasts and what the foot looks like. Times vary widely from person to person.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Stage",
+    "How long",
+    "What you see and feel"
+   ],
+   "rows": [
+    [
+     "1. Cold exposure",
+     "While wet and cold",
+     "Numb, heavy; turns pale or white"
+    ],
+    [
+     "2. Early rewarming",
+     "Hours to several days",
+     "Blotchy, pale blue, still cold and numb"
+    ],
+    [
+     "3. Hot stage",
+     "Days, up to 10 weeks",
+     "Bright red, swollen, very painful"
+    ],
+    [
+     "4. Recovery",
+     "Weeks to years",
+     "Looks normal, but hurts in the cold"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Same-day care:",
+   "text": "numb, pale, blotchy or painful feet after hours in wet cold. Dry them, warm them slowly, do not rub.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Zafren, Nonfreezing Cold Injury (Trench Foot), Int J Environ Res Public Health, 2021"
+}

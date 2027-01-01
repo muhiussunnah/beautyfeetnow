@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/chilblains-on-feet-diagram.webp",
+ "slug": "chilblains-on-feet",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Chilblains",
+ "title": "Chilblains or something else? Check the timing",
+ "subtitle": "When it starts, what the toes look like and how long it lasts.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Problem",
+    "When it starts",
+    "What you see",
+    "How long it lasts"
+   ],
+   "rows": [
+    [
+     "Chilblains",
+     "A few hours after damp cold",
+     "Small red or purple patches",
+     "1 to 3 weeks"
+    ],
+    [
+     "Raynaud's",
+     "During cold or stress",
+     "White, then blue, then red toes",
+     "Minutes to a few hours"
+    ],
+    [
+     "Frostbite",
+     "In cold of 32°F or below",
+     "Firm or hard, numb skin",
+     "Needs hospital care"
+    ],
+    [
+     "Athlete's foot",
+     "Any season",
+     "White, flaky skin between toes",
+     "Until treated"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Call 911:",
+   "text": "hard, frozen skin, or one foot that suddenly turns cold, pale or blue.",
+   "tone": "bad"
+  }
+ ],
+ "source": "NHS (chilblains, Raynaud's, frostbite, athlete's foot), DermNet, Cleveland Clinic"
+}

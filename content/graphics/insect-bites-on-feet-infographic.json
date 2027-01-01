@@ -1,0 +1,141 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/insect-bites-on-feet-infographic.webp",
+ "slug": "insect-bites-on-feet",
+ "kicker": "Insect bites on feet",
+ "title": "Bites on your feet: when they show and what to do",
+ "subtitle": "It is rarely a spider. Timing narrows it down.",
+ "hero": {
+  "value": "3.8%",
+  "label": "of 182 emergency patients who blamed a spider had a real spider bite. 85.7% had an infection.",
+  "note": "Suchard, Journal of Emergency Medicine"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "How soon do you notice each bite?",
+   "icon": "clock",
+   "columns": [
+    "Biter",
+    "You notice it"
+   ],
+   "rows": [
+    [
+     "Fire ant",
+     "At once: burning"
+    ],
+    [
+     "Mosquito",
+     "Within minutes"
+    ],
+    [
+     "Chigger",
+     "Hours later, up to 24"
+    ],
+    [
+     "Bed bug",
+     "1 to 14 days later"
+    ],
+    [
+     "Tick with Lyme",
+     "Rash 3 to 30 days later"
+    ]
+   ],
+   "note": "CDC; MedlinePlus; Cleveland Clinic; University of Kentucky."
+  },
+  {
+   "type": "steps",
+   "title": "First aid for a bite on the foot",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Remove it",
+     "text": "Pull a tick straight up with fine-tipped tweezers.",
+     "icon": "tool"
+    },
+    {
+     "title": "Wash",
+     "text": "Soap and water.",
+     "icon": "drop"
+    },
+    {
+     "title": "Cool",
+     "text": "Wrapped ice pack, about 10 minutes.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Calm the itch",
+     "text": "1% hydrocortisone on unbroken skin, as labeled.",
+     "icon": "shield"
+    }
+   ],
+   "note": "CDC; NHS; MedlinePlus."
+  },
+  {
+   "type": "table",
+   "title": "Where to look for proof",
+   "icon": "flashlight",
+   "columns": [
+    "Suspect",
+    "Check"
+   ],
+   "rows": [
+    [
+     "Fleas",
+     "Pet beds, in white socks"
+    ],
+    [
+     "Bed bugs",
+     "Mattress seams, rusty spots"
+    ],
+    [
+     "Fire ants",
+     "Dirt mounds on the lawn"
+    ],
+    [
+     "Ticks",
+     "Your skin after grass or woods"
+    ],
+    [
+     "Spiders",
+     "Stored shoes: shake them out"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Home care or doctor?",
+   "icon": "alert",
+   "left": {
+    "title": "Home care",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Small, itchy bumps",
+     "Fades in a few days",
+     "No fever"
+    ]
+   },
+   "right": {
+    "title": "Doctor today",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Redness that spreads, pus",
+     "A growing round rash",
+     "Dark center or bruised blister"
+    ]
+   },
+   "note": "Trouble breathing or a swollen face: call 911."
+  }
+ ],
+ "sources": [
+  "CDC: mosquito bites, bed bugs, ticks, Lyme disease",
+  "NHS",
+  "MedlinePlus: Fleas, Fire ants",
+  "Cleveland Clinic: Chigger Bites",
+  "University of Kentucky Entomology",
+  "UC IPM",
+  "Suchard, J Emerg Med"
+ ]
+}

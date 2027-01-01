@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/cracked-heels-diagram.webp",
+ "slug": "cracked-heels",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Cracked heels",
+ "title": "What to use at each level of cracked heels",
+ "subtitle": "Go by the worst crack. Our own sorting of published advice, not a medical scale.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Level",
+    "What you see",
+    "Cream",
+    "Tool"
+   ],
+   "rows": [
+    [
+     "1. Dry",
+     "Rough, flaky, no cracks",
+     "10% to 25% urea or an acid cream",
+     "None, or a light file"
+    ],
+    [
+     "2. Mild cracks",
+     "Fine lines in hard skin",
+     "10% to 25% urea, 2 to 3 times a day",
+     "Pumice or glass file"
+    ],
+    [
+     "3. Deep fissures",
+     "Raw, sore or bleeding splits",
+     "Cover it; cream only around it",
+     "None: see a podiatrist"
+    ],
+    [
+     "4. Clinician first",
+     "Any crack with diabetes",
+     "Only what your clinician picks",
+     "None"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Same-day care:",
+   "text": "spreading redness, warmth, swelling, pus or fever around a heel crack.",
+   "tone": "bad"
+  }
+ ],
+ "source": "American Academy of Dermatology, DermNet, bpac NZ, NIDDK"
+}
