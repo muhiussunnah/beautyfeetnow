@@ -1,0 +1,162 @@
+{
+ "brand": "beautyfeetnow",
+ "slug": "ski-boot-size-chart",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ski-boot-size-chart-infographic.webp",
+ "kicker": "Ski boots",
+ "title": "Ski boot sizes, decoded",
+ "subtitle": "Mondo is foot length. Every other number on the chart is a conversion, and brands do not agree on it.",
+ "hero": {
+  "value": "26.5",
+  "label": "is the boot size for a foot 26.5 cm long",
+  "note": "The same Mondo number in men's, women's and kids' boots (evo)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Same child's foot, three charts",
+   "icon": "layers",
+   "columns": [
+    "Foot",
+    "Nordica",
+    "HEAD",
+    "evo"
+   ],
+   "rows": [
+    [
+     "17 cm",
+     "11 child",
+     "11",
+     "10 kids"
+    ],
+    [
+     "19 cm",
+     "13 child / 1 youth",
+     "13",
+     "13 kids"
+    ],
+    [
+     "20 cm",
+     "2 youth",
+     "1",
+     "1"
+    ],
+    [
+     "21 cm",
+     "3 youth",
+     "2.5",
+     "2 or 3"
+    ]
+   ],
+   "note": "US sizes from each published chart. Order by centimeters."
+  },
+  {
+   "type": "compare",
+   "title": "Two fits for the same foot",
+   "icon": "check",
+   "left": {
+    "title": "Standard fit",
+    "icon": "sun",
+    "value": "27",
+    "tone": "cyan",
+    "caption": "US men's 9",
+    "points": [
+     "Mondo equals foot length",
+     "Beginner to intermediate",
+     "A few days a season"
+    ]
+   },
+   "right": {
+    "title": "Performance fit",
+    "icon": "spark",
+    "value": "26",
+    "tone": "navy",
+    "caption": "US men's 9",
+    "points": [
+     "One full size smaller",
+     "Skis often and fast",
+     "Ask a boot fitter"
+    ]
+   },
+   "note": "Nordica Ski Boot Sizing Chart"
+  },
+  {
+   "type": "bars",
+   "title": "Sole length is not your size",
+   "icon": "tool",
+   "unit": " mm",
+   "max": 345,
+   "items": [
+    {
+     "label": "Foot, Mondo 24.5",
+     "value": 245,
+     "text": "245 mm",
+     "tone": "cyan"
+    },
+    {
+     "label": "HEAD sole, 24 / 24.5",
+     "value": 284,
+     "text": "284 mm",
+     "tone": "navy"
+    },
+    {
+     "label": "Foot, Mondo 26.5",
+     "value": 265,
+     "text": "265 mm",
+     "tone": "cyan"
+    },
+    {
+     "label": "HEAD sole, 26 / 26.5",
+     "value": 304,
+     "text": "304 mm",
+     "tone": "navy"
+    },
+    {
+     "label": "Foot, Mondo 28.5",
+     "value": 285,
+     "text": "285 mm",
+     "tone": "cyan"
+    },
+    {
+     "label": "HEAD sole, 28 / 28.5",
+     "value": 325,
+     "text": "325 mm",
+     "tone": "navy"
+    }
+   ],
+   "note": "A whole and a half size share one shell. The sole length is for the bindings."
+  },
+  {
+   "type": "steps",
+   "title": "The shell check",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Liner out",
+     "text": "Step into the bare shell.",
+     "icon": "tool"
+    },
+    {
+     "title": "Toes forward",
+     "text": "Slide until they touch the front.",
+     "icon": "check"
+    },
+    {
+     "title": "Look behind the heel",
+     "text": "Surefoot looks for 15 to 20 mm. Evo says more than 30 mm is too big.",
+     "icon": "eye"
+    },
+    {
+     "title": "Buckle and flex",
+     "text": "Toes pull back, heel stays down.",
+     "icon": "shield"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Nordica Ski Boot Sizing Chart",
+  "HEAD size charts",
+  "evo size, try-on and sole length guides",
+  "Surefoot sizing guide"
+ ]
+}

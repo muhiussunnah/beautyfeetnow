@@ -1,0 +1,176 @@
+{
+ "brand": "beautyfeetnow",
+ "slug": "shoe-width-chart",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/shoe-width-chart-infographic.webp",
+ "kicker": "Shoe width",
+ "title": "B, D, 2E: find your width letter",
+ "subtitle": "Two numbers decide it: how long your foot is and how wide it is at the ball.",
+ "hero": {
+  "value": "D",
+  "label": "is a standard width in men's shoes and a wide width in women's",
+  "note": "New Balance, Brooks and Orthofeet guides"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Women's ball width by size",
+   "icon": "layers",
+   "columns": [
+    "US size",
+    "B standard",
+    "D wide",
+    "2E extra wide"
+   ],
+   "rows": [
+    [
+     "6",
+     "3.31 in",
+     "3.43 in",
+     "3.54 in"
+    ],
+    [
+     "7",
+     "3.39 in",
+     "3.50 in",
+     "3.66 in"
+    ],
+    [
+     "8",
+     "3.46 in",
+     "3.62 in",
+     "3.74 in"
+    ],
+    [
+     "9",
+     "3.54 in",
+     "3.70 in",
+     "3.82 in"
+    ],
+    [
+     "10",
+     "3.62 in",
+     "3.78 in",
+     "3.90 in"
+    ],
+    [
+     "11",
+     "3.70 in",
+     "3.86 in",
+     "3.98 in"
+    ]
+   ],
+   "note": "New Balance width table, published by RunRepeat. Converted from mm."
+  },
+  {
+   "type": "table",
+   "title": "Men's ball width by size",
+   "icon": "layers",
+   "columns": [
+    "US size",
+    "D standard",
+    "2E wide",
+    "4E extra wide"
+   ],
+   "rows": [
+    [
+     "8",
+     "3.98 in",
+     "4.13 in",
+     "4.25 in"
+    ],
+    [
+     "9",
+     "4.09 in",
+     "4.21 in",
+     "4.33 in"
+    ],
+    [
+     "10",
+     "4.17 in",
+     "4.29 in",
+     "4.45 in"
+    ],
+    [
+     "11",
+     "4.25 in",
+     "4.37 in",
+     "4.53 in"
+    ],
+    [
+     "12",
+     "4.33 in",
+     "4.49 in",
+     "4.61 in"
+    ],
+    [
+     "13",
+     "4.41 in",
+     "4.57 in",
+     "4.69 in"
+    ]
+   ],
+   "note": "Same source. One letter adds 3 to 4 mm."
+  },
+  {
+   "type": "steps",
+   "title": "Measure your ball width",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Trace late in the day",
+     "text": "Standing, in the socks you will wear.",
+     "icon": "tool"
+    },
+    {
+     "title": "Go straight across",
+     "text": "Widest point to widest point at the ball.",
+     "icon": "eye"
+    },
+    {
+     "title": "Add the length",
+     "text": "Heel to longest toe.",
+     "icon": "layers"
+    },
+    {
+     "title": "Use the bigger foot",
+     "text": "Then match both numbers to the chart.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Wider letter or longer shoe?",
+   "icon": "check",
+   "left": {
+    "title": "Women's 8 in D",
+    "icon": "check",
+    "value": "9.2 cm",
+    "tone": "cyan",
+    "caption": "ball width",
+    "points": [
+     "Your true length",
+     "The heel stays put"
+    ]
+   },
+   "right": {
+    "title": "Women's 10 in B",
+    "icon": "info",
+    "value": "9.2 cm",
+    "tone": "navy",
+    "caption": "ball width",
+    "points": [
+     "Two sizes too long",
+     "The heel can slip"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  "New Balance width tables (RunRepeat)",
+  "Brooks",
+  "Orthofeet",
+  "KURU Footwear",
+  "FootCareMD (AOFAS)"
+ ]
+}

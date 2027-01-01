@@ -1,0 +1,159 @@
+{
+ "brand": "beautyfeetnow",
+ "slug": "mens-to-womens-shoe-size",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/mens-to-womens-shoe-size-infographic.webp",
+ "kicker": "Shoe sizes",
+ "title": "Men's 9.5? It depends on the brand",
+ "subtitle": "The same men's size turns into three different women's sizes. Check the brand, the EU number and the width.",
+ "hero": {
+  "value": "+1.5",
+  "label": "is the men's to women's gap on 8 of the 12 brand charts we compiled",
+  "note": "Nike, New Balance, Brooks, ASICS, Saucony, Puma, Hoka, Vans"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Your men's size in women's",
+   "icon": "layers",
+   "columns": [
+    "US men's",
+    "adidas",
+    "Most brands",
+    "Chuck Taylor"
+   ],
+   "rows": [
+    [
+     "7",
+     "8",
+     "8.5",
+     "9"
+    ],
+    [
+     "8",
+     "9",
+     "9.5",
+     "10"
+    ],
+    [
+     "9",
+     "10",
+     "10.5",
+     "11"
+    ],
+    [
+     "9.5",
+     "10.5",
+     "11",
+     "11.5"
+    ],
+    [
+     "10",
+     "11",
+     "11.5",
+     "12"
+    ],
+    [
+     "11",
+     "12",
+     "12.5",
+     "13"
+    ]
+   ],
+   "note": "Crocs follows the last column in whole sizes, up to a women's 12."
+  },
+  {
+   "type": "steps",
+   "title": "Check it in four steps",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Read the label",
+     "text": "Unisex shoes often print both, such as M7/W9.",
+     "icon": "info"
+    },
+    {
+     "title": "Match the EU number",
+     "text": "Same EU size in both rows means the right pair.",
+     "icon": "layers"
+    },
+    {
+     "title": "Measure the longer foot",
+     "text": "Standing up, heel to longest toe.",
+     "icon": "tool"
+    },
+    {
+     "title": "Leave toe room",
+     "text": "3/8 to 1/2 inch in front (FootCareMD).",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Same length, different width",
+   "icon": "eye",
+   "left": {
+    "title": "Women's standard",
+    "icon": "spark",
+    "value": "B",
+    "tone": "cyan",
+    "caption": "standard width",
+    "points": [
+     "D is a women's wide",
+     "Less room at the ball and heel"
+    ]
+   },
+   "right": {
+    "title": "Men's standard",
+    "icon": "shield",
+    "value": "D",
+    "tone": "navy",
+    "caption": "standard width",
+    "points": [
+     "B is a men's narrow",
+     "A woman's heel may slip"
+    ]
+   },
+   "note": "Brooks and ASICS width guides at Scheels; Luo et al., 2009"
+  },
+  {
+   "type": "table",
+   "title": "Youth to women's at Nike",
+   "icon": "info",
+   "columns": [
+    "Youth",
+    "Women's",
+    "EU"
+   ],
+   "rows": [
+    [
+     "4Y",
+     "5.5",
+     "36"
+    ],
+    [
+     "5Y",
+     "6.5",
+     "37.5"
+    ],
+    [
+     "6Y",
+     "7.5",
+     "38.5"
+    ],
+    [
+     "7Y",
+     "8.5",
+     "40"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Nike",
+  "Crocs",
+  "Scheels and evo copies of brand charts",
+  "FootCareMD (AOFAS)",
+  "Luo et al., JAPMA 2009"
+ ]
+}

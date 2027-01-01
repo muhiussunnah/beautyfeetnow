@@ -1,0 +1,1074 @@
+{
+ "slug": "eu-to-us-shoe-size",
+ "type": "info",
+ "status": "scheduled",
+ "title": "EU to US Shoe Size: Converter With Foot Length",
+ "card_title": "EU to US Shoe Size: Converter With Foot Length",
+ "meta_description": "EU to US shoe size converter for men and women: pick an EU size and see US, UK, foot length in cm, and how far up to 16 brand charts disagree on it.",
+ "category": "orthotics-and-insoles",
+ "cluster": "shoe-fit",
+ "role": "support",
+ "kicker": "Size matcher",
+ "centerpiece": "sizer",
+ "date_published": "2027-01-29T22:30:10+00:00",
+ "date_modified": "2027-01-29T22:30:10+00:00",
+ "answer": "<p><strong>On Nike's chart, EU 39 is a US women's 8 or men's 6.5, EU 40 is a women's 8.5 or men's 7, and EU 42 is a women's 10 or men's 8.5.</strong> Other brands shift the same EU number by half a size or more, so check the brand's own chart or go by foot length. If you have diabetes or numb feet, have your feet measured in person.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>An EU size is one scale for everyone. The US size depends on whether the shoe is a men's or a women's.</li><li>Women's EU 40 is anything from a US 8 to a US 10 on the 16 charts we compiled.</li><li>Men's EU 42 is a US 8.5 on most charts and a 9 at Puma, Vans, Keen and Birkenstock.</li><li>Nine EU sizes cover about the same length as seven US sizes, so no \"subtract 31\" rule works for every size.</li><li>Sizes such as 42 2/3 are normal at adidas and Hoka.</li></ul>",
+ "tools": {
+  "sizer": {
+   "type": "sizer",
+   "mode": "lookup",
+   "heading": "EU to US shoe size converter",
+   "lead": "Tap women or men first, then pick the EU size. You get the US and UK size and the foot length on Nike's chart, plus the lowest and highest US size that up to 16 brand charts give for the same EU number. You can also start from a US size or a foot length.",
+   "made_from": "Nike's men's and women's size charts and 15 other brand charts, most of them printed by the retailers Scheels and evo. Centimeters are our conversion of the inches Nike prints",
+   "group_label": "Whose shoes?",
+   "groups": [
+    {
+     "id": "women",
+     "label": "Women"
+    },
+    {
+     "id": "men",
+     "label": "Men"
+    }
+   ],
+   "columns": [
+    {
+     "key": "eu",
+     "label": "EU",
+     "input": "select"
+    },
+    {
+     "key": "us",
+     "label": "US (Nike)",
+     "input": "select",
+     "main": true
+    },
+    {
+     "key": "rng",
+     "label": "US across brands"
+    },
+    {
+     "key": "uk",
+     "label": "UK (Nike)"
+    },
+    {
+     "key": "foot",
+     "label": "Foot length",
+     "unit": "cm",
+     "input": "number",
+     "alt": {
+      "unit": "in",
+      "factor": 2.54
+     },
+     "step": 0.1
+    },
+    {
+     "key": "inch",
+     "label": "Foot length in inches"
+    }
+   ],
+   "rows": [
+    {
+     "group": "women",
+     "cells": {
+      "eu": "35",
+      "us": "4.5",
+      "uk": "2",
+      "foot": {
+       "v": 21.6,
+       "min": 21.59,
+       "max": 21.61,
+       "t": "21.6"
+      },
+      "inch": "8 1/2",
+      "rng": "4 to 5.5 (10 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "35.5",
+      "us": "5",
+      "uk": "2.5",
+      "foot": {
+       "v": 22.1,
+       "min": 22.07,
+       "max": 22.1,
+       "t": "22.1"
+      },
+      "inch": "8 11/16",
+      "rng": "5 to 5.5 (7 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "36",
+      "us": "5.5",
+      "uk": "3",
+      "foot": {
+       "v": 22.4,
+       "min": 22.38,
+       "max": 22.4,
+       "t": "22.4"
+      },
+      "inch": "8 13/16",
+      "rng": "5 to 6 (16 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "36.5",
+      "us": "6",
+      "uk": "3.5",
+      "foot": {
+       "v": 22.9,
+       "min": 22.86,
+       "max": 22.9,
+       "t": "22.9"
+      },
+      "inch": "9",
+      "rng": "5.5 to 6.5 (5 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "37",
+      "us": null,
+      "uk": null,
+      "foot": null,
+      "inch": null,
+      "rng": "6 to 7 (12 charts)"
+     },
+     "note": "Nike prints no EU 37. Other charts do: New Balance 6, Saucony 6, Puma 6.5, Vans 7, Converse Chuck Taylor 6.5, Crocs 6 and 7, Birkenstock 6 to 6.5, Keen 6.5, Merrell 6.5, Altra 6, Dansko 6.5 to 7, UGG 6."
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "37.5",
+      "us": "6.5",
+      "uk": "4",
+      "foot": {
+       "v": 23.3,
+       "min": 23.3,
+       "max": 23.35,
+       "t": "23.3"
+      },
+      "inch": "9 3/16",
+      "rng": "6.5 to 7 (10 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "38",
+      "us": "7",
+      "uk": "4.5",
+      "foot": {
+       "v": 23.7,
+       "min": 23.65,
+       "max": 23.7,
+       "t": "23.7"
+      },
+      "inch": "9 5/16",
+      "rng": "6.5 to 8 (16 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "38.5",
+      "us": "7.5",
+      "uk": "5",
+      "foot": {
+       "v": 24.1,
+       "min": 24.1,
+       "max": 24.14,
+       "t": "24.1"
+      },
+      "inch": "9 1/2",
+      "rng": "7.5 to 8 (10 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "39",
+      "us": "8",
+      "uk": "5.5",
+      "foot": {
+       "v": 24.6,
+       "min": 24.6,
+       "max": 24.62,
+       "t": "24.6"
+      },
+      "inch": "9 11/16",
+      "rng": "8 to 9 (13 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "39.5",
+      "us": null,
+      "uk": null,
+      "foot": null,
+      "inch": null,
+      "rng": "8 to 9 (4 charts)"
+     },
+     "note": "Nike prints no EU 39.5. Other charts do: New Balance 8, Converse Chuck Taylor 8.5, Keen 9, UGG 8.5."
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "40",
+      "us": "8.5",
+      "uk": "6",
+      "foot": {
+       "v": 24.9,
+       "min": 24.9,
+       "max": 24.94,
+       "t": "24.9"
+      },
+      "inch": "9 13/16",
+      "rng": "8 to 10 (16 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "40.5",
+      "us": "9",
+      "uk": "6.5",
+      "foot": {
+       "v": 25.4,
+       "min": 25.4,
+       "max": 25.41,
+       "t": "25.4"
+      },
+      "inch": "10",
+      "rng": "9 to 10 (10 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "41",
+      "us": "9.5",
+      "uk": "7",
+      "foot": {
+       "v": 25.9,
+       "min": 25.88,
+       "max": 25.9,
+       "t": "25.9"
+      },
+      "inch": "10 3/16",
+      "rng": "9.5 to 11 (13 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "41.5",
+      "us": null,
+      "uk": null,
+      "foot": null,
+      "inch": null,
+      "rng": "9.5 to 10.5 (3 charts)"
+     },
+     "note": "Nike prints no EU 41.5. Other charts do: New Balance 9.5, Converse Chuck Taylor 10, UGG 10.5."
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "42",
+      "us": "10",
+      "uk": "7.5",
+      "foot": {
+       "v": 26.2,
+       "min": 26.19,
+       "max": 26.21,
+       "t": "26.2"
+      },
+      "inch": "10 5/16",
+      "rng": "9.5 to 12 (16 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "42.5",
+      "us": "10.5",
+      "uk": "8",
+      "foot": {
+       "v": 26.7,
+       "min": 26.67,
+       "max": 26.7,
+       "t": "26.7"
+      },
+      "inch": "10 1/2",
+      "rng": "10.5 to 11.5 (10 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "43",
+      "us": "11",
+      "uk": "8.5",
+      "foot": {
+       "v": 27.1,
+       "min": 27.1,
+       "max": 27.16,
+       "t": "27.1"
+      },
+      "inch": "10 11/16",
+      "rng": "11 to 13 (12 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "44",
+      "us": "11.5",
+      "uk": "9",
+      "foot": {
+       "v": 27.5,
+       "min": 27.46,
+       "max": 27.5,
+       "t": "27.5"
+      },
+      "inch": "10 13/16",
+      "rng": "11 to 13 (11 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "44.5",
+      "us": "12",
+      "uk": "9.5",
+      "foot": {
+       "v": 27.9,
+       "min": 27.9,
+       "max": 27.96,
+       "t": "27.9"
+      },
+      "inch": "11",
+      "rng": "12 to 12.5 (6 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "45",
+      "us": "12.5",
+      "uk": "10",
+      "foot": {
+       "v": 28.4,
+       "min": 28.4,
+       "max": 28.43,
+       "t": "28.4"
+      },
+      "inch": "11 3/16",
+      "rng": "12.5 to 14 (5 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "45.5",
+      "us": "13",
+      "uk": "10.5",
+      "foot": {
+       "v": 28.7,
+       "min": 28.7,
+       "max": 28.75,
+       "t": "28.7"
+      },
+      "inch": "11 5/16",
+      "rng": "13 (2 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "46",
+      "us": "13.5",
+      "uk": "11",
+      "foot": {
+       "v": 29.2,
+       "min": 29.2,
+       "max": 29.23,
+       "t": "29.2"
+      },
+      "inch": "11 1/2",
+      "rng": "12.5 to 13.5 (6 charts)"
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "46.5",
+      "us": null,
+      "uk": null,
+      "foot": null,
+      "inch": null,
+      "rng": "13.5 to 14 (2 charts)"
+     },
+     "note": "Nike prints no EU 46.5. Other charts do: New Balance 13.5, Converse Chuck Taylor 14."
+    },
+    {
+     "group": "women",
+     "cells": {
+      "eu": "47",
+      "us": "14",
+      "uk": "11.5",
+      "foot": {
+       "v": 29.7,
+       "min": 29.69,
+       "max": 29.7,
+       "t": "29.7"
+      },
+      "inch": "11 11/16",
+      "rng": "14 (2 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "36",
+      "us": "4",
+      "uk": "3.5",
+      "foot": {
+       "v": 22.1,
+       "min": 22.07,
+       "max": 22.1,
+       "t": "22.1"
+      },
+      "inch": "8 11/16",
+      "rng": "3.5 to 4 (7 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "36.5",
+      "us": "4.5",
+      "uk": "4",
+      "foot": {
+       "v": 22.4,
+       "min": 22.38,
+       "max": 22.4,
+       "t": "22.4"
+      },
+      "inch": "8 13/16",
+      "rng": "4 to 4.5 (3 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "37",
+      "us": null,
+      "uk": null,
+      "foot": null,
+      "inch": null,
+      "rng": "4 to 5 (4 charts)"
+     },
+     "note": "Nike prints no EU 37. Other charts do: New Balance 4.5, Saucony 4.5, Converse Chuck Taylor 4.5, Crocs 4 and 5."
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "37.5",
+      "us": "5",
+      "uk": "4.5",
+      "foot": {
+       "v": 22.9,
+       "min": 22.86,
+       "max": 22.9,
+       "t": "22.9"
+      },
+      "inch": "9",
+      "rng": "5 (5 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "38",
+      "us": "5.5",
+      "uk": "5",
+      "foot": {
+       "v": 23.3,
+       "min": 23.3,
+       "max": 23.35,
+       "t": "23.3"
+      },
+      "inch": "9 3/16",
+      "rng": "5 to 6 (9 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "38.5",
+      "us": "6",
+      "uk": "5.5",
+      "foot": {
+       "v": 23.7,
+       "min": 23.65,
+       "max": 23.7,
+       "t": "23.7"
+      },
+      "inch": "9 5/16",
+      "rng": "6 to 6.5 (5 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "39",
+      "us": "6.5",
+      "uk": "6",
+      "foot": {
+       "v": 24.1,
+       "min": 24.1,
+       "max": 24.14,
+       "t": "24.1"
+      },
+      "inch": "9 1/2",
+      "rng": "6 to 7 (7 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "39.5",
+      "us": null,
+      "uk": null,
+      "foot": null,
+      "inch": null,
+      "rng": "6.5 to 7 (3 charts)"
+     },
+     "note": "Nike prints no EU 39.5. Other charts do: New Balance 6.5, Converse Chuck Taylor 6.5, Keen 7."
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "40",
+      "us": "7",
+      "uk": "6",
+      "foot": {
+       "v": 24.6,
+       "min": 24.6,
+       "max": 24.62,
+       "t": "24.6"
+      },
+      "inch": "9 11/16",
+      "rng": "7 to 7.5 (13 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "40.5",
+      "us": "7.5",
+      "uk": "6.5",
+      "foot": {
+       "v": 24.9,
+       "min": 24.9,
+       "max": 24.94,
+       "t": "24.9"
+      },
+      "inch": "9 13/16",
+      "rng": "7.5 to 8 (7 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "41",
+      "us": "8",
+      "uk": "7",
+      "foot": {
+       "v": 25.4,
+       "min": 25.4,
+       "max": 25.41,
+       "t": "25.4"
+      },
+      "inch": "10",
+      "rng": "7.5 to 8.5 (12 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "41.5",
+      "us": null,
+      "uk": null,
+      "foot": null,
+      "inch": null,
+      "rng": "8 (3 charts)"
+     },
+     "note": "Nike prints no EU 41.5. Other charts do: New Balance 8, Converse Chuck Taylor 8, Merrell 8."
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "42",
+      "us": "8.5",
+      "uk": "7.5",
+      "foot": {
+       "v": 25.9,
+       "min": 25.88,
+       "max": 25.9,
+       "t": "25.9"
+      },
+      "inch": "10 3/16",
+      "rng": "8 to 9.5 (15 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "42.5",
+      "us": "9",
+      "uk": "8",
+      "foot": {
+       "v": 26.2,
+       "min": 26.19,
+       "max": 26.21,
+       "t": "26.2"
+      },
+      "inch": "10 5/16",
+      "rng": "9 to 9.5 (9 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "43",
+      "us": "9.5",
+      "uk": "8.5",
+      "foot": {
+       "v": 26.7,
+       "min": 26.67,
+       "max": 26.7,
+       "t": "26.7"
+      },
+      "inch": "10 1/2",
+      "rng": "9 to 10.5 (13 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "43.5",
+      "us": null,
+      "uk": null,
+      "foot": null,
+      "inch": null,
+      "rng": "9.5 (1 chart)"
+     },
+     "note": "Nike prints no EU 43.5. Other charts do: Merrell 9.5."
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "44",
+      "us": "10",
+      "uk": "9",
+      "foot": {
+       "v": 27.1,
+       "min": 27.1,
+       "max": 27.16,
+       "t": "27.1"
+      },
+      "inch": "10 11/16",
+      "rng": "10 to 11.5 (15 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "44.5",
+      "us": "10.5",
+      "uk": "9.5",
+      "foot": {
+       "v": 27.5,
+       "min": 27.46,
+       "max": 27.5,
+       "t": "27.5"
+      },
+      "inch": "10 13/16",
+      "rng": "10.5 to 11 (10 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "45",
+      "us": "11",
+      "uk": "10",
+      "foot": {
+       "v": 27.9,
+       "min": 27.9,
+       "max": 27.96,
+       "t": "27.9"
+      },
+      "inch": "11",
+      "rng": "11 to 12.5 (13 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "45.5",
+      "us": "11.5",
+      "uk": "10.5",
+      "foot": {
+       "v": 28.4,
+       "min": 28.4,
+       "max": 28.43,
+       "t": "28.4"
+      },
+      "inch": "11 3/16",
+      "rng": "11.5 (2 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "46",
+      "us": "12",
+      "uk": "11",
+      "foot": {
+       "v": 28.7,
+       "min": 28.7,
+       "max": 28.75,
+       "t": "28.7"
+      },
+      "inch": "11 5/16",
+      "rng": "11 to 13.5 (14 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "46.5",
+      "us": null,
+      "uk": null,
+      "foot": null,
+      "inch": null,
+      "rng": "12 to 12.5 (7 charts)"
+     },
+     "note": "Nike prints no EU 46.5. Other charts do: New Balance 12, Brooks 12, Saucony 12, Puma 12.5, Converse Chuck Taylor 12, Merrell 12, Altra 12."
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "47",
+      "us": "12.5",
+      "uk": "11.5",
+      "foot": {
+       "v": 29.2,
+       "min": 29.2,
+       "max": 29.23,
+       "t": "29.2"
+      },
+      "inch": "11 1/2",
+      "rng": "12 to 14.5 (11 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "47.5",
+      "us": "13",
+      "uk": "12",
+      "foot": {
+       "v": 29.7,
+       "min": 29.69,
+       "max": 29.7,
+       "t": "29.7"
+      },
+      "inch": "11 11/16",
+      "rng": "12.5 to 14 (4 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "48",
+      "us": "13.5",
+      "uk": "12.5",
+      "foot": {
+       "v": 30.0,
+       "min": 30.0,
+       "max": 30.02,
+       "t": "30"
+      },
+      "inch": "11 13/16",
+      "rng": "13 to 15.5 (12 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "48.5",
+      "us": "14",
+      "uk": "13",
+      "foot": {
+       "v": 30.5,
+       "min": 30.48,
+       "max": 30.5,
+       "t": "30.5"
+      },
+      "inch": "12",
+      "rng": "13 to 16 (4 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "49",
+      "us": "14.5",
+      "uk": "13.5",
+      "foot": {
+       "v": 31.0,
+       "min": 30.96,
+       "max": 31.0,
+       "t": "31"
+      },
+      "inch": "12 3/16",
+      "rng": "13 to 17 (10 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "49.5",
+      "us": "15",
+      "uk": "14",
+      "foot": {
+       "v": 31.3,
+       "min": 31.27,
+       "max": 31.3,
+       "t": "31.3"
+      },
+      "inch": "12 5/16",
+      "rng": "14 to 15 (3 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "50",
+      "us": "15.5",
+      "uk": "14.5",
+      "foot": {
+       "v": 31.8,
+       "min": 31.75,
+       "max": 31.8,
+       "t": "31.8"
+      },
+      "inch": "12 1/2",
+      "rng": "14 to 17.5 (11 charts)"
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "eu": "50.5",
+      "us": "16",
+      "uk": "15",
+      "foot": {
+       "v": 32.2,
+       "min": 32.2,
+       "max": 32.24,
+       "t": "32.2"
+      },
+      "inch": "12 11/16",
+      "rng": "15 to 16 (2 charts)"
+     }
+    }
+   ],
+   "start": {
+    "col": "eu",
+    "value": "40"
+   },
+   "round": "up",
+   "outside": "Outside this chart. It covers feet of 21.6 to 29.7 cm for women and 22.1 to 32.2 cm for men. Try the other tab, or use the brand's own chart.",
+   "stops": [
+    {
+     "id": "dm",
+     "label": "I have diabetes or numb feet",
+     "level": "caution",
+     "title": "Have your feet measured in person",
+     "html": "<p>A systematic review of footwear studies linked a wrong shoe size to a higher risk of foot ulcers in people with diabetes. Ask your doctor or podiatrist to check the fit. Do not rely on a converted size.</p>"
+    }
+   ],
+   "note": "<p>A wide range means the brands do not agree on that EU size. Then open the chart of the brand you are buying. Nike skips a few EU half sizes, and the converter lists what other brands print for them. It knows length, not width.</p>"
+  }
+ },
+ "body": "<h2>What is my EU shoe size in US sizes?</h2>\n<p>Your EU shoe size in US sizes is the number in this chart's row, in the men's or the women's column. The \"all charts\" columns show the lowest and highest US size that the brand charts we read print for that EU number.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">EU</th><th scope=\"col\">US women's (Nike)</th><th scope=\"col\">US women's, all charts</th><th scope=\"col\">US men's (Nike)</th><th scope=\"col\">US men's, all charts</th></tr></thead><tbody><tr><td>36</td><td>5.5</td><td>5 to 6</td><td>4</td><td>3.5 to 4</td></tr><tr><td>37</td><td>Not printed</td><td>6 to 7</td><td>Not printed</td><td>4 to 5</td></tr><tr><td>38</td><td>7</td><td>6.5 to 8</td><td>5.5</td><td>5 to 6</td></tr><tr><td>39</td><td>8</td><td>8 to 9</td><td>6.5</td><td>6 to 7</td></tr><tr><td>40</td><td>8.5</td><td>8 to 10</td><td>7</td><td>7 to 7.5</td></tr><tr><td>41</td><td>9.5</td><td>9.5 to 11</td><td>8</td><td>7.5 to 8.5</td></tr><tr><td>42</td><td>10</td><td>9.5 to 12</td><td>8.5</td><td>8 to 9.5</td></tr><tr><td>43</td><td>11</td><td>11 to 13</td><td>9.5</td><td>9 to 10.5</td></tr><tr><td>44</td><td>11.5</td><td>11 to 13</td><td>10</td><td>10 to 11.5</td></tr><tr><td>45</td><td>12.5</td><td>12.5 to 14</td><td>11</td><td>11 to 12.5</td></tr><tr><td>46</td><td>13.5</td><td>12.5 to 13.5</td><td>12</td><td>11 to 13.5</td></tr><tr><td>47</td><td>14</td><td>14</td><td>12.5</td><td>12 to 14.5</td></tr></tbody></table></div>\n<p>Nike prints no whole EU 37 for adults. The converter above adds half sizes, UK sizes and foot length.</p>\n\n<h2>Why does one EU size have more than one US size?</h2>\n<p>One EU size has more than one US size because every brand draws its own conversion. We read 16 women's charts for EU 40 and got four different answers.</p>\n{{figure:diagram}}\n<p>Here is what eight makers print for the same EU numbers:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Brand</th><th scope=\"col\">Women's 38</th><th scope=\"col\">Women's 40</th><th scope=\"col\">Women's 42</th><th scope=\"col\">Men's 42</th><th scope=\"col\">Men's 44</th><th scope=\"col\">Men's 46</th></tr></thead><tbody><tr><td>Nike</td><td>7</td><td>8.5</td><td>10</td><td>8.5</td><td>10</td><td>12</td></tr><tr><td>adidas</td><td>6.5</td><td>8</td><td>9.5</td><td>8.5</td><td>10</td><td>11.5</td></tr><tr><td>New Balance</td><td>7</td><td>8.5</td><td>10</td><td>8.5</td><td>10</td><td>Not printed</td></tr><tr><td>Hoka</td><td>7</td><td>8.5</td><td>10</td><td>8.5</td><td>10</td><td>11.5</td></tr><tr><td>Puma</td><td>7.5</td><td>9</td><td>10.5</td><td>9</td><td>10.5</td><td>12</td></tr><tr><td>Vans</td><td>7.5</td><td>9</td><td>10.5</td><td>9</td><td>10.5</td><td>12</td></tr><tr><td>Birkenstock</td><td>7 to 7.5</td><td>9 to 9.5</td><td>11 to 11.5</td><td>9 to 9.5</td><td>11 to 11.5</td><td>13 to 13.5</td></tr><tr><td>Dansko</td><td>7.5 to 8</td><td>9.5 to 10</td><td>11.5 to 12</td><td>8.5 to 9</td><td>10.5 to 11</td><td>12.5 to 13</td></tr></tbody></table></div>\n<p>The two systems also use different steps. An EU size grows by 2/3 of a centimeter, or 6.7 mm. A US size grows by 1/3 of an inch, or 8.5 mm. The marks almost never line up, so a brand has to round. Nine EU steps are 60 mm and seven US steps are about 59 mm. You can see it on Nike's men's chart: EU 36 to 45 is nine sizes, and US 4 to 11 is seven.</p>\n<p>That is why quick rules fail. \"Women's EU minus 31\" gives the right answer for Nike's 39, which is an 8. For a 42 it gives an 11, and Nike prints a 10.</p>\n\n<h2>What is a 40 EU in US shoe size?</h2>\n<p>A 40 EU is a US women's 8.5 or a US men's 7 on Nike's chart. In women's shoes the brands split almost evenly between 8.5 and 9:</p>\n<ul>\n<li><strong>Women's 8:</strong> adidas.</li>\n<li><strong>Women's 8.5:</strong> Nike, New Balance, Brooks, Saucony, Hoka and Altra.</li>\n<li><strong>Women's 9:</strong> Puma, Vans, Converse Chuck Taylor, Crocs, Merrell and UGG. Birkenstock prints 9 to 9.5.</li>\n<li><strong>Women's 9.5:</strong> Keen. Dansko prints 9.5 to 10.</li>\n<li><strong>Men's 7:</strong> nine brands. Puma, Vans and Keen say 7.5, and Birkenstock says 7 to 7.5.</li>\n</ul>\n\n<h2>How do you convert EU to US shoe size without a mistake?</h2>\n<p>You convert EU to US shoe size without a mistake by using foot length as the referee. It takes five steps:</p>\n<ol>\n<li><strong>Decide men's or women's.</strong> Look at how the shoe is sold, not at who wears it. Our {{link:mens-to-womens-shoe-size|men's to women's shoe size}} converter handles unisex pairs.</li>\n<li><strong>Measure both feet standing,</strong> heel to longest toe, and keep the longer one. FootCareMD says foot size and shape can change over time, so do not rely on an old number.</li>\n<li><strong>Pick the EU size in the converter</strong> and read the \"US across brands\" range.</li>\n<li><strong>If the range is wide, open the brand's own chart.</strong> Match the foot length there.</li>\n<li><strong>Check the fit standing up.</strong> Leave 3/8 to 1/2 inch in front of your longest toe (FootCareMD).</li>\n</ol>\n<p>Do not treat the CM number on a box as your foot length. Nike's CM number is a label: a women's 8.5 is CM 25.5, but the chart lists the foot at 9 13/16 inches, about 24.9 cm.</p>\n{{shop}}\n\n<h2>What does a size like EU 42 2/3 mean in US sizes?</h2>\n<p>EU 42 2/3 is a US men's 9 at both adidas and Hoka. In women's shoes it is a 10 at adidas and a 10.5 at Hoka. These brands split the EU scale in thirds, so one half US size is two thirds of an EU size.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">EU</th><th scope=\"col\">adidas women's</th><th scope=\"col\">Hoka women's</th><th scope=\"col\">adidas men's</th><th scope=\"col\">Hoka men's</th></tr></thead><tbody><tr><td>36 2/3</td><td>5.5</td><td>6</td><td>4.5</td><td>Not printed</td></tr><tr><td>37 1/3</td><td>6</td><td>6.5</td><td>5</td><td>5</td></tr><tr><td>38 2/3</td><td>7</td><td>7.5</td><td>6</td><td>6</td></tr><tr><td>39 1/3</td><td>7.5</td><td>8</td><td>6.5</td><td>6.5</td></tr><tr><td>40 2/3</td><td>8.5</td><td>9</td><td>7.5</td><td>7.5</td></tr><tr><td>41 1/3</td><td>9</td><td>9.5</td><td>8</td><td>8</td></tr><tr><td>42 2/3</td><td>10</td><td>10.5</td><td>9</td><td>9</td></tr><tr><td>43 1/3</td><td>10.5</td><td>11</td><td>9.5</td><td>9.5</td></tr><tr><td>44 2/3</td><td>11.5</td><td>12</td><td>10.5</td><td>10.5</td></tr><tr><td>45 1/3</td><td>12</td><td>Not printed</td><td>11</td><td>11</td></tr><tr><td>46 2/3</td><td>13</td><td>Not printed</td><td>12</td><td>12</td></tr></tbody></table></div>\n<p>Men's numbers match in both brands. Women's numbers sit half a size apart.</p>\n\n<h2>Are EU shoe sizes the same for men and women?</h2>\n<p>Yes, EU shoe sizes use the same scale for men and women, and for children too. The US number is what changes. At Nike, EU 41 is a women's 9.5 and a men's 8.</p>\n<p>Width is another matter. A standard men's shoe is a D and a standard women's shoe is a B, as our {{link:shoe-width-chart|shoe width chart}} explains. Children's shoes use the EU scale too, but the US numbers start over. Use the {{link:kids-shoe-size-chart|kids shoe size chart}} for those. For socks, which often cover several sizes at once, see the {{link:sock-size-chart|sock size chart}}.</p>\n\n<h2>How did we build the EU to US converter?</h2>\n<p>We built the converter on Nike's own men's and women's charts, because they print EU, US and UK sizes together. The foot lengths come from Nike's women's chart and its men's-based unisex chart, which has the same men's rows. Then we added the US sizes that other brands print for the same EU number.</p>\n<p>We used 16 women's charts and 15 men's charts. Nike and Crocs come from the makers. The Converse chart is on Nike's site. For the other brands we used the copies printed by Scheels and evo, because several makers' own size pages did not open for us. The rows were copied by script, and we checked samples against the pages. We left ASICS out because the chart we read has no EU sizes. Nike's men's-based and women's charts differ by 1/8 to 3/16 inch in foot length for the same EU size, up to EU 49. We kept both as printed.</p>\n\n<h2>When does a shoe that does not fit need a doctor?</h2>\n<p>A shoe that does not fit needs a doctor when it has left a sore, numbness or pain that stays after you change shoes. Poorly fitting shoes can add to foot problems such as bunions (FootCareMD).</p>\n<ul>\n<li><strong>Diabetes or poor feeling in the feet.</strong> In a systematic review, a wrong shoe size went along with higher odds of a foot ulcer (Jones and colleagues). Ask for a fitting in person.</li>\n<li><strong>A bump at the big toe that hurts in every shoe.</strong> Read about {{link:what-is-a-bunion|bunions}}.</li>\n<li><strong>A blister that turns red, warm or leaks pus.</strong> Get care right away.</li>\n</ul>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Foot measuring device with US, EU and cm scales",
+    "why": "It gives you the foot length that settles a brand's conversion, for both feet.",
+    "q": "foot measuring device us eu cm adults"
+   },
+   {
+    "name": "Heel grips",
+    "why": "FootCareMD says your heel should not slip when you walk. A thin grip fills a little space behind the heel.",
+    "q": "heel grips for shoes too big"
+   }
+  ]
+ },
+ "rail": [],
+ "related": [
+  "mens-to-womens-shoe-size",
+  "kids-shoe-size-chart",
+  "shoe-width-chart",
+  "sock-size-chart"
+ ],
+ "faqs": [
+  {
+   "q": "What is 39 EU in US shoe size?",
+   "a": "EU 39 is a US women's 8 or a US men's 6.5 on Nike's chart. Across the charts we read, a women's 39 runs from US 8 to 9 and a men's 39 from US 6 to 7. The Nike row is made for a foot of about 24.6 cm in women's shoes."
+  },
+  {
+   "q": "What is 40 EU in US women's?",
+   "a": "EU 40 is a US women's 8.5 at Nike, New Balance, Brooks, Saucony, Hoka and Altra. It is a 9 at Puma, Vans, Crocs, Merrell and UGG, and an 8 at adidas."
+  },
+  {
+   "q": "What is 41 EU in US shoe size?",
+   "a": "EU 41 is a US women's 9.5 or a US men's 8 on Nike's chart. Across the charts we read, a women's 41 runs from US 9.5 to 11 and a men's 41 from US 7.5 to 8.5."
+  },
+  {
+   "q": "What is 42 EU in US men's?",
+   "a": "EU 42 is a US men's 8.5 at Nike, adidas, New Balance, Brooks, Saucony, Hoka, Merrell and Altra. Puma, Vans and Keen print a 9 and Birkenstock prints 9 to 9.5."
+  },
+  {
+   "q": "What is 38 EU in US shoe size?",
+   "a": "EU 38 is a US women's 7 or a US men's 5.5 on Nike's chart. Across the charts we read, a women's 38 runs from US 6.5 to 8 and a men's 38 from US 5 to 6."
+  },
+  {
+   "q": "Is EU 44 a US 10 or 11?",
+   "a": "In men's shoes EU 44 is a US 10 on most charts, including Nike, adidas, New Balance and Hoka. Puma, Vans and Keen print 10.5, Dansko 10.5 to 11, and Birkenstock 11 to 11.5."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Nike: Women's Footwear Size Chart",
+   "url": "https://www.nike.com/size-fit/womens-footwear"
+  },
+  {
+   "title": "Nike: Men's Footwear Size Chart",
+   "url": "https://www.nike.com/size-fit/mens-footwear"
+  },
+  {
+   "title": "Nike: Unisex Footwear Size Chart (men's based)",
+   "url": "https://www.nike.com/size-fit/unisex-footwear-mens-based"
+  },
+  {
+   "title": "Nike: Converse Unisex Chuck Size Chart",
+   "url": "https://www.nike.com/size-fit/converse-unisex-chuck"
+  },
+  {
+   "title": "Crocs: Size Chart (English, Switzerland)",
+   "url": "https://www.crocs.ch/en/pages/size-chart"
+  },
+  {
+   "title": "evo: adidas Shoe Size Chart",
+   "url": "https://www.evo.com/pages/adidas-shoe-size-chart-2025"
+  },
+  {
+   "title": "evo: Birkenstock Footwear Size Chart",
+   "url": "https://www.evo.com/pages/birkenstock-footwear-size-chart"
+  },
+  {
+   "title": "Scheels: New Balance Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/new-balance-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Brooks Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/brooks-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Saucony Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/saucony-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Puma Adult Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/puma-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: HOKA Adults' Shoes Size Chart",
+   "url": "https://www.scheels.com/size-chart/hoka-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Vans Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/vans-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Keen Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/keen-adults-footwear-size-chart"
+  },
+  {
+   "title": "Scheels: Merrell Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/merrell-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Altra Adults Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/altra-adults-footwear-size-chart"
+  },
+  {
+   "title": "Scheels: Dansko Adult Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/dansko-adults-footwear-size-chart"
+  },
+  {
+   "title": "Scheels: UGG Women's Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/ugg-womens-footwear-size-chart"
+  },
+  {
+   "title": "Wikipedia: Shoe size (Paris point and barleycorn units)",
+   "url": "https://en.wikipedia.org/wiki/Shoe_size"
+  },
+  {
+   "title": "FootCareMD (AOFAS): How do you find the right shoes?",
+   "url": "https://www.footcaremd.org/resources/how-to-help/10-points-of-proper-shoe-fit"
+  },
+  {
+   "title": "Jones et al., Journal of Foot and Ankle Research: Strength of Evidence for Footwear Fit Guidelines, a systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13385204/"
+  }
+ ],
+ "about": "This page compiles published size charts for 16 shoe brands, taken from Nike, Crocs, Scheels and evo, with fitting guidance from FootCareMD (AOFAS). Our team built the converter from those charts. We did not try on or measure any shoes. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/eu-to-us-shoe-size-diagram.webp",
+   "alt": "Bar chart. A women's EU 40 is US 8 on 1 chart, US 8.5 on 6 charts, US 9 on 7 charts, US 9.5 on 2 charts. A men's EU 42 is US 8 on 1 chart, US 8.5 on 10 charts, US 9 on 4 charts.",
+   "caption": "Figure 1: How many brand charts print each US size for the same EU number. Sources: Nike, Crocs, and the brand charts printed by Scheels and evo.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/eu-to-us-shoe-size-infographic.webp",
+   "alt": "Infographic: EU to US shoe sizes. On Nike's chart EU 38 is a women's 7 or men's 5.5, EU 39 is 8 or 6.5, EU 40 is 8.5 or 7, EU 41 is 9.5 or 8, EU 42 is 10 or 8.5, EU 43 is 11 or 9.5 and EU 44 is 11.5 or 10. EU 42 2/3 is a men's 9 at adidas and Hoka. One EU size adds 6.7 mm and one US size adds 8.5 mm. Measure the longer foot, open the brand's chart and leave 3/8 to 1/2 inch of toe room.",
+   "caption": "Infographic: EU to US shoe sizes at a glance. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3534
+  }
+ },
+ "thumb": "/assets/images/thumbs/shoe-fit.webp"
+}

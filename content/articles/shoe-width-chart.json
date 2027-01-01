@@ -1,0 +1,3672 @@
+{
+ "slug": "shoe-width-chart",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Shoe Width Chart: Ball Width to AA, B, D, 2E, 4E",
+ "card_title": "Shoe Width Chart: Ball Width to AA, B, D, 2E, 4E",
+ "meta_description": "Shoe width chart for men and women with a width finder: enter foot length and ball width to get AA, B, D, 2E or 4E, plus how to measure for shoe width.",
+ "category": "orthotics-and-insoles",
+ "cluster": "shoe-fit",
+ "role": "support",
+ "kicker": "Size matcher",
+ "centerpiece": "sizer",
+ "date_published": "2027-02-02T22:56:52+00:00",
+ "date_modified": "2027-02-02T22:56:52+00:00",
+ "answer": "<p><strong>Shoe width letters run from AA (narrow) to 4E (extra wide). B is standard in women's shoes and D is standard in men's. A women's 8 B fits a ball width of about 3.5 inches (8.8 cm).</strong> Widths grow with the size, so you need your foot length and your ball width together. If you have diabetes or numb feet, have both measured in person.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>The letter describes the width at the ball of the foot, the widest part.</li><li>D is a medium shoe for men and a wide shoe for women.</li><li>On New Balance's chart, one letter adds only 3 to 4 mm, about 1/8 inch.</li><li>A women's 8 in D is as wide as a women's 10 in B, so going up a size is a poor fix for wide feet.</li><li>In a review of 18 studies, 63 to 72% of people wore shoes that did not match the length or width of their feet.</li></ul>",
+ "tools": {
+  "sizer": {
+   "type": "sizer",
+   "mode": "ranges",
+   "heading": "Shoe width finder: foot length plus ball width",
+   "lead": "Tap women or men. Type your foot length and your ball width, in centimeters or inches, and you get a US size and a width letter. If you already know your US size, clear the foot length and type the size instead.",
+   "made_from": "New Balance's width tables as published by RunRepeat and New Balance's length chart as printed by Scheels",
+   "group_label": "Whose shoes?",
+   "groups": [
+    {
+     "id": "women",
+     "label": "Women"
+    },
+    {
+     "id": "men",
+     "label": "Men"
+    }
+   ],
+   "columns": [
+    {
+     "key": "foot",
+     "label": "Foot length",
+     "unit": "cm",
+     "input": "number",
+     "alt": {
+      "unit": "in",
+      "factor": 2.54
+     },
+     "step": 0.1,
+     "default": 26
+    },
+    {
+     "key": "width",
+     "label": "Ball width",
+     "unit": "cm",
+     "input": "number",
+     "alt": {
+      "unit": "in",
+      "factor": 2.54
+     },
+     "step": 0.1,
+     "default": 9.8
+    },
+    {
+     "key": "size",
+     "label": "US size",
+     "input": "number",
+     "step": 0.5
+    },
+    {
+     "key": "letter",
+     "label": "Width letter",
+     "main": true
+    },
+    {
+     "key": "name",
+     "label": "What it means"
+    },
+    {
+     "key": "inch",
+     "label": "Ball width in inches"
+    }
+   ],
+   "rows": [
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 5.0,
+       "max": 5.0,
+       "t": "5"
+      },
+      "width": {
+       "min": 7.65,
+       "max": 7.95,
+       "t": "7.8"
+      },
+      "inch": "3.07 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 21.0001,
+       "max": 21.5,
+       "t": "21.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 5.0,
+       "max": 5.0,
+       "t": "5"
+      },
+      "width": {
+       "min": 7.95,
+       "max": 8.3,
+       "t": "8.1"
+      },
+      "inch": "3.19 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 21.0001,
+       "max": 21.5,
+       "t": "21.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 5.0,
+       "max": 5.0,
+       "t": "5"
+      },
+      "width": {
+       "min": 8.3,
+       "max": 8.65,
+       "t": "8.5"
+      },
+      "inch": "3.35 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 21.0001,
+       "max": 21.5,
+       "t": "21.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 5.0,
+       "max": 5.0,
+       "t": "5"
+      },
+      "width": {
+       "min": 8.65,
+       "max": 8.95,
+       "t": "8.8"
+      },
+      "inch": "3.46 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 21.0001,
+       "max": 21.5,
+       "t": "21.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 5.5,
+       "max": 5.5,
+       "t": "5.5"
+      },
+      "width": {
+       "min": 7.7,
+       "max": 8.1,
+       "t": "7.9"
+      },
+      "inch": "3.11 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 21.5001,
+       "max": 22.0,
+       "t": "22"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 5.5,
+       "max": 5.5,
+       "t": "5.5"
+      },
+      "width": {
+       "min": 8.1,
+       "max": 8.45,
+       "t": "8.3"
+      },
+      "inch": "3.27 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 21.5001,
+       "max": 22.0,
+       "t": "22"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 5.5,
+       "max": 5.5,
+       "t": "5.5"
+      },
+      "width": {
+       "min": 8.45,
+       "max": 8.75,
+       "t": "8.6"
+      },
+      "inch": "3.39 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 21.5001,
+       "max": 22.0,
+       "t": "22"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 5.5,
+       "max": 5.5,
+       "t": "5.5"
+      },
+      "width": {
+       "min": 8.75,
+       "max": 9.05,
+       "t": "8.9"
+      },
+      "inch": "3.50 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 21.5001,
+       "max": 22.0,
+       "t": "22"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 6.0,
+       "max": 6.0,
+       "t": "6"
+      },
+      "width": {
+       "min": 7.8,
+       "max": 8.2,
+       "t": "8.0"
+      },
+      "inch": "3.15 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 22.0001,
+       "max": 22.5,
+       "t": "22.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 6.0,
+       "max": 6.0,
+       "t": "6"
+      },
+      "width": {
+       "min": 8.2,
+       "max": 8.55,
+       "t": "8.4"
+      },
+      "inch": "3.31 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 22.0001,
+       "max": 22.5,
+       "t": "22.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 6.0,
+       "max": 6.0,
+       "t": "6"
+      },
+      "width": {
+       "min": 8.55,
+       "max": 8.85,
+       "t": "8.7"
+      },
+      "inch": "3.43 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 22.0001,
+       "max": 22.5,
+       "t": "22.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 6.0,
+       "max": 6.0,
+       "t": "6"
+      },
+      "width": {
+       "min": 8.85,
+       "max": 9.15,
+       "t": "9.0"
+      },
+      "inch": "3.54 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 22.0001,
+       "max": 22.5,
+       "t": "22.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 6.5,
+       "max": 6.5,
+       "t": "6.5"
+      },
+      "width": {
+       "min": 7.9,
+       "max": 8.3,
+       "t": "8.1"
+      },
+      "inch": "3.19 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 22.5001,
+       "max": 23.0,
+       "t": "23"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 6.5,
+       "max": 6.5,
+       "t": "6.5"
+      },
+      "width": {
+       "min": 8.3,
+       "max": 8.65,
+       "t": "8.5"
+      },
+      "inch": "3.35 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 22.5001,
+       "max": 23.0,
+       "t": "23"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 6.5,
+       "max": 6.5,
+       "t": "6.5"
+      },
+      "width": {
+       "min": 8.65,
+       "max": 9.0,
+       "t": "8.8"
+      },
+      "inch": "3.46 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 22.5001,
+       "max": 23.0,
+       "t": "23"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 6.5,
+       "max": 6.5,
+       "t": "6.5"
+      },
+      "width": {
+       "min": 9.0,
+       "max": 9.4,
+       "t": "9.2"
+      },
+      "inch": "3.62 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 22.5001,
+       "max": 23.0,
+       "t": "23"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 7.0,
+       "max": 7.0,
+       "t": "7"
+      },
+      "width": {
+       "min": 8.0,
+       "max": 8.4,
+       "t": "8.2"
+      },
+      "inch": "3.23 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 23.0001,
+       "max": 23.5,
+       "t": "23.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 7.0,
+       "max": 7.0,
+       "t": "7"
+      },
+      "width": {
+       "min": 8.4,
+       "max": 8.75,
+       "t": "8.6"
+      },
+      "inch": "3.39 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 23.0001,
+       "max": 23.5,
+       "t": "23.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 7.0,
+       "max": 7.0,
+       "t": "7"
+      },
+      "width": {
+       "min": 8.75,
+       "max": 9.1,
+       "t": "8.9"
+      },
+      "inch": "3.50 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 23.0001,
+       "max": 23.5,
+       "t": "23.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 7.0,
+       "max": 7.0,
+       "t": "7"
+      },
+      "width": {
+       "min": 9.1,
+       "max": 9.5,
+       "t": "9.3"
+      },
+      "inch": "3.66 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 23.0001,
+       "max": 23.5,
+       "t": "23.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 7.5,
+       "max": 7.5,
+       "t": "7.5"
+      },
+      "width": {
+       "min": 8.1,
+       "max": 8.5,
+       "t": "8.3"
+      },
+      "inch": "3.27 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 23.5001,
+       "max": 24.0,
+       "t": "24"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 7.5,
+       "max": 7.5,
+       "t": "7.5"
+      },
+      "width": {
+       "min": 8.5,
+       "max": 8.85,
+       "t": "8.7"
+      },
+      "inch": "3.43 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 23.5001,
+       "max": 24.0,
+       "t": "24"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 7.5,
+       "max": 7.5,
+       "t": "7.5"
+      },
+      "width": {
+       "min": 8.85,
+       "max": 9.2,
+       "t": "9.0"
+      },
+      "inch": "3.54 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 23.5001,
+       "max": 24.0,
+       "t": "24"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 7.5,
+       "max": 7.5,
+       "t": "7.5"
+      },
+      "width": {
+       "min": 9.2,
+       "max": 9.6,
+       "t": "9.4"
+      },
+      "inch": "3.70 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 23.5001,
+       "max": 24.0,
+       "t": "24"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 8.0,
+       "max": 8.0,
+       "t": "8"
+      },
+      "width": {
+       "min": 8.2,
+       "max": 8.6,
+       "t": "8.4"
+      },
+      "inch": "3.31 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 24.0001,
+       "max": 24.5,
+       "t": "24.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 8.0,
+       "max": 8.0,
+       "t": "8"
+      },
+      "width": {
+       "min": 8.6,
+       "max": 9.0,
+       "t": "8.8"
+      },
+      "inch": "3.46 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 24.0001,
+       "max": 24.5,
+       "t": "24.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 8.0,
+       "max": 8.0,
+       "t": "8"
+      },
+      "width": {
+       "min": 9.0,
+       "max": 9.35,
+       "t": "9.2"
+      },
+      "inch": "3.62 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 24.0001,
+       "max": 24.5,
+       "t": "24.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 8.0,
+       "max": 8.0,
+       "t": "8"
+      },
+      "width": {
+       "min": 9.35,
+       "max": 9.65,
+       "t": "9.5"
+      },
+      "inch": "3.74 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 24.0001,
+       "max": 24.5,
+       "t": "24.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 8.5,
+       "max": 8.5,
+       "t": "8.5"
+      },
+      "width": {
+       "min": 8.3,
+       "max": 8.7,
+       "t": "8.5"
+      },
+      "inch": "3.35 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 24.5001,
+       "max": 25.0,
+       "t": "25"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 8.5,
+       "max": 8.5,
+       "t": "8.5"
+      },
+      "width": {
+       "min": 8.7,
+       "max": 9.1,
+       "t": "8.9"
+      },
+      "inch": "3.50 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 24.5001,
+       "max": 25.0,
+       "t": "25"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 8.5,
+       "max": 8.5,
+       "t": "8.5"
+      },
+      "width": {
+       "min": 9.1,
+       "max": 9.45,
+       "t": "9.3"
+      },
+      "inch": "3.66 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 24.5001,
+       "max": 25.0,
+       "t": "25"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 8.5,
+       "max": 8.5,
+       "t": "8.5"
+      },
+      "width": {
+       "min": 9.45,
+       "max": 9.75,
+       "t": "9.6"
+      },
+      "inch": "3.78 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 24.5001,
+       "max": 25.0,
+       "t": "25"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 9.0,
+       "max": 9.0,
+       "t": "9"
+      },
+      "width": {
+       "min": 8.4,
+       "max": 8.8,
+       "t": "8.6"
+      },
+      "inch": "3.39 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 25.0001,
+       "max": 25.5,
+       "t": "25.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 9.0,
+       "max": 9.0,
+       "t": "9"
+      },
+      "width": {
+       "min": 8.8,
+       "max": 9.2,
+       "t": "9.0"
+      },
+      "inch": "3.54 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 25.0001,
+       "max": 25.5,
+       "t": "25.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 9.0,
+       "max": 9.0,
+       "t": "9"
+      },
+      "width": {
+       "min": 9.2,
+       "max": 9.55,
+       "t": "9.4"
+      },
+      "inch": "3.70 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 25.0001,
+       "max": 25.5,
+       "t": "25.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 9.0,
+       "max": 9.0,
+       "t": "9"
+      },
+      "width": {
+       "min": 9.55,
+       "max": 9.85,
+       "t": "9.7"
+      },
+      "inch": "3.82 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 25.0001,
+       "max": 25.5,
+       "t": "25.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 9.5,
+       "max": 9.5,
+       "t": "9.5"
+      },
+      "width": {
+       "min": 8.5,
+       "max": 8.9,
+       "t": "8.7"
+      },
+      "inch": "3.43 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 25.5001,
+       "max": 26.0,
+       "t": "26"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 9.5,
+       "max": 9.5,
+       "t": "9.5"
+      },
+      "width": {
+       "min": 8.9,
+       "max": 9.3,
+       "t": "9.1"
+      },
+      "inch": "3.58 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 25.5001,
+       "max": 26.0,
+       "t": "26"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 9.5,
+       "max": 9.5,
+       "t": "9.5"
+      },
+      "width": {
+       "min": 9.3,
+       "max": 9.65,
+       "t": "9.5"
+      },
+      "inch": "3.74 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 25.5001,
+       "max": 26.0,
+       "t": "26"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 9.5,
+       "max": 9.5,
+       "t": "9.5"
+      },
+      "width": {
+       "min": 9.65,
+       "max": 9.95,
+       "t": "9.8"
+      },
+      "inch": "3.86 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 25.5001,
+       "max": 26.0,
+       "t": "26"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 10.0,
+       "max": 10.0,
+       "t": "10"
+      },
+      "width": {
+       "min": 8.6,
+       "max": 9.0,
+       "t": "8.8"
+      },
+      "inch": "3.46 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 26.0001,
+       "max": 26.5,
+       "t": "26.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 10.0,
+       "max": 10.0,
+       "t": "10"
+      },
+      "width": {
+       "min": 9.0,
+       "max": 9.4,
+       "t": "9.2"
+      },
+      "inch": "3.62 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 26.0001,
+       "max": 26.5,
+       "t": "26.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 10.0,
+       "max": 10.0,
+       "t": "10"
+      },
+      "width": {
+       "min": 9.4,
+       "max": 9.75,
+       "t": "9.6"
+      },
+      "inch": "3.78 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 26.0001,
+       "max": 26.5,
+       "t": "26.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 10.0,
+       "max": 10.0,
+       "t": "10"
+      },
+      "width": {
+       "min": 9.75,
+       "max": 10.05,
+       "t": "9.9"
+      },
+      "inch": "3.90 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 26.0001,
+       "max": 26.5,
+       "t": "26.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 10.5,
+       "max": 10.5,
+       "t": "10.5"
+      },
+      "width": {
+       "min": 8.7,
+       "max": 9.1,
+       "t": "8.9"
+      },
+      "inch": "3.50 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 26.5001,
+       "max": 27.0,
+       "t": "27"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 10.5,
+       "max": 10.5,
+       "t": "10.5"
+      },
+      "width": {
+       "min": 9.1,
+       "max": 9.5,
+       "t": "9.3"
+      },
+      "inch": "3.66 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 26.5001,
+       "max": 27.0,
+       "t": "27"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 10.5,
+       "max": 10.5,
+       "t": "10.5"
+      },
+      "width": {
+       "min": 9.5,
+       "max": 9.85,
+       "t": "9.7"
+      },
+      "inch": "3.82 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 26.5001,
+       "max": 27.0,
+       "t": "27"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 10.5,
+       "max": 10.5,
+       "t": "10.5"
+      },
+      "width": {
+       "min": 9.85,
+       "max": 10.15,
+       "t": "10.0"
+      },
+      "inch": "3.94 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 26.5001,
+       "max": 27.0,
+       "t": "27"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 11.0,
+       "max": 11.0,
+       "t": "11"
+      },
+      "width": {
+       "min": 8.8,
+       "max": 9.2,
+       "t": "9.0"
+      },
+      "inch": "3.54 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 27.0001,
+       "max": 27.5,
+       "t": "27.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 11.0,
+       "max": 11.0,
+       "t": "11"
+      },
+      "width": {
+       "min": 9.2,
+       "max": 9.6,
+       "t": "9.4"
+      },
+      "inch": "3.70 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 27.0001,
+       "max": 27.5,
+       "t": "27.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 11.0,
+       "max": 11.0,
+       "t": "11"
+      },
+      "width": {
+       "min": 9.6,
+       "max": 9.95,
+       "t": "9.8"
+      },
+      "inch": "3.86 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 27.0001,
+       "max": 27.5,
+       "t": "27.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 11.0,
+       "max": 11.0,
+       "t": "11"
+      },
+      "width": {
+       "min": 9.95,
+       "max": 10.25,
+       "t": "10.1"
+      },
+      "inch": "3.98 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 27.0001,
+       "max": 27.5,
+       "t": "27.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 11.5,
+       "max": 11.5,
+       "t": "11.5"
+      },
+      "width": {
+       "min": 9.05,
+       "max": 9.35,
+       "t": "9.2"
+      },
+      "inch": "3.62 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 27.5001,
+       "max": 28.0,
+       "t": "28"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 11.5,
+       "max": 11.5,
+       "t": "11.5"
+      },
+      "width": {
+       "min": 9.35,
+       "max": 9.7,
+       "t": "9.5"
+      },
+      "inch": "3.74 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 27.5001,
+       "max": 28.0,
+       "t": "28"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 11.5,
+       "max": 11.5,
+       "t": "11.5"
+      },
+      "width": {
+       "min": 9.7,
+       "max": 10.05,
+       "t": "9.9"
+      },
+      "inch": "3.90 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 27.5001,
+       "max": 28.0,
+       "t": "28"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 11.5,
+       "max": 11.5,
+       "t": "11.5"
+      },
+      "width": {
+       "min": 10.05,
+       "max": 10.35,
+       "t": "10.2"
+      },
+      "inch": "4.02 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 27.5001,
+       "max": 28.0,
+       "t": "28"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 12.0,
+       "max": 12.0,
+       "t": "12"
+      },
+      "width": {
+       "min": 9.15,
+       "max": 9.45,
+       "t": "9.3"
+      },
+      "inch": "3.66 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 28.0001,
+       "max": 28.5,
+       "t": "28.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 12.0,
+       "max": 12.0,
+       "t": "12"
+      },
+      "width": {
+       "min": 9.45,
+       "max": 9.8,
+       "t": "9.6"
+      },
+      "inch": "3.78 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 28.0001,
+       "max": 28.5,
+       "t": "28.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 12.0,
+       "max": 12.0,
+       "t": "12"
+      },
+      "width": {
+       "min": 9.8,
+       "max": 10.15,
+       "t": "10.0"
+      },
+      "inch": "3.94 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 28.0001,
+       "max": 28.5,
+       "t": "28.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 12.0,
+       "max": 12.0,
+       "t": "12"
+      },
+      "width": {
+       "min": 10.15,
+       "max": 10.45,
+       "t": "10.3"
+      },
+      "inch": "4.06 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 28.0001,
+       "max": 28.5,
+       "t": "28.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 12.5,
+       "max": 12.5,
+       "t": "12.5"
+      },
+      "width": {
+       "min": 9.25,
+       "max": 9.55,
+       "t": "9.4"
+      },
+      "inch": "3.70 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 28.5001,
+       "max": 29.0,
+       "t": "29"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 12.5,
+       "max": 12.5,
+       "t": "12.5"
+      },
+      "width": {
+       "min": 9.55,
+       "max": 9.9,
+       "t": "9.7"
+      },
+      "inch": "3.82 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 28.5001,
+       "max": 29.0,
+       "t": "29"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 12.5,
+       "max": 12.5,
+       "t": "12.5"
+      },
+      "width": {
+       "min": 9.9,
+       "max": 10.25,
+       "t": "10.1"
+      },
+      "inch": "3.98 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 28.5001,
+       "max": 29.0,
+       "t": "29"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 12.5,
+       "max": 12.5,
+       "t": "12.5"
+      },
+      "width": {
+       "min": 10.25,
+       "max": 10.55,
+       "t": "10.4"
+      },
+      "inch": "4.09 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 28.5001,
+       "max": 29.0,
+       "t": "29"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 13.0,
+       "max": 13.0,
+       "t": "13"
+      },
+      "width": {
+       "min": 9.35,
+       "max": 9.65,
+       "t": "9.5"
+      },
+      "inch": "3.74 in",
+      "letter": "2A",
+      "name": "Narrow",
+      "foot": {
+       "min": 29.0001,
+       "max": 29.5,
+       "t": "29.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 13.0,
+       "max": 13.0,
+       "t": "13"
+      },
+      "width": {
+       "min": 9.65,
+       "max": 10.0,
+       "t": "9.8"
+      },
+      "inch": "3.86 in",
+      "letter": "B",
+      "name": "Medium",
+      "foot": {
+       "min": 29.0001,
+       "max": 29.5,
+       "t": "29.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 13.0,
+       "max": 13.0,
+       "t": "13"
+      },
+      "width": {
+       "min": 10.0,
+       "max": 10.35,
+       "t": "10.2"
+      },
+      "inch": "4.02 in",
+      "letter": "D",
+      "name": "Wide",
+      "foot": {
+       "min": 29.0001,
+       "max": 29.5,
+       "t": "29.5"
+      }
+     }
+    },
+    {
+     "group": "women",
+     "cells": {
+      "size": {
+       "min": 13.0,
+       "max": 13.0,
+       "t": "13"
+      },
+      "width": {
+       "min": 10.35,
+       "max": 10.65,
+       "t": "10.5"
+      },
+      "inch": "4.13 in",
+      "letter": "2E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 29.0001,
+       "max": 29.5,
+       "t": "29.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 6.0,
+       "max": 6.0,
+       "t": "6"
+      },
+      "width": {
+       "min": 9.1,
+       "max": 9.5,
+       "t": "9.3"
+      },
+      "inch": "3.66 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 23.5001,
+       "max": 24.0,
+       "t": "24"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 6.0,
+       "max": 6.0,
+       "t": "6"
+      },
+      "width": {
+       "min": 9.5,
+       "max": 9.9,
+       "t": "9.7"
+      },
+      "inch": "3.82 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 23.5001,
+       "max": 24.0,
+       "t": "24"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 6.0,
+       "max": 6.0,
+       "t": "6"
+      },
+      "width": {
+       "min": 9.9,
+       "max": 10.25,
+       "t": "10.1"
+      },
+      "inch": "3.98 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 23.5001,
+       "max": 24.0,
+       "t": "24"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 6.0,
+       "max": 6.0,
+       "t": "6"
+      },
+      "width": {
+       "min": 10.25,
+       "max": 10.55,
+       "t": "10.4"
+      },
+      "inch": "4.09 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 23.5001,
+       "max": 24.0,
+       "t": "24"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 6.5,
+       "max": 6.5,
+       "t": "6.5"
+      },
+      "width": {
+       "min": 9.35,
+       "max": 9.65,
+       "t": "9.5"
+      },
+      "inch": "3.74 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 24.0001,
+       "max": 24.5,
+       "t": "24.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 6.5,
+       "max": 6.5,
+       "t": "6.5"
+      },
+      "width": {
+       "min": 9.65,
+       "max": 10.0,
+       "t": "9.8"
+      },
+      "inch": "3.86 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 24.0001,
+       "max": 24.5,
+       "t": "24.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 6.5,
+       "max": 6.5,
+       "t": "6.5"
+      },
+      "width": {
+       "min": 10.0,
+       "max": 10.35,
+       "t": "10.2"
+      },
+      "inch": "4.02 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 24.0001,
+       "max": 24.5,
+       "t": "24.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 6.5,
+       "max": 6.5,
+       "t": "6.5"
+      },
+      "width": {
+       "min": 10.35,
+       "max": 10.65,
+       "t": "10.5"
+      },
+      "inch": "4.13 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 24.0001,
+       "max": 24.5,
+       "t": "24.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 7.0,
+       "max": 7.0,
+       "t": "7"
+      },
+      "width": {
+       "min": 9.45,
+       "max": 9.75,
+       "t": "9.6"
+      },
+      "inch": "3.78 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 24.5001,
+       "max": 25.0,
+       "t": "25"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 7.0,
+       "max": 7.0,
+       "t": "7"
+      },
+      "width": {
+       "min": 9.75,
+       "max": 10.1,
+       "t": "9.9"
+      },
+      "inch": "3.90 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 24.5001,
+       "max": 25.0,
+       "t": "25"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 7.0,
+       "max": 7.0,
+       "t": "7"
+      },
+      "width": {
+       "min": 10.1,
+       "max": 10.45,
+       "t": "10.3"
+      },
+      "inch": "4.06 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 24.5001,
+       "max": 25.0,
+       "t": "25"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 7.0,
+       "max": 7.0,
+       "t": "7"
+      },
+      "width": {
+       "min": 10.45,
+       "max": 10.75,
+       "t": "10.6"
+      },
+      "inch": "4.17 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 24.5001,
+       "max": 25.0,
+       "t": "25"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 7.5,
+       "max": 7.5,
+       "t": "7.5"
+      },
+      "width": {
+       "min": 9.55,
+       "max": 9.85,
+       "t": "9.7"
+      },
+      "inch": "3.82 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 25.0001,
+       "max": 25.5,
+       "t": "25.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 7.5,
+       "max": 7.5,
+       "t": "7.5"
+      },
+      "width": {
+       "min": 9.85,
+       "max": 10.2,
+       "t": "10.0"
+      },
+      "inch": "3.94 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 25.0001,
+       "max": 25.5,
+       "t": "25.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 7.5,
+       "max": 7.5,
+       "t": "7.5"
+      },
+      "width": {
+       "min": 10.2,
+       "max": 10.55,
+       "t": "10.4"
+      },
+      "inch": "4.09 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 25.0001,
+       "max": 25.5,
+       "t": "25.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 7.5,
+       "max": 7.5,
+       "t": "7.5"
+      },
+      "width": {
+       "min": 10.55,
+       "max": 10.85,
+       "t": "10.7"
+      },
+      "inch": "4.21 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 25.0001,
+       "max": 25.5,
+       "t": "25.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 8.0,
+       "max": 8.0,
+       "t": "8"
+      },
+      "width": {
+       "min": 9.65,
+       "max": 9.95,
+       "t": "9.8"
+      },
+      "inch": "3.86 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 25.5001,
+       "max": 26.0,
+       "t": "26"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 8.0,
+       "max": 8.0,
+       "t": "8"
+      },
+      "width": {
+       "min": 9.95,
+       "max": 10.3,
+       "t": "10.1"
+      },
+      "inch": "3.98 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 25.5001,
+       "max": 26.0,
+       "t": "26"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 8.0,
+       "max": 8.0,
+       "t": "8"
+      },
+      "width": {
+       "min": 10.3,
+       "max": 10.65,
+       "t": "10.5"
+      },
+      "inch": "4.13 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 25.5001,
+       "max": 26.0,
+       "t": "26"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 8.0,
+       "max": 8.0,
+       "t": "8"
+      },
+      "width": {
+       "min": 10.65,
+       "max": 10.95,
+       "t": "10.8"
+      },
+      "inch": "4.25 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 25.5001,
+       "max": 26.0,
+       "t": "26"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 8.5,
+       "max": 8.5,
+       "t": "8.5"
+      },
+      "width": {
+       "min": 9.75,
+       "max": 10.05,
+       "t": "9.9"
+      },
+      "inch": "3.90 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 26.0001,
+       "max": 26.5,
+       "t": "26.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 8.5,
+       "max": 8.5,
+       "t": "8.5"
+      },
+      "width": {
+       "min": 10.05,
+       "max": 10.4,
+       "t": "10.2"
+      },
+      "inch": "4.02 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 26.0001,
+       "max": 26.5,
+       "t": "26.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 8.5,
+       "max": 8.5,
+       "t": "8.5"
+      },
+      "width": {
+       "min": 10.4,
+       "max": 10.75,
+       "t": "10.6"
+      },
+      "inch": "4.17 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 26.0001,
+       "max": 26.5,
+       "t": "26.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 8.5,
+       "max": 8.5,
+       "t": "8.5"
+      },
+      "width": {
+       "min": 10.75,
+       "max": 11.05,
+       "t": "10.9"
+      },
+      "inch": "4.29 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 26.0001,
+       "max": 26.5,
+       "t": "26.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 9.0,
+       "max": 9.0,
+       "t": "9"
+      },
+      "width": {
+       "min": 9.8,
+       "max": 10.2,
+       "t": "10.0"
+      },
+      "inch": "3.94 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 26.5001,
+       "max": 27.0,
+       "t": "27"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 9.0,
+       "max": 9.0,
+       "t": "9"
+      },
+      "width": {
+       "min": 10.2,
+       "max": 10.55,
+       "t": "10.4"
+      },
+      "inch": "4.09 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 26.5001,
+       "max": 27.0,
+       "t": "27"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 9.0,
+       "max": 9.0,
+       "t": "9"
+      },
+      "width": {
+       "min": 10.55,
+       "max": 10.85,
+       "t": "10.7"
+      },
+      "inch": "4.21 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 26.5001,
+       "max": 27.0,
+       "t": "27"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 9.0,
+       "max": 9.0,
+       "t": "9"
+      },
+      "width": {
+       "min": 10.85,
+       "max": 11.15,
+       "t": "11.0"
+      },
+      "inch": "4.33 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 26.5001,
+       "max": 27.0,
+       "t": "27"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 9.5,
+       "max": 9.5,
+       "t": "9.5"
+      },
+      "width": {
+       "min": 9.9,
+       "max": 10.3,
+       "t": "10.1"
+      },
+      "inch": "3.98 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 27.0001,
+       "max": 27.5,
+       "t": "27.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 9.5,
+       "max": 9.5,
+       "t": "9.5"
+      },
+      "width": {
+       "min": 10.3,
+       "max": 10.65,
+       "t": "10.5"
+      },
+      "inch": "4.13 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 27.0001,
+       "max": 27.5,
+       "t": "27.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 9.5,
+       "max": 9.5,
+       "t": "9.5"
+      },
+      "width": {
+       "min": 10.65,
+       "max": 10.95,
+       "t": "10.8"
+      },
+      "inch": "4.25 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 27.0001,
+       "max": 27.5,
+       "t": "27.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 9.5,
+       "max": 9.5,
+       "t": "9.5"
+      },
+      "width": {
+       "min": 10.95,
+       "max": 11.25,
+       "t": "11.1"
+      },
+      "inch": "4.37 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 27.0001,
+       "max": 27.5,
+       "t": "27.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 10.0,
+       "max": 10.0,
+       "t": "10"
+      },
+      "width": {
+       "min": 10.0,
+       "max": 10.4,
+       "t": "10.2"
+      },
+      "inch": "4.02 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 27.5001,
+       "max": 28.0,
+       "t": "28"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 10.0,
+       "max": 10.0,
+       "t": "10"
+      },
+      "width": {
+       "min": 10.4,
+       "max": 10.75,
+       "t": "10.6"
+      },
+      "inch": "4.17 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 27.5001,
+       "max": 28.0,
+       "t": "28"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 10.0,
+       "max": 10.0,
+       "t": "10"
+      },
+      "width": {
+       "min": 10.75,
+       "max": 11.1,
+       "t": "10.9"
+      },
+      "inch": "4.29 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 27.5001,
+       "max": 28.0,
+       "t": "28"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 10.0,
+       "max": 10.0,
+       "t": "10"
+      },
+      "width": {
+       "min": 11.1,
+       "max": 11.5,
+       "t": "11.3"
+      },
+      "inch": "4.45 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 27.5001,
+       "max": 28.0,
+       "t": "28"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 10.5,
+       "max": 10.5,
+       "t": "10.5"
+      },
+      "width": {
+       "min": 10.1,
+       "max": 10.5,
+       "t": "10.3"
+      },
+      "inch": "4.06 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 28.0001,
+       "max": 28.5,
+       "t": "28.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 10.5,
+       "max": 10.5,
+       "t": "10.5"
+      },
+      "width": {
+       "min": 10.5,
+       "max": 10.85,
+       "t": "10.7"
+      },
+      "inch": "4.21 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 28.0001,
+       "max": 28.5,
+       "t": "28.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 10.5,
+       "max": 10.5,
+       "t": "10.5"
+      },
+      "width": {
+       "min": 10.85,
+       "max": 11.2,
+       "t": "11.0"
+      },
+      "inch": "4.33 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 28.0001,
+       "max": 28.5,
+       "t": "28.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 10.5,
+       "max": 10.5,
+       "t": "10.5"
+      },
+      "width": {
+       "min": 11.2,
+       "max": 11.6,
+       "t": "11.4"
+      },
+      "inch": "4.49 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 28.0001,
+       "max": 28.5,
+       "t": "28.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 11.0,
+       "max": 11.0,
+       "t": "11"
+      },
+      "width": {
+       "min": 10.2,
+       "max": 10.6,
+       "t": "10.4"
+      },
+      "inch": "4.09 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 28.5001,
+       "max": 29.0,
+       "t": "29"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 11.0,
+       "max": 11.0,
+       "t": "11"
+      },
+      "width": {
+       "min": 10.6,
+       "max": 10.95,
+       "t": "10.8"
+      },
+      "inch": "4.25 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 28.5001,
+       "max": 29.0,
+       "t": "29"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 11.0,
+       "max": 11.0,
+       "t": "11"
+      },
+      "width": {
+       "min": 10.95,
+       "max": 11.3,
+       "t": "11.1"
+      },
+      "inch": "4.37 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 28.5001,
+       "max": 29.0,
+       "t": "29"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 11.0,
+       "max": 11.0,
+       "t": "11"
+      },
+      "width": {
+       "min": 11.3,
+       "max": 11.7,
+       "t": "11.5"
+      },
+      "inch": "4.53 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 28.5001,
+       "max": 29.0,
+       "t": "29"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 11.5,
+       "max": 11.5,
+       "t": "11.5"
+      },
+      "width": {
+       "min": 10.3,
+       "max": 10.7,
+       "t": "10.5"
+      },
+      "inch": "4.13 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 29.0001,
+       "max": 29.5,
+       "t": "29.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 11.5,
+       "max": 11.5,
+       "t": "11.5"
+      },
+      "width": {
+       "min": 10.7,
+       "max": 11.1,
+       "t": "10.9"
+      },
+      "inch": "4.29 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 29.0001,
+       "max": 29.5,
+       "t": "29.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 11.5,
+       "max": 11.5,
+       "t": "11.5"
+      },
+      "width": {
+       "min": 11.1,
+       "max": 11.45,
+       "t": "11.3"
+      },
+      "inch": "4.45 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 29.0001,
+       "max": 29.5,
+       "t": "29.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 11.5,
+       "max": 11.5,
+       "t": "11.5"
+      },
+      "width": {
+       "min": 11.45,
+       "max": 11.75,
+       "t": "11.6"
+      },
+      "inch": "4.57 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 29.0001,
+       "max": 29.5,
+       "t": "29.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 12.0,
+       "max": 12.0,
+       "t": "12"
+      },
+      "width": {
+       "min": 10.4,
+       "max": 10.8,
+       "t": "10.6"
+      },
+      "inch": "4.17 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 29.5001,
+       "max": 30.0,
+       "t": "30"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 12.0,
+       "max": 12.0,
+       "t": "12"
+      },
+      "width": {
+       "min": 10.8,
+       "max": 11.2,
+       "t": "11.0"
+      },
+      "inch": "4.33 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 29.5001,
+       "max": 30.0,
+       "t": "30"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 12.0,
+       "max": 12.0,
+       "t": "12"
+      },
+      "width": {
+       "min": 11.2,
+       "max": 11.55,
+       "t": "11.4"
+      },
+      "inch": "4.49 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 29.5001,
+       "max": 30.0,
+       "t": "30"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 12.0,
+       "max": 12.0,
+       "t": "12"
+      },
+      "width": {
+       "min": 11.55,
+       "max": 11.85,
+       "t": "11.7"
+      },
+      "inch": "4.61 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 29.5001,
+       "max": 30.0,
+       "t": "30"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 12.5,
+       "max": 12.5,
+       "t": "12.5"
+      },
+      "width": {
+       "min": 10.5,
+       "max": 10.9,
+       "t": "10.7"
+      },
+      "inch": "4.21 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 30.0001,
+       "max": 30.5,
+       "t": "30.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 12.5,
+       "max": 12.5,
+       "t": "12.5"
+      },
+      "width": {
+       "min": 10.9,
+       "max": 11.3,
+       "t": "11.1"
+      },
+      "inch": "4.37 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 30.0001,
+       "max": 30.5,
+       "t": "30.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 12.5,
+       "max": 12.5,
+       "t": "12.5"
+      },
+      "width": {
+       "min": 11.3,
+       "max": 11.65,
+       "t": "11.5"
+      },
+      "inch": "4.53 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 30.0001,
+       "max": 30.5,
+       "t": "30.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 12.5,
+       "max": 12.5,
+       "t": "12.5"
+      },
+      "width": {
+       "min": 11.65,
+       "max": 11.95,
+       "t": "11.8"
+      },
+      "inch": "4.65 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 30.0001,
+       "max": 30.5,
+       "t": "30.5"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 13.0,
+       "max": 13.0,
+       "t": "13"
+      },
+      "width": {
+       "min": 10.6,
+       "max": 11.0,
+       "t": "10.8"
+      },
+      "inch": "4.25 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 30.5001,
+       "max": 31.0,
+       "t": "31"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 13.0,
+       "max": 13.0,
+       "t": "13"
+      },
+      "width": {
+       "min": 11.0,
+       "max": 11.4,
+       "t": "11.2"
+      },
+      "inch": "4.41 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 30.5001,
+       "max": 31.0,
+       "t": "31"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 13.0,
+       "max": 13.0,
+       "t": "13"
+      },
+      "width": {
+       "min": 11.4,
+       "max": 11.75,
+       "t": "11.6"
+      },
+      "inch": "4.57 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 30.5001,
+       "max": 31.0,
+       "t": "31"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 13.0,
+       "max": 13.0,
+       "t": "13"
+      },
+      "width": {
+       "min": 11.75,
+       "max": 12.05,
+       "t": "11.9"
+      },
+      "inch": "4.69 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 30.5001,
+       "max": 31.0,
+       "t": "31"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 13.5,
+       "max": 13.5,
+       "t": "13.5"
+      },
+      "width": {
+       "min": 10.7,
+       "max": 11.1,
+       "t": "10.9"
+      },
+      "inch": "4.29 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 13.5,
+       "max": 13.5,
+       "t": "13.5"
+      },
+      "width": {
+       "min": 11.1,
+       "max": 11.5,
+       "t": "11.3"
+      },
+      "inch": "4.45 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 13.5,
+       "max": 13.5,
+       "t": "13.5"
+      },
+      "width": {
+       "min": 11.5,
+       "max": 11.85,
+       "t": "11.7"
+      },
+      "inch": "4.61 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 13.5,
+       "max": 13.5,
+       "t": "13.5"
+      },
+      "width": {
+       "min": 11.85,
+       "max": 12.15,
+       "t": "12.0"
+      },
+      "inch": "4.72 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 14.0,
+       "max": 14.0,
+       "t": "14"
+      },
+      "width": {
+       "min": 10.8,
+       "max": 11.2,
+       "t": "11.0"
+      },
+      "inch": "4.33 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 31.0001,
+       "max": 32.0,
+       "t": "32"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 14.0,
+       "max": 14.0,
+       "t": "14"
+      },
+      "width": {
+       "min": 11.2,
+       "max": 11.6,
+       "t": "11.4"
+      },
+      "inch": "4.49 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 31.0001,
+       "max": 32.0,
+       "t": "32"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 14.0,
+       "max": 14.0,
+       "t": "14"
+      },
+      "width": {
+       "min": 11.6,
+       "max": 11.95,
+       "t": "11.8"
+      },
+      "inch": "4.65 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 31.0001,
+       "max": 32.0,
+       "t": "32"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 14.0,
+       "max": 14.0,
+       "t": "14"
+      },
+      "width": {
+       "min": 11.95,
+       "max": 12.25,
+       "t": "12.1"
+      },
+      "inch": "4.76 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 31.0001,
+       "max": 32.0,
+       "t": "32"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 14.5,
+       "max": 14.5,
+       "t": "14.5"
+      },
+      "width": {
+       "min": 10.9,
+       "max": 11.3,
+       "t": "11.1"
+      },
+      "inch": "4.37 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 14.5,
+       "max": 14.5,
+       "t": "14.5"
+      },
+      "width": {
+       "min": 11.3,
+       "max": 11.7,
+       "t": "11.5"
+      },
+      "inch": "4.53 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 14.5,
+       "max": 14.5,
+       "t": "14.5"
+      },
+      "width": {
+       "min": 11.7,
+       "max": 12.05,
+       "t": "11.9"
+      },
+      "inch": "4.69 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 14.5,
+       "max": 14.5,
+       "t": "14.5"
+      },
+      "width": {
+       "min": 12.05,
+       "max": 12.35,
+       "t": "12.2"
+      },
+      "inch": "4.80 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 15.0,
+       "max": 15.0,
+       "t": "15"
+      },
+      "width": {
+       "min": 11.15,
+       "max": 11.45,
+       "t": "11.3"
+      },
+      "inch": "4.45 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 32.0001,
+       "max": 33.0,
+       "t": "33"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 15.0,
+       "max": 15.0,
+       "t": "15"
+      },
+      "width": {
+       "min": 11.45,
+       "max": 11.8,
+       "t": "11.6"
+      },
+      "inch": "4.57 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 32.0001,
+       "max": 33.0,
+       "t": "33"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 15.0,
+       "max": 15.0,
+       "t": "15"
+      },
+      "width": {
+       "min": 11.8,
+       "max": 12.15,
+       "t": "12.0"
+      },
+      "inch": "4.72 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 32.0001,
+       "max": 33.0,
+       "t": "33"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 15.0,
+       "max": 15.0,
+       "t": "15"
+      },
+      "width": {
+       "min": 12.15,
+       "max": 12.45,
+       "t": "12.3"
+      },
+      "inch": "4.84 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 32.0001,
+       "max": 33.0,
+       "t": "33"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 15.5,
+       "max": 15.5,
+       "t": "15.5"
+      },
+      "width": {
+       "min": 11.25,
+       "max": 11.55,
+       "t": "11.4"
+      },
+      "inch": "4.49 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 15.5,
+       "max": 15.5,
+       "t": "15.5"
+      },
+      "width": {
+       "min": 11.55,
+       "max": 11.9,
+       "t": "11.7"
+      },
+      "inch": "4.61 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 15.5,
+       "max": 15.5,
+       "t": "15.5"
+      },
+      "width": {
+       "min": 11.9,
+       "max": 12.25,
+       "t": "12.1"
+      },
+      "inch": "4.76 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 15.5,
+       "max": 15.5,
+       "t": "15.5"
+      },
+      "width": {
+       "min": 12.25,
+       "max": 12.55,
+       "t": "12.4"
+      },
+      "inch": "4.88 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": null
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 16.0,
+       "max": 16.0,
+       "t": "16"
+      },
+      "width": {
+       "min": 11.35,
+       "max": 11.65,
+       "t": "11.5"
+      },
+      "inch": "4.53 in",
+      "letter": "B",
+      "name": "Narrow",
+      "foot": {
+       "min": 33.0001,
+       "max": 34.0,
+       "t": "34"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 16.0,
+       "max": 16.0,
+       "t": "16"
+      },
+      "width": {
+       "min": 11.65,
+       "max": 12.0,
+       "t": "11.8"
+      },
+      "inch": "4.65 in",
+      "letter": "D",
+      "name": "Medium",
+      "foot": {
+       "min": 33.0001,
+       "max": 34.0,
+       "t": "34"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 16.0,
+       "max": 16.0,
+       "t": "16"
+      },
+      "width": {
+       "min": 12.0,
+       "max": 12.35,
+       "t": "12.2"
+      },
+      "inch": "4.80 in",
+      "letter": "2E",
+      "name": "Wide",
+      "foot": {
+       "min": 33.0001,
+       "max": 34.0,
+       "t": "34"
+      }
+     }
+    },
+    {
+     "group": "men",
+     "cells": {
+      "size": {
+       "min": 16.0,
+       "max": 16.0,
+       "t": "16"
+      },
+      "width": {
+       "min": 12.35,
+       "max": 12.65,
+       "t": "12.5"
+      },
+      "inch": "4.92 in",
+      "letter": "4E",
+      "name": "Extra Wide",
+      "foot": {
+       "min": 33.0001,
+       "max": 34.0,
+       "t": "34"
+      }
+     }
+    }
+   ],
+   "between": "No single row fits all your numbers. Use the foot length or the US size, not both. If that is not the reason, find your size in the chart below and compare your ball width with its four rows. Narrower than the first row means you need a slimmer shoe than this chart lists. Wider than the last row means you need more than a 2E in women's shoes or a 4E in men's, so have your feet measured in a shop.",
+   "outside": "That is outside this chart. It covers women's sizes 5 to 13 and men's sizes 6 to 16.",
+   "stops_label": "Tap anything that applies to you",
+   "stops": [
+    {
+     "id": "dm",
+     "label": "I have diabetes or numb feet",
+     "level": "caution",
+     "title": "Have the width checked in person",
+     "html": "<p>You may not feel a shoe that is too tight. A review of fitting studies found that people with diabetes were among the groups most likely to wear shoes that were too narrow. Ask your doctor or podiatrist to check the fit.</p>"
+    },
+    {
+     "id": "swell",
+     "label": "My feet swelled up suddenly, or only one did",
+     "level": "stop",
+     "title": "Do not just buy a wider shoe",
+     "html": "<p>Sudden swelling, or swelling in one foot or leg, needs a doctor first. If you also have chest pain or trouble breathing, call emergency services.</p>"
+    }
+   ],
+   "note": "<p>The chart gives one ball width for each letter. We count your foot to the letter it is closest to, so a width exactly in the middle shows both. If you are between two letters, try the wider one first when you have bunions or swelling. A few men's half sizes have no foot length on the chart we read.</p>"
+  }
+ },
+ "body": "<h2>What do shoe width letters mean?</h2>\n<p>Shoe width letters tell you how wide a shoe is at the ball of the foot for its size. A means narrow, and each step toward E is wider. More E's mean more width, so 4E is wider than 2E. AA is the same as 2A, and EE is the same as 2E.</p>\n<p>The names depend on the brand and on whether it is a men's or a women's shoe:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Guide</th><th scope=\"col\">Narrow</th><th scope=\"col\">Standard</th><th scope=\"col\">Wide</th><th scope=\"col\">Extra wide</th></tr></thead><tbody><tr><td>New Balance and Brooks, women's</td><td>2A</td><td>B</td><td>D</td><td>2E</td></tr><tr><td>New Balance and Brooks, men's</td><td>B</td><td>D</td><td>2E</td><td>4E</td></tr><tr><td>Orthofeet, women's</td><td>A</td><td>B</td><td>D</td><td>2E (then 4E)</td></tr><tr><td>Orthofeet, men's</td><td>B</td><td>D</td><td>2E</td><td>4E (then 6E)</td></tr><tr><td>Clarks, women's</td><td>C</td><td>D</td><td>E</td><td>EE</td></tr><tr><td>Clarks, men's</td><td>Not listed</td><td>G</td><td>H</td><td>XW</td></tr></tbody></table></div>\n<p>Look at the two Clarks rows. A women's D is the standard fit there and a wide fit at Brooks. So read the brand's own words, not only the letter.</p>\n\n<h2>How wide is each shoe width in inches?</h2>\n<p>Each shoe width is about 1/8 inch, or 3 to 4 mm, wider than the one before it on New Balance's chart. The widths also grow with the shoe size, by about 2 mm per full size.</p>\n{{figure:diagram}}\n<p><strong>Women's shoe width chart</strong> (ball width of the foot):</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">US women's</th><th scope=\"col\">2A narrow</th><th scope=\"col\">B standard</th><th scope=\"col\">D wide</th><th scope=\"col\">2E extra wide</th></tr></thead><tbody><tr><td>6</td><td>8.0 cm (3.1 in)</td><td>8.4 cm (3.3 in)</td><td>8.7 cm (3.4 in)</td><td>9.0 cm (3.5 in)</td></tr><tr><td>7</td><td>8.2 cm (3.2 in)</td><td>8.6 cm (3.4 in)</td><td>8.9 cm (3.5 in)</td><td>9.3 cm (3.7 in)</td></tr><tr><td>8</td><td>8.4 cm (3.3 in)</td><td>8.8 cm (3.5 in)</td><td>9.2 cm (3.6 in)</td><td>9.5 cm (3.7 in)</td></tr><tr><td>9</td><td>8.6 cm (3.4 in)</td><td>9.0 cm (3.5 in)</td><td>9.4 cm (3.7 in)</td><td>9.7 cm (3.8 in)</td></tr><tr><td>10</td><td>8.8 cm (3.5 in)</td><td>9.2 cm (3.6 in)</td><td>9.6 cm (3.8 in)</td><td>9.9 cm (3.9 in)</td></tr><tr><td>11</td><td>9.0 cm (3.5 in)</td><td>9.4 cm (3.7 in)</td><td>9.8 cm (3.9 in)</td><td>10.1 cm (4.0 in)</td></tr><tr><td>12</td><td>9.3 cm (3.7 in)</td><td>9.6 cm (3.8 in)</td><td>10.0 cm (3.9 in)</td><td>10.3 cm (4.1 in)</td></tr></tbody></table></div>\n<p><strong>Men's shoe width chart</strong> (ball width of the foot):</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">US men's</th><th scope=\"col\">B narrow</th><th scope=\"col\">D standard</th><th scope=\"col\">2E wide</th><th scope=\"col\">4E extra wide</th></tr></thead><tbody><tr><td>8</td><td>9.8 cm (3.9 in)</td><td>10.1 cm (4.0 in)</td><td>10.5 cm (4.1 in)</td><td>10.8 cm (4.3 in)</td></tr><tr><td>9</td><td>10.0 cm (3.9 in)</td><td>10.4 cm (4.1 in)</td><td>10.7 cm (4.2 in)</td><td>11.0 cm (4.3 in)</td></tr><tr><td>10</td><td>10.2 cm (4.0 in)</td><td>10.6 cm (4.2 in)</td><td>10.9 cm (4.3 in)</td><td>11.3 cm (4.4 in)</td></tr><tr><td>11</td><td>10.4 cm (4.1 in)</td><td>10.8 cm (4.3 in)</td><td>11.1 cm (4.4 in)</td><td>11.5 cm (4.5 in)</td></tr><tr><td>12</td><td>10.6 cm (4.2 in)</td><td>11.0 cm (4.3 in)</td><td>11.4 cm (4.5 in)</td><td>11.7 cm (4.6 in)</td></tr><tr><td>13</td><td>10.8 cm (4.3 in)</td><td>11.2 cm (4.4 in)</td><td>11.6 cm (4.6 in)</td><td>11.9 cm (4.7 in)</td></tr><tr><td>14</td><td>11.0 cm (4.3 in)</td><td>11.4 cm (4.5 in)</td><td>11.8 cm (4.6 in)</td><td>12.1 cm (4.8 in)</td></tr></tbody></table></div>\n<p>Another maker draws the lines elsewhere. Kuru calls a women's 8 foot medium from 3.4 to 3.7 inches, which fits New Balance's 3.5. But Kuru calls a men's 10 foot wide from 4.1 inches, and New Balance's standard D is already 4.2. Use the chart of the brand you are buying when it has one.</p>\n\n<h2>How do you measure for shoe width?</h2>\n<p>You measure for shoe width by tracing your foot and measuring straight across its widest part. You need paper, a pen, a ruler and someone to help.</p>\n<ol>\n<li><strong>Do it late in the day.</strong> Feet swell while you are up (FootCareMD).</li>\n<li><strong>Wear the socks</strong> you plan to wear with the shoes.</li>\n<li><strong>Stand on the paper</strong> with your weight on both feet.</li>\n<li><strong>Trace with the pen straight up.</strong> A pen that leans inward makes the foot look narrower.</li>\n<li><strong>Measure across the ball,</strong> from the widest point on one side to the widest point on the other.</li>\n<li><strong>Measure the length too,</strong> from heel to longest toe.</li>\n<li><strong>Repeat with the other foot</strong> and use the larger numbers.</li>\n</ol>\n<p>Then put both numbers in the finder above. Width alone tells you little. A 3.6 inch foot is wide in a women's size 6 and standard in a women's 9 (Kuru).</p>\n\n<h2>What does shoe width D mean for men and women?</h2>\n<p>Shoe width D means standard for men and wide for women at New Balance, Brooks and Orthofeet. Women's standard is the B, so D sits one step wider.</p>\n<p>The ASICS guide at Scheels lists the men's standard D and the women's wide D in one row, as if they were the same. On New Balance's chart they are not. A 25 cm foot is a men's 7 or a women's 8.5. The men's 7 D is made for a 9.9 cm ball and the women's 8.5 D for a 9.3 cm ball. Even the women's 2E, at 9.6 cm, is narrower than the men's D.</p>\n<p>That matters if you switch sides to get a wider shoe. Convert the length first with our {{link:mens-to-womens-shoe-size|men's to women's size converter}}, then compare the ball width in the tables.</p>\n\n<h2>How do I know if I have wide feet?</h2>\n<p>You have wide feet if your ball width is closest to the D or 2E column in the women's chart, or to the 2E or 4E column in the men's chart. Your shoes often show it first. Kuru lists these signs:</p>\n<ul>\n<li>The sides pinch, but your toes do not touch the front.</li>\n<li>You see red marks along the sides of the foot after you take the shoes off.</li>\n<li>Your little toe feels squeezed or numb.</li>\n<li>The foot bulges over the edge of the sole.</li>\n<li>You go up a size for room, and then your heel slips.</li>\n</ul>\n<p>Many people miss it. A review of 18 studies by Buldt and Menz found that 63 to 72% of people wore shoes that did not match the length or width of their feet. In one of the studies, half of the women and about a third of the men wore shoes more than 5 mm narrower than their feet.</p>\n\n<h2>Should you go up a size if your feet are wide?</h2>\n<p>No, you should not go up a size if your feet are wide, because length grows much faster than width. On New Balance's charts a full size adds about 10 mm of length but only about 2 mm of width. A women's 8 in D and a women's 10 in B are both made for a 9.2 cm ball. You would buy a shoe two sizes too long to gain one letter.</p>\n<p>Choose the wider letter in your true length. FootCareMD says the ball of your foot should sit comfortably in the widest part of the shoe, and that you should not count on a shoe to stretch. Check the depth as well, above all with {{link:hammer-toe|hammer toes}}. For a label in European sizes, use the {{link:eu-to-us-shoe-size|EU to US size converter}} first. Children's widths follow other numbers, so start with the {{link:kids-shoe-size-chart|kids shoe size chart}}.</p>\n{{shop}}\n\n<h2>How did we build the shoe width finder?</h2>\n<p>We built the finder from New Balance's width tables, because they give a ball width for every size and letter. New Balance's own page did not open for us, so we used the copy that RunRepeat publishes in millimeters. The foot lengths come from New Balance's chart as printed by Scheels.</p>\n<p>The tables list one width per letter, not a range. We put the border between two letters halfway between their widths. That is our choice, not New Balance's. We copied the tables by script and checked rows against the page. The finder cannot see the shape of your toes or the height of your foot, and one model can run narrower than another.</p>\n\n<h2>When should a doctor look at wide or swollen feet?</h2>\n<p>A doctor should look at your feet when they got wider quickly, when only one is swollen, or when a tight shoe has left numbness or a sore. Shoes that do not fit go along with foot pain, corns, calluses and lesser toe deformity (Buldt and Menz).</p>\n<ul>\n<li><strong>A growing bump at the big toe.</strong> Read about {{link:what-is-a-bunion|bunions}}.</li>\n<li><strong>Burning or tingling between the toes.</strong> Tight shoes can make {{link:mortons-neuroma|Morton's neuroma}} worse.</li>\n<li><strong>Diabetes or poor feeling in the feet.</strong> Ask for a fitting and a foot check in person.</li>\n<li><strong>An open sore, spreading redness, pus or fever.</strong> Get care right away.</li>\n</ul>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Foot measuring device with a width scale",
+    "why": "It reads length and ball width together, which are the two numbers a width chart needs.",
+    "q": "foot measuring device length and width adults"
+   },
+   {
+    "name": "Wide walking shoes",
+    "why": "Look for D or 2E in women's sizes and 2E or 4E in men's sizes, in your true length.",
+    "q": "wide width walking shoes 2E 4E"
+   },
+   {
+    "name": "Extra-depth shoes",
+    "why": "They add height in the toe box, which FootCareMD says matters with hammertoes.",
+    "q": "extra depth shoes wide toe box"
+   }
+  ]
+ },
+ "rail": [],
+ "related": [
+  "mens-to-womens-shoe-size",
+  "eu-to-us-shoe-size",
+  "kids-shoe-size-chart",
+  "what-is-a-bunion"
+ ],
+ "faqs": [
+  {
+   "q": "Is 2E or 4E wider?",
+   "a": "4E is wider. In men's shoes 2E is wide and 4E is extra wide. On New Balance's chart a men's 10 is made for a 10.9 cm ball in 2E and an 11.3 cm ball in 4E."
+  },
+  {
+   "q": "Is D width wide?",
+   "a": "D is wide in most women's shoes and standard in most men's shoes. Clarks is an exception: it calls a women's D the standard fit."
+  },
+  {
+   "q": "What is a B width in women's shoes?",
+   "a": "B is the standard women's width at New Balance, Brooks and Orthofeet. Kuru says it is often shown as M for medium. Birkenstock's Narrow covers about A to B in women's widths."
+  },
+  {
+   "q": "What does W mean in shoe width?",
+   "a": "W means wide. Kuru says it often stands for a D in women's shoes and a 2E in men's shoes. Check the brand's own guide, because the marks are not the same everywhere."
+  },
+  {
+   "q": "How many inches wide is a wide foot?",
+   "a": "It depends on the length. On New Balance's chart a wide women's 8 is about 3.6 inches across the ball and a wide men's 10 is about 4.3 inches. Kuru starts wide at 3.7 and 4.1 inches for the same sizes."
+  },
+  {
+   "q": "Do feet get wider with age?",
+   "a": "They can. FootCareMD says foot size and shape can change over time. Measure again before you buy, and do not rely on the size you wore years ago."
+  }
+ ],
+ "sources": [
+  {
+   "title": "RunRepeat: New Balance men's and women's size chart (width guides in mm)",
+   "url": "https://runrepeat.com/size-charts/new-balance"
+  },
+  {
+   "title": "Scheels: New Balance Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/new-balance-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Brooks Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/brooks-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Brooks Running: How do I know which width to choose?",
+   "url": "https://support.brooksrunning.com/hc/en-us/articles/360016013931-How-do-I-know-which-width-to-choose"
+  },
+  {
+   "title": "Orthofeet: Shoe Width Chart",
+   "url": "https://www.orthofeet.com/pages/comfort-shoes-width-sizing-charts"
+  },
+  {
+   "title": "Scheels: Clarks Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/clarks-adults-footwear-size-chart"
+  },
+  {
+   "title": "Scheels: Asics Adults' Footwear Size Chart (width sizing guide)",
+   "url": "https://www.scheels.com/size-chart/asics-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "evo: Birkenstock Footwear Size Chart",
+   "url": "https://www.evo.com/pages/birkenstock-footwear-size-chart"
+  },
+  {
+   "title": "KURU Footwear: How to Know If You Have Wide Feet",
+   "url": "https://www.kurufootwear.com/blogs/articles/do-i-need-wide-shoes"
+  },
+  {
+   "title": "FootCareMD (AOFAS): How do you find the right shoes?",
+   "url": "https://www.footcaremd.org/resources/how-to-help/10-points-of-proper-shoe-fit"
+  },
+  {
+   "title": "Buldt and Menz, Journal of Foot and Ankle Research: Incorrectly fitted footwear, foot pain and foot disorders",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6064070/"
+  }
+ ],
+ "about": "This page compiles width guides from New Balance (as published by RunRepeat and Scheels), Brooks, Orthofeet, ASICS, Clarks, Birkenstock and KURU, with fitting guidance from FootCareMD (AOFAS) and a published review of shoe fit studies. Our team built the finder from the New Balance tables. We did not measure any feet or try on any shoes. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/shoe-width-chart-diagram.webp",
+   "alt": "Bar chart of ball width for a 25 cm foot on New Balance's chart. Women's 8.5: 2A 8.5, B 8.9, D 9.3, 2E 9.6 cm. Men's 7: B 9.6, D 9.9, 2E 10.3, 4E 10.6 cm.",
+   "caption": "Figure 1: Ball width by letter for the same foot length in women's and men's shoes. Sources: New Balance width tables published by RunRepeat; length chart printed by Scheels.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/shoe-width-chart-infographic.webp",
+   "alt": "Infographic: shoe width letters. D is standard for men and wide for women. Women's ball widths: size 8 is 3.46 inches in B, 3.62 in D and 3.74 in 2E. Men's: size 10 is 4.17 inches in D, 4.29 in 2E and 4.45 in 4E. Trace the foot late in the day, measure straight across the ball, add the length and use the bigger foot. A women's 8 in D and a 10 in B are both 9.2 cm wide.",
+   "caption": "Infographic: shoe width letters, ball width and how to measure. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3414
+  }
+ },
+ "thumb": "/assets/images/thumbs/shoe-fit.webp"
+}

@@ -1,0 +1,1619 @@
+{
+ "slug": "ski-boot-size-chart",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Ski Boot Size Chart: Foot Length to Mondo",
+ "card_title": "Ski Boot Size Chart: Foot Length to Mondo",
+ "meta_description": "Ski boot size chart with a calculator: type your foot length to get Mondo, mm, US and EU sizes for men, women and kids, plus how three charts disagree.",
+ "category": "orthotics-and-insoles",
+ "cluster": "shoe-fit",
+ "role": "support",
+ "kicker": "Size matcher",
+ "centerpiece": "sizer",
+ "date_published": "2027-01-21T21:07:08+00:00",
+ "date_modified": "2027-01-21T21:07:08+00:00",
+ "answer": "<p><strong>Your ski boot size is your foot length in centimeters, a scale called Mondopoint or Mondo. A 26.5 cm foot is a Mondo 26.5, which is a US men's 8.5 or a women's 9.5 on Nordica's chart.</strong> Measure both feet and use the longer one. The US and EU numbers beside a Mondo size change from brand to brand. If you have diabetes or numb feet, have a boot fitter check the fit and ask your doctor first.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Mondo is a foot length in centimeters, so it is the same number in men's, women's and kids' boots.</li><li>Nordica prints two Mondo sizes for each adult shoe size, one full size apart: standard fit and performance fit.</li><li>Most brands use one shell for a whole and a half size, so a 26 and a 26.5 share a shell (evo).</li><li>Youth charts can be a full US size apart: a 20 cm foot is a youth 2 at Nordica and a 1 at HEAD.</li><li>The three-digit number in mm on the heel is the sole length for the bindings, not your size.</li></ul>",
+ "tools": {
+  "sizer": {
+   "type": "sizer",
+   "mode": "lookup",
+   "heading": "Ski boot size calculator: foot length to Mondo",
+   "lead": "Type your longer foot in centimeters or inches, or pick the US shoe size you wear. You get the Mondo size on the boot, the same size in millimeters, and the US, EU and UK numbers from Nordica's chart.",
+   "made_from": "Nordica's published Ski Boot Sizing Chart (PDF). Size in mm is Mondo times 10, the same way the Scheels chart prints it",
+   "group_label": "Whose boots?",
+   "groups": [
+    {
+     "id": "m",
+     "label": "Men"
+    },
+    {
+     "id": "w",
+     "label": "Women"
+    },
+    {
+     "id": "k",
+     "label": "Kids and youth"
+    }
+   ],
+   "columns": [
+    {
+     "key": "foot",
+     "label": "Foot length",
+     "unit": "cm",
+     "input": "number",
+     "alt": {
+      "unit": "in",
+      "factor": 2.54
+     },
+     "step": 0.1
+    },
+    {
+     "key": "mondo",
+     "label": "Mondo size (standard fit)",
+     "main": true
+    },
+    {
+     "key": "perf",
+     "label": "Mondo size (performance fit)"
+    },
+    {
+     "key": "mm",
+     "label": "Size in mm"
+    },
+    {
+     "key": "us",
+     "label": "US shoe size",
+     "input": "select"
+    },
+    {
+     "key": "eu",
+     "label": "EU"
+    },
+    {
+     "key": "uk",
+     "label": "UK"
+    }
+   ],
+   "rows": [
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 22.5,
+       "t": "22.5"
+      },
+      "foot": {
+       "v": 22.5,
+       "min": 22.48,
+       "max": 22.52,
+       "t": "22.5"
+      },
+      "mm": "225",
+      "perf": {
+       "v": 21.5,
+       "t": "21.5"
+      },
+      "us": "4.5",
+      "eu": "36",
+      "uk": "3.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 23.0,
+       "t": "23"
+      },
+      "foot": {
+       "v": 23.0,
+       "min": 22.98,
+       "max": 23.02,
+       "t": "23"
+      },
+      "mm": "230",
+      "perf": {
+       "v": 22.0,
+       "t": "22"
+      },
+      "us": "5",
+      "eu": "37",
+      "uk": "4"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 23.5,
+       "t": "23.5"
+      },
+      "foot": {
+       "v": 23.5,
+       "min": 23.48,
+       "max": 23.52,
+       "t": "23.5"
+      },
+      "mm": "235",
+      "perf": {
+       "v": 22.5,
+       "t": "22.5"
+      },
+      "us": "5.5",
+      "eu": "38",
+      "uk": "4.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 24.0,
+       "t": "24"
+      },
+      "foot": {
+       "v": 24.0,
+       "min": 23.98,
+       "max": 24.02,
+       "t": "24"
+      },
+      "mm": "240",
+      "perf": {
+       "v": 23.0,
+       "t": "23"
+      },
+      "us": "6",
+      "eu": "39",
+      "uk": "5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 24.5,
+       "t": "24.5"
+      },
+      "foot": {
+       "v": 24.5,
+       "min": 24.48,
+       "max": 24.52,
+       "t": "24.5"
+      },
+      "mm": "245",
+      "perf": {
+       "v": 23.5,
+       "t": "23.5"
+      },
+      "us": "6.5",
+      "eu": "39",
+      "uk": "5.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 25.0,
+       "t": "25"
+      },
+      "foot": {
+       "v": 25.0,
+       "min": 24.98,
+       "max": 25.02,
+       "t": "25"
+      },
+      "mm": "250",
+      "perf": {
+       "v": 24.0,
+       "t": "24"
+      },
+      "us": "7",
+      "eu": "40",
+      "uk": "6"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 25.5,
+       "t": "25.5"
+      },
+      "foot": {
+       "v": 25.5,
+       "min": 25.48,
+       "max": 25.52,
+       "t": "25.5"
+      },
+      "mm": "255",
+      "perf": {
+       "v": 24.5,
+       "t": "24.5"
+      },
+      "us": "7.5",
+      "eu": "40 to 41",
+      "uk": "6.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 26.0,
+       "t": "26"
+      },
+      "foot": {
+       "v": 26.0,
+       "min": 25.98,
+       "max": 26.02,
+       "t": "26"
+      },
+      "mm": "260",
+      "perf": {
+       "v": 25.0,
+       "t": "25"
+      },
+      "us": "8",
+      "eu": "41",
+      "uk": "7"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 26.5,
+       "t": "26.5"
+      },
+      "foot": {
+       "v": 26.5,
+       "min": 26.48,
+       "max": 26.52,
+       "t": "26.5"
+      },
+      "mm": "265",
+      "perf": {
+       "v": 25.5,
+       "t": "25.5"
+      },
+      "us": "8.5",
+      "eu": "41 to 42",
+      "uk": "7.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 27.0,
+       "t": "27"
+      },
+      "foot": {
+       "v": 27.0,
+       "min": 26.98,
+       "max": 27.02,
+       "t": "27"
+      },
+      "mm": "270",
+      "perf": {
+       "v": 26.0,
+       "t": "26"
+      },
+      "us": "9",
+      "eu": "42",
+      "uk": "8"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 27.5,
+       "t": "27.5"
+      },
+      "foot": {
+       "v": 27.5,
+       "min": 27.48,
+       "max": 27.52,
+       "t": "27.5"
+      },
+      "mm": "275",
+      "perf": {
+       "v": 26.5,
+       "t": "26.5"
+      },
+      "us": "9.5",
+      "eu": "42 to 43",
+      "uk": "8.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 28.0,
+       "t": "28"
+      },
+      "foot": {
+       "v": 28.0,
+       "min": 27.98,
+       "max": 28.02,
+       "t": "28"
+      },
+      "mm": "280",
+      "perf": {
+       "v": 27.0,
+       "t": "27"
+      },
+      "us": "10",
+      "eu": "43",
+      "uk": "9"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 28.5,
+       "t": "28.5"
+      },
+      "foot": {
+       "v": 28.5,
+       "min": 28.48,
+       "max": 28.52,
+       "t": "28.5"
+      },
+      "mm": "285",
+      "perf": {
+       "v": 27.5,
+       "t": "27.5"
+      },
+      "us": "10.5",
+      "eu": "43 to 44",
+      "uk": "9.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 29.0,
+       "t": "29"
+      },
+      "foot": {
+       "v": 29.0,
+       "min": 28.98,
+       "max": 29.02,
+       "t": "29"
+      },
+      "mm": "290",
+      "perf": {
+       "v": 28.0,
+       "t": "28"
+      },
+      "us": "11",
+      "eu": "44",
+      "uk": "10"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 29.5,
+       "t": "29.5"
+      },
+      "foot": {
+       "v": 29.5,
+       "min": 29.48,
+       "max": 29.52,
+       "t": "29.5"
+      },
+      "mm": "295",
+      "perf": {
+       "v": 28.5,
+       "t": "28.5"
+      },
+      "us": "11.5",
+      "eu": "44 to 45",
+      "uk": "10.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 30.0,
+       "t": "30"
+      },
+      "foot": {
+       "v": 30.0,
+       "min": 29.98,
+       "max": 30.02,
+       "t": "30"
+      },
+      "mm": "300",
+      "perf": {
+       "v": 29.0,
+       "t": "29"
+      },
+      "us": "12",
+      "eu": "45",
+      "uk": "11"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 30.5,
+       "t": "30.5"
+      },
+      "foot": {
+       "v": 30.5,
+       "min": 30.48,
+       "max": 30.52,
+       "t": "30.5"
+      },
+      "mm": "305",
+      "perf": {
+       "v": 29.5,
+       "t": "29.5"
+      },
+      "us": "12.5",
+      "eu": "46",
+      "uk": "11.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 31.0,
+       "t": "31"
+      },
+      "foot": {
+       "v": 31.0,
+       "min": 30.98,
+       "max": 31.02,
+       "t": "31"
+      },
+      "mm": "310",
+      "perf": {
+       "v": 30.0,
+       "t": "30"
+      },
+      "us": "13",
+      "eu": "46 to 47",
+      "uk": "12"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 31.5,
+       "t": "31.5"
+      },
+      "foot": {
+       "v": 31.5,
+       "min": 31.48,
+       "max": 31.52,
+       "t": "31.5"
+      },
+      "mm": "315",
+      "perf": {
+       "v": 30.5,
+       "t": "30.5"
+      },
+      "us": "13.5",
+      "eu": "47",
+      "uk": "12.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 32.0,
+       "t": "32"
+      },
+      "foot": {
+       "v": 32.0,
+       "min": 31.98,
+       "max": 32.02,
+       "t": "32"
+      },
+      "mm": "320",
+      "perf": {
+       "v": 31.0,
+       "t": "31"
+      },
+      "us": "14",
+      "eu": "48",
+      "uk": "13"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": {
+       "v": 32.5,
+       "t": "32.5"
+      },
+      "foot": {
+       "v": 32.5,
+       "min": 32.48,
+       "max": 32.52,
+       "t": "32.5"
+      },
+      "mm": "325",
+      "perf": {
+       "v": 31.5,
+       "t": "31.5"
+      },
+      "us": "14.5",
+      "eu": "48 to 49",
+      "uk": "13.5"
+     }
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": null,
+      "foot": null,
+      "mm": null,
+      "perf": {
+       "v": 32.0,
+       "t": "32"
+      },
+      "us": "15",
+      "eu": "49",
+      "uk": "14"
+     },
+     "note": "Nordica prints only a performance fit Mondo for this shoe size. Measure your foot before you order."
+    },
+    {
+     "group": "m",
+     "cells": {
+      "mondo": null,
+      "foot": null,
+      "mm": null,
+      "perf": {
+       "v": 32.5,
+       "t": "32.5"
+      },
+      "us": "15.5",
+      "eu": "50",
+      "uk": "14.5"
+     },
+     "note": "Nordica prints only a performance fit Mondo for this shoe size. Measure your foot before you order."
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 21.5,
+       "t": "21.5"
+      },
+      "foot": {
+       "v": 21.5,
+       "min": 21.48,
+       "max": 21.52,
+       "t": "21.5"
+      },
+      "mm": "215",
+      "perf": null,
+      "us": "4.5",
+      "eu": "35",
+      "uk": "2.5"
+     },
+     "note": "Nordica prints no performance fit Mondo for this shoe size."
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 22.0,
+       "t": "22"
+      },
+      "foot": {
+       "v": 22.0,
+       "min": 21.98,
+       "max": 22.02,
+       "t": "22"
+      },
+      "mm": "220",
+      "perf": null,
+      "us": "5",
+      "eu": "35 to 36",
+      "uk": "3"
+     },
+     "note": "Nordica prints no performance fit Mondo for this shoe size."
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 22.5,
+       "t": "22.5"
+      },
+      "foot": {
+       "v": 22.5,
+       "min": 22.48,
+       "max": 22.52,
+       "t": "22.5"
+      },
+      "mm": "225",
+      "perf": {
+       "v": 21.5,
+       "t": "21.5"
+      },
+      "us": "5.5",
+      "eu": "36",
+      "uk": "3.5"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 23.0,
+       "t": "23"
+      },
+      "foot": {
+       "v": 23.0,
+       "min": 22.98,
+       "max": 23.02,
+       "t": "23"
+      },
+      "mm": "230",
+      "perf": {
+       "v": 22.0,
+       "t": "22"
+      },
+      "us": "6",
+      "eu": "36 to 37",
+      "uk": "4"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 23.5,
+       "t": "23.5"
+      },
+      "foot": {
+       "v": 23.5,
+       "min": 23.48,
+       "max": 23.52,
+       "t": "23.5"
+      },
+      "mm": "235",
+      "perf": {
+       "v": 22.5,
+       "t": "22.5"
+      },
+      "us": "6.5",
+      "eu": "37",
+      "uk": "4.5"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 24.0,
+       "t": "24"
+      },
+      "foot": {
+       "v": 24.0,
+       "min": 23.98,
+       "max": 24.02,
+       "t": "24"
+      },
+      "mm": "240",
+      "perf": {
+       "v": 23.0,
+       "t": "23"
+      },
+      "us": "7",
+      "eu": "37 to 38",
+      "uk": "5"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 24.5,
+       "t": "24.5"
+      },
+      "foot": {
+       "v": 24.5,
+       "min": 24.48,
+       "max": 24.52,
+       "t": "24.5"
+      },
+      "mm": "245",
+      "perf": {
+       "v": 23.5,
+       "t": "23.5"
+      },
+      "us": "7.5",
+      "eu": "38",
+      "uk": "5.5"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 25.0,
+       "t": "25"
+      },
+      "foot": {
+       "v": 25.0,
+       "min": 24.98,
+       "max": 25.02,
+       "t": "25"
+      },
+      "mm": "250",
+      "perf": {
+       "v": 24.0,
+       "t": "24"
+      },
+      "us": "8",
+      "eu": "38 to 39",
+      "uk": "6"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 25.5,
+       "t": "25.5"
+      },
+      "foot": {
+       "v": 25.5,
+       "min": 25.48,
+       "max": 25.52,
+       "t": "25.5"
+      },
+      "mm": "255",
+      "perf": {
+       "v": 24.5,
+       "t": "24.5"
+      },
+      "us": "8.5",
+      "eu": "39",
+      "uk": "6.5"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 26.0,
+       "t": "26"
+      },
+      "foot": {
+       "v": 26.0,
+       "min": 25.98,
+       "max": 26.02,
+       "t": "26"
+      },
+      "mm": "260",
+      "perf": {
+       "v": 25.0,
+       "t": "25"
+      },
+      "us": "9",
+      "eu": "39 to 40",
+      "uk": "7"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 26.5,
+       "t": "26.5"
+      },
+      "foot": {
+       "v": 26.5,
+       "min": 26.48,
+       "max": 26.52,
+       "t": "26.5"
+      },
+      "mm": "265",
+      "perf": {
+       "v": 25.5,
+       "t": "25.5"
+      },
+      "us": "9.5",
+      "eu": "40",
+      "uk": "7.5"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 27.0,
+       "t": "27"
+      },
+      "foot": {
+       "v": 27.0,
+       "min": 26.98,
+       "max": 27.02,
+       "t": "27"
+      },
+      "mm": "270",
+      "perf": {
+       "v": 26.0,
+       "t": "26"
+      },
+      "us": "10",
+      "eu": "40 to 41",
+      "uk": "8"
+     }
+    },
+    {
+     "group": "w",
+     "cells": {
+      "mondo": {
+       "v": 27.5,
+       "t": "27.5"
+      },
+      "foot": {
+       "v": 27.5,
+       "min": 27.48,
+       "max": 27.52,
+       "t": "27.5"
+      },
+      "mm": "275",
+      "perf": {
+       "v": 26.5,
+       "t": "26.5"
+      },
+      "us": "10.5",
+      "eu": "41",
+      "uk": "8.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 14.0,
+       "t": "14"
+      },
+      "foot": {
+       "v": 14.0,
+       "min": 13.98,
+       "max": 14.02,
+       "t": "14"
+      },
+      "mm": "140",
+      "perf": null,
+      "us": "8 child",
+      "eu": null,
+      "uk": "7"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 14.5,
+       "t": "14.5"
+      },
+      "foot": {
+       "v": 14.5,
+       "min": 14.48,
+       "max": 14.52,
+       "t": "14.5"
+      },
+      "mm": "145",
+      "perf": null,
+      "us": "8.5 child",
+      "eu": null,
+      "uk": "8"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 15.0,
+       "t": "15"
+      },
+      "foot": {
+       "v": 15.0,
+       "min": 14.98,
+       "max": 15.02,
+       "t": "15"
+      },
+      "mm": "150",
+      "perf": null,
+      "us": "9 child",
+      "eu": null,
+      "uk": "8.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 15.5,
+       "t": "15.5"
+      },
+      "foot": {
+       "v": 15.5,
+       "min": 15.48,
+       "max": 15.52,
+       "t": "15.5"
+      },
+      "mm": "155",
+      "perf": null,
+      "us": "9.5 child",
+      "eu": null,
+      "uk": "9"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 16.0,
+       "t": "16"
+      },
+      "foot": {
+       "v": 16.0,
+       "min": 15.98,
+       "max": 16.02,
+       "t": "16"
+      },
+      "mm": "160",
+      "perf": null,
+      "us": "10 child",
+      "eu": null,
+      "uk": "9.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 16.5,
+       "t": "16.5"
+      },
+      "foot": {
+       "v": 16.5,
+       "min": 16.48,
+       "max": 16.52,
+       "t": "16.5"
+      },
+      "mm": "165",
+      "perf": null,
+      "us": "10.5 child",
+      "eu": null,
+      "uk": "10"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 17.0,
+       "t": "17"
+      },
+      "foot": {
+       "v": 17.0,
+       "min": 16.98,
+       "max": 17.02,
+       "t": "17"
+      },
+      "mm": "170",
+      "perf": null,
+      "us": "11 child",
+      "eu": null,
+      "uk": "10.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 17.5,
+       "t": "17.5"
+      },
+      "foot": {
+       "v": 17.5,
+       "min": 17.48,
+       "max": 17.52,
+       "t": "17.5"
+      },
+      "mm": "175",
+      "perf": null,
+      "us": "11.5 child",
+      "eu": null,
+      "uk": "11"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 18.0,
+       "t": "18"
+      },
+      "foot": {
+       "v": 18.0,
+       "min": 17.98,
+       "max": 18.02,
+       "t": "18"
+      },
+      "mm": "180",
+      "perf": null,
+      "us": "12 child",
+      "eu": null,
+      "uk": "11.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 18.5,
+       "t": "18.5"
+      },
+      "foot": {
+       "v": 18.5,
+       "min": 18.48,
+       "max": 18.52,
+       "t": "18.5"
+      },
+      "mm": "185",
+      "perf": null,
+      "us": "12.5 child",
+      "eu": null,
+      "uk": "12"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 19.0,
+       "t": "19"
+      },
+      "foot": {
+       "v": 19.0,
+       "min": 18.98,
+       "max": 19.02,
+       "t": "19"
+      },
+      "mm": "190",
+      "perf": null,
+      "us": "13 child / 1 youth",
+      "eu": null,
+      "uk": "12.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 19.5,
+       "t": "19.5"
+      },
+      "foot": {
+       "v": 19.5,
+       "min": 19.48,
+       "max": 19.52,
+       "t": "19.5"
+      },
+      "mm": "195",
+      "perf": null,
+      "us": "13.5 child / 1.5 youth",
+      "eu": null,
+      "uk": "13"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 20.0,
+       "t": "20"
+      },
+      "foot": {
+       "v": 20.0,
+       "min": 19.98,
+       "max": 20.02,
+       "t": "20"
+      },
+      "mm": "200",
+      "perf": null,
+      "us": "2 youth",
+      "eu": null,
+      "uk": "1"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 20.5,
+       "t": "20.5"
+      },
+      "foot": {
+       "v": 20.5,
+       "min": 20.48,
+       "max": 20.52,
+       "t": "20.5"
+      },
+      "mm": "205",
+      "perf": null,
+      "us": "2.5 youth",
+      "eu": null,
+      "uk": "1.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 21.0,
+       "t": "21"
+      },
+      "foot": {
+       "v": 21.0,
+       "min": 20.98,
+       "max": 21.02,
+       "t": "21"
+      },
+      "mm": "210",
+      "perf": null,
+      "us": "3 youth",
+      "eu": null,
+      "uk": "2"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 21.5,
+       "t": "21.5"
+      },
+      "foot": {
+       "v": 21.5,
+       "min": 21.48,
+       "max": 21.52,
+       "t": "21.5"
+      },
+      "mm": "215",
+      "perf": null,
+      "us": "3.5 youth",
+      "eu": null,
+      "uk": "2.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 22.0,
+       "t": "22"
+      },
+      "foot": {
+       "v": 22.0,
+       "min": 21.98,
+       "max": 22.02,
+       "t": "22"
+      },
+      "mm": "220",
+      "perf": null,
+      "us": "4 youth",
+      "eu": null,
+      "uk": "3"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 22.5,
+       "t": "22.5"
+      },
+      "foot": {
+       "v": 22.5,
+       "min": 22.48,
+       "max": 22.52,
+       "t": "22.5"
+      },
+      "mm": "225",
+      "perf": null,
+      "us": "4.5 youth",
+      "eu": null,
+      "uk": "3.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 23.0,
+       "t": "23"
+      },
+      "foot": {
+       "v": 23.0,
+       "min": 22.98,
+       "max": 23.02,
+       "t": "23"
+      },
+      "mm": "230",
+      "perf": null,
+      "us": "5 youth",
+      "eu": null,
+      "uk": "4"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 23.5,
+       "t": "23.5"
+      },
+      "foot": {
+       "v": 23.5,
+       "min": 23.48,
+       "max": 23.52,
+       "t": "23.5"
+      },
+      "mm": "235",
+      "perf": null,
+      "us": "5.5 youth",
+      "eu": null,
+      "uk": "4.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 24.0,
+       "t": "24"
+      },
+      "foot": {
+       "v": 24.0,
+       "min": 23.98,
+       "max": 24.02,
+       "t": "24"
+      },
+      "mm": "240",
+      "perf": null,
+      "us": "6 youth",
+      "eu": null,
+      "uk": "5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 24.5,
+       "t": "24.5"
+      },
+      "foot": {
+       "v": 24.5,
+       "min": 24.48,
+       "max": 24.52,
+       "t": "24.5"
+      },
+      "mm": "245",
+      "perf": null,
+      "us": "6.5 youth",
+      "eu": null,
+      "uk": "5.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 25.0,
+       "t": "25"
+      },
+      "foot": {
+       "v": 25.0,
+       "min": 24.98,
+       "max": 25.02,
+       "t": "25"
+      },
+      "mm": "250",
+      "perf": null,
+      "us": "7 youth",
+      "eu": null,
+      "uk": "6"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 25.5,
+       "t": "25.5"
+      },
+      "foot": {
+       "v": 25.5,
+       "min": 25.48,
+       "max": 25.52,
+       "t": "25.5"
+      },
+      "mm": "255",
+      "perf": null,
+      "us": "7.5 youth",
+      "eu": null,
+      "uk": "6.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 26.0,
+       "t": "26"
+      },
+      "foot": {
+       "v": 26.0,
+       "min": 25.98,
+       "max": 26.02,
+       "t": "26"
+      },
+      "mm": "260",
+      "perf": null,
+      "us": "8 youth",
+      "eu": null,
+      "uk": "7"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 26.5,
+       "t": "26.5"
+      },
+      "foot": {
+       "v": 26.5,
+       "min": 26.48,
+       "max": 26.52,
+       "t": "26.5"
+      },
+      "mm": "265",
+      "perf": null,
+      "us": "8.5 youth",
+      "eu": null,
+      "uk": "7.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 27.0,
+       "t": "27"
+      },
+      "foot": {
+       "v": 27.0,
+       "min": 26.98,
+       "max": 27.02,
+       "t": "27"
+      },
+      "mm": "270",
+      "perf": null,
+      "us": "9 youth",
+      "eu": null,
+      "uk": "8"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 27.5,
+       "t": "27.5"
+      },
+      "foot": {
+       "v": 27.5,
+       "min": 27.48,
+       "max": 27.52,
+       "t": "27.5"
+      },
+      "mm": "275",
+      "perf": null,
+      "us": "9.5 youth",
+      "eu": null,
+      "uk": "8.5"
+     }
+    },
+    {
+     "group": "k",
+     "cells": {
+      "mondo": {
+       "v": 28.0,
+       "t": "28"
+      },
+      "foot": {
+       "v": 28.0,
+       "min": 27.98,
+       "max": 28.02,
+       "t": "28"
+      },
+      "mm": "280",
+      "perf": null,
+      "us": "10 youth",
+      "eu": null,
+      "uk": "9"
+     }
+    }
+   ],
+   "start": {
+    "col": "foot",
+    "value": 26.5
+   },
+   "round": "up",
+   "outside": "Outside this chart. Nordica's chart covers feet of 22.5 to 32.5 cm for men, 21.5 to 27.5 cm for women and 14 to 28 cm for kids. Mondo is one scale for everyone, so try another tab.",
+   "stops_label": "Tap anything that applies to you",
+   "stops": [
+    {
+     "id": "numb",
+     "label": "I have diabetes, or my feet are numb",
+     "level": "caution",
+     "title": "Get the fit checked by a person, not only by a chart",
+     "html": "<p>NIDDK says people with diabetes can have foot problems without feeling pain. A stiff boot can rub or press without you noticing. Ask your doctor or podiatrist before you ski in new boots, have a boot fitter check the fit, and look at your feet after every session.</p>"
+    },
+    {
+     "id": "cold",
+     "label": "My toes turned white, hard or numb in the cold",
+     "title": "Stop skiing and get warm now",
+     "html": "<p>White or grayish-yellow skin that feels firm, waxy and numb can be frostbite (MedlinePlus). Go indoors and take the boots off. Do not rub the skin or warm it at a fire or heater. Get medical help if you think it is frostbite. Go to an emergency room if the skin is hard and frozen, blistered, or swollen without feeling (NHS).</p>"
+    }
+   ],
+   "note": "<p>Between two sizes, the tool shows the next half size up. Standard fit is Nordica's advice for beginner to intermediate skiers. Performance fit is for intermediate to advanced skiers who ski regularly at higher speeds. The tool knows length only. It cannot see the width, instep or calf, and other brands print other US and EU numbers beside the same Mondo.</p>"
+  }
+ },
+ "body": "<h2>How do ski boot sizes work?</h2>\n<p>Ski boot sizes work on foot length. The number on the boot, called Mondopoint or Mondo, is the length of your foot in centimeters. Mondopoint is an international standard, ISO 9407 (evo). Shoe sizes play no part in it, which is why one scale covers men, women and children.</p>\n<p>That makes the ski boot size translation simple once you have a tape measure. If you only know your shoe size, this short table gives a starting point. It uses Nordica's standard fit.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Foot length</th><th scope=\"col\">Mondo</th><th scope=\"col\">US men</th><th scope=\"col\">US women</th><th scope=\"col\">EU men</th><th scope=\"col\">EU women</th></tr></thead><tbody><tr><td>23 cm</td><td>23</td><td>5</td><td>6</td><td>37</td><td>36 to 37</td></tr><tr><td>24 cm</td><td>24</td><td>6</td><td>7</td><td>39</td><td>37 to 38</td></tr><tr><td>25 cm</td><td>25</td><td>7</td><td>8</td><td>40</td><td>38 to 39</td></tr><tr><td>26 cm</td><td>26</td><td>8</td><td>9</td><td>41</td><td>39 to 40</td></tr><tr><td>27 cm</td><td>27</td><td>9</td><td>10</td><td>42</td><td>40 to 41</td></tr><tr><td>28 cm</td><td>28</td><td>10</td><td>Not on the chart</td><td>43</td><td>Not on the chart</td></tr><tr><td>29 cm</td><td>29</td><td>11</td><td>Not on the chart</td><td>44</td><td>Not on the chart</td></tr><tr><td>30 cm</td><td>30</td><td>12</td><td>Not on the chart</td><td>45</td><td>Not on the chart</td></tr></tbody></table></div>\n<p>The calculator above has every half size, the UK column and the kids' chart. For everyday shoes, use our {{link:mens-to-womens-shoe-size|men's to women's shoe size}} converter instead, because shoe brands and ski boot brands do not use the same offsets.</p>\n\n<h2>How do you measure your foot for ski boots?</h2>\n<p>You measure the foot standing up, from a wall to the tip of your longest toe, in centimeters. Measuring beats converting, because many people wear shoes a size or two too big (evo).</p>\n{{figure:diagram}}\n<ol>\n<li><strong>Put on one thin ski sock.</strong> Tape a sheet of paper to the floor against a wall (evo, Nordica).</li>\n<li><strong>Stand with your heel against the wall.</strong> Put your full weight on the foot you are measuring.</li>\n<li><strong>Mark the tip of your longest toe.</strong> Measure from the wall edge to the mark in centimeters. If your ruler is in inches, multiply by 2.54.</li>\n<li><strong>Measure the other foot.</strong> Use the longer one.</li>\n<li><strong>Mark the widest part too.</strong> Scheels matches that width in millimeters to the last width of the boot.</li>\n<li><strong>Measure late in the day.</strong> Feet are at their largest then (evo).</li>\n</ol>\n<p>Evo sorts boot lasts into three widths: about 96 to 98 mm is narrow, 99 to 101 mm is average and 102 mm or more is wide. Brands quote the last for a reference size, usually 26.5, so the real width grows or shrinks with the boot. Our {{link:shoe-width-chart|shoe width chart}} explains how to tell if your foot is wide.</p>\n\n<h2>What is a ski boot size in mm?</h2>\n<p>A ski boot size in mm is the Mondo size times 10, so a 26.5 is a 265 mm foot. Scheels prints the two side by side, from 150 mm for a 15 up to 340 mm for a 34.</p>\n<p>The number stamped on the heel is something else. That is the boot sole length, and ski shops use it to set the bindings. It is always longer than your foot. HEAD lists one sole length for each pair of half sizes:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Mondo</th><th scope=\"col\">Foot in mm</th><th scope=\"col\">HEAD sole length</th><th scope=\"col\">Typical range across brands (evo)</th></tr></thead><tbody><tr><td>22 / 22.5</td><td>220 / 225</td><td>264 mm (22.5)</td><td>263 to 276 mm</td></tr><tr><td>24 / 24.5</td><td>240 / 245</td><td>284 mm</td><td>274 to 288 mm</td></tr><tr><td>26 / 26.5</td><td>260 / 265</td><td>304 mm</td><td>294 to 308 mm</td></tr><tr><td>28 / 28.5</td><td>280 / 285</td><td>325 mm</td><td>311 to 328 mm</td></tr><tr><td>30 / 30.5</td><td>300 / 305</td><td>345 mm</td><td>328 to 350 mm</td></tr></tbody></table></div>\n<p>So a boot marked 304 mm is not a size 30.4. Read the sole length off your own boot, and leave binding settings to a shop technician.</p>\n\n<h2>What size ski boot does a child need?</h2>\n<p>A child needs the Mondo size that matches the foot today, in centimeters. Evo and Surefoot both warn against buying long to grow into, because a foot that slides in the shell cannot steer the ski well.</p>\n<p>A youth ski boot size chart is where brands disagree the most. We lined up three charts on the same foot length:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Foot length</th><th scope=\"col\">Nordica (US)</th><th scope=\"col\">HEAD (US)</th><th scope=\"col\">evo comfort fit (US)</th></tr></thead><tbody><tr><td>16 cm</td><td>10 child</td><td>10</td><td>9 kids</td></tr><tr><td>17 cm</td><td>11 child</td><td>11</td><td>10 kids</td></tr><tr><td>18 cm</td><td>12 child</td><td>12</td><td>11 or 12 kids</td></tr><tr><td>19 cm</td><td>13 child or 1 youth</td><td>13</td><td>13 kids</td></tr><tr><td>20 cm</td><td>2 youth</td><td>1</td><td>1</td></tr><tr><td>21 cm</td><td>3 youth</td><td>2.5</td><td>2 or 3</td></tr><tr><td>22 cm</td><td>4 youth</td><td>3.5</td><td>4 (men's)</td></tr></tbody></table></div>\n<p>A parent who orders by shoe size can land a full size off. Order by centimeters and measure again before each season. For sneakers and school shoes, use the {{link:kids-shoe-size-chart|kids shoe size chart}}, which adds toe room that a ski boot does not have.</p>\n\n<h2>Why do ski boot size charts disagree?</h2>\n<p>Ski boot size charts disagree because only the Mondo column is a measurement. Each maker writes its own US and EU conversion next to it.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Mondo</th><th scope=\"col\">Nordica</th><th scope=\"col\">HEAD</th><th scope=\"col\">evo comfort fit</th></tr></thead><tbody><tr><td>Men 25</td><td>US 7, EU 40</td><td>US 7, EU 39</td><td>US 7</td></tr><tr><td>Men 26.5</td><td>US 8.5, EU 41 to 42</td><td>US 8.5, EU 41</td><td>US 8</td></tr><tr><td>Men 30</td><td>US 12, EU 45</td><td>US 12, EU 46</td><td>US 12</td></tr><tr><td>Women 23</td><td>US 6, EU 36 to 37</td><td>US 6, EU 36.5</td><td>US 6</td></tr><tr><td>Women 24.5</td><td>US 7.5, EU 38</td><td>US 7.5, EU 38.5</td><td>US 7</td></tr><tr><td>Women 27</td><td>US 10, EU 40 to 41</td><td>US 10, EU 42</td><td>US 10</td></tr></tbody></table></div>\n<p>In these rows the US numbers agree within half a size. The EU numbers drift by up to about one and a half sizes, so EU is the weakest column for a ski boot size conversion. See {{link:eu-to-us-shoe-size|EU to US shoe size}} for how everyday shoe brands handle it.</p>\n<p><strong>How we built the tool.</strong> We copied every row of Nordica's three charts (men, women, junior) by script from its PDF and checked the result against the printed page. We chose Nordica because it prints every half size and both fits. HEAD and evo serve as the cross-check. We left out the HEAD men's rows below Mondo 24.5, because they repeat HEAD's women's numbers. The tool cannot judge width, instep, calf or flex.</p>\n\n<h2>What if you are between two ski boot sizes?</h2>\n<p>If you are between two sizes, your skiing decides. Evo says beginner to intermediate skiers, wide feet and a few days a season point to the larger shell. Advanced skiers, narrow feet and help from a boot fitter point to the smaller one.</p>\n<p>A half size rarely changes the shell. Most shells come in whole sizes, and the 26 and 26.5 differ only in the liner or footbed (evo). The real jump is from 26.5 to 27.</p>\n<ul>\n<li><strong>Standard fit:</strong> Mondo equals your foot length. Nordica suggests it for beginner to intermediate skiers who ski less often.</li>\n<li><strong>Performance fit:</strong> one full Mondo size smaller. Nordica suggests it for skiers who ski regularly at higher speeds. Evo adds that sizing down usually takes a skilled boot fitter.</li>\n</ul>\n\n<h2>How do you check that a ski boot fits?</h2>\n<p>You check a ski boot with a shell fit: take the liner out, step into the bare shell, slide forward until your toes touch the front, and look at the gap behind your heel.</p>\n<p>Published numbers for that gap differ. Evo's size guide calls 1 to 1.5 cm a performance fit and 1.5 to 2 cm a comfort fit. Evo's try-on guide gives most skiers 15 to 30 mm. Surefoot says 15 to 20 mm. The size guide already calls more than 2 cm too big, and the try-on guide draws the line at 30 mm.</p>\n<p>Then put the liner back and buckle up. Standing tall, your toes should lightly brush the front. Flexed forward, they should pull back while your heel stays down (evo). Wear one thin pair of wool or wicking socks. Thick or doubled socks press on the top of the foot, slow circulation and leave feet cold and numb (evo). The {{link:sock-size-chart|sock size chart}} helps you avoid extra fabric at the toes.</p>\n{{shop}}\n\n<h2>When should you see a doctor about foot pain from ski boots?</h2>\n<p>See a doctor if numbness, pain or a color change stays after the boots come off, or sooner if you have diabetes.</p>\n<ul>\n<li><strong>Numb forefoot.</strong> Podiatrist Jenny Sanders writes in Podiatry Today that tight boots are a common cause. Her check: stand on the boot's footbed. If your toes hang over the end, the boot is too short. Lasting numbness or burning between the toes can have other causes, such as {{link:mortons-neuroma|Morton's neuroma}}.</li>\n<li><strong>White, waxy or hard skin.</strong> This can be frostbite. Get warm and get medical help. Do not walk on frostbitten feet if you can avoid it (MedlinePlus).</li>\n<li><strong>Diabetes or nerve damage.</strong> NIDDK says to check your feet every day, because you may have a problem and feel no pain. Call your doctor right away about a cut, blister or bruise that does not start to heal after a few days, or skin that turns red, warm or painful.</li>\n<li><strong>After a fall.</strong> Get care the same day if you cannot put weight on the foot or it looks out of shape.</li>\n</ul>\n<p>If your feet are cold all year, not only on the slopes, read {{link:why-are-my-feet-always-cold|why feet are always cold}}.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Thin ski socks",
+    "why": "Evo recommends one thin pair in wool or a wicking synthetic, and no cotton.",
+    "q": "thin merino ski socks"
+   },
+   {
+    "name": "Foot length measuring device in cm",
+    "why": "It gives you the one number a ski boot chart starts from, for both feet.",
+    "q": "foot measuring device cm adults kids"
+   },
+   {
+    "name": "Insoles sold for ski boots",
+    "why": "They replace the stock footbed. Pick a listing that names ski boots, because a thick shoe insole takes up room.",
+    "q": "ski boot insoles"
+   }
+  ]
+ },
+ "rail": [],
+ "related": [
+  "shoe-width-chart",
+  "kids-shoe-size-chart",
+  "eu-to-us-shoe-size",
+  "why-are-my-feet-always-cold"
+ ],
+ "faqs": [
+  {
+   "q": "What size ski boot is a US men's 10?",
+   "a": "A US men's 10 is a Mondo 28 in standard fit on Nordica's chart, and a 27 in performance fit. HEAD also lists 28, and evo lists 28 or 28.5 for a comfort fit. Measure your foot first: if it is 27.5 cm long, 27.5 is your Mondo size whatever your sneakers say."
+  },
+  {
+   "q": "What is a 26.5 ski boot in US sizes?",
+   "a": "A Mondo 26.5 is a US men's 8.5 or a US women's 9.5 on both the Nordica and the HEAD chart. It is made for a foot about 26.5 cm, or 10.4 inches, long."
+  },
+  {
+   "q": "Are men's and women's ski boot sizes the same?",
+   "a": "The Mondo size is the same. Evo says a 25.5 is a 25.5 in both. Women's boots usually have a slimmer heel pocket and a lower, wider cuff, so the shape differs while the length does not."
+  },
+  {
+   "q": "Should ski boots be the same size as my shoes?",
+   "a": "Not necessarily. Shoe sizes are inconsistent, and many people wear shoes that are too big. Use your shoe size to find the right rows of the chart, then let your foot length in centimeters decide."
+  },
+  {
+   "q": "What size ski boot is a kids' size 2?",
+   "a": "It depends on the brand. A US youth 2 is a Mondo 20 at Nordica, a 20.5 at HEAD and a 21 or 21.5 at evo. Measure the child's foot and order by centimeters."
+  },
+  {
+   "q": "How do I convert ski boot size to mm?",
+   "a": "Multiply the Mondo size by 10. A 24.5 is 245 mm and a 27 is 270 mm. The longer number on the heel of the shell, such as 304 mm, is the sole length for the bindings."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Nordica: Ski Boot Sizing Chart (PDF)",
+   "url": "https://www.nordica.com/assets/downloads/size-boot-en.pdf"
+  },
+  {
+   "title": "HEAD: Size charts, ski boots",
+   "url": "https://www.head.com/en_CA/sizecharts-ski-boots-old"
+  },
+  {
+   "title": "evo: Ski Boots Size Chart and Mondopoint Conversion",
+   "url": "https://www.evo.com/blogs/guides/ski-boot-size-chart-mondopoint-conversion"
+  },
+  {
+   "title": "evo: How to Try On Ski Boots",
+   "url": "https://www.evo.com/blogs/guides/how-to-try-on-ski-boots"
+  },
+  {
+   "title": "evo: Ski Boot Sole Length (BSL) Size Chart by Brand",
+   "url": "https://www.evo.com/blogs/guides/ski-boot-sole-length-size-chart"
+  },
+  {
+   "title": "Scheels: Alpine Ski Boots Mondopoint Conversion Size Chart",
+   "url": "https://www.scheels.com/size-chart/alpine-ski-boots-mondopoint-conversion-size-chart/"
+  },
+  {
+   "title": "Surefoot: Ski Boot Size Chart",
+   "url": "https://surefoot.com/ski-boots/guides/sizing/"
+  },
+  {
+   "title": "Surefoot: Kids' Ski Boot Size Chart",
+   "url": "https://surefoot.com/ski-boots/guides/kids-ski-boot-size-chart/"
+  },
+  {
+   "title": "Podiatry Today: Advising Patients On Proper Ski Boot Fit",
+   "url": "https://www.hmpgloballearningnetwork.com/site/podiatry/blogged/advising-patients-proper-ski-boot-fit"
+  },
+  {
+   "title": "MedlinePlus: Frostbite",
+   "url": "https://medlineplus.gov/frostbite.html"
+  },
+  {
+   "title": "NHS: Frostbite",
+   "url": "https://www.nhs.uk/conditions/frostbite/"
+  },
+  {
+   "title": "NIDDK: Diabetes and Foot Problems",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  }
+ ],
+ "about": "This page compiles published size charts from Nordica, HEAD, evo and Scheels, with fitting guidance from evo and Surefoot and health guidance from MedlinePlus, the NHS and NIDDK. Our team built the calculator from Nordica's chart. We did not try on any boots. It is general information, not a diagnosis or a boot fitting. See <a href=\"/how-we-test/\">how we research</a>.",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/ski-boot-size-chart-diagram.webp",
+   "alt": "How to measure a foot for ski boots in four steps, with a table: a 25 cm foot is Mondo 25, US men's 7 or women's 8; 26 cm is Mondo 26, men's 8 or women's 9; 27 cm is Mondo 27, men's 9 or women's 10; 28 cm is Mondo 28, men's 10. Skiers who want a performance fit go one full size smaller.",
+   "caption": "Figure 1: How to measure for a ski boot and read the Mondo size. Sources: Nordica, evo.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/ski-boot-size-chart-infographic.webp",
+   "alt": "Infographic: ski boot sizes decoded. Mondo 26.5 is the boot for a 26.5 cm foot. A 20 cm child's foot is a youth 2 at Nordica and a 1 at HEAD and evo. Standard fit equals foot length; performance fit is one size smaller. HEAD sole lengths: 284 mm for 24 and 24.5, 304 mm for 26 and 26.5, 325 mm for 28 and 28.5. Shell check: liner out, toes forward, 15 to 20 mm behind the heel, then buckle and flex.",
+   "caption": "Infographic: ski boot sizes, kids' chart differences and the shell check. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3314
+  }
+ },
+ "thumb": "/assets/images/thumbs/shoe-fit.webp"
+}

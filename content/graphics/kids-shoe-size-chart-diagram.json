@@ -1,0 +1,92 @@
+{
+ "slug": "kids-shoe-size-chart",
+ "kicker": "Kids' shoe sizes",
+ "title": "Same size number, different foot",
+ "subtitle": "Foot length in centimeters behind the same US kids' size on three brand charts",
+ "source": "Sources: Nike; adidas and Stride Rite charts printed by Scheels (inches converted to cm)",
+ "axis": "Foot length, cm",
+ "note": "The adidas size is made for the shortest foot in every row, the Stride Rite size for the longest.",
+ "max": 25,
+ "step": 5,
+ "series": [
+  {
+   "name": "adidas",
+   "color": "#D98A1F"
+  },
+  {
+   "name": "Nike",
+   "color": "#00866A"
+  },
+  {
+   "name": "Stride Rite",
+   "color": "#1F4E79"
+  }
+ ],
+ "rows": [
+  {
+   "label": "US 5",
+   "values": [
+    11.4,
+    12.5,
+    12.7
+   ],
+   "texts": [
+    "11.4",
+    "12.5",
+    "12.7"
+   ]
+  },
+  {
+   "label": "US 8",
+   "values": [
+    14.5,
+    15.1,
+    15.2
+   ],
+   "texts": [
+    "14.5",
+    "15.1",
+    "15.2"
+   ]
+  },
+  {
+   "label": "US 10",
+   "values": [
+    16.0,
+    16.7,
+    16.9
+   ],
+   "texts": [
+    "16.0",
+    "16.7",
+    "16.9"
+   ]
+  },
+  {
+   "label": "US 13",
+   "values": [
+    18.8,
+    19.2,
+    19.5
+   ],
+   "texts": [
+    "18.8",
+    "19.2",
+    "19.5"
+   ]
+  },
+  {
+   "label": "US 3 youth",
+   "values": [
+    21.1,
+    21.7,
+    22.0
+   ],
+   "texts": [
+    "21.1",
+    "21.7",
+    "22.0"
+   ]
+  }
+ ]
+}

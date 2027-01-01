@@ -1,0 +1,2810 @@
+{
+ "slug": "mens-to-womens-shoe-size",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Men's to Women's Shoe Size: Converter by Brand",
+ "card_title": "Men's to Women's Shoe Size: Converter by Brand",
+ "meta_description": "Convert men's to women's shoe size by brand: add 1.5 for Nike, 1 for adidas, 2 for Converse and Crocs. Size converter built from 12 published brand charts.",
+ "category": "orthotics-and-insoles",
+ "cluster": "shoe-fit",
+ "role": "support",
+ "kicker": "Size matcher",
+ "centerpiece": "sizer",
+ "date_published": "2027-01-25T21:18:47+00:00",
+ "date_modified": "2027-01-25T21:18:47+00:00",
+ "answer": "<p><strong>To convert a men's US shoe size to women's, add 1.5 for most brands: a men's 9 is a women's 10.5 at Nike, New Balance and Brooks. Add 1 for adidas and 2 for Converse Chuck Taylor and Crocs.</strong> The number matches length only. Men's shoes are also wider, so try the shoe on before you keep it. If you have diabetes or numb feet, have your feet measured in person.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Eight of the 12 brand charts we compiled put men's and women's sizes 1.5 apart.</li><li>The adidas chart uses 1 size. A men's 9 is a women's 10.</li><li>Converse Chuck Taylor, Crocs and Birkenstock use 2 sizes. A men's 9 is a women's 11.</li><li>EU sizes are often the same number for men and women, so they are a good cross-check.</li><li>A standard men's shoe is a D width and a standard women's shoe is a B, so a men's shoe is wider at the same length.</li></ul>",
+ "tools": {
+  "sizer": {
+   "type": "sizer",
+   "mode": "lookup",
+   "heading": "Men's to women's shoe size converter by brand",
+   "lead": "Tap the brand first, then pick the size you know: men's US, women's US or EU. You get the matching size from that brand's own chart, with the EU size and the length the chart prints.",
+   "made_from": "12 published brand size charts. Nike, Converse and Crocs come from the makers' own pages. The other charts are the copies printed by the retailers Scheels and evo",
+   "group_label": "Which brand?",
+   "groups": [
+    {
+     "id": "nike",
+     "label": "Nike"
+    },
+    {
+     "id": "adidas",
+     "label": "adidas"
+    },
+    {
+     "id": "nb",
+     "label": "New Balance"
+    },
+    {
+     "id": "brooks",
+     "label": "Brooks"
+    },
+    {
+     "id": "asics",
+     "label": "ASICS"
+    },
+    {
+     "id": "saucony",
+     "label": "Saucony"
+    },
+    {
+     "id": "puma",
+     "label": "Puma"
+    },
+    {
+     "id": "hoka",
+     "label": "Hoka"
+    },
+    {
+     "id": "vans",
+     "label": "Vans"
+    },
+    {
+     "id": "converse",
+     "label": "Converse Chuck Taylor"
+    },
+    {
+     "id": "crocs",
+     "label": "Crocs"
+    },
+    {
+     "id": "birk",
+     "label": "Birkenstock"
+    }
+   ],
+   "columns": [
+    {
+     "key": "brand",
+     "label": "Brand"
+    },
+    {
+     "key": "men",
+     "label": "US men's",
+     "input": "select"
+    },
+    {
+     "key": "women",
+     "label": "US women's",
+     "input": "select",
+     "main": true
+    },
+    {
+     "key": "eu",
+     "label": "EU",
+     "input": "select"
+    },
+    {
+     "key": "len",
+     "label": "Length on the chart"
+    }
+   ],
+   "rows": [
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 3.5,
+      "women": 5.0,
+      "eu": "35.5",
+      "len": "8 1/2 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 4.0,
+      "women": 5.5,
+      "eu": "36",
+      "len": "8 11/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 4.5,
+      "women": 6.0,
+      "eu": "36.5",
+      "len": "8 13/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 5.0,
+      "women": 6.5,
+      "eu": "37.5",
+      "len": "9 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 5.5,
+      "women": 7.0,
+      "eu": "38",
+      "len": "9 3/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 6.0,
+      "women": 7.5,
+      "eu": "38.5",
+      "len": "9 5/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 6.5,
+      "women": 8.0,
+      "eu": "39",
+      "len": "9 1/2 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 7.0,
+      "women": 8.5,
+      "eu": "40",
+      "len": "9 11/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 7.5,
+      "women": 9.0,
+      "eu": "40.5",
+      "len": "9 13/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 8.0,
+      "women": 9.5,
+      "eu": "41",
+      "len": "10 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 8.5,
+      "women": 10.0,
+      "eu": "42",
+      "len": "10 3/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 9.0,
+      "women": 10.5,
+      "eu": "42.5",
+      "len": "10 5/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 9.5,
+      "women": 11.0,
+      "eu": "43",
+      "len": "10 1/2 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 10.0,
+      "women": 11.5,
+      "eu": "44",
+      "len": "10 11/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 10.5,
+      "women": 12.0,
+      "eu": "44.5",
+      "len": "10 13/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 11.0,
+      "women": 12.5,
+      "eu": "45",
+      "len": "11 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 11.5,
+      "women": 13.0,
+      "eu": "45.5",
+      "len": "11 3/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 12.0,
+      "women": 13.5,
+      "eu": "46",
+      "len": "11 5/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 12.5,
+      "women": 14.0,
+      "eu": "47",
+      "len": "11 1/2 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 13.0,
+      "women": 14.5,
+      "eu": "47.5",
+      "len": "11 11/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 13.5,
+      "women": 15.0,
+      "eu": "48",
+      "len": "11 13/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 14.0,
+      "women": 15.5,
+      "eu": "48.5",
+      "len": "12 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 14.5,
+      "women": 16.0,
+      "eu": "49",
+      "len": "12 3/16 in"
+     }
+    },
+    {
+     "group": "nike",
+     "cells": {
+      "brand": "Nike",
+      "men": 15.0,
+      "women": 16.5,
+      "eu": "49.5",
+      "len": "12 5/16 in"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 4.0,
+      "women": 5.0,
+      "eu": "36",
+      "len": "22 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 4.5,
+      "women": 5.5,
+      "eu": "36.7",
+      "len": "22.5 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 5.0,
+      "women": 6.0,
+      "eu": "37.3",
+      "len": "23 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 5.5,
+      "women": 6.5,
+      "eu": "38",
+      "len": "23.5 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 6.0,
+      "women": 7.0,
+      "eu": "38.7",
+      "len": "24 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 6.5,
+      "women": 7.5,
+      "eu": "39.3",
+      "len": "24.5 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 7.0,
+      "women": 8.0,
+      "eu": "40",
+      "len": "25 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 7.5,
+      "women": 8.5,
+      "eu": "40.7",
+      "len": "25.5 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 8.0,
+      "women": 9.0,
+      "eu": "41.3",
+      "len": "26 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 8.5,
+      "women": 9.5,
+      "eu": "42",
+      "len": "26.5 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 9.0,
+      "women": 10.0,
+      "eu": "42.7",
+      "len": "27 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 9.5,
+      "women": 10.5,
+      "eu": "43.3",
+      "len": "27.5 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 10.0,
+      "women": 11.0,
+      "eu": "44",
+      "len": "28 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 10.5,
+      "women": 11.5,
+      "eu": "44.7",
+      "len": "28.5 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 11.0,
+      "women": 12.0,
+      "eu": "45.3",
+      "len": "29 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 11.5,
+      "women": 12.5,
+      "eu": "46",
+      "len": "29.5 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 12.0,
+      "women": 13.0,
+      "eu": "46.7",
+      "len": "30 cm"
+     }
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 12.5,
+      "women": 13.5,
+      "eu": "47.3",
+      "len": "30.5 cm"
+     },
+     "note": "The women's size in this row comes from the Scheels copy of the adidas chart. The evo copy prints none here."
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 13.0,
+      "women": 14.0,
+      "eu": "48",
+      "len": "31 cm"
+     },
+     "note": "The women's size in this row comes from the Scheels copy of the adidas chart. The evo copy prints none here."
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 13.5,
+      "women": 14.5,
+      "eu": "48.7",
+      "len": "31.5 cm"
+     },
+     "note": "The women's size in this row comes from the Scheels copy of the adidas chart. The evo copy prints none here."
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 14.0,
+      "women": 15.0,
+      "eu": "49.3",
+      "len": "32 cm"
+     },
+     "note": "The women's size in this row comes from the Scheels copy of the adidas chart. The evo copy prints none here."
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 14.5,
+      "women": 15.5,
+      "eu": "50",
+      "len": "32.5 cm"
+     },
+     "note": "The women's size in this row comes from the Scheels copy of the adidas chart. The evo copy prints none here."
+    },
+    {
+     "group": "adidas",
+     "cells": {
+      "brand": "adidas",
+      "men": 15.0,
+      "women": null,
+      "eu": "50.7",
+      "len": "33 cm"
+     },
+     "note": "The adidas chart we read prints no women's size in this row."
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 3.5,
+      "women": 5.0,
+      "eu": "35.5",
+      "len": "21.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 4.0,
+      "women": 5.5,
+      "eu": "36",
+      "len": "22 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 4.5,
+      "women": 6.0,
+      "eu": "37",
+      "len": "22.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 5.0,
+      "women": 6.5,
+      "eu": "37.5",
+      "len": "23 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 5.5,
+      "women": 7.0,
+      "eu": "38",
+      "len": "23.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 6.0,
+      "women": 7.5,
+      "eu": "38.5",
+      "len": "24 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 6.5,
+      "women": 8.0,
+      "eu": "39.5",
+      "len": "24.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 7.0,
+      "women": 8.5,
+      "eu": "40",
+      "len": "25 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 7.5,
+      "women": 9.0,
+      "eu": "40.5",
+      "len": "25.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 8.0,
+      "women": 9.5,
+      "eu": "41.5",
+      "len": "26 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 8.5,
+      "women": 10.0,
+      "eu": "42",
+      "len": "26.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 9.0,
+      "women": 10.5,
+      "eu": "42.5",
+      "len": "27 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 9.5,
+      "women": 11.0,
+      "eu": "43",
+      "len": "27.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 10.0,
+      "women": 11.5,
+      "eu": "44",
+      "len": "28 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 10.5,
+      "women": 12.0,
+      "eu": "44.5",
+      "len": "28.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 11.0,
+      "women": 12.5,
+      "eu": "45",
+      "len": "29 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 11.5,
+      "women": 13.0,
+      "eu": "45.5",
+      "len": "29.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 12.0,
+      "women": 13.5,
+      "eu": "46.5",
+      "len": "30 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 12.5,
+      "women": 14.0,
+      "eu": "47",
+      "len": "30.5 cm"
+     }
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 13.0,
+      "women": 15.0,
+      "eu": "47.5",
+      "len": "31 cm"
+     },
+     "note": "The chart jumps from 14 to 15 here, so this pair is 2 sizes apart, not 1.5."
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 14.0,
+      "women": null,
+      "eu": "49",
+      "len": "32 cm"
+     },
+     "note": "The New Balance chart we read prints no women's size in this row."
+    },
+    {
+     "group": "nb",
+     "cells": {
+      "brand": "New Balance",
+      "men": 15.0,
+      "women": null,
+      "eu": "50",
+      "len": "33 cm"
+     },
+     "note": "The New Balance chart we read prints no women's size in this row."
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 3.5,
+      "women": 5.0,
+      "eu": "35.5",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 4.0,
+      "women": 5.5,
+      "eu": "36",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 4.5,
+      "women": 6.0,
+      "eu": "36.5",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 5.0,
+      "women": 6.5,
+      "eu": "37.5",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 5.5,
+      "women": 7.0,
+      "eu": "38",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 6.0,
+      "women": 7.5,
+      "eu": "38.5",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 6.5,
+      "women": 8.0,
+      "eu": "39",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 7.0,
+      "women": 8.5,
+      "eu": "40",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 7.5,
+      "women": 9.0,
+      "eu": "40.5",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 8.0,
+      "women": 9.5,
+      "eu": "41",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 8.5,
+      "women": 10.0,
+      "eu": "42",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 9.0,
+      "women": 10.5,
+      "eu": "42.5",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 9.5,
+      "women": 11.0,
+      "eu": "43",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 10.0,
+      "women": 11.5,
+      "eu": "44",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 10.5,
+      "women": 12.0,
+      "eu": "44.5",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 11.0,
+      "women": 12.5,
+      "eu": "45",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 11.5,
+      "women": 13.0,
+      "eu": "46",
+      "len": null
+     }
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 12.0,
+      "women": null,
+      "eu": "46.5",
+      "len": null
+     },
+     "note": "The Brooks chart we read prints no women's size in this row."
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 12.5,
+      "women": null,
+      "eu": "47.5",
+      "len": null
+     },
+     "note": "The Brooks chart we read prints no women's size in this row."
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 13.0,
+      "women": null,
+      "eu": "48.5",
+      "len": null
+     },
+     "note": "The Brooks chart we read prints no women's size in this row."
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 14.0,
+      "women": null,
+      "eu": "49.5",
+      "len": null
+     },
+     "note": "The Brooks chart we read prints no women's size in this row."
+    },
+    {
+     "group": "brooks",
+     "cells": {
+      "brand": "Brooks",
+      "men": 15.0,
+      "women": null,
+      "eu": "50.5",
+      "len": null
+     },
+     "note": "The Brooks chart we read prints no women's size in this row."
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 4.0,
+      "women": 5.5,
+      "eu": null,
+      "len": "22.8 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 4.5,
+      "women": 6.0,
+      "eu": null,
+      "len": "23 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 5.0,
+      "women": 6.5,
+      "eu": null,
+      "len": "23.5 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 5.5,
+      "women": 7.0,
+      "eu": null,
+      "len": "24 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 6.0,
+      "women": 7.5,
+      "eu": null,
+      "len": "24.5 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 6.5,
+      "women": 8.0,
+      "eu": null,
+      "len": "25 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 7.0,
+      "women": 8.5,
+      "eu": null,
+      "len": "25.3 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 7.5,
+      "women": 9.0,
+      "eu": null,
+      "len": "25.5 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 8.0,
+      "women": 9.5,
+      "eu": null,
+      "len": "26 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 8.5,
+      "women": 10.0,
+      "eu": null,
+      "len": "26.5 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 9.0,
+      "women": 10.5,
+      "eu": null,
+      "len": "27 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 9.5,
+      "women": 11.0,
+      "eu": null,
+      "len": "27.5 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 10.0,
+      "women": 11.5,
+      "eu": null,
+      "len": "28 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 10.5,
+      "women": 12.0,
+      "eu": null,
+      "len": "28.3 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 11.0,
+      "women": 12.5,
+      "eu": null,
+      "len": "28.5 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 11.5,
+      "women": 13.0,
+      "eu": null,
+      "len": "29 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 12.0,
+      "women": 13.5,
+      "eu": null,
+      "len": "29.5 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 12.5,
+      "women": 14.0,
+      "eu": null,
+      "len": "30 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 13.0,
+      "women": 14.5,
+      "eu": null,
+      "len": "30.5 cm"
+     }
+    },
+    {
+     "group": "asics",
+     "cells": {
+      "brand": "ASICS",
+      "men": 14.0,
+      "women": 15.0,
+      "eu": null,
+      "len": "31 cm"
+     },
+     "note": "The chart prints 15 here, so this pair is 1 size apart, not 1.5."
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 3.5,
+      "women": 5.0,
+      "eu": "35.5",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 4.0,
+      "women": 5.5,
+      "eu": "36",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 4.5,
+      "women": 6.0,
+      "eu": "37",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 5.0,
+      "women": 6.5,
+      "eu": "37.5",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 5.5,
+      "women": 7.0,
+      "eu": "38",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 6.0,
+      "women": 7.5,
+      "eu": "38.5",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 6.5,
+      "women": 8.0,
+      "eu": "39",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 7.0,
+      "women": 8.5,
+      "eu": "40",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 7.5,
+      "women": 9.0,
+      "eu": "40.5",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 8.0,
+      "women": 9.5,
+      "eu": "41",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 8.5,
+      "women": 10.0,
+      "eu": "42",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 9.0,
+      "women": 10.5,
+      "eu": "42.5",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 9.5,
+      "women": 11.0,
+      "eu": "43",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 10.0,
+      "women": 11.5,
+      "eu": "44",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 10.5,
+      "women": 12.0,
+      "eu": "44.5",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 11.0,
+      "women": null,
+      "eu": "45",
+      "len": null
+     },
+     "note": "The Saucony chart we read prints no women's size in this row."
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 11.5,
+      "women": 13.0,
+      "eu": "46",
+      "len": null
+     }
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 12.0,
+      "women": null,
+      "eu": "46.5",
+      "len": null
+     },
+     "note": "The Saucony chart we read prints no women's size in this row."
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 12.5,
+      "women": null,
+      "eu": "47",
+      "len": null
+     },
+     "note": "The Saucony chart we read prints no women's size in this row."
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 13.0,
+      "women": null,
+      "eu": "48",
+      "len": null
+     },
+     "note": "The Saucony chart we read prints no women's size in this row."
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 14.0,
+      "women": null,
+      "eu": "49",
+      "len": null
+     },
+     "note": "The Saucony chart we read prints no women's size in this row."
+    },
+    {
+     "group": "saucony",
+     "cells": {
+      "brand": "Saucony",
+      "men": 15.0,
+      "women": null,
+      "eu": "50",
+      "len": null
+     },
+     "note": "The Saucony chart we read prints no women's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": null,
+      "women": 5.5,
+      "eu": "35.5",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no men's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": null,
+      "women": 6.0,
+      "eu": "36",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no men's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": null,
+      "women": 6.5,
+      "eu": "37",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no men's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": null,
+      "women": 7.0,
+      "eu": "37.5",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no men's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 6.0,
+      "women": 7.5,
+      "eu": "38",
+      "len": null
+     }
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 6.5,
+      "women": 8.0,
+      "eu": "38.5",
+      "len": null
+     }
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 7.0,
+      "women": 8.5,
+      "eu": "39",
+      "len": null
+     }
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 7.5,
+      "women": 9.0,
+      "eu": "40",
+      "len": null
+     }
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 8.0,
+      "women": 9.5,
+      "eu": "40.5",
+      "len": null
+     }
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 8.5,
+      "women": 10.0,
+      "eu": "41",
+      "len": null
+     }
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 9.0,
+      "women": 10.5,
+      "eu": "42",
+      "len": null
+     }
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 9.5,
+      "women": 11.0,
+      "eu": "42.5",
+      "len": null
+     }
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 10.0,
+      "women": null,
+      "eu": "43",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no women's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 10.5,
+      "women": null,
+      "eu": "44",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no women's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 11.0,
+      "women": null,
+      "eu": "44.5",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no women's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 11.5,
+      "women": null,
+      "eu": "45",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no women's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 12.0,
+      "women": null,
+      "eu": "46",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no women's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 12.5,
+      "women": null,
+      "eu": "46.5",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no women's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 13.0,
+      "women": null,
+      "eu": "47",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no women's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 14.0,
+      "women": null,
+      "eu": "48.5",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no women's size in this row."
+    },
+    {
+     "group": "puma",
+     "cells": {
+      "brand": "Puma",
+      "men": 15.0,
+      "women": null,
+      "eu": "49.5",
+      "len": null
+     },
+     "note": "The Puma chart we read prints no women's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": null,
+      "women": 5.0,
+      "eu": "35 1/3",
+      "len": null
+     },
+     "note": "The Hoka chart we read prints no men's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": null,
+      "women": 5.5,
+      "eu": "36",
+      "len": null
+     },
+     "note": "The Hoka chart we read prints no men's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": null,
+      "women": 6.0,
+      "eu": "36 2/3",
+      "len": null
+     },
+     "note": "The Hoka chart we read prints no men's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 5.0,
+      "women": 6.5,
+      "eu": "37 1/3",
+      "len": "9.06 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 5.5,
+      "women": 7.0,
+      "eu": "38",
+      "len": "9.22 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 6.0,
+      "women": 7.5,
+      "eu": "38 2/3",
+      "len": "9.41 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 6.5,
+      "women": 8.0,
+      "eu": "39 1/3",
+      "len": "9.56 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 7.0,
+      "women": 8.5,
+      "eu": "40",
+      "len": "9.72 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 7.5,
+      "women": 9.0,
+      "eu": "40 2/3",
+      "len": "9.88 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 8.0,
+      "women": 9.5,
+      "eu": "41 1/3",
+      "len": "10.08 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 8.5,
+      "women": 10.0,
+      "eu": "42",
+      "len": "10.23 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 9.0,
+      "women": 10.5,
+      "eu": "42 2/3",
+      "len": "10.39 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 9.5,
+      "women": 11.0,
+      "eu": "43 1/3",
+      "len": "10.55 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 10.0,
+      "women": 11.5,
+      "eu": "44",
+      "len": "10.70 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 10.5,
+      "women": 12.0,
+      "eu": "44 2/3",
+      "len": "10.91 in"
+     }
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 11.0,
+      "women": null,
+      "eu": "45 1/3",
+      "len": "11.06 in"
+     },
+     "note": "The Hoka chart we read prints no women's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 11.5,
+      "women": null,
+      "eu": "46",
+      "len": "11.22 in"
+     },
+     "note": "The Hoka chart we read prints no women's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 12.0,
+      "women": null,
+      "eu": "46 2/3",
+      "len": "11.38 in"
+     },
+     "note": "The Hoka chart we read prints no women's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 12.5,
+      "women": null,
+      "eu": "47 1/3",
+      "len": "11.58 in"
+     },
+     "note": "The Hoka chart we read prints no women's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 13.0,
+      "women": null,
+      "eu": "48",
+      "len": "11.73 in"
+     },
+     "note": "The Hoka chart we read prints no women's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 13.5,
+      "women": null,
+      "eu": "48 2/3",
+      "len": "11.89 in"
+     },
+     "note": "The Hoka chart we read prints no women's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 14.0,
+      "women": null,
+      "eu": "49 1/3",
+      "len": "12.05 in"
+     },
+     "note": "The Hoka chart we read prints no women's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 14.5,
+      "women": null,
+      "eu": "50",
+      "len": "12.25 in"
+     },
+     "note": "The Hoka chart we read prints no women's size in this row."
+    },
+    {
+     "group": "hoka",
+     "cells": {
+      "brand": "Hoka",
+      "men": 15.0,
+      "women": null,
+      "eu": "50 2/3",
+      "len": "12.41 in"
+     },
+     "note": "The Hoka chart we read prints no women's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": null,
+      "women": 5.0,
+      "eu": "34.5",
+      "len": "21.5 cm"
+     },
+     "note": "The Vans chart we read prints no men's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": null,
+      "women": 5.5,
+      "eu": "35",
+      "len": "22 cm"
+     },
+     "note": "The Vans chart we read prints no men's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": null,
+      "women": 6.0,
+      "eu": "36",
+      "len": "22.5 cm"
+     },
+     "note": "The Vans chart we read prints no men's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": null,
+      "women": 6.5,
+      "eu": "36.5",
+      "len": "23 cm"
+     },
+     "note": "The Vans chart we read prints no men's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": null,
+      "women": 7.0,
+      "eu": "37",
+      "len": "23.5 cm"
+     },
+     "note": "The Vans chart we read prints no men's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": null,
+      "women": 7.5,
+      "eu": "38",
+      "len": "24 cm"
+     },
+     "note": "The Vans chart we read prints no men's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 6.5,
+      "women": 8.0,
+      "eu": "38.5",
+      "len": "24.5 cm"
+     },
+     "note": "We paired this row by its 24.5 cm length. The chart prints EU 35.5 for the men's 6.5, which looks like a misprint, so we show the EU size from the women's row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 7.0,
+      "women": 8.5,
+      "eu": "39",
+      "len": "25 cm"
+     }
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 7.5,
+      "women": 9.0,
+      "eu": "40",
+      "len": "25.5 cm"
+     }
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 8.0,
+      "women": 9.5,
+      "eu": "40.5",
+      "len": "26 cm"
+     }
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 8.5,
+      "women": 10.0,
+      "eu": "41",
+      "len": "26.5 cm"
+     }
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 9.0,
+      "women": 10.5,
+      "eu": "42",
+      "len": "27 cm"
+     }
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 9.5,
+      "women": 11.0,
+      "eu": "42.5",
+      "len": "27.5 cm"
+     }
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 10.0,
+      "women": 11.5,
+      "eu": "43",
+      "len": "28 cm"
+     }
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 10.5,
+      "women": 12.0,
+      "eu": "44",
+      "len": "28.5 cm"
+     }
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 11.0,
+      "women": null,
+      "eu": "44.5",
+      "len": "29 cm"
+     },
+     "note": "The Vans chart we read prints no women's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 11.5,
+      "women": null,
+      "eu": "45",
+      "len": "29.5 cm"
+     },
+     "note": "The Vans chart we read prints no women's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 12.0,
+      "women": null,
+      "eu": "46",
+      "len": "30 cm"
+     },
+     "note": "The Vans chart we read prints no women's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 13.0,
+      "women": null,
+      "eu": "47",
+      "len": "31 cm"
+     },
+     "note": "The Vans chart we read prints no women's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 14.0,
+      "women": null,
+      "eu": "48",
+      "len": "32 cm"
+     },
+     "note": "The Vans chart we read prints no women's size in this row."
+    },
+    {
+     "group": "vans",
+     "cells": {
+      "brand": "Vans",
+      "men": 15.0,
+      "women": null,
+      "eu": "49",
+      "len": "33 cm"
+     },
+     "note": "The Vans chart we read prints no women's size in this row."
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 3.0,
+      "women": 5.0,
+      "eu": "35",
+      "len": "8 1/2 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 3.5,
+      "women": 5.5,
+      "eu": "36",
+      "len": "8 5/8 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 4.0,
+      "women": 6.0,
+      "eu": "36.5",
+      "len": "8 5/6 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 4.5,
+      "women": 6.5,
+      "eu": "37",
+      "len": "9 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 5.0,
+      "women": 7.0,
+      "eu": "37.5",
+      "len": "9 1/7 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 5.5,
+      "women": 7.5,
+      "eu": "38",
+      "len": "9 2/7 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 6.0,
+      "women": 8.0,
+      "eu": "39",
+      "len": "9 1/2 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 6.5,
+      "women": 8.5,
+      "eu": "39.5",
+      "len": "9 2/3 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 7.0,
+      "women": 9.0,
+      "eu": "40",
+      "len": "9 4/5 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 7.5,
+      "women": 9.5,
+      "eu": "41",
+      "len": "10 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 8.0,
+      "women": 10.0,
+      "eu": "41.5",
+      "len": "10 1/6 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 8.5,
+      "women": 10.5,
+      "eu": "42",
+      "len": "10 1/3 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 9.0,
+      "women": 11.0,
+      "eu": "42.5",
+      "len": "10 1/2 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 9.5,
+      "women": 11.5,
+      "eu": "43",
+      "len": "10 5/8 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 10.0,
+      "women": 12.0,
+      "eu": "44",
+      "len": "10 4/5 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 10.5,
+      "women": 12.5,
+      "eu": "44.5",
+      "len": "11 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 11.0,
+      "women": 13.0,
+      "eu": "45",
+      "len": "11 1/7 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 11.5,
+      "women": 13.5,
+      "eu": "46",
+      "len": "11 2/7 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 12.0,
+      "women": 14.0,
+      "eu": "46.5",
+      "len": "11 2/3 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 13.0,
+      "women": 15.0,
+      "eu": "48",
+      "len": "12 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 14.0,
+      "women": 16.0,
+      "eu": "49",
+      "len": "12 2/7 in"
+     }
+    },
+    {
+     "group": "converse",
+     "cells": {
+      "brand": "Converse Chuck Taylor",
+      "men": 15.0,
+      "women": 17.0,
+      "eu": "50",
+      "len": "12 3/5 in"
+     }
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 4.0,
+      "women": 6.0,
+      "eu": "36 to 37",
+      "len": "22.1 cm"
+     }
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 5.0,
+      "women": 7.0,
+      "eu": "37 to 38",
+      "len": "22.9 cm"
+     }
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 6.0,
+      "women": 8.0,
+      "eu": "38 to 39",
+      "len": "23.8 cm"
+     }
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 7.0,
+      "women": 9.0,
+      "eu": "39 to 40",
+      "len": "24.6 cm"
+     }
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 8.0,
+      "women": 10.0,
+      "eu": "41 to 42",
+      "len": "25.5 cm"
+     }
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 9.0,
+      "women": 11.0,
+      "eu": "42 to 43",
+      "len": "26.3 cm"
+     }
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 10.0,
+      "women": 12.0,
+      "eu": "43 to 44",
+      "len": "27.2 cm"
+     }
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 11.0,
+      "women": null,
+      "eu": "45 to 46",
+      "len": "28.0 cm"
+     },
+     "note": "The Crocs chart we read prints no women's size in this row."
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 12.0,
+      "women": null,
+      "eu": "46 to 47",
+      "len": "28.8 cm"
+     },
+     "note": "The Crocs chart we read prints no women's size in this row."
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 13.0,
+      "women": null,
+      "eu": "48 to 49",
+      "len": "29.7 cm"
+     },
+     "note": "The Crocs chart we read prints no women's size in this row."
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 14.0,
+      "women": null,
+      "eu": "49 to 50",
+      "len": "30.5 cm"
+     },
+     "note": "The Crocs chart we read prints no women's size in this row."
+    },
+    {
+     "group": "crocs",
+     "cells": {
+      "brand": "Crocs",
+      "men": 15.0,
+      "women": null,
+      "eu": "50 to 51",
+      "len": "31.4 cm"
+     },
+     "note": "The Crocs chart we read prints no women's size in this row."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": null,
+      "women": "4 to 4.5",
+      "eu": "35",
+      "len": null
+     },
+     "note": "The Birkenstock chart we read prints no men's size in this row."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": null,
+      "women": "5 to 5.5",
+      "eu": "36",
+      "len": null
+     },
+     "note": "The Birkenstock chart we read prints no men's size in this row."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": null,
+      "women": "6 to 6.5",
+      "eu": "37",
+      "len": null
+     },
+     "note": "The Birkenstock chart we read prints no men's size in this row."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": null,
+      "women": "7 to 7.5",
+      "eu": "38",
+      "len": null
+     },
+     "note": "The Birkenstock chart we read prints no men's size in this row."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "6 to 6.5",
+      "women": "8 to 8.5",
+      "eu": "39",
+      "len": null
+     },
+     "note": "The men's size in this row comes from the Scheels copy of the Birkenstock chart. The evo copy prints none here."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "7 to 7.5",
+      "women": "9 to 9.5",
+      "eu": "40",
+      "len": null
+     }
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "8 to 8.5",
+      "women": "10 to 10.5",
+      "eu": "41",
+      "len": null
+     }
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "9 to 9.5",
+      "women": "11 to 11.5",
+      "eu": "42",
+      "len": null
+     }
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "10 to 10.5",
+      "women": "12 to 12.5",
+      "eu": "43",
+      "len": null
+     },
+     "note": "The women's size in this row comes from the Scheels copy of the Birkenstock chart. The evo copy prints none here."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "11 to 11.5",
+      "women": null,
+      "eu": "44",
+      "len": null
+     },
+     "note": "The Birkenstock chart we read prints no women's size in this row."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "12 to 12.5",
+      "women": null,
+      "eu": "45",
+      "len": null
+     },
+     "note": "The Birkenstock chart we read prints no women's size in this row."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "13 to 13.5",
+      "women": null,
+      "eu": "46",
+      "len": null
+     },
+     "note": "The Birkenstock chart we read prints no women's size in this row."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "14 to 14.5",
+      "women": null,
+      "eu": "47",
+      "len": null
+     },
+     "note": "The Birkenstock chart we read prints no women's size in this row."
+    },
+    {
+     "group": "birk",
+     "cells": {
+      "brand": "Birkenstock",
+      "men": "15 to 15.5",
+      "women": null,
+      "eu": "48",
+      "len": null
+     },
+     "note": "The Birkenstock chart we read prints no women's size in this row."
+    }
+   ],
+   "start": {
+    "col": "men",
+    "value": 9.5
+   },
+   "stops": [
+    {
+     "id": "dm",
+     "label": "I have diabetes or numb feet",
+     "level": "caution",
+     "title": "Have your feet measured in person",
+     "html": "<p>A systematic review of footwear studies linked a wrong shoe size to a higher risk of foot ulcers in people with diabetes. Ask your doctor or podiatrist to check the fit, and do not rely on a size chart alone.</p>"
+    }
+   ],
+   "note": "<p>Hoka, Vans and Birkenstock print men's and women's sizes in separate tables. We paired the rows that share the same EU size. Lengths are copied as printed, in inches or centimeters, because brands do not all measure the same thing. Chuck Taylor lengths come from the Scheels copy of the Converse chart. A dash means the chart is silent. The converter stops at a men's 15, although some charts go further. The converter knows length, not width.</p>"
+  }
+ },
+ "body": "<h2>How do you convert men's to women's shoe size?</h2>\n<p>You convert men's to women's shoe size by adding the brand's own offset to the men's number: 1, 1.5 or 2. Most sneaker brands use 1.5. This chart shows all three patterns side by side.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">US men's</th><th scope=\"col\">Women's at adidas (+1)</th><th scope=\"col\">Women's at most brands (+1.5)</th><th scope=\"col\">Women's at Converse Chuck Taylor and Crocs (+2)</th></tr></thead><tbody><tr><td>6</td><td>7</td><td>7.5</td><td>8</td></tr><tr><td>7</td><td>8</td><td>8.5</td><td>9</td></tr><tr><td>8</td><td>9</td><td>9.5</td><td>10</td></tr><tr><td>8.5</td><td>9.5</td><td>10</td><td>10.5 (Converse only)</td></tr><tr><td>9</td><td>10</td><td>10.5</td><td>11</td></tr><tr><td>9.5</td><td>10.5</td><td>11</td><td>11.5 (Converse only)</td></tr><tr><td>10</td><td>11</td><td>11.5</td><td>12</td></tr><tr><td>11</td><td>12</td><td>12.5</td><td>13</td></tr><tr><td>12</td><td>13</td><td>13.5</td><td>14</td></tr></tbody></table></div>\n<p>\"Most brands\" here means Nike, New Balance, Brooks, ASICS, Saucony, Puma, Hoka and Vans. The Crocs chart has whole sizes only, so the half sizes in the last column are for Converse. Some charts stop early: the Crocs chart ends at a women's 12. The converter above shows exactly what each brand prints.</p>\n\n<h2>Is a men's to women's shoe size always 1.5 apart?</h2>\n<p>No, men's and women's sizes are not always 1.5 apart. In the 12 charts we compiled, eight brands use 1.5, three use 2 and one uses 1.</p>\n{{figure:diagram}}\n<p>To compare the brands fairly, we took one men's size and read across each chart:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Brand</th><th scope=\"col\">Gap</th><th scope=\"col\">Men's and women's US size in the same row</th><th scope=\"col\">EU size in that row</th><th scope=\"col\">Chart we read</th></tr></thead><tbody><tr><td>adidas</td><td>1</td><td>9 and 10</td><td>42.7</td><td>evo and Scheels copies</td></tr><tr><td>Nike</td><td>1.5</td><td>9 and 10.5</td><td>42.5</td><td>Nike</td></tr><tr><td>New Balance</td><td>1.5</td><td>9 and 10.5</td><td>42.5</td><td>Scheels copy</td></tr><tr><td>Brooks</td><td>1.5</td><td>9 and 10.5</td><td>42.5</td><td>Scheels copy</td></tr><tr><td>ASICS</td><td>1.5</td><td>9 and 10.5</td><td>Not printed (27 cm)</td><td>Scheels copy</td></tr><tr><td>Saucony</td><td>1.5</td><td>9 and 10.5</td><td>42.5</td><td>Scheels copy</td></tr><tr><td>Puma</td><td>1.5</td><td>9 and 10.5</td><td>42</td><td>Scheels copy</td></tr><tr><td>Hoka</td><td>1.5</td><td>9 and 10.5</td><td>42 2/3</td><td>Scheels copy, paired by EU size</td></tr><tr><td>Vans</td><td>1.5</td><td>9 and 10.5</td><td>42</td><td>Scheels copy, paired by EU size</td></tr><tr><td>Converse Chuck Taylor</td><td>2</td><td>9 and 11</td><td>42.5</td><td>Nike, which hosts the chart</td></tr><tr><td>Crocs</td><td>2</td><td>9 and 11</td><td>42 to 43</td><td>Crocs</td></tr><tr><td>Birkenstock</td><td>2</td><td>9 to 9.5 and 11 to 11.5</td><td>42</td><td>evo and Scheels copies, paired by EU size</td></tr></tbody></table></div>\n<p>Zappos, a large retailer, gives 2 sizes as its general rule and calls it approximate. So a converter that prints one answer for every shoe will be wrong for some of them.</p>\n\n<h2>What is a men's 9.5 in women's shoe size?</h2>\n<p>A men's 9.5 is a women's 11 in most brands, including Nike, New Balance, Brooks, ASICS, Saucony, Puma, Hoka and Vans. It is a 10.5 at adidas and an 11.5 in Converse Chuck Taylor.</p>\n<p>Three sizes cover most questions, so here they are in words:</p>\n<ul>\n<li><strong>Men's 7:</strong> women's 8.5 at Nike, 8 at adidas, 9 in Chuck Taylor and Crocs.</li>\n<li><strong>Men's 9.5:</strong> women's 11 at Nike, 10.5 at adidas, 11.5 in Chuck Taylor. Crocs has no half sizes on its chart.</li>\n<li><strong>Men's 11:</strong> women's 12.5 at Nike, 12 at adidas, 13 in Chuck Taylor.</li>\n</ul>\n\n<h2>How do you convert women's to men's shoe size?</h2>\n<p>You convert women's to men's shoe size by subtracting the same offset: 1.5 for most brands, 1 for adidas, 2 for Converse Chuck Taylor and Crocs. A women's 8.5 becomes a men's 7 at Nike. Work in this order:</p>\n<ol>\n<li><strong>Look at the shoe's own label.</strong> Unisex shoes often print both sizes, such as M7/W9 on Crocs.</li>\n<li><strong>Use the brand's offset,</strong> not a general one. The converter above has 12 brands.</li>\n<li><strong>Check the EU size.</strong> If the men's and women's rows show the same EU number, you have the right pair. Our {{link:eu-to-us-shoe-size|EU to US shoe size}} tool helps when a label only shows EU.</li>\n<li><strong>Measure both feet.</strong> Trace each foot standing up, measure heel to longest toe, and use the longer foot (Nike).</li>\n<li><strong>Check the room in front.</strong> FootCareMD says to leave 3/8 to 1/2 inch between your longest toe and the end of the shoe.</li>\n</ol>\n\n<h2>Why do shoe brands disagree on men's and women's sizes?</h2>\n<p>Shoe brands disagree because each one publishes its own chart, and no chart binds the others. FootCareMD puts it simply: the size marked inside a shoe can differ by brand, so it is only a starting point.</p>\n<p>One chart can even disagree with itself. On the Merrell chart at Scheels, a women's 9 and a men's 8 are both 26 cm, a gap of 1. But the women's 9 and the men's 7 share EU 40, a gap of 2. Dansko clogs go further: an EU 41 is a women's 10.5 to 11 and a men's 7.5 to 8, a gap of 3. We left both out of the converter for that reason.</p>\n<p>The length printed on a chart also needs care. Nike warns that the CM number on a shoe box is not your foot length. Its own chart puts a men's 9 at CM 27 but at a foot length of 10 5/16 inches, which is about 26.2 cm.</p>\n<p><strong>How we built the converter.</strong> We opened each chart, copied the rows by script and checked a sample of every brand against the page. Where a maker's own size page did not open for us, we used the copy that a US retailer prints and named it in the table. One Vans row, the men's 6.5, prints an EU size that looks like a misprint, and the converter says so. A brand can change its chart, and a single model can run large or small. The converter cannot tell you that.</p>\n\n<h2>Can women wear men's shoes?</h2>\n<p>Yes, women can wear men's shoes, and the extra width is often the reason to do it. At the same length, a standard men's shoe is a D and a standard women's shoe is a B (Brooks guidance at Scheels). On the ASICS width guide, a men's standard D equals a women's wide.</p>\n<p>The heel is the weak spot. A study of 90 adults in the Journal of the American Podiatric Medical Association found that men's feet were wider at the ball, instep and heel in proportion to their length. The authors say female feet are not scaled-down male feet. So a men's shoe can fit a woman's forefoot and still slip at the heel. Walk in it and check that the heel does not slide (FootCareMD).</p>\n<p>If you buy men's shoes only for the width, look at a women's wide first. The {{link:shoe-width-chart|shoe width chart}} shows the letters for both.</p>\n{{product:powerstep-pinnacle|FootCareMD notes that many shoes fit better when you swap the factory insert for a good off-the-shelf orthotic. This full-length insole can take up some spare room in a roomy shoe. Check that your toes still have space above them.}}\n\n<h2>What women's size is a youth shoe?</h2>\n<p>A youth shoe size is a women's size minus 1.5 on Nike's chart, because youth sizes use the same numbers as men's. On that chart a 7Y and a men's 7 share one row, one EU size and one foot length.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Nike youth</th><th scope=\"col\">Nike men's</th><th scope=\"col\">Nike women's</th><th scope=\"col\">EU</th></tr></thead><tbody><tr><td>3.5Y</td><td>3.5</td><td>5</td><td>35.5</td></tr><tr><td>4Y</td><td>4</td><td>5.5</td><td>36</td></tr><tr><td>5Y</td><td>5</td><td>6.5</td><td>37.5</td></tr><tr><td>6Y</td><td>6</td><td>7.5</td><td>38.5</td></tr><tr><td>7Y</td><td>7</td><td>8.5</td><td>40</td></tr></tbody></table></div>\n<p>Crocs differs again: its junior J4 is an EU 36 to 37, the same EU size as its women's W6, a gap of 2. For smaller children, use the {{link:kids-shoe-size-chart|kids shoe size chart}}.</p>\n\n<h2>When does a wrong shoe size need a doctor?</h2>\n<p>A wrong shoe size needs a doctor when it leaves pain, numbness or a sore that does not go away after you change shoes. Poorly fitting shoes can hurt and add to foot problems such as bunions (FootCareMD).</p>\n<ul>\n<li><strong>Diabetes.</strong> A systematic review reports that a wrong shoe size raised the odds of a diabetic foot ulcer, with odds ratios from 1.7 to 10.4 across studies (Jones and colleagues). Have your feet measured and checked by a clinician.</li>\n<li><strong>Burning or numb toes.</strong> Tight shoes can go along with {{link:mortons-neuroma|Morton's neuroma}}.</li>\n<li><strong>Pain under the ball of the foot.</strong> See {{link:ball-of-foot-pain-metatarsalgia|ball of foot pain}} for the common causes.</li>\n<li><strong>An open sore, spreading redness, pus or fever.</strong> Get care right away.</li>\n</ul>\n{{figure:infographic}}",
+ "rail": [
+  "powerstep-pinnacle"
+ ],
+ "related": [
+  "eu-to-us-shoe-size",
+  "shoe-width-chart",
+  "kids-shoe-size-chart",
+  "sock-size-chart"
+ ],
+ "faqs": [
+  {
+   "q": "What is a men's 9 in women's shoes?",
+   "a": "A men's 9 is a women's 10.5 in Nike, New Balance, Brooks, ASICS, Saucony, Puma, Hoka and Vans. It is a women's 10 in adidas and a women's 11 in Converse Chuck Taylor and Crocs."
+  },
+  {
+   "q": "What is a men's 7 in women's shoes?",
+   "a": "A men's 7 is a women's 8.5 in most brands. At adidas it is an 8, and in Chuck Taylor and Crocs it is a 9. On Nike's chart a men's 7, a women's 8.5 and a youth 7Y all sit at EU 40."
+  },
+  {
+   "q": "What is a women's 8 in men's shoes?",
+   "a": "A women's 8 is a men's 6.5 at Nike, New Balance, Brooks, ASICS, Saucony, Puma, Hoka and Vans. It is a men's 7 at adidas and a men's 6 in Converse Chuck Taylor and Crocs."
+  },
+  {
+   "q": "Is it 1.5 or 2 sizes from men's to women's?",
+   "a": "It is 1.5 for eight of the 12 brands we compiled. It is 2 for Converse Chuck Taylor, Crocs and Birkenstock, and 1 for adidas. Use the chart of the brand on the shoe."
+  },
+  {
+   "q": "Are unisex shoes in men's or women's sizes?",
+   "a": "Many unisex shoes carry the men's number or print both. Nike has a men's-based unisex chart, the ASICS chart labels its men's column \"Men's/Unisex\", and Crocs prints pairs such as M7/W9. If only one number is printed, compare the EU size."
+  },
+  {
+   "q": "Do men's and women's shoes have the same EU size?",
+   "a": "Usually, within one brand. Nike, New Balance, Brooks, Saucony, Puma, adidas and Converse print one EU number for a men's and women's pair. Across brands the EU number still shifts: a men's 9 is EU 42.5 at Nike and EU 42 at Puma."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Nike: Unisex Footwear Size Chart (men's based)",
+   "url": "https://www.nike.com/size-fit/unisex-footwear-mens-based"
+  },
+  {
+   "title": "Nike: Men's Footwear Size Chart",
+   "url": "https://www.nike.com/size-fit/mens-footwear"
+  },
+  {
+   "title": "Nike: Converse Unisex Chuck Size Chart",
+   "url": "https://www.nike.com/size-fit/converse-unisex-chuck"
+  },
+  {
+   "title": "Crocs: Size Chart (English, Switzerland)",
+   "url": "https://www.crocs.ch/en/pages/size-chart"
+  },
+  {
+   "title": "evo: adidas Shoe Size Chart",
+   "url": "https://www.evo.com/pages/adidas-shoe-size-chart-2025"
+  },
+  {
+   "title": "evo: Birkenstock Footwear Size Chart",
+   "url": "https://www.evo.com/pages/birkenstock-footwear-size-chart"
+  },
+  {
+   "title": "Scheels: Adidas Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/adidas-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: New Balance Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/new-balance-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Brooks Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/brooks-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Asics Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/asics-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Saucony Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/saucony-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Puma Adult Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/puma-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: HOKA Adults' Shoes Size Chart",
+   "url": "https://www.scheels.com/size-chart/hoka-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Vans Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/vans-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Converse Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/converse-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Merrell Adults' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/merrell-adults-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Dansko Adult Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/dansko-adults-footwear-size-chart"
+  },
+  {
+   "title": "Scheels: Birkenstock Footwear Guide",
+   "url": "https://www.scheels.com/e/post/birkenstock-footwear-guide.html"
+  },
+  {
+   "title": "Zappos: Shoe Size Conversion",
+   "url": "https://www.zappos.com/c/shoe-size-conversion"
+  },
+  {
+   "title": "FootCareMD (AOFAS): How do you find the right shoes?",
+   "url": "https://www.footcaremd.org/resources/how-to-help/10-points-of-proper-shoe-fit"
+  },
+  {
+   "title": "Luo et al., Journal of the American Podiatric Medical Association: Comparison of male and female foot shape",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19767544/"
+  },
+  {
+   "title": "Jones et al., Journal of Foot and Ankle Research: Strength of Evidence for Footwear Fit Guidelines, a systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13385204/"
+  }
+ ],
+ "about": "This page compiles published size charts for 12 shoe brands, taken from Nike, Crocs, Scheels and evo, with fitting guidance from FootCareMD (AOFAS). Our team built the converter from those charts. We did not try on or measure any shoes. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/mens-to-womens-shoe-size-diagram.webp",
+   "alt": "Bar chart of how many US sizes to add to a men's size to get the women's size: adidas 1; Nike, New Balance, Brooks, ASICS, Saucony, Puma, Hoka and Vans 1.5; Converse Chuck Taylor, Crocs and Birkenstock 2.",
+   "caption": "Figure 1: Gap between men's and women's US sizes on 12 brand charts. Sources: Nike, Crocs, and the brand charts printed by Scheels and evo.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/mens-to-womens-shoe-size-infographic.webp",
+   "alt": "Infographic: men's to women's shoe sizes. Most brands add 1.5, adidas adds 1 and Chuck Taylor and Crocs add 2. A men's 9.5 is a women's 10.5 at adidas, 11 at most brands and 11.5 in Chuck Taylor. Check the label, match the EU number, measure the longer foot and leave 3/8 to 1/2 inch of toe room. Women's standard width is B, men's is D. Nike youth 7Y is a women's 8.5.",
+   "caption": "Infographic: men's to women's shoe sizes at a glance. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3332
+  }
+ },
+ "thumb": "/assets/images/thumbs/shoe-fit.webp"
+}

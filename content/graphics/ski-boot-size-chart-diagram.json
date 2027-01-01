@@ -1,0 +1,74 @@
+{
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "slug": "ski-boot-size-chart",
+ "size": "wide",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ski-boot-size-chart-diagram.webp",
+ "kicker": "Ski boot size",
+ "title": "Measure the foot, read the Mondo",
+ "subtitle": "Stand with your heel to a wall and your weight on the foot. Use the longer foot.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Heel to the wall",
+     "text": "Paper on the floor, one thin ski sock"
+    },
+    {
+     "title": "Mark the longest toe",
+     "text": "Full weight on that foot"
+    },
+    {
+     "title": "Measure in cm",
+     "text": "Inches times 2.54"
+    },
+    {
+     "title": "Do both feet",
+     "text": "The longer one is your Mondo"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Foot length",
+    "Mondo on the boot",
+    "US men",
+    "US women",
+    "If you ski hard"
+   ],
+   "rows": [
+    [
+     "9.8 in / 25 cm",
+     "25",
+     "7",
+     "8",
+     "24"
+    ],
+    [
+     "10.2 in / 26 cm",
+     "26",
+     "8",
+     "9",
+     "25"
+    ],
+    [
+     "10.6 in / 27 cm",
+     "27",
+     "9",
+     "10",
+     "26"
+    ],
+    [
+     "11.0 in / 28 cm",
+     "28",
+     "10",
+     "not listed",
+     "27"
+    ]
+   ]
+  }
+ ],
+ "source": "Nordica Ski Boot Sizing Chart (standard and performance fit); steps from evo and Nordica"
+}

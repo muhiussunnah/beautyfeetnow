@@ -1,0 +1,83 @@
+{
+ "slug": "eu-to-us-shoe-size",
+ "kicker": "EU to US",
+ "title": "One EU size, several US answers",
+ "subtitle": "Number of brand charts that print each US size for a women's EU 40 and a men's EU 42",
+ "source": "Sources: Nike, Crocs, and the brand charts printed by Scheels and evo",
+ "axis": "Number of charts",
+ "note": "A chart that prints a range, such as 9 to 9.5, is counted at its lower size. 16 women's and 15 men's charts.",
+ "max": 12,
+ "step": 2,
+ "right_pad": 330,
+ "series": [
+  {
+   "name": "Charts",
+   "color": "#00866A"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Women's EU 40 = US 8",
+   "values": [
+    1
+   ],
+   "texts": [
+    "1  (adidas)"
+   ]
+  },
+  {
+   "label": "Women's EU 40 = US 8.5",
+   "values": [
+    6
+   ],
+   "texts": [
+    "6"
+   ]
+  },
+  {
+   "label": "Women's EU 40 = US 9",
+   "values": [
+    7
+   ],
+   "texts": [
+    "7"
+   ]
+  },
+  {
+   "label": "Women's EU 40 = US 9.5",
+   "values": [
+    2
+   ],
+   "texts": [
+    "2  (Keen, Dansko)"
+   ]
+  },
+  {
+   "label": "Men's EU 42 = US 8",
+   "values": [
+    1
+   ],
+   "texts": [
+    "1  (Crocs)"
+   ]
+  },
+  {
+   "label": "Men's EU 42 = US 8.5",
+   "values": [
+    10
+   ],
+   "texts": [
+    "10"
+   ]
+  },
+  {
+   "label": "Men's EU 42 = US 9",
+   "values": [
+    4
+   ],
+   "texts": [
+    "4"
+   ]
+  }
+ ]
+}

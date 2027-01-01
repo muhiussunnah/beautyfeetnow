@@ -1,0 +1,68 @@
+{
+ "slug": "shoe-width-chart",
+ "kicker": "Shoe width",
+ "title": "Same foot length, different widths",
+ "subtitle": "Ball width for a 25 cm foot: women's 8.5 and men's 7 on New Balance's chart",
+ "source": "Sources: New Balance width tables published by RunRepeat; length chart printed by Scheels",
+ "axis": "Ball width, cm",
+ "note": "The same letter is not the same width: a women's D is 9.3 cm here and a men's D is 9.9 cm.",
+ "max": 12,
+ "step": 2,
+ "right_pad": 260,
+ "series": [
+  {
+   "name": "Women's 8.5",
+   "color": "#00866A"
+  },
+  {
+   "name": "Men's 7",
+   "color": "#D2691E"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Narrow",
+   "values": [
+    8.5,
+    9.6
+   ],
+   "texts": [
+    "8.5 (2A)",
+    "9.6 (B)"
+   ]
+  },
+  {
+   "label": "Standard",
+   "values": [
+    8.9,
+    9.9
+   ],
+   "texts": [
+    "8.9 (B)",
+    "9.9 (D)"
+   ]
+  },
+  {
+   "label": "Wide",
+   "values": [
+    9.3,
+    10.3
+   ],
+   "texts": [
+    "9.3 (D)",
+    "10.3 (2E)"
+   ]
+  },
+  {
+   "label": "Extra wide",
+   "values": [
+    9.6,
+    10.6
+   ],
+   "texts": [
+    "9.6 (2E)",
+    "10.6 (4E)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "slug": "kids-shoe-size-chart",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Kids Shoe Size Chart: Foot Length to US and EU Size",
+ "card_title": "Kids Shoe Size Chart: Foot Length to US and EU Size",
+ "meta_description": "Kids shoe size chart with a size finder: type the foot length in cm or inches and get US, EU and UK sizes, plus how six brands size the same foot.",
+ "category": "orthotics-and-insoles",
+ "cluster": "shoe-fit",
+ "role": "support",
+ "kicker": "Size matcher",
+ "centerpiece": "sizer",
+ "date_published": "2027-01-27T18:39:47+00:00",
+ "date_modified": "2027-01-27T18:39:47+00:00",
+ "answer": "<p><strong>Measure the longer foot from heel to longest toe and match it to the brand chart. On Nike's chart, a 5 1/4 inch foot is a US 6C (EU 22) and 7 9/16 inches is a 13C (EU 31).</strong> Leave about 1/2 inch in front of the longest toe. Brands can differ by a full size, so check the length, not only the number. See a doctor if your child limps or has foot pain that does not go away.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Foot length is the number that counts. Age is only a rough guide.</li><li>US kids' sizes run from 1C to 13.5C, then start again at 1Y.</li><li>One full US size is about 1/3 inch, or 8.5 mm, of foot length.</li><li>For the same foot, the adidas chart gives a bigger number than Nike, and the Stride Rite chart gives the same or a smaller one.</li><li>Check a toddler's shoes about once a month and an older child's every 3 to 4 months.</li></ul>",
+ "tools": {
+  "sizer": {
+   "type": "sizer",
+   "mode": "lookup",
+   "heading": "Kids shoe size finder: foot length to US, EU and UK",
+   "lead": "Tap the age group, type the length of the longer foot in centimeters or inches, and get the US, EU and UK size from Nike's chart. You can also start from a US or EU size to see the foot length it is made for.",
+   "made_from": "the three kids' tables on Nike's Kids' Footwear Size Chart. Centimeters are our conversion of the inches Nike prints",
+   "group_label": "Who is it for?",
+   "groups": [
+    {
+     "id": "baby",
+     "label": "Baby and toddler (1C to 10C)"
+    },
+    {
+     "id": "little",
+     "label": "Little kid (8C to 3Y)"
+    },
+    {
+     "id": "big",
+     "label": "Big kid (1Y to 7Y)"
+    }
+   ],
+   "columns": [
+    {
+     "key": "foot",
+     "label": "Foot length",
+     "unit": "cm",
+     "input": "number",
+     "alt": {
+      "unit": "in",
+      "factor": 2.54
+     },
+     "step": 0.1
+    },
+    {
+     "key": "us",
+     "label": "US kids' size",
+     "input": "select",
+     "main": true
+    },
+    {
+     "key": "eu",
+     "label": "EU",
+     "input": "select"
+    },
+    {
+     "key": "uk",
+     "label": "UK"
+    },
+    {
+     "key": "inch",
+     "label": "Foot length in inches"
+    },
+    {
+     "key": "age",
+     "label": "Typical age (rough guide)"
+    }
+   ],
+   "rows": [
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 9.0,
+       "min": 9.0,
+       "max": 9.06,
+       "t": "9"
+      },
+      "us": "1C",
+      "inch": "3 9/16",
+      "eu": "16",
+      "uk": "0.5",
+      "age": "3 months"
+     }
+    },
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 10.0,
+       "min": 10.0,
+       "max": 10.02,
+       "t": "10"
+      },
+      "us": "2C",
+      "inch": "3 15/16",
+      "eu": "17",
+      "uk": "1.5",
+      "age": "6 months"
+     }
+    },
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 10.8,
+       "min": 10.79,
+       "max": 10.81,
+       "t": "10.8"
+      },
+      "us": "3C",
+      "inch": "4 1/4",
+      "eu": "18.5",
+      "uk": "2.5",
+      "age": "9 months"
+     }
+    },
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 11.6,
+       "min": 11.59,
+       "max": 11.6,
+       "t": "11.6"
+      },
+      "us": "4C",
+      "inch": "4 9/16",
+      "eu": "19.5",
+      "uk": "3.5",
+      "age": "12 months"
+     }
+    },
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 12.5,
+       "min": 12.5,
+       "max": 12.56,
+       "t": "12.5"
+      },
+      "us": "5C",
+      "inch": "4 15/16",
+      "eu": "21",
+      "uk": "4.5",
+      "age": "18 months"
+     }
+    },
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 13.3,
+       "min": 13.3,
+       "max": 13.35,
+       "t": "13.3"
+      },
+      "us": "6C",
+      "inch": "5 1/4",
+      "eu": "22",
+      "uk": "5.5",
+      "age": "24 months"
+     }
+    },
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 14.1,
+       "min": 14.1,
+       "max": 14.14,
+       "t": "14.1"
+      },
+      "us": "7C",
+      "inch": "5 9/16",
+      "eu": "23.5",
+      "uk": "6.5",
+      "age": "36 months"
+     }
+    },
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 15.1,
+       "min": 15.08,
+       "max": 15.1,
+       "t": "15.1"
+      },
+      "us": "8C",
+      "inch": "5 15/16",
+      "eu": "25",
+      "uk": "7.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its toddler table and its little kids table."
+    },
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 15.9,
+       "min": 15.88,
+       "max": 15.9,
+       "t": "15.9"
+      },
+      "us": "9C",
+      "inch": "6 1/4",
+      "eu": "26",
+      "uk": "8.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its toddler table and its little kids table."
+    },
+    {
+     "group": "baby",
+     "cells": {
+      "foot": {
+       "v": 16.7,
+       "min": 16.67,
+       "max": 16.7,
+       "t": "16.7"
+      },
+      "us": "10C",
+      "inch": "6 9/16",
+      "eu": "27",
+      "uk": "9.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its toddler table and its little kids table."
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 15.1,
+       "min": 15.08,
+       "max": 15.1,
+       "t": "15.1"
+      },
+      "us": "8C",
+      "inch": "5 15/16",
+      "eu": "25",
+      "uk": "7.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its toddler table and its little kids table."
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 15.9,
+       "min": 15.88,
+       "max": 15.9,
+       "t": "15.9"
+      },
+      "us": "9C",
+      "inch": "6 1/4",
+      "eu": "26",
+      "uk": "8.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its toddler table and its little kids table."
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 16.7,
+       "min": 16.67,
+       "max": 16.7,
+       "t": "16.7"
+      },
+      "us": "10C",
+      "inch": "6 9/16",
+      "eu": "27",
+      "uk": "9.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its toddler table and its little kids table."
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 17.1,
+       "min": 17.1,
+       "max": 17.16,
+       "t": "17.1"
+      },
+      "us": "10.5C",
+      "inch": "6 3/4",
+      "eu": "27.5",
+      "uk": "10",
+      "age": null
+     }
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 17.6,
+       "min": 17.6,
+       "max": 17.64,
+       "t": "17.6"
+      },
+      "us": "11C",
+      "inch": "6 15/16",
+      "eu": "28",
+      "uk": "10.5",
+      "age": null
+     }
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 17.9,
+       "min": 17.9,
+       "max": 17.95,
+       "t": "17.9"
+      },
+      "us": "11.5C",
+      "inch": "7 1/16",
+      "eu": "28.5",
+      "uk": "11",
+      "age": null
+     }
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 18.4,
+       "min": 18.4,
+       "max": 18.43,
+       "t": "18.4"
+      },
+      "us": "12C",
+      "inch": "7 1/4",
+      "eu": "29.5",
+      "uk": "11.5",
+      "age": null
+     }
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 18.9,
+       "min": 18.89,
+       "max": 18.91,
+       "t": "18.9"
+      },
+      "us": "12.5C",
+      "inch": "7 7/16",
+      "eu": "30",
+      "uk": "12",
+      "age": null
+     }
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 19.2,
+       "min": 19.2,
+       "max": 19.22,
+       "t": "19.2"
+      },
+      "us": "13C",
+      "inch": "7 9/16",
+      "eu": "31",
+      "uk": "12.5",
+      "age": null
+     }
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 19.7,
+       "min": 19.68,
+       "max": 19.7,
+       "t": "19.7"
+      },
+      "us": "13.5C",
+      "inch": "7 3/4",
+      "eu": "31.5",
+      "uk": "13",
+      "age": null
+     }
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 20.2,
+       "min": 20.16,
+       "max": 20.2,
+       "t": "20.2"
+      },
+      "us": "1Y",
+      "inch": "7 15/16",
+      "eu": "32",
+      "uk": "13.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 20.5,
+       "min": 20.48,
+       "max": 20.5,
+       "t": "20.5"
+      },
+      "us": "1.5Y",
+      "inch": "8 1/16",
+      "eu": "33",
+      "uk": "1",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 21.0,
+       "min": 20.96,
+       "max": 21.0,
+       "t": "21"
+      },
+      "us": "2Y",
+      "inch": "8 1/4",
+      "eu": "33.5",
+      "uk": "1.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 21.4,
+       "min": 21.4,
+       "max": 21.45,
+       "t": "21.4"
+      },
+      "us": "2.5Y",
+      "inch": "8 7/16",
+      "eu": "34",
+      "uk": "2",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "little",
+     "cells": {
+      "foot": {
+       "v": 21.7,
+       "min": 21.7,
+       "max": 21.76,
+       "t": "21.7"
+      },
+      "us": "3Y",
+      "inch": "8 9/16",
+      "eu": "35",
+      "uk": "2.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 20.2,
+       "min": 20.16,
+       "max": 20.2,
+       "t": "20.2"
+      },
+      "us": "1Y",
+      "inch": "7 15/16",
+      "eu": "32",
+      "uk": "13.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 20.5,
+       "min": 20.48,
+       "max": 20.5,
+       "t": "20.5"
+      },
+      "us": "1.5Y",
+      "inch": "8 1/16",
+      "eu": "33",
+      "uk": "1",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 21.0,
+       "min": 20.96,
+       "max": 21.0,
+       "t": "21"
+      },
+      "us": "2Y",
+      "inch": "8 1/4",
+      "eu": "33.5",
+      "uk": "1.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 21.4,
+       "min": 21.4,
+       "max": 21.45,
+       "t": "21.4"
+      },
+      "us": "2.5Y",
+      "inch": "8 7/16",
+      "eu": "34",
+      "uk": "2",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 21.7,
+       "min": 21.7,
+       "max": 21.76,
+       "t": "21.7"
+      },
+      "us": "3Y",
+      "inch": "8 9/16",
+      "eu": "35",
+      "uk": "2.5",
+      "age": null
+     },
+     "note": "Nike prints this size in both its little kids table and its big kids table."
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 22.2,
+       "min": 22.2,
+       "max": 22.24,
+       "t": "22.2"
+      },
+      "us": "3.5Y",
+      "inch": "8 3/4",
+      "eu": "35.5",
+      "uk": "3",
+      "age": null
+     }
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 22.4,
+       "min": 22.38,
+       "max": 22.4,
+       "t": "22.4"
+      },
+      "us": "4Y",
+      "inch": "8 13/16",
+      "eu": "36",
+      "uk": "3.5",
+      "age": null
+     }
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 22.7,
+       "min": 22.7,
+       "max": 22.72,
+       "t": "22.7"
+      },
+      "us": "4.5Y",
+      "inch": "8 15/16",
+      "eu": "36.5",
+      "uk": "4",
+      "age": null
+     }
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 23.2,
+       "min": 23.18,
+       "max": 23.2,
+       "t": "23.2"
+      },
+      "us": "5Y",
+      "inch": "9 1/8",
+      "eu": "37.5",
+      "uk": "4.5",
+      "age": null
+     }
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 23.5,
+       "min": 23.5,
+       "max": 23.51,
+       "t": "23.5"
+      },
+      "us": "5.5Y",
+      "inch": "9 1/4",
+      "eu": "38",
+      "uk": "5",
+      "age": null
+     }
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 23.8,
+       "min": 23.8,
+       "max": 23.83,
+       "t": "23.8"
+      },
+      "us": "6Y",
+      "inch": "9 3/8",
+      "eu": "38.5",
+      "uk": "5.5",
+      "age": null
+     }
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 24.3,
+       "min": 24.29,
+       "max": 24.3,
+       "t": "24.3"
+      },
+      "us": "6.5Y",
+      "inch": "9 9/16",
+      "eu": "39",
+      "uk": "6",
+      "age": null
+     }
+    },
+    {
+     "group": "big",
+     "cells": {
+      "foot": {
+       "v": 24.6,
+       "min": 24.6,
+       "max": 24.62,
+       "t": "24.6"
+      },
+      "us": "7Y",
+      "inch": "9 11/16",
+      "eu": "40",
+      "uk": "6",
+      "age": null
+     },
+     "note": "This is the last kids' size. On Nike's chart it is the same row as a men's 7 and a women's 8.5."
+    }
+   ],
+   "start": {
+    "col": "foot",
+    "value": 13
+   },
+   "round": "up",
+   "outside": "Outside this group. The chart covers feet of 9 to 16.7 cm for babies and toddlers, 15.1 to 21.7 cm for little kids and 20.2 to 24.6 cm for big kids. Try another tab. Above 24.6 cm, use an adult chart.",
+   "stops_label": "Tap anything that applies to your child",
+   "stops": [
+    {
+     "id": "pain",
+     "label": "Limps, or has foot pain that keeps coming back",
+     "level": "caution",
+     "title": "Ask the pediatrician, even if the size is right",
+     "html": "<p>A new size helps when the shoe was the problem. The Canadian Paediatric Society advises calling the doctor when a child complains of pain while walking.</p>"
+    },
+    {
+     "id": "nowalk",
+     "label": "Is not walking yet",
+     "level": "caution",
+     "title": "No shoes needed yet",
+     "html": "<p>The American Academy of Pediatrics says babies' feet develop well when they are not confined in shoes. Socks are enough for warmth until your child walks outdoors.</p>"
+    }
+   ],
+   "note": "<p>If the foot falls between two rows, the finder takes the next size up, as Nike advises. Ages are printed only for 1C to 7C and are a rough guide. Other brands cut their sizes differently, so check the table below before you order.</p>"
+  }
+ },
+ "body": "<h2>What size shoe does my child wear?</h2>\n<p>Your child wears the size whose foot length matches the longer foot, or the next size up if the foot falls between two rows. These are the whole sizes on Nike's chart. The finder above adds the half sizes and the baby sizes.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">US kids' size</th><th scope=\"col\">Foot length</th><th scope=\"col\">In centimeters</th><th scope=\"col\">EU</th><th scope=\"col\">UK</th></tr></thead><tbody><tr><td>4C</td><td>4 9/16 in</td><td>11.6 cm</td><td>19.5</td><td>3.5</td></tr><tr><td>5C</td><td>4 15/16 in</td><td>12.5 cm</td><td>21</td><td>4.5</td></tr><tr><td>6C</td><td>5 1/4 in</td><td>13.3 cm</td><td>22</td><td>5.5</td></tr><tr><td>7C</td><td>5 9/16 in</td><td>14.1 cm</td><td>23.5</td><td>6.5</td></tr><tr><td>8C</td><td>5 15/16 in</td><td>15.1 cm</td><td>25</td><td>7.5</td></tr><tr><td>9C</td><td>6 1/4 in</td><td>15.9 cm</td><td>26</td><td>8.5</td></tr><tr><td>10C</td><td>6 9/16 in</td><td>16.7 cm</td><td>27</td><td>9.5</td></tr><tr><td>11C</td><td>6 15/16 in</td><td>17.6 cm</td><td>28</td><td>10.5</td></tr><tr><td>12C</td><td>7 1/4 in</td><td>18.4 cm</td><td>29.5</td><td>11.5</td></tr><tr><td>13C</td><td>7 9/16 in</td><td>19.2 cm</td><td>31</td><td>12.5</td></tr><tr><td>1Y</td><td>7 15/16 in</td><td>20.2 cm</td><td>32</td><td>13.5</td></tr><tr><td>2Y</td><td>8 1/4 in</td><td>21 cm</td><td>33.5</td><td>1.5</td></tr><tr><td>3Y</td><td>8 9/16 in</td><td>21.7 cm</td><td>35</td><td>2.5</td></tr><tr><td>4Y</td><td>8 13/16 in</td><td>22.4 cm</td><td>36</td><td>3.5</td></tr><tr><td>5Y</td><td>9 1/8 in</td><td>23.2 cm</td><td>37.5</td><td>4.5</td></tr><tr><td>6Y</td><td>9 3/8 in</td><td>23.8 cm</td><td>38.5</td><td>5.5</td></tr><tr><td>7Y</td><td>9 11/16 in</td><td>24.6 cm</td><td>40</td><td>6</td></tr></tbody></table></div>\n<p>The letter matters. Nike puts a C on sizes 1 to 13.5 and a Y on the sizes that start again at 1. So a 2C is made for a 10 cm foot and a 2Y for a 21 cm foot.</p>\n<p>The steps are small. On the Stride Rite chart one full size is exactly 1/3 inch, about 8.5 mm. A half size is about 4 mm.</p>\n\n<h2>Are kids' shoe sizes the same in every brand?</h2>\n<p>No, kids' shoe sizes are not the same in every brand. A US 8 is made for a 14.5 cm foot on the adidas chart and a 15.2 cm foot on the Stride Rite chart.</p>\n{{figure:diagram}}\n<p>That is why a child can be one size in sneakers and another in sandals. We took six published charts and looked up the first size that is at least as long as the foot, to the nearest millimeter:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Foot length</th><th scope=\"col\">Nike</th><th scope=\"col\">adidas</th><th scope=\"col\">Stride Rite</th><th scope=\"col\">Puma</th><th scope=\"col\">Keen</th><th scope=\"col\">Crocs</th></tr></thead><tbody><tr><td>12.5 cm (4.9 in)</td><td>5</td><td>6</td><td>5</td><td>5</td><td>6</td><td>6</td></tr><tr><td>15 cm (5.9 in)</td><td>8</td><td>8.5</td><td>8</td><td>8</td><td>9</td><td>9</td></tr><tr><td>17 cm (6.7 in)</td><td>10.5</td><td>11</td><td>10.5</td><td>11</td><td>11</td><td>11</td></tr><tr><td>19 cm (7.5 in)</td><td>13</td><td>13.5</td><td>12.5</td><td>13</td><td>13</td><td>13</td></tr><tr><td>21 cm (8.3 in)</td><td>2 youth</td><td>3 youth</td><td>2 youth</td><td>2.5 youth</td><td>3 youth</td><td>3 youth</td></tr><tr><td>23 cm (9.1 in)</td><td>5 youth</td><td>5.5 youth</td><td>4.5 youth</td><td>5 youth</td><td>5 youth</td><td>5 youth</td></tr></tbody></table></div>\n<p>Two patterns stand out. The adidas chart gives a bigger number than Nike in every row: a 15 cm foot is an 8.5, not an 8. The Stride Rite chart gives the same or a smaller number: a 23 cm foot is a 4.5, not a 5. Keen and Crocs list only whole sizes for kids, so you round up more often.</p>\n\n<h2>How do you measure a child's foot for shoes?</h2>\n<p>You measure a child's foot for shoes standing up, on paper, with the heel against a wall. Nike gives the steps, and they take one sheet of paper per foot:</p>\n<ol>\n<li><strong>Put blank paper on the floor against a wall.</strong></li>\n<li><strong>Stand your child on it,</strong> feet shoulder width apart and the heel touching the wall.</li>\n<li><strong>Trace the foot.</strong> Then do the other one. One foot is often longer.</li>\n<li><strong>Measure heel to longest toe</strong> on both drawings. The longest toe is not always the big toe.</li>\n<li><strong>Use the longer foot.</strong> If you land between sizes, size up.</li>\n<li><strong>Try the shoe on standing.</strong> The Canadian Paediatric Society says children should always try shoes on before you buy them.</li>\n</ol>\n<p>Width counts too. Stride Rite lists medium, wide and extra wide for every size, and the steps are small: for a size 10, wide adds 1/4 inch and extra wide adds 7/16 inch over medium. Adults follow other letters, which our {{link:shoe-width-chart|shoe width chart}} explains.</p>\n\n<h2>How much room should kids' shoes have?</h2>\n<p>Kids' shoes should have roughly 1/2 inch, or 1.25 cm, between the longest toe and the tip while the child stands. That is the Canadian Paediatric Society's figure. Other groups give slightly different ones:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Source</th><th scope=\"col\">Room in front of the toes</th></tr></thead><tbody><tr><td>Canadian Paediatric Society</td><td>About 1.25 cm, a thumb's width</td></tr><tr><td>FootCareMD (orthopaedic foot and ankle surgeons)</td><td>At least 1 cm, about 1/2 inch</td></tr><tr><td>American Academy of Pediatrics (toddlers)</td><td>About a finger's width</td></tr></tbody></table></div>\n<p>Your thumb is a poor ruler. A podiatry review cites studies in which adult thumbs ranged from 10 to 27 mm wide. Use a real ruler and the paper tracing instead. The same review describes a scan study of 2,554 children that put the room needed at 9.8 mm for girls and 11.5 mm for boys.</p>\n<p>Too short is common. In a Spanish study of 187 schoolchildren, 38.5% wore shoes that were too short or close-fitting. The opposite happens too. Among 100 six-year-olds in another study, shoes that were too long and too wide were more common than shoes that were too small. So do not buy far ahead. The heel should sit snugly.</p>\n\n<h2>What size shoe does a 2-year-old wear?</h2>\n<p>A 2-year-old wears about a US 6C on Nike's chart, which is made for a 5 1/4 inch (13.3 cm) foot. Treat any age chart as a rough guide, because the brands do not agree even on babies.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Age</th><th scope=\"col\">Nike size and foot</th><th scope=\"col\">Keen size and foot</th></tr></thead><tbody><tr><td>6 months</td><td>2C, 10.0 cm</td><td>6M, 9.5 cm</td></tr><tr><td>12 months</td><td>4C, 11.6 cm</td><td>12M, 10.5 cm</td></tr><tr><td>18 months</td><td>5C, 12.5 cm</td><td>18M, 11.4 cm</td></tr><tr><td>24 months</td><td>6C, 13.3 cm</td><td>24M, 12.1 cm</td></tr><tr><td>36 months</td><td>7C, 14.1 cm</td><td>No age printed</td></tr></tbody></table></div>\n<p>At 24 months the two charts are 1.2 cm apart. That is more than one full size. Measuring takes a minute and settles it.</p>\n\n<h2>How often do kids need a new shoe size?</h2>\n<p>Kids need a new shoe size often at first and about once a year from age 3. The Canadian Paediatric Society describes the pace like this:</p>\n<ul>\n<li><strong>Before 18 months:</strong> more than half a size every 2 months.</li>\n<li><strong>Toddlers:</strong> about half a size every 3 months.</li>\n<li><strong>From age 3:</strong> about one size a year.</li>\n</ul>\n<p>The American Academy of Pediatrics tells parents of toddlers to check the fit about once a month, and says a first pair lasts no more than 2 or 3 months. For older children, FootCareMD suggests a check every 3 to 4 months. Parents usually replace them about every 4 to 6 months.</p>\n<p>On Nike's chart a 7Y shares one row with a men's 7 and a women's 8.5. After that, use our {{link:mens-to-womens-shoe-size|men's to women's size converter}}. If a label shows only a European number, the {{link:eu-to-us-shoe-size|EU to US size tool}} covers the adult sizes.</p>\n\n<h2>How did we build the kids' size finder?</h2>\n<p>We built the finder from one maker's chart, Nike's, because it prints US, EU, UK and foot length together. We copied all three tables by script and checked rows against the page.</p>\n<p>One thing needed a decision. Nike's page has an inch view and a metric view, and for sizes 8C to 13.5C the two do not match. A 9C is 6 1/4 inches (15.9 cm) in one place and 15 cm in another. We used the inches throughout and converted them. The charts for adidas, Stride Rite, Puma and Keen are the copies printed by the retailer Scheels. Crocs comes from its own page. No chart can tell you how one model fits a narrow or a high foot.</p>\n\n<h2>When should a doctor check a child's feet?</h2>\n<p>A doctor should check a child's feet when there is pain while walking, a limp, or a sore that the right size does not fix. Blisters, redness and calluses are signs that the shoe does not fit (FootCareMD).</p>\n<ul>\n<li><strong>Heel pain in a sporty child.</strong> Read about {{link:severs-disease|Sever's disease}} if the back of the heel hurts during or after sport.</li>\n<li><strong>Flat feet.</strong> Almost all children under 18 months have them. Without pain, corrective shoes are likely not needed (Canadian Paediatric Society).</li>\n<li><strong>Turned-in feet.</strong> {{link:pigeon-toed|Pigeon toes}} usually get better with age, without special shoes.</li>\n<li><strong>Walking on tiptoe.</strong> See what is normal by age in our guide to {{link:toe-walking|toe walking}}.</li>\n<li><strong>Redness that spreads, pus or fever.</strong> Get care the same day.</li>\n</ul>\n{{figure:infographic}}",
+ "rail": [],
+ "related": [
+  "mens-to-womens-shoe-size",
+  "eu-to-us-shoe-size",
+  "severs-disease",
+  "toe-walking"
+ ],
+ "faqs": [
+  {
+   "q": "What size is a 7 inch foot in kids' shoes?",
+   "a": "A 7 inch foot is a US 11.5C on Nike's chart, which is EU 28.5 and is made for 7 1/16 inches. On the Stride Rite chart a 7 inch foot is a size 11, and on the adidas chart it is a 12."
+  },
+  {
+   "q": "What does C and Y mean in kids' shoe sizes?",
+   "a": "C marks the small children's sizes and Y marks youth sizes. On Nike's chart the C sizes run from 1C to 13.5C. Then the count starts again at 1Y and goes up to 7Y."
+  },
+  {
+   "q": "What size is EU 30 in US kids' shoes?",
+   "a": "EU 30 is a US 12.5C on Nike's chart, for a foot of about 7 7/16 inches or 18.9 cm. The Keen chart puts EU 30 at a US 12 and 18.1 cm, so compare the length as well."
+  },
+  {
+   "q": "What comes after size 13 in kids' shoes?",
+   "a": "After 13 comes 13.5 in some brands and then size 1, which is a youth size. The foot keeps growing by the same step. On Nike's chart a 13C is 7 9/16 inches and a 1Y is 7 15/16 inches."
+  },
+  {
+   "q": "Should you buy kids' shoes a size bigger?",
+   "a": "Buy for about 1/2 inch of room in front of the longest toe, not a fixed number of sizes. One full size is about 1/3 inch. A shoe that is much too long lets the foot slide, and the heel should sit snugly."
+  },
+  {
+   "q": "Is a youth 7 the same as a women's 7?",
+   "a": "No. On Nike's chart a youth 7Y is a women's 8.5, and both are EU 40. A women's 7 matches a youth 5.5Y."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Nike: Kids' Footwear Size Chart",
+   "url": "https://www.nike.com/size-fit/kids-footwear"
+  },
+  {
+   "title": "Scheels: Adidas Infants', Toddlers' and Kids' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/adidas-infants-toddlers-kids-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Stride Rite Kids' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/stride-rite-kids-footwear-size-chart"
+  },
+  {
+   "title": "Scheels: Puma Kids' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/puma-kids-footwear-size-chart.html"
+  },
+  {
+   "title": "Scheels: Keen Infants', Toddlers' and Kids' Footwear Size Chart",
+   "url": "https://www.scheels.com/size-chart/keen-infants-toddlers-kids-footwear-size-chart.html"
+  },
+  {
+   "title": "Crocs: Size Chart (English, Switzerland)",
+   "url": "https://www.crocs.ch/en/pages/size-chart"
+  },
+  {
+   "title": "American Academy of Pediatrics, HealthyChildren.org: Shoes for Active Toddlers",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Shoes-for-Active-Toddlers.aspx"
+  },
+  {
+   "title": "Canadian Paediatric Society, Caring for Kids: Footwear for children",
+   "url": "https://caringforkids.cps.ca/handouts/behavior-and-development/footwear_for_children"
+  },
+  {
+   "title": "FootCareMD (AOFAS): New Shoes for Kids, Where Do I Start?",
+   "url": "https://www.footcaremd.org/resources/how-to-help/back-to-school-shoe-guide"
+  },
+  {
+   "title": "HMP Global, Podiatry Today blog: Is the \"Rule of Thumb\" Useful in Fitting Shoes?",
+   "url": "https://www.hmpgloballearningnetwork.com/site/podiatry/blog/rule-thumb-useful-fitting-shoes"
+  },
+  {
+   "title": "González-Elena et al.: Short Footwear and Hallux Valgus in Andalusian Schoolchildren",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8583135/"
+  },
+  {
+   "title": "Puszczalowska-Lizis et al., PeerJ: Impact of length and width of footwear on foot structure of preschool-aged children",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9074857/"
+  }
+ ],
+ "about": "This page compiles kids' size charts from Nike and Crocs, and the adidas, Stride Rite, Puma and Keen charts printed by Scheels, with fitting guidance from the American Academy of Pediatrics, the Canadian Paediatric Society and FootCareMD (AOFAS). Our team built the finder from Nike's chart. We did not measure any children or try on any shoes. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/kids-shoe-size-chart-diagram.webp",
+   "alt": "Bar chart of the foot length behind the same US kids' size at adidas, Nike and Stride Rite. US 5: 11.4, 12.5 and 12.7 cm. US 8: 14.5, 15.1 and 15.2 cm. US 10: 16.0, 16.7 and 16.9 cm. US 13: 18.8, 19.2 and 19.5 cm. US 3 youth: 21.1, 21.7 and 22.0 cm.",
+   "caption": "Figure 1: The same US kids' size on three brand charts, in centimeters of foot length. Sources: Nike; adidas and Stride Rite charts printed by Scheels.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/kids-shoe-size-chart-infographic.webp",
+   "alt": "Infographic: kids' shoe sizes. Leave 1/2 inch of toe room. Foot lengths to US and EU size: 12.5 cm is 5C, EU 21; 15.1 cm is 8C, EU 25; 17.6 cm is 11C, EU 28; 20.2 cm is 1Y, EU 32; 21.7 cm is 3Y, EU 35; 23.2 cm is 5Y, EU 37.5. Toddlers grow about two sizes a year, children from age 3 about one. Measure both feet standing, heel to longest toe. Check toddlers monthly and older children every 3 to 4 months.",
+   "caption": "Infographic: kids' shoe size, toe room and growth at a glance. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3264
+  }
+ },
+ "thumb": "/assets/images/thumbs/shoe-fit.webp"
+}

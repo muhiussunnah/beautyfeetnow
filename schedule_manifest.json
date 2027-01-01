@@ -2529,5 +2529,60 @@
     "archetype": "tool",
     "scheduled_publish_utc": "2027-01-28T21:54:31Z",
     "status": "scheduled"
+  },
+  {
+    "id": 216,
+    "keyword": "ski boot size chart",
+    "title": "Ski Boot Size Chart: Foot Length to Mondo",
+    "slug": "ski-boot-size-chart",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Size matcher for the shoe-fit cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-21T21:07:08Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 217,
+    "keyword": "convert mens to womens shoe size",
+    "title": "Men's to Women's Shoe Size: Converter by Brand",
+    "slug": "mens-to-womens-shoe-size",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Size matcher for the shoe-fit cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-25T21:18:47Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 218,
+    "keyword": "childrens shoe size guide",
+    "title": "Kids Shoe Size Chart: Foot Length to US and EU Size",
+    "slug": "kids-shoe-size-chart",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Size matcher for the shoe-fit cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-27T18:39:47Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 219,
+    "keyword": "eu to us shoe size",
+    "title": "EU to US Shoe Size: Converter With Foot Length",
+    "slug": "eu-to-us-shoe-size",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Size matcher for the shoe-fit cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-29T22:30:10Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 220,
+    "keyword": "shoe width chart",
+    "title": "Shoe Width Chart: Ball Width to AA, B, D, 2E, 4E",
+    "slug": "shoe-width-chart",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Size matcher for the shoe-fit cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-02-02T22:56:52Z",
+    "status": "scheduled"
   }
 ]

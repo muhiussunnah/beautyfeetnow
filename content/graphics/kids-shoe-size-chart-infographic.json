@@ -1,0 +1,146 @@
+{
+ "brand": "beautyfeetnow",
+ "slug": "kids-shoe-size-chart",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/kids-shoe-size-chart-infographic.webp",
+ "kicker": "Kids' shoe sizes",
+ "title": "Kids' shoes: length first, age last",
+ "subtitle": "Measure the longer foot, leave toe room, and check the fit again every few months.",
+ "hero": {
+  "value": "1/2\"",
+  "label": "of room in front of the longest toe, while your child is standing",
+  "note": "About 1.25 cm (Canadian Paediatric Society)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Foot length to size",
+   "icon": "layers",
+   "columns": [
+    "Foot",
+    "US",
+    "EU"
+   ],
+   "rows": [
+    [
+     "4 15/16 in / 12.5 cm",
+     "5C",
+     "21"
+    ],
+    [
+     "5 15/16 in / 15.1 cm",
+     "8C",
+     "25"
+    ],
+    [
+     "6 15/16 in / 17.6 cm",
+     "11C",
+     "28"
+    ],
+    [
+     "7 15/16 in / 20.2 cm",
+     "1Y",
+     "32"
+    ],
+    [
+     "8 9/16 in / 21.7 cm",
+     "3Y",
+     "35"
+    ],
+    [
+     "9 1/8 in / 23.2 cm",
+     "5Y",
+     "37.5"
+    ]
+   ],
+   "note": "Nike Kids' Footwear Size Chart. Other brands differ."
+  },
+  {
+   "type": "bars",
+   "title": "Sizes a child grows per year",
+   "icon": "spark",
+   "unit": "",
+   "max": 3.4,
+   "items": [
+    {
+     "label": "Before 18 months",
+     "value": 3,
+     "text": "over 3",
+     "tone": "navy"
+    },
+    {
+     "label": "Toddler",
+     "value": 2,
+     "text": "about 2",
+     "tone": "cyan"
+    },
+    {
+     "label": "From age 3",
+     "value": 1,
+     "text": "about 1",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Yearly pace worked out from the Canadian Paediatric Society's half-size figures."
+  },
+  {
+   "type": "steps",
+   "title": "Measure at home",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Heel to the wall",
+     "text": "Child stands on paper, weight on both feet.",
+     "icon": "tool"
+    },
+    {
+     "title": "Trace both feet",
+     "text": "One is often longer.",
+     "icon": "layers"
+    },
+    {
+     "title": "Heel to longest toe",
+     "text": "It is not always the big toe.",
+     "icon": "eye"
+    },
+    {
+     "title": "Use the longer foot",
+     "text": "Between two sizes, go up.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "How often to check the fit",
+   "icon": "check",
+   "left": {
+    "title": "Toddler",
+    "icon": "spark",
+    "value": "1 month",
+    "tone": "cyan",
+    "caption": "AAP",
+    "points": [
+     "First shoes last 2 to 3 months at most",
+     "Too tight is worse than no shoes"
+    ]
+   },
+   "right": {
+    "title": "Older child",
+    "icon": "shield",
+    "value": "3-4 months",
+    "tone": "navy",
+    "caption": "FootCareMD",
+    "points": [
+     "Blisters or redness mean a poor fit",
+     "Replace about every 4 to 6 months"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  "Nike Kids' Footwear Size Chart",
+  "American Academy of Pediatrics",
+  "Canadian Paediatric Society",
+  "FootCareMD (AOFAS)"
+ ]
+}
