@@ -11,7 +11,7 @@
 
   /* health flags: shared by every tool. extra = ids switched on by answers */
   function flags(root) {
-    var notes = all(root, '.bf-t-stop'), chips = all(root, '.bf-t-flag'), extra = [];
+    var notes = all(root, '.bf-t-stop[data-stop]'), chips = all(root, '.bf-t-flag'), extra = [];
     function draw() {
       var ids = chips.filter(on).map(function (c) { return c.dataset.stop; }).concat(extra), hard = false;
       notes.forEach(function (n) {
@@ -177,7 +177,7 @@
       var os = all(q, '.bf-t-opt');
       os.forEach(function (o) { o.addEventListener('click', function () { var was = on(o); if (!q.dataset.multi) os.forEach(function (x) { press(x, false); }); press(o, !was); run(); }); });
     });
-    reset.addEventListener('click', function () { all(root, '.bf-t-opt').forEach(function (o) { press(o, false); }); run(); root.scrollIntoView({ behavior: 'smooth' }); });
+    reset.addEventListener('click', function () { all(root, '.bf-t-opt, .bf-t-flag').forEach(function (o) { press(o, false); }); run(); root.scrollIntoView({ behavior: 'smooth' }); });
     run();
   };
 
