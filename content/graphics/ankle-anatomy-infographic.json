@@ -1,0 +1,115 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ankle-anatomy-infographic.webp",
+ "slug": "ankle-anatomy",
+ "kicker": "Ankle anatomy",
+ "title": "What is where in your ankle",
+ "subtitle": "The bones, ligaments, tendons and nerves you can find from the two bumps on the sides of the ankle.",
+ "hero": {
+  "value": "3",
+  "label": "bones form the ankle joint: the tibia, the fibula and the talus",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Three sets of ligaments",
+   "icon": "shield",
+   "columns": [
+    "Set",
+    "Bones it joins",
+    "What it stops"
+   ],
+   "rows": [
+    [
+     "Outer (ATFL, CFL, PTFL)",
+     "Fibula to talus and heel",
+     "Foot rolling in"
+    ],
+    [
+     "Inner (deltoid)",
+     "Tibia to talus, heel, navicular",
+     "Foot tilting out"
+    ],
+    [
+     "Above (syndesmosis)",
+     "Tibia to fibula",
+     "Leg bones spreading"
+    ]
+   ],
+   "note": "Cleveland Clinic, FootCareMD."
+  },
+  {
+   "type": "steps",
+   "title": "Behind the inner ankle bone, front to back",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Posterior tibial tendon",
+     "text": "Turns the foot in and helps hold up the arch.",
+     "icon": "check"
+    },
+    {
+     "title": "Flexor digitorum longus tendon",
+     "text": "Bends the four smaller toes.",
+     "icon": "check"
+    },
+    {
+     "title": "Posterior tibial artery and vein",
+     "text": "Carry blood to and from the foot.",
+     "icon": "drop"
+    },
+    {
+     "title": "Tibial nerve",
+     "text": "Gives feeling to the sole.",
+     "icon": "spark"
+    },
+    {
+     "title": "Flexor hallucis longus tendon",
+     "text": "Bends the big toe.",
+     "icon": "check"
+    }
+   ],
+   "note": "The contents of the tarsal tunnel, TeachMeAnatomy."
+  },
+  {
+   "type": "compare",
+   "title": "Which side is sprained more?",
+   "icon": "info",
+   "left": {
+    "title": "Outer ankle",
+    "icon": "alert",
+    "value": "Most",
+    "points": [
+     "Three separate ligaments",
+     "Hurt when the foot rolls in",
+     "The ATFL goes first"
+    ]
+   },
+   "right": {
+    "title": "Inner ankle",
+    "icon": "shield",
+    "value": "15%",
+    "points": [
+     "One strong fan of four bands",
+     "Hurt when the foot tilts out",
+     "Often linked to a broken bone"
+    ]
+   },
+   "note": "Share of ankle sprains that involve the deltoid: Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "text": "See a doctor the same day if you cannot take 4 steps on an injured ankle, or if the ankle bone itself is tender at the back edge or tip.",
+   "icon": "alert",
+   "tone": "red",
+   "title": "When to get it checked"
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic",
+  "TeachMeAnatomy",
+  "FootCareMD (AOFAS)",
+  "Merck Manual"
+ ]
+}

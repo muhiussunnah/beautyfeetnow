@@ -1,0 +1,382 @@
+{
+ "slug": "ankle-sprain-recovery-time",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Ankle Sprain Recovery Time: Day-by-Day Planner by Grade",
+ "card_title": "Ankle Sprain Recovery Time: Day-by-Day Planner by Grade",
+ "meta_description": "How long does an ankle sprain take to heal? Put your injury date and grade into our planner for dated stages: ice, first exercises, walking and sport.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-injuries",
+ "role": "support",
+ "kicker": "Date planner",
+ "centerpiece": "plan",
+ "date_published": "2027-01-13T20:12:41+00:00",
+ "date_modified": "2027-01-13T20:12:41+00:00",
+ "answer": "<p><strong>A mild ankle sprain takes about 1 to 2 weeks to heal, a moderate one 2 to 6 weeks, and a severe one 6 to 8 weeks or longer. A high ankle sprain often takes 6 to 12 weeks.</strong> Our planner turns those ranges into dates for your own injury. They assume that nothing is broken. Get an X-ray first if you cannot take 4 steps or if the ankle bone is sore to press.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Most ankle sprains settle within 2 to 6 weeks, according to American Family Physician.</li><li>A grade 2 sprain takes 2 to 4 weeks in one source and 3 to 6 weeks in two others.</li><li>Early gentle movement in a brace beats long rest for getting back to work and sport.</li><li>Between 10% and 40% of people still have symptoms after an ankle sprain.</li><li>See a doctor if the ankle is no better after 5 to 7 days or still hurts after 6 weeks.</li></ul>",
+ "tools": {
+  "plan": {
+   "type": "planner",
+   "heading": "Ankle sprain recovery planner",
+   "lead": "Pick the grade and the date of the injury. You get the usual stages with real dates: when to ice, when to start moving, when daily walking tends to feel normal, and when to get a recheck.",
+   "date_label": "Date of the injury",
+   "variant_label": "Which grade is it?",
+   "made_from": "recovery ranges and rehab stages from American Family Physician, FootCareMD (AOFAS), HSS, Harvard Health, MedlinePlus and the NHS",
+   "variants": [
+    {
+     "id": "g1",
+     "label": "Grade 1 (mild): I can walk almost normally",
+     "html": "<p>Typical range: 1 to 2 weeks (American Family Physician, FootCareMD, HSS), or up to 3 weeks (Harvard Health).</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 2,
+       "title": "Protect, ice, wrap and raise",
+       "html": "<p>Wrapped ice for up to 20 minutes every 2 to 3 hours (NHS). Wrap the ankle and raise it above your heart. Skip heat and massage for the first couple of days.</p><p>Walk on it if you can do so without much pain.</p>"
+      },
+      {
+       "from": 3,
+       "to": 6,
+       "title": "Start moving the ankle",
+       "html": "<p>Try ankle circles and write the alphabet in the air with your big toe, two sets of each (American Family Physician). Stop if the pain climbs.</p>"
+      },
+      {
+       "from": 7,
+       "to": 14,
+       "title": "Most daily walking is back",
+       "html": "<p>This is the usual recovery window. Add heel raises and standing on one leg near a wall.</p><p>If it does not feel any better after 5 to 7 days, call your doctor (MedlinePlus).</p>"
+      },
+      {
+       "from": 15,
+       "to": 42,
+       "span": "Weeks 3 to 6",
+       "title": "Build back to sport",
+       "html": "<p>Hops, side steps and light drills belong here, from 2 to 6 weeks (American Family Physician). Wear a brace for sport.</p>"
+      },
+      {
+       "from": 43,
+       "to": 56,
+       "span": "Weeks 7 to 8",
+       "title": "The careful limit for running",
+       "html": "<p>The NHS advises against hard exercise such as running for up to 8 weeks. A mild sprain that still hurts after 6 weeks needs a visit.</p>"
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "label": "Grade 2 (moderate): I limp, with clear swelling",
+     "html": "<p>Typical range: 2 to 4 weeks (American Family Physician), or 3 to 6 weeks (FootCareMD and Harvard Health).</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 2,
+       "title": "Protect, ice, wrap and raise",
+       "html": "<p>Wrapped ice for up to 20 minutes every 2 to 3 hours (NHS). Wrap the ankle and raise it above your heart. Skip heat and massage for the first couple of days.</p><p>Use crutches if walking hurts. Ask a doctor about a brace or splint, and about an X-ray if the bone is tender.</p>"
+      },
+      {
+       "from": 3,
+       "to": 6,
+       "title": "Put weight on it little by little",
+       "html": "<p>Walk in a brace and wean off crutches as pain allows. Start circles, alphabet writing and towel stretches (American Family Physician).</p>"
+      },
+      {
+       "from": 7,
+       "to": 13,
+       "title": "Walk without a limp",
+       "html": "<p>Aim for full weight with little or no pain. Add exercise band work and heel raises. Keep the brace on: American Family Physician advises support for 4 weeks of weight-bearing.</p>"
+      },
+      {
+       "from": 14,
+       "to": 28,
+       "title": "First recovery window",
+       "html": "<p>American Family Physician puts moderate sprains here, at 2 to 4 weeks. Try hops and side steps only if the ankle feels steady.</p>"
+      },
+      {
+       "from": 29,
+       "to": 42,
+       "span": "Weeks 5 to 6",
+       "title": "Second recovery window and recheck",
+       "html": "<p>FootCareMD and Harvard Health allow up to 6 weeks. A recheck at 4 to 6 weeks looks for looseness that is left over (American Family Physician, 2012).</p>"
+      },
+      {
+       "from": 43,
+       "to": 56,
+       "span": "Weeks 7 to 8",
+       "title": "Back to hard running",
+       "html": "<p>The NHS advises up to 8 weeks before hard exercise. Before cutting sports, aim for about 80% of the strength of the other ankle (FootCareMD).</p>"
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "label": "Grade 3 (severe): confirmed by a clinician",
+     "html": "<p>Typical range: 6 to 8 weeks (American Family Physician, HSS), or several months (FootCareMD and Harvard Health). Follow your own clinician first.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 0,
+       "title": "Get it examined",
+       "html": "<p>A grade 3 sprain can look just like a break. If nobody has checked it yet, go today and ask about an X-ray.</p>"
+      },
+      {
+       "from": 1,
+       "to": 10,
+       "title": "Boot, stiff brace or cast",
+       "html": "<p>American Family Physician suggests a stiff brace or walking boot for up to 10 days. FootCareMD mentions a short leg cast for 2 to 3 weeks or a boot. Use wrapped ice for up to 20 minutes every 2 to 3 hours (NHS), and raise the ankle above your heart.</p>"
+      },
+      {
+       "from": 11,
+       "to": 21,
+       "title": "Begin gentle movement",
+       "html": "<p>Your doctor will most likely want you moving again by day 10 (American Family Physician). Start with circles, the alphabet and towel stretches, unless you are in a cast.</p>"
+      },
+      {
+       "from": 22,
+       "to": 41,
+       "span": "Weeks 4 to 6",
+       "title": "Strength and balance, with a brace",
+       "html": "<p>Add bands, heel raises and one-leg balance. A physical therapist can set the pace. Plan a recheck at 4 to 6 weeks.</p>"
+      },
+      {
+       "from": 42,
+       "to": 56,
+       "title": "Usual recovery window",
+       "html": "<p>Weeks 6 to 8 are the range that American Family Physician and HSS give. Daily life should feel close to normal.</p>"
+      },
+      {
+       "from": 57,
+       "to": 84,
+       "span": "Weeks 9 to 12",
+       "title": "Return to sport, step by step",
+       "html": "<p>Balance and strength programs run for 8 to 12 weeks (American Family Physician, 2025). Some severe sprains take several months. A brace in sport for up to 12 months lowers the risk of another sprain.</p>"
+      }
+     ]
+    },
+    {
+     "id": "high",
+     "label": "High ankle sprain: pain above the joint",
+     "html": "<p>Typical range: 6 to 8 weeks to normal activity (FootCareMD), or 8 to 12 weeks on average (American Family Physician). Some cases take far longer.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 13,
+       "span": "First 2 weeks",
+       "title": "Protected weight and a full exam",
+       "html": "<p>HSS describes about two weeks of protected weight-bearing with rest, ice, a wrap and raising the leg. You may need a boot. See a doctor, because the bones can spread apart or break higher up the leg.</p>"
+      },
+      {
+       "from": 14,
+       "to": 41,
+       "span": "Weeks 3 to 6",
+       "title": "Physical therapy",
+       "html": "<p>HSS starts therapy after the first two weeks for strength, movement and balance. The Merck Manual says many high sprains need a cast for several weeks, so your start may be later.</p>"
+      },
+      {
+       "from": 42,
+       "to": 55,
+       "span": "Weeks 6 to 8",
+       "title": "First window for normal activity",
+       "html": "<p>FootCareMD gives 6 to 8 weeks. HSS says some people are back in sport within 6 weeks.</p>"
+      },
+      {
+       "from": 56,
+       "to": 84,
+       "title": "Average recovery window",
+       "html": "<p>American Family Physician gives 8 to 12 weeks on average. FootCareMD uses a hop check: 15 hops on the injured foot, and only if the X-ray shows no gap between the bones.</p>"
+      },
+      {
+       "from": 85,
+       "to": 182,
+       "span": "Months 4 to 6",
+       "title": "Slow finish",
+       "html": "<p>About 50% of people have symptoms for as long as 6 months (HSS). FootCareMD says full recovery can take a year or longer in some cases. Stay in touch with your doctor.</p>"
+      }
+     ]
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "stops": [
+    {
+     "id": "walk",
+     "label": "I cannot take 4 steps, or the ankle bone is sore to press",
+     "title": "Get an X-ray before you plan anything",
+     "html": "<p>These are published Ottawa signs of a possible break (Merck Manual). Keep weight off the ankle and have it checked today. See our {{link:sprained-or-broken-ankle|sprained or broken ankle checker}}.</p>"
+    },
+    {
+     "id": "emerg",
+     "label": "It looks crooked, bone shows, or the foot is numb, cold, blue, gray or pale",
+     "title": "This is an emergency",
+     "html": "<p>A changed shape, bone through the skin, numbness, or cold, blue, gray or pale skin needs emergency care now (NHS). Call 911 or go to the emergency room.</p>"
+    },
+    {
+     "id": "calf",
+     "label": "My calf is swollen and painful",
+     "title": "One swollen, painful calf can be a blood clot",
+     "html": "<p>The risk of a clot goes up when you move less. Throbbing pain and swelling in one leg needs medical help the same day. Call 911 if you have chest pain or feel short of breath (NHS).</p>"
+    },
+    {
+     "id": "worse",
+     "label": "It is getting worse, or is no better after a week",
+     "title": "This needs a visit, not more waiting",
+     "html": "<p>Call your doctor if the ankle does not feel any better after 5 to 7 days, gives way easily, or hurts more as the days pass (MedlinePlus). A hidden break or a high sprain may have been missed.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "title": "Have a clinician set your plan",
+     "html": "<p>American Family Physician lists diabetes among the reasons for an urgent check. Ice and tight wraps can harm skin that you cannot feel. Call your doctor before you use either.</p>"
+    },
+    {
+     "id": "child",
+     "label": "It is a child",
+     "level": "caution",
+     "title": "Ask the pediatrician",
+     "html": "<p>These ranges come from guidance for adults and athletes. Ask the pediatrician when your child can walk, run and play sports again.</p>"
+    }
+   ],
+   "note": "<p>These are typical ranges for planning, not a promise. Your own clinician's dates always win. Move to the next stage only when the last one feels easy, and go back a stage if the swelling returns.</p>"
+  }
+ },
+ "body": "<h2>How long does an ankle sprain take to heal?</h2>\n<p>Most ankle sprains take 2 to 6 weeks to settle (American Family Physician, 2012), and the grade decides where you fall in that range. A mild one can be over in a week or two. A full tear can take months.</p>\n<p>\"Healed\" can mean three different things. Walking comes back first, sport comes later, and the ligament itself keeps mending after the pain is gone. FootCareMD gives about 3 months as a rule of thumb for soft tissue such as ligaments.</p>\n\n<h2>How long does each grade of ankle sprain take?</h2>\n<p>Each grade has its own range: about 1 to 3 weeks for grade 1, 2 to 6 weeks for grade 2, and 6 to 8 weeks or more for grade 3. Sources do not fully agree, so the chart shows them separately.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Injury</th><th scope=\"col\">Shorter estimate</th><th scope=\"col\">Longer estimate</th></tr></thead><tbody><tr><td>Grade 1</td><td>1 to 2 weeks (American Family Physician, FootCareMD, HSS)</td><td>1 to 3 weeks (Harvard Health)</td></tr><tr><td>Grade 2</td><td>2 to 4 weeks (American Family Physician)</td><td>3 to 6 weeks (FootCareMD, Harvard Health)</td></tr><tr><td>Grade 3</td><td>6 to 8 weeks (American Family Physician, HSS)</td><td>Several months (FootCareMD), up to several months (Harvard Health)</td></tr><tr><td>High ankle sprain</td><td>6 to 8 weeks (FootCareMD)</td><td>8 to 12 weeks on average (American Family Physician)</td></tr></tbody></table></div>\n<p>Not sure of your grade? Check your signs in our guide to {{link:ankle-sprain-grades|ankle sprain grades}}.</p>\n\n<h2>What is the recovery time for a level 2 ankle sprain?</h2>\n<p>A level 2 ankle sprain takes about 2 to 6 weeks. American Family Physician says 2 to 4 weeks, and FootCareMD and Harvard Health say 3 to 6.</p>\n<p>Expect to limp for the first days. In weeks 1 to 2, American Family Physician expects you to walk with full weight and little pain. A brace and daily movement help you get there. Sport takes longer than walking. HSS notes that a full return to sport often takes 6 to 12 weeks after an ankle sprain.</p>\n\n<h2>What is the healing time for a high ankle sprain?</h2>\n<p>A high ankle sprain takes about 6 to 12 weeks, which is clearly longer than most low sprains. It hurts the ligaments between the two leg bones, just above the joint, and every step pushes those bones apart a little.</p>\n<p>FootCareMD gives 6 to 8 weeks for normal activity, and American Family Physician gives an average of 8 to 12 weeks. About half of people have symptoms for as long as 6 months (HSS). It often looks mild, so many people go back too soon.</p>\n\n<h2>What should you do in each stage of recovery?</h2>\n<p>In each stage you do a little more: calm the swelling first, then move, then strengthen, then return to sport. The time frames below come from the 2025 patient page of American Family Physician.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">Time after injury</th><th scope=\"col\">What to do</th><th scope=\"col\">Move on when</th></tr></thead><tbody><tr><td>Acute</td><td>Up to 3 days</td><td>Ice, wrap, raise, brace, gentle up and down movement</td><td>Pain and swelling ease</td></tr><tr><td>Subacute</td><td>3 to 7 days</td><td>Ankle circles, alphabet writing, towel stretch, more weight in a brace</td><td>You can bend the foot up and down without pain</td></tr><tr><td>Early rehab</td><td>1 to 2 weeks</td><td>Bands, heel raises, balance work</td><td>You can balance without the ankle giving way</td></tr><tr><td>Advanced rehab</td><td>2 to 6 weeks</td><td>Hops, side steps, light sport drills</td><td>You trust the ankle at speed</td></tr></tbody></table></div>\n<p>These stages fit mild and moderate sprains. A severe sprain starts later, after up to 10 days in a boot or stiff brace.</p>\n\n<h2>How can you heal an ankle sprain fast?</h2>\n<p>You can help an ankle sprain heal as fast as it can by supporting it, moving it early and doing your exercises, because long rest slows you down. Nothing makes a torn ligament mend overnight.</p>\n<ol>\n<li><strong>Ice early.</strong> American Family Physician (2012) supports cold for the first 3 to 7 days. Keep a cloth between the ice and your skin.</li>\n<li><strong>Wear real support.</strong> A lace-up brace, or a stirrup brace with an elastic wrap, works better than an elastic wrap alone (American Family Physician, 2012).</li>\n<li><strong>Walk as pain allows.</strong> Early movement beats long rest for getting back to work and sport in the studies that source reviewed.</li>\n<li><strong>Start simple motion in the first week.</strong> Two sets of 15 ankle pumps and two rounds of the alphabet are enough.</li>\n<li><strong>Add strength.</strong> Do three sets of 10 heel raises or band pulls once you can stand comfortably.</li>\n<li><strong>Train balance.</strong> Stand on the injured leg for 30 seconds, three times. Stay close to a wall.</li>\n</ol>\n<p>Sources differ on pain pills. American Family Physician listed anti-inflammatory drugs as an option in 2012, while its 2025 patient page says they may slow normal healing. Ask a pharmacist or doctor which one suits you, and for how long.</p>\n{{shop}}\n<h3>How we built the planner</h3>\n<p>We took the recovery ranges from four sources and the exercise stages from American Family Physician, then counted the days from your injury date. Where a source gives a range, the planner shows the range. It does not know how your ankle looks, how fit you are or whether a bone is broken.</p>\n\n<h2>How long can an ankle sprain last?</h2>\n<p>An ankle sprain can last for months in some people. HSS reports that 10% to 40% of ankle sprains leave lasting symptoms such as pain or repeat sprains.</p>\n<p>When the ankle still feels unstable 6 months after the injury, American Family Physician calls it chronic ankle instability. Skipped rehab is one reason. Another is a second injury that nobody found, such as a small break, a high sprain or a torn tendon. Our {{link:foot-tendons-and-ligaments-diagram|foot tendons and ligaments diagram}} shows where those tendons run. Swelling that stays on one side has its own guide: {{link:one-swollen-foot|why one foot stays swollen}}.</p>\n\n<h2>When should you see a doctor about a slow sprain?</h2>\n<p>See a doctor if the ankle does not feel any better after 5 to 7 days, or right away if you cannot walk on it. Waiting longer rarely helps.</p>\n<ul>\n<li><strong>Emergency:</strong> crooked ankle, or a numb, cold, blue or pale foot (NHS).</li>\n<li><strong>Same day:</strong> you cannot take 4 steps, the bone is sore, or one calf is swollen and painful.</li>\n<li><strong>After a week:</strong> no progress, or the ankle keeps giving way (MedlinePlus).</li>\n<li><strong>After 6 weeks:</strong> pain that is still there may need an MRI (Merck Manual).</li>\n</ul>\n<p>If it turns out to be a break, the timeline changes. Compare it with our {{link:broken-foot-recovery-time|broken foot recovery planner}}.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/ankle-sprain-recovery-time-diagram.webp",
+   "alt": "Range chart of ankle sprain recovery in weeks. Grade 1: 1 to 2 weeks (AFP, HSS) or 1 to 3 weeks (Harvard). Grade 2: 2 to 4 weeks (AFP) or 3 to 6 weeks (FootCareMD, Harvard). Grade 3: 6 to 8 weeks (AFP, HSS). High ankle sprain: 6 to 8 weeks (FootCareMD) or 8 to 12 weeks (AFP).",
+   "caption": "Figure 1: Ankle sprain recovery ranges in weeks, by grade and source. Sources: American Family Physician (2025), HSS, Harvard Health, FootCareMD.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/ankle-sprain-recovery-time-infographic.webp",
+   "alt": "Infographic on ankle sprain recovery: most sprains settle in 2 to 6 weeks. Four stages from the first 3 days to weeks 2 to 6. Exercise amounts for ankle pumps, alphabet, towel stretch, heel raises, bands and balance. 10 to 40 percent have lasting symptoms. See a doctor after 5 to 7 days without progress.",
+   "caption": "Infographic: ankle sprain recovery, stage by stage. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3038
+  }
+ },
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Lace-up ankle brace",
+    "why": "Gives side support inside a shoe. American Family Physician found lace-up supports work better than an elastic wrap alone.",
+    "q": "lace up ankle brace"
+   },
+   {
+    "name": "Elastic wrap bandage",
+    "why": "Adds light compression in the first days. Loosen it if the toes turn cold, numb or blue.",
+    "q": "elastic bandage wrap for ankle"
+   },
+   {
+    "name": "Reusable ice pack for the ankle",
+    "why": "A soft gel wrap follows the shape of the ankle. Keep a cloth under it and stop after 20 minutes.",
+    "q": "reusable gel ice pack ankle wrap"
+   },
+   {
+    "name": "Balance pad",
+    "why": "A soft pad makes one-leg balance harder, for the later stage of rehab. A folded towel also works.",
+    "q": "foam balance pad for ankle rehab"
+   }
+  ]
+ },
+ "rail": [],
+ "related": [
+  "ankle-sprain-grades",
+  "sprained-or-broken-ankle",
+  "swollen-feet-and-ankles",
+  "broken-foot-recovery-time"
+ ],
+ "faqs": [
+  {
+   "q": "How long should I stay off a sprained ankle?",
+   "a": "Usually only for the first 2 to 3 days. After that, walk as much as pain allows, with a brace if it is a moderate sprain. Long rest slows recovery. A severe sprain may need a boot for up to 10 days or a cast for 2 to 3 weeks."
+  },
+  {
+   "q": "Should I walk on a sprained ankle?",
+   "a": "Yes, if you can do it without much pain and a break has been ruled out or seems unlikely. Early walking in a brace shortens recovery (American Family Physician). Do not push through a strong limp, and get an X-ray if you cannot take 4 steps."
+  },
+  {
+   "q": "When can I run after an ankle sprain?",
+   "a": "The NHS advises up to 8 weeks before hard exercise such as running. Some people with mild sprains start sooner. Useful signs are no swelling, no limp, steady one-leg balance and close to even strength. FootCareMD uses about 80% of the other side before cutting sports."
+  },
+  {
+   "q": "Why does my ankle still hurt 6 weeks after a sprain?",
+   "a": "Some sprains are simply slow, but another injury may be hiding. The Merck Manual says sprains that hurt after 6 weeks may need an MRI to look for a small talus break or a high ankle sprain. Book a visit."
+  },
+  {
+   "q": "Is heat or ice better for a sprained ankle?",
+   "a": "Ice, at first. The NHS says to avoid heat, such as hot baths and heat packs, for the first couple of days because it can add to swelling. Use wrapped ice for up to 20 minutes at a time."
+  },
+  {
+   "q": "How long should I wear an ankle brace after a sprain?",
+   "a": "American Family Physician advises support during weight-bearing for about 4 weeks. For high-risk sports, wearing a brace or tape for up to 12 months lowers the risk of another sprain. A physical therapist can tell you when you can stop."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Family Physician, 2025: Ankle Sprain, patient information",
+   "url": "https://www.aafp.org/afp/2025/1200/patient-information-ankle-sprain"
+  },
+  {
+   "title": "American Family Physician, 2025: Acute Ankle Sprains",
+   "url": "https://www.aafp.org/pubs/afp/issues/2025/1200/acute-ankle-sprains.html"
+  },
+  {
+   "title": "American Family Physician, 2012: Update on Acute Ankle Sprains",
+   "url": "https://www.aafp.org/pubs/afp/issues/2012/0615/p1170.html"
+  },
+  {
+   "title": "American Family Physician, 2006: Acute Ankle Sprain, An Update",
+   "url": "https://www.aafp.org/pubs/afp/issues/2006/1115/p1714.html"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Ankle Sprain",
+   "url": "https://www.footcaremd.org/conditions-treatments/ankle/ankle-sprain"
+  },
+  {
+   "title": "FootCareMD (AOFAS): How to Care for a Sprained Ankle",
+   "url": "https://www.footcaremd.org/resources/how-to-help/how-to-care-for-a-sprained-ankle"
+  },
+  {
+   "title": "FootCareMD (AOFAS): How to Strengthen Your Ankle After a Sprain",
+   "url": "https://www.footcaremd.org/resources/how-to-help/how-to-strengthen-your-ankle-after-a-sprain"
+  },
+  {
+   "title": "FootCareMD (AOFAS): High Ankle Sprain",
+   "url": "https://www.footcaremd.org/conditions-treatments/ankle/high-ankle-sprain"
+  },
+  {
+   "title": "HSS: Types of Ankle Sprains and their Treatments",
+   "url": "https://www.hss.edu/health-library/conditions-and-treatments/ankle-sprain-types-treatments"
+  },
+  {
+   "title": "HSS: High Ankle Sprain",
+   "url": "https://www.hss.edu/health-library/conditions-and-treatments/high-ankle-sprain"
+  },
+  {
+   "title": "Harvard Health: Recovering from an ankle sprain",
+   "url": "https://health.harvard.edu/pain/recovering-from-an-ankle-sprain"
+  },
+  {
+   "title": "MedlinePlus: Ankle sprain, aftercare",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000574.htm"
+  },
+  {
+   "title": "NHS: Sprains and strains",
+   "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+  },
+  {
+   "title": "NHS: DVT (deep vein thrombosis)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  },
+  {
+   "title": "Merck Manual Professional Version: Ankle Sprains",
+   "url": "https://www.merckmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/ankle-sprains"
+  }
+ ],
+ "about": "This page summarizes published guidance from American Family Physician, FootCareMD, HSS, Harvard Health, MedlinePlus, the Merck Manual and the NHS. The planner was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/foot-injuries.webp",
+ "rail_default": "tools"
+}

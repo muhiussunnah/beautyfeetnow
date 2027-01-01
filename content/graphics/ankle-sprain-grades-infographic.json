@@ -1,0 +1,28 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ankle-sprain-grades-infographic.webp",
+ "slug": "ankle-sprain-grades",
+ "kicker": "Ankle sprain",
+ "title": "Ankle sprain grades and healing time",
+ "subtitle": "How long each grade takes, how a high sprain differs, and what a doctor checks.",
+ "hero": {"value": "3", "label": "grades: stretched, partly torn, fully torn", "note": "American Family Physician, Harvard Health"},
+ "sections": [
+  {"type": "table", "title": "Recovery time by source", "icon": "clock",
+   "columns": ["Source", "Grade 1", "Grade 2", "Grade 3"],
+   "rows": [["AFP 2025", "1 to 2 weeks", "2 to 4 weeks", "6 to 8 weeks"], ["Harvard Health", "1 to 3 weeks", "3 to 6 weeks", "Up to several months"], ["FootCareMD", "1 to 2 weeks", "3 to 6 weeks", "Several months"]],
+   "note": "AFP is American Family Physician."},
+  {"type": "compare", "title": "Low sprain or high sprain?", "icon": "layers",
+   "left": {"title": "Low sprain", "icon": "info", "points": ["Hurts below the outer ankle bone", "Foot rolled inward", "Swelling grows with the grade"]},
+   "right": {"title": "High sprain", "icon": "alert", "points": ["Hurts above the ankle joint", "Foot turned outward", "Often little swelling"]},
+   "note": "FootCareMD, HSS."},
+  {"type": "steps", "title": "What the doctor checks", "icon": "eye",
+   "items": [
+    {"title": "Bones and 4 steps", "text": "To decide if you need an X-ray.", "icon": "alert"},
+    {"title": "Drawer and tilt tests", "text": "To feel how loose the outer ligaments are.", "icon": "shield"},
+    {"title": "Squeeze test", "text": "To look for a high ankle sprain.", "icon": "layers"},
+    {"title": "Second look", "text": "An exam on day 4 to 7 is more accurate.", "icon": "clock"}],
+   "note": "American Family Physician 2012 and 2025."},
+  {"type": "fact", "title": "Do not wait if", "text": "you cannot take 4 steps, the ankle bone is sore, the ankle is crooked, or the foot is numb, cold, blue or pale.", "icon": "alert", "tone": "red"}
+ ],
+ "sources": ["American Family Physician", "Harvard Health", "FootCareMD (AOFAS)", "HSS", "NHS"]
+}

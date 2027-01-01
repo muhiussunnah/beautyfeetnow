@@ -164,3 +164,7 @@ Use `#00866A` for one series, plus `#D2691E` for a second. Save the spec in `con
 
 - `"rail_default": "tools"`: the sidebar lists our other live tools in place of the default top-rated products. Use it on every medical topic where a default product would be wrong (clots, diabetes, infection, fractures).
 - `"labeled"`: options for `site_build/labeled_map.py`, which draws a labeled picture from a hotmap's own data: `title`, `subtitle`, `caption`, `skip` (view names to leave out), `wide` (one view per row), `color_by` (chip tags that color the areas).
+
+## Red flags in a checker
+
+Warning chips (`stops` with a `label`) are drawn before the first question. While a red stop is on, results of level `ok` are hidden and the others fade, except level `stop`. Give a result that must stay readable beside a warning the level `caution` or `stop`. Run `python -I -X utf8 site_build/checker_sim.py <slug>` after every change of points.

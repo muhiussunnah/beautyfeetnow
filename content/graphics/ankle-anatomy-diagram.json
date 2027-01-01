@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ankle-anatomy-diagram.webp",
+  "slug": "ankle-anatomy", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Ankle anatomy",
+  "title": "Two joints, two jobs: ankle joint vs subtalar joint",
+  "subtitle": "People call both of them \"the ankle\", but they move the foot in different directions",
+  "blocks": [
+    {"type": "table",
+     "columns": ["", "Ankle joint", "Subtalar joint"],
+     "rows": [
+       ["Other name", "Talocrural joint", "Talocalcaneal joint"],
+       ["Bones", "Tibia, fibula and talus", "Talus and heel bone (calcaneus)"],
+       ["Moves the foot", "Up and down, like a hinge", "In and out (a side tilt)"],
+       ["You use it to", "Push off and climb stairs", "Keep steady on uneven ground"],
+       ["Main support", "Ligaments on both sides", "Ligament between the two bones"]
+     ]},
+    {"type": "callout", "tone": "teal", "label": "Why sprains happen:", "text": "The ankle joint is less stable when the toes point down."}
+  ],
+  "source": "OpenStax Anatomy and Physiology 2e, TeachMeAnatomy, Cleveland Clinic"
+}

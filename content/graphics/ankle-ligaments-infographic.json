@@ -1,0 +1,24 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ankle-ligaments-infographic.webp",
+ "slug": "ankle-ligaments",
+ "kicker": "Ankle ligaments",
+ "title": "The ligaments of the ankle",
+ "subtitle": "What each set joins, how often it is sprained, and two names that people mix up.",
+ "hero": {"value": "12", "label": "named ligaments: 3 on the outside, 4 on the inside and 5 above the joint", "note": "Cleveland Clinic. Other sources count fewer."},
+ "sections": [
+  {"type": "table", "title": "What each ligament joins", "icon": "layers",
+   "columns": ["Ligament", "From", "To"],
+   "rows": [["ATFL", "Fibula", "Talus, at the front"], ["CFL", "Fibula", "Heel bone"], ["PTFL", "Fibula", "Talus, at the back"], ["Deltoid", "Tibia", "Talus, heel, navicular"], ["Syndesmosis", "Tibia", "Fibula"]],
+   "note": "Cleveland Clinic, FootCareMD."},
+  {"type": "bars", "title": "Share of ankle sprains", "icon": "percent", "unit": "%", "max": 20,
+   "items": [{"label": "Deltoid, inner side", "value": 15, "text": "15%", "tone": "blue"}, {"label": "High sprain (HSS)", "value": 14, "text": "14%", "tone": "cyan"}, {"label": "High sprain (AFP), up to", "value": 10, "text": "10%", "tone": "cyan"}],
+   "note": "Most of the rest are on the outer side. Cleveland Clinic, HSS, American Family Physician (AFP)."},
+  {"type": "compare", "title": "Two names that look alike", "icon": "info",
+   "left": {"title": "ATFL", "icon": "check", "points": ["Fibula to talus", "In front of the outer ankle bone", "The common sprain"]},
+   "right": {"title": "AITFL", "icon": "alert", "points": ["Tibia to fibula", "Just above the joint", "Part of a high ankle sprain"]},
+   "note": "FootCareMD, Golanó 2010."},
+  {"type": "fact", "title": "Get an X-ray first if", "text": "you cannot take 4 steps, or the ankle bone itself is sore at the back edge or tip. A crooked, numb, cold or blue foot is an emergency.", "icon": "alert", "tone": "red"}
+ ],
+ "sources": ["Cleveland Clinic", "FootCareMD (AOFAS)", "HSS", "American Family Physician", "Merck Manual", "NHS"]
+}

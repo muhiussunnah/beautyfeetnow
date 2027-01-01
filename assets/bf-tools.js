@@ -13,9 +13,9 @@
   function flags(root) {
     var notes = all(root, '.bf-t-stop[data-stop]'), chips = all(root, '.bf-t-flag'), extra = [];
     function draw() {
-      var ids = chips.filter(on).map(function (c) { return c.dataset.stop; }).concat(extra), hard = false;
+      var tapped = chips.filter(on).map(function (c) { return c.dataset.stop; }), ids = tapped.concat(extra), hard = false;
       notes.forEach(function (n) {
-        var s = ids.indexOf(n.dataset.stop) > -1; n.hidden = !s;
+        var s = (n.dataset.chip ? tapped : ids).indexOf(n.dataset.stop) > -1; n.hidden = !s;
         if (s && n.classList.contains('bf-t-stop') && !n.classList.contains('bf-t-caution')) hard = true;
       });
       root.classList.toggle('stop', hard);

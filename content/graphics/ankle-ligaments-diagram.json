@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ankle-ligaments-diagram.webp",
+  "slug": "ankle-ligaments", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Ankle ligaments",
+  "title": "Match your sore spot to the ankle ligament",
+  "subtitle": "Where it hurts and how the foot moved point to the likely part",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Sore spot", "How the foot moved", "Likely part"],
+     "rows": [
+       ["In front of the outer ankle bone", "Rolled in, toes pointing down", "ATFL"],
+       ["Below the outer ankle bone", "Rolled in, foot level", "CFL, often with the ATFL"],
+       ["Inner side, below the bone", "Tipped outward", "Deltoid"],
+       ["Front, above the joint", "Turned outward, leg twisted", "Syndesmosis (high sprain)"],
+       ["Behind the outer ankle bone", "Often no clear injury", "Peroneal tendons"]
+     ]},
+    {"type": "callout", "tone": "bad", "label": "Sore on the bone itself?", "text": "Get an X-ray before you think about ligaments."}
+  ],
+  "source": "FootCareMD, Cleveland Clinic, Golanó 2010, Orthobullets, Merck Manual"
+}

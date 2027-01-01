@@ -1,0 +1,27 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ankle-sprain-recovery-time-infographic.webp",
+ "slug": "ankle-sprain-recovery-time",
+ "kicker": "Ankle sprain",
+ "title": "Ankle sprain recovery, stage by stage",
+ "subtitle": "What to do in each stage, how much exercise to start with, and when a slow ankle needs a visit.",
+ "hero": {"value": "2-6", "label": "weeks is how long most ankle sprains take to settle", "note": "American Family Physician, 2012"},
+ "sections": [
+  {"type": "steps", "title": "Four stages", "icon": "clock",
+   "items": [
+    {"title": "First 3 days: calm it", "text": "Wrapped ice, a wrap, a brace, and raise it above the heart.", "icon": "thermo"},
+    {"title": "Days 3 to 7: move it", "text": "Circles, alphabet, towel stretch. More weight in a brace.", "icon": "check"},
+    {"title": "Weeks 1 to 2: strengthen it", "text": "Bands, heel raises and one-leg balance.", "icon": "shield"},
+    {"title": "Weeks 2 to 6: trust it", "text": "Hops, side steps and light sport drills.", "icon": "spark"}],
+   "note": "For mild and moderate sprains. American Family Physician, 2025."},
+  {"type": "table", "title": "Starter exercise amounts", "icon": "tool",
+   "columns": ["Exercise", "How much"],
+   "rows": [["Ankle pumps", "2 sets of 15"], ["Alphabet in the air", "2 rounds"], ["Towel stretch", "30 seconds, 3 to 5 times"], ["Heel raises", "3 sets of 10"], ["One-leg balance", "30 seconds, 3 times"]],
+   "note": "Stop if pain climbs. American Family Physician, 2025."},
+  {"type": "stats", "title": "Why rehab matters", "icon": "percent",
+   "items": [{"value": "10-40%", "label": "of sprains leave lasting symptoms (HSS)"}, {"value": "6 mo", "label": "still unstable by then is called chronic (AFP)"}],
+   "note": "AFP is American Family Physician."},
+  {"type": "fact", "title": "When to get it checked", "text": "Today if you cannot take 4 steps or the bone is sore. After 5 to 7 days if it does not feel any better. After 6 weeks if it still hurts.", "icon": "alert", "tone": "red"}
+ ],
+ "sources": ["American Family Physician", "HSS", "MedlinePlus", "Merck Manual"]
+}

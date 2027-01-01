@@ -2199,5 +2199,60 @@
     "archetype": "tool",
     "scheduled_publish_utc": "2027-01-24T20:41:38Z",
     "status": "scheduled"
+  },
+  {
+    "id": 186,
+    "keyword": "ankle anatomy",
+    "title": "Ankle Anatomy: Tap the Bones, Ligaments and Tendons",
+    "slug": "ankle-anatomy",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Interactive map for the foot-anatomy cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-11T11:09:53Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 187,
+    "keyword": "ankle sprain versus broken",
+    "title": "Sprained or Broken Ankle? Check the Ottawa Ankle Rules",
+    "slug": "sprained-or-broken-ankle",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the foot-injuries cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-11T21:31:49Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 188,
+    "keyword": "grades of ankle sprain",
+    "title": "Ankle Sprain Grades 1, 2 and 3: Check Your Signs",
+    "slug": "ankle-sprain-grades",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the foot-injuries cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-12T12:30:22Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 189,
+    "keyword": "how long does it take ankle sprain to heal",
+    "title": "Ankle Sprain Recovery Time: Day-by-Day Planner by Grade",
+    "slug": "ankle-sprain-recovery-time",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Date planner for the foot-injuries cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-13T20:12:41Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 190,
+    "keyword": "lateral ankle ligaments",
+    "title": "Ankle Ligaments: Which One Did You Sprain?",
+    "slug": "ankle-ligaments",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the foot-injuries cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-15T15:53:22Z",
+    "status": "scheduled"
   }
 ]

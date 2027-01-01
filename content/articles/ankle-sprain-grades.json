@@ -1,0 +1,481 @@
+{
+ "slug": "ankle-sprain-grades",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Ankle Sprain Grades 1, 2 and 3: Check Your Signs",
+ "card_title": "Ankle Sprain Grades 1, 2 and 3: Check Your Signs",
+ "meta_description": "Grades of ankle sprain explained: answer 7 questions in our checker to see if your signs fit grade 1, 2, 3 or a high ankle sprain, and how long each takes.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-injuries",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "grades",
+ "date_published": "2027-01-12T12:30:22+00:00",
+ "date_modified": "2027-01-12T12:30:22+00:00",
+ "answer": "<p><strong>Ankle sprains have three grades: 1 is a stretched ligament, 2 a partial tear and 3 a full tear. Walking is a quick clue: normal in grade 1, a limp in grade 2, often impossible in grade 3.</strong> Our checker compares your signs with published grade tables. Swelling can hide the true grade at first. If you cannot take 4 steps or the bone itself is sore, get an X-ray before you think about grades.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Grade 1 is a stretch, grade 2 is a partial tear and grade 3 is a complete tear of a ligament.</li><li>Recovery runs from about 1 to 2 weeks for grade 1 to 6 to 8 weeks or longer for grade 3.</li><li>A high ankle sprain hurts above the ankle and can look mild, yet it often takes longer to heal.</li><li>An exam 4 to 7 days after the injury judges the grade better than one on the first day.</li><li>A grade 3 sprain and a broken ankle can look the same, so not being able to walk means an X-ray.</li></ul>",
+ "tools": {
+  "grades": {
+   "type": "checker",
+   "heading": "Ankle sprain grade checker",
+   "lead": "Answer 7 short questions about warning signs, walking, swelling, bruising and looseness. The checker shows which published grade your signs fit, or whether they point to a high ankle sprain.",
+   "top": 1,
+   "min": 7,
+   "result_label": "Your signs fit this pattern",
+   "made_from": "the grade tables of American Family Physician and Harvard Health, the walking grades of HSS and the high ankle sprain pages of FootCareMD and HSS",
+   "questions": [
+    {
+     "id": "first",
+     "q": "Before anything else, is any of this true?",
+     "help": "The first two are emergencies. If one of them fits, stop here and call 911 or go to the emergency room now.",
+     "multi": true,
+     "options": [
+      {
+       "id": "emerg",
+       "label": "It looks crooked, bone shows, or I heard a crack",
+       "points": {
+        "er": 10000,
+        "g1": -500
+       },
+       "stop": "emerg"
+      },
+      {
+       "id": "cold",
+       "label": "The foot is numb, tingling, cold, blue, gray or pale",
+       "points": {
+        "er": 10000,
+        "g1": -500
+       },
+       "stop": "cold"
+      },
+      {
+       "id": "calf",
+       "label": "My calf is swollen and painful",
+       "points": {
+        "exam": 500,
+        "g1": -500
+       },
+       "stop": "calf"
+      },
+      {
+       "id": "dm",
+       "label": "I have diabetes, numb feet or poor circulation",
+       "points": {
+        "exam": 500,
+        "g1": -500
+       },
+       "stop": "dm"
+      },
+      {
+       "id": "child",
+       "label": "It is a child",
+       "points": {
+        "exam": 500,
+        "g1": -500
+       },
+       "stop": "child"
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {
+        "g1": 0
+       }
+      }
+     ]
+    },
+    {
+     "id": "walk",
+     "q": "How well can you walk on it now?",
+     "options": [
+      {
+       "id": "ok",
+       "label": "Normally, or almost",
+       "points": {
+        "g1": 4
+       }
+      },
+      {
+       "id": "limp",
+       "label": "I can walk, but it hurts and I limp",
+       "points": {
+        "g2": 6,
+        "g1": -2
+       }
+      },
+      {
+       "id": "no",
+       "label": "I cannot take 4 steps on it",
+       "points": {
+        "g3": 12,
+        "g1": -100,
+        "g2": -100
+       },
+       "stop": "walk"
+      }
+     ]
+    },
+    {
+     "id": "swell",
+     "q": "How swollen is it?",
+     "options": [
+      {
+       "id": "small",
+       "label": "A little, or not at all",
+       "points": {
+        "g1": 2
+       }
+      },
+      {
+       "id": "mid",
+       "label": "Clearly puffy on one side",
+       "points": {
+        "g2": 2
+       }
+      },
+      {
+       "id": "big",
+       "label": "Very swollen, the ankle bone has lost its outline",
+       "points": {
+        "g2": 2,
+        "g3": 2,
+        "g1": -8
+       }
+      }
+     ]
+    },
+    {
+     "id": "bruise",
+     "q": "How much bruising do you see?",
+     "help": "Bruising can take several days to show.",
+     "options": [
+      {
+       "id": "none",
+       "label": "None",
+       "points": {
+        "g1": 2
+       }
+      },
+      {
+       "id": "some",
+       "label": "Some, near the sore spot",
+       "points": {
+        "g2": 2
+       }
+      },
+      {
+       "id": "lots",
+       "label": "A lot, spreading into the foot",
+       "points": {
+        "g2": 2,
+        "g3": 2,
+        "g1": -8
+       }
+      },
+      {
+       "id": "early",
+       "label": "It happened today, so it is too early to tell",
+       "points": {
+        "g1": 0
+       }
+      }
+     ]
+    },
+    {
+     "id": "loose",
+     "q": "Does the ankle feel loose when you stand on it?",
+     "options": [
+      {
+       "id": "no",
+       "label": "No, it feels steady",
+       "points": {
+        "g1": 2
+       }
+      },
+      {
+       "id": "bit",
+       "label": "A bit wobbly",
+       "points": {
+        "g2": 2
+       }
+      },
+      {
+       "id": "yes",
+       "label": "It gives way",
+       "points": {
+        "g3": 6,
+        "g1": -6
+       }
+      },
+      {
+       "id": "unsure",
+       "label": "I have not stood on it enough to tell",
+       "points": {
+        "g2": 0
+       }
+      }
+     ]
+    },
+    {
+     "id": "where",
+     "q": "Where does it hurt most?",
+     "options": [
+      {
+       "id": "outer",
+       "label": "In the soft area below or in front of the outer ankle bone",
+       "points": {
+        "g1": 1,
+        "g2": 1,
+        "g3": 1
+       }
+      },
+      {
+       "id": "inner",
+       "label": "On the inner side, below the ankle bone",
+       "points": {
+        "g2": 1,
+        "g3": 1
+       }
+      },
+      {
+       "id": "above",
+       "label": "At the front, just above the ankle, between the two leg bones",
+       "points": {
+        "high": 40
+       }
+      },
+      {
+       "id": "bone",
+       "label": "On the ankle bone itself, or on the bump on the outer edge of the foot",
+       "points": {
+        "xray": 40
+       },
+       "stop": "bone"
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "q": "What did your foot do?",
+     "options": [
+      {
+       "id": "in",
+       "label": "It rolled inward",
+       "points": {
+        "g1": 1,
+        "g2": 1,
+        "g3": 1
+       }
+      },
+      {
+       "id": "out",
+       "label": "It was turned outward while my leg twisted",
+       "points": {
+        "high": 3
+       }
+      },
+      {
+       "id": "unsure",
+       "label": "I am not sure",
+       "points": {
+        "g1": 0
+       }
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "er",
+     "title": "Emergency sign: go to the emergency room now",
+     "level": "stop",
+     "html": "<p>You picked an emergency sign in question 1. That comes before any grade, whatever your other answers are. Call 911 or have someone drive you to the emergency room now.</p>"
+    },
+    {
+     "id": "exam",
+     "title": "No grade here: see a clinician first",
+     "level": "caution",
+     "html": "<p>Something you picked in question 1 needs a clinician before anyone talks about grades. Read the note above for how soon to go, and do not judge the injury by how mild it feels.</p>"
+    },
+    {
+     "id": "g1",
+     "title": "Closest match: grade 1 (mild) sprain",
+     "level": "caution",
+     "html": "<p><strong>What it means:</strong> the ligament is stretched or has tiny tears. Pain and swelling are small, there is usually no bruising, and the ankle stays steady.</p><p><strong>How long sources say it takes:</strong> 1 to 2 weeks (American Family Physician), or 1 to 3 weeks (Harvard Health).</p><p><strong>Next step:</strong> protect it, rest it, ice it, wrap it and raise it. See a doctor if it is no better after 5 to 7 days (MedlinePlus), or sooner if you cannot walk on it.</p>"
+    },
+    {
+     "id": "g2",
+     "title": "Closest match: grade 2 (moderate) sprain",
+     "level": "caution",
+     "html": "<p><strong>What it means:</strong> the ligament is partly torn. Expect clear swelling, often a bruise, a limp, and some looseness.</p><p><strong>How long sources say it takes:</strong> 2 to 4 weeks (American Family Physician), or 3 to 6 weeks (FootCareMD and Harvard Health).</p><p><strong>Next step:</strong> see a doctor or a physical therapist, and ask which brace to wear. Any tender ankle bone means an X-ray first.</p>"
+    },
+    {
+     "id": "g3",
+     "title": "Closest match: grade 3 (severe) sprain",
+     "level": "caution",
+     "html": "<p><strong>What it means:</strong> the ligament may be fully torn. Expect heavy swelling and bruising, an ankle that gives way, and trouble putting weight on it. A broken ankle can look just the same.</p><p><strong>How long sources say it takes:</strong> 6 to 8 weeks (American Family Physician and HSS), or several months (FootCareMD and Harvard Health).</p><p><strong>Next step:</strong> get it examined today and ask about an X-ray. Keep weight off it until then.</p>"
+    },
+    {
+     "id": "xray",
+     "title": "No grade yet: the sore bone comes first",
+     "level": "caution",
+     "html": "<p><strong>Why there is no grade:</strong> a sore bone can mean a fracture, even when you can walk and the swelling is small. The Merck Manual says tenderness that is greater over bone than over ligament suggests a break.</p><p><strong>Next step:</strong> have it checked today and ask about an X-ray. If the bone is fine, come back and answer the questions again.</p>"
+    },
+    {
+     "id": "high",
+     "title": "Possible high ankle sprain: have it examined",
+     "level": "caution",
+     "html": "<p><strong>What it means:</strong> the ligaments that hold the two leg bones together, just above the ankle, may be hurt. It often looks mild, with little swelling or bruising (HSS). Some people can still walk on it.</p><p><strong>How long sources say it takes:</strong> 8 to 12 weeks on average (American Family Physician), or 6 to 8 weeks to get back to normal activity and in some cases a year or longer (FootCareMD).</p><p><strong>Next step:</strong> see a doctor within a day or two, or today if you cannot walk on it. FootCareMD says X-rays that include the whole leg are standard, because the fibula can break higher up, near the knee.</p>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "emerg",
+     "title": "Go to the emergency room now",
+     "html": "<p>A changed shape, bone through the skin or a crack at the moment of injury can mean a broken bone (NHS). Call 911 or have someone drive you. Do not walk on it, and do not use a grade to judge it.</p>"
+    },
+    {
+     "id": "cold",
+     "title": "This is an emergency",
+     "html": "<p>Numbness, tingling, or cold, blue, gray or pale skin after an injury needs emergency care now (NHS). Call 911 or go to the emergency room.</p>"
+    },
+    {
+     "id": "calf",
+     "title": "One swollen, painful calf can be a blood clot",
+     "html": "<p>Throbbing pain and swelling in one leg can be a deep vein thrombosis. Get medical help the same day. Call 911 if you also have chest pain or feel short of breath (NHS).</p>"
+    },
+    {
+     "id": "dm",
+     "title": "Have a clinician check it first",
+     "html": "<p>American Family Physician lists diabetes as a reason for an urgent check after an ankle injury. Reduced feeling can also hide a break. Call your doctor today, even if it does not hurt much.</p>"
+    },
+    {
+     "id": "child",
+     "level": "caution",
+     "title": "Call the pediatrician",
+     "html": "<p>These grades come from guidance on adults and athletes. For a child with a swollen ankle or a limp, call the pediatrician or go to urgent care.</p>"
+    },
+    {
+     "id": "walk",
+     "title": "Not being able to take 4 steps needs a check today",
+     "html": "<p>It can mean a grade 3 sprain or a broken ankle, and only an X-ray can tell them apart. Keep weight off it and go to an urgent care clinic or an emergency room. Our {{link:sprained-or-broken-ankle|sprained or broken ankle checker}} explains the X-ray rule.</p>"
+    },
+    {
+     "id": "bone",
+     "title": "A sore bone means X-ray first, grade later",
+     "html": "<p>Tenderness on the back edge or tip of an ankle bone, or on the bump on the outer edge of the foot, is a published sign that an X-ray is needed (Ottawa rules, Merck Manual). Have it checked today.</p>"
+    }
+   ],
+   "note": "<p>The points behind each answer are our own matching weights, not a medical score. American Family Physician calls early grading \"somewhat subjective\" even in the hands of a doctor. Treat the result as a starting point for a visit, not as a verdict.</p>"
+  }
+ },
+ "body": "<h2>What are the grades of ankle sprain?</h2>\n<p>The grades of ankle sprain are 1 (mild), 2 (moderate) and 3 (severe), and they describe how badly a ligament is torn. Some clinics say \"levels\" or \"degrees\". They mean the same thing.</p>\n<ul>\n<li><strong>Grade 1:</strong> the ligament is overstretched. Harvard Health describes no tearing, while American Family Physician's patient page allows for tiny tears.</li>\n<li><strong>Grade 2:</strong> the ligament is partly torn.</li>\n<li><strong>Grade 3:</strong> the ligament is torn all the way through.</li>\n</ul>\n<p>The grade is not the same as the type. The type says which ligaments are hurt: the outer side, the inner side, or the ones above the joint. See {{link:ankle-ligaments|which ankle ligament you sprained}} for that part.</p>\n\n<h2>How can you tell a grade 1, 2 or 3 ankle sprain apart?</h2>\n<p>You can tell the grades apart by four signs: how well you walk, how much it swells, how much it bruises and whether the joint feels loose. No single sign settles it.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Sign</th><th scope=\"col\">Grade 1</th><th scope=\"col\">Grade 2</th><th scope=\"col\">Grade 3</th></tr></thead><tbody><tr><td>Ligament</td><td>Stretched</td><td>Partly torn</td><td>Fully torn</td></tr><tr><td>Pain and swelling</td><td>Minimal</td><td>Moderate</td><td>Severe</td></tr><tr><td>Bruising</td><td>Usually not</td><td>Common</td><td>Yes</td></tr><tr><td>Trouble bearing weight</td><td>None</td><td>Usual</td><td>Almost always</td></tr><tr><td>Walking (HSS)</td><td>Full weight, can walk</td><td>Clear limp</td><td>Unable to walk</td></tr><tr><td>Looseness (Harvard Health)</td><td>None</td><td>Mild to moderate</td><td>Considerable</td></tr></tbody></table></div>\n<p>The first four rows follow the grade table in American Family Physician (2006). Bruising is the slowest sign. MedlinePlus notes that it may take several days to appear.</p>\n\n<h2>What does a level 2 ankle sprain feel like?</h2>\n<p>A level 2 ankle sprain hurts when you stand on it, swells clearly and makes you limp. A bruise is common. The ankle may feel a bit wobbly, because part of the ligament is torn.</p>\n<p>It sits in the gray zone. Many people can walk on it, so they skip the visit. A check is still worth it, because the joint needs support while the fibers mend. American Family Physician's patient page advises tape or a brace for a moderate sprain.</p>\n\n<h2>What does a level 3 ankle sprain feel like?</h2>\n<p>A level 3 ankle sprain usually means severe pain, heavy swelling and bruising, and an ankle that will not hold you. Harvard Health lists \"considerable instability\" and being unable to bear weight.</p>\n<p>A break can look the same from the outside. That is why not being able to take 4 steps calls for an X-ray, whatever grade you suspect. Our {{link:sprained-or-broken-ankle|sprained or broken ankle checker}} covers the published rule. Surgery is not the usual answer. HSS reports that studies found no difference in outcome between surgery and non-surgical care for grade 3 sprains.</p>\n\n<h2>What is the difference between a high and a low ankle sprain?</h2>\n<p>A low ankle sprain hurts the ligaments around the ankle bones, and a high ankle sprain hurts the ligaments that join the two leg bones just above the joint. Grades 1 to 3 in our table describe low sprains.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Low ankle sprain</th><th scope=\"col\">High ankle sprain</th></tr></thead><tbody><tr><td>Where it hurts</td><td>Below or in front of the outer ankle bone</td><td>Above the ankle, between the two leg bones</td></tr><tr><td>Usual cause</td><td>Foot rolls inward</td><td>Foot turns outward while the leg twists (FootCareMD)</td></tr><tr><td>Swelling and bruising</td><td>Grows with the grade</td><td>Often small (HSS)</td></tr><tr><td>What makes it worse</td><td>Turning the foot in</td><td>Stairs, or bending the foot up (FootCareMD)</td></tr><tr><td>Share of ankle sprains</td><td>Most of them</td><td>Up to 10% in some groups (American Family Physician), about 14% (HSS)</td></tr></tbody></table></div>\n\n<h2>How long does each grade of ankle sprain take to heal?</h2>\n<p>A grade 1 sprain takes about 1 to 3 weeks, a grade 2 about 2 to 6 weeks, and a grade 3 about 6 to 8 weeks or up to several months. Sources differ, so we show them side by side.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Source</th><th scope=\"col\">Grade 1</th><th scope=\"col\">Grade 2</th><th scope=\"col\">Grade 3</th></tr></thead><tbody><tr><td>American Family Physician, patient page (2025)</td><td>1 to 2 weeks</td><td>2 to 4 weeks</td><td>6 to 8 weeks</td></tr><tr><td>Harvard Health</td><td>1 to 3 weeks</td><td>3 to 6 weeks</td><td>Up to several months</td></tr><tr><td>FootCareMD (AOFAS)</td><td>1 to 2 weeks</td><td>3 to 6 weeks</td><td>Several months</td></tr><tr><td>HSS</td><td>1 to 2 weeks</td><td>Not stated</td><td>6 to 8 weeks</td></tr></tbody></table></div>\n<p>To turn a range into dates, put your injury day into our planner for {{link:ankle-sprain-recovery-time|ankle sprain recovery time}}.</p>\n\n<h2>How does a doctor grade an ankle sprain?</h2>\n<p>A doctor grades an ankle sprain by pressing, moving and comparing it with your other ankle, often twice. Pain and swelling get in the way at first.</p>\n<ol>\n<li><strong>Rule out a break.</strong> The doctor presses set bony points and asks you to take 4 steps.</li>\n<li><strong>Press the ligaments.</strong> This shows which one hurts.</li>\n<li><strong>Anterior drawer test.</strong> The foot is drawn forward to check the front outer ligament.</li>\n<li><strong>Talar tilt test.</strong> The heel is tilted inward to check the second outer ligament.</li>\n<li><strong>Squeeze test.</strong> Squeezing the lower leg hurts near the ankle if the sprain is a high one.</li>\n<li><strong>Look again later.</strong> American Family Physician (2025) says an exam 4 to 7 days after the injury is more accurate.</li>\n</ol>\n<p>Leave the drawer and tilt tests to a clinician. Pain and swelling make them hard to read early on, even for a doctor (American Family Physician, 2012).</p>\n<h3>How we built this checker</h3>\n<p>We took the signs from the American Family Physician and Harvard Health grade tables and the HSS walking grades. Pain above the joint always leads to the high sprain result, and a sore bone always leads to an X-ray note instead of a grade. If you cannot take 4 steps, the checker never calls the sprain mild. A warning sign in question 1 replaces the grade. We set the points ourselves, and nobody has measured how well they match a doctor's exam.</p>\n\n<h2>When should you see a doctor for an ankle sprain?</h2>\n<p>See a doctor the same day if you cannot put weight on the ankle, if the bone itself is sore, or if you have diabetes or poor feeling in your feet.</p>\n<ul>\n<li><strong>Emergency room now:</strong> crooked shape, bone showing, a crack at the time of injury, or a numb, cold, blue or pale foot (NHS).</li>\n<li><strong>Within a day or two:</strong> grade 2 signs, or pain above the ankle.</li>\n<li><strong>After 5 to 7 days:</strong> any sprain that is not improving (MedlinePlus).</li>\n<li><strong>At 4 to 6 weeks:</strong> American Family Physician (2012) advises a recheck of significant sprains for looseness.</li>\n</ul>\n<p>One side still puffy weeks later? See {{link:one-swollen-foot|why one foot stays swollen}}.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/ankle-sprain-grades-diagram.webp",
+   "alt": "Table of ankle sprain signs by grade. Grade 1: ligament stretched, minimal swelling, usually no bruising, walks normally, feels steady. Grade 2: partly torn, moderate swelling, bruising common, limps, a bit loose. Grade 3: fully torn, severe swelling, bruised, often cannot walk, very loose.",
+   "caption": "Figure 1: Signs of a grade 1, 2 and 3 ankle sprain. Sources: American Family Physician (2006), HSS, Harvard Health.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/ankle-sprain-grades-infographic.webp",
+   "alt": "Infographic on ankle sprain grades: recovery of 1 to 3 weeks for grade 1, 2 to 6 weeks for grade 2, and 6 to 8 weeks or up to several months for grade 3. Low versus high ankle sprain by pain spot and cause. The steps of a doctor exam. When to get an X-ray.",
+   "caption": "Infographic: ankle sprain grades at a glance. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2890
+  }
+ },
+ "rail": [],
+ "related": [
+  "ankle-sprain-recovery-time",
+  "sprained-or-broken-ankle",
+  "swollen-feet-and-ankles",
+  "pain-on-outside-of-foot"
+ ],
+ "faqs": [
+  {
+   "q": "Can you walk on a grade 2 ankle sprain?",
+   "a": "Often, but with a limp and some pain. HSS uses the limp as the sign of a grade 2 injury. Support the ankle and keep walks short while it hurts. If you cannot take 4 steps, treat it as a possible break and get an X-ray."
+  },
+  {
+   "q": "Is a grade 3 ankle sprain worse than a break?",
+   "a": "It depends on the break. Some sprains take longer to heal than some fractures, and pain can last after either one (HSS). A grade 3 sprain takes 6 to 8 weeks or up to several months. The NHS gives 6 to 8 weeks for most broken ankles."
+  },
+  {
+   "q": "Does bruising mean my ankle sprain is severe?",
+   "a": "Not by itself. Bruising is common in grade 2 and expected in grade 3, but it can take several days to appear. A high ankle sprain can be serious with little bruising. Walking and looseness tell you more."
+  },
+  {
+   "q": "Do grade 3 ankle sprains need surgery?",
+   "a": "Usually not. HSS calls non-surgical care the standard treatment, with similar results in studies of grade 3 sprains. Surgery comes up when an ankle keeps giving way after rehab, or when a high sprain lets the leg bones spread apart."
+  },
+  {
+   "q": "How do I know if it is a high ankle sprain?",
+   "a": "The pain sits above the ankle joint, at the front between the two leg bones. Stairs and bending the foot up make it worse (FootCareMD). Swelling may be small. A doctor can confirm it with a squeeze test, an outward turning test and X-rays."
+  },
+  {
+   "q": "Can a grade 1 sprain turn into a grade 2?",
+   "a": "A new twist on a weak ankle can tear more fibers. The Merck Manual says that even a mild sprain leaves the ankle prone to another injury. Keep it supported, and build up strength and balance before you go back to sport."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Family Physician, 2006: Acute Ankle Sprain, An Update (grade table)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2006/1115/p1714.html"
+  },
+  {
+   "title": "American Family Physician, 2012: Update on Acute Ankle Sprains",
+   "url": "https://www.aafp.org/pubs/afp/issues/2012/0615/p1170.html"
+  },
+  {
+   "title": "American Family Physician, 2025: Acute Ankle Sprains",
+   "url": "https://www.aafp.org/pubs/afp/issues/2025/1200/acute-ankle-sprains.html"
+  },
+  {
+   "title": "American Family Physician, 2025: Ankle Sprain, patient information",
+   "url": "https://www.aafp.org/afp/2025/1200/patient-information-ankle-sprain"
+  },
+  {
+   "title": "Harvard Health: Recovering from an ankle sprain",
+   "url": "https://health.harvard.edu/pain/recovering-from-an-ankle-sprain"
+  },
+  {
+   "title": "HSS: Types of Ankle Sprains and their Treatments",
+   "url": "https://www.hss.edu/health-library/conditions-and-treatments/ankle-sprain-types-treatments"
+  },
+  {
+   "title": "HSS: High Ankle Sprain",
+   "url": "https://www.hss.edu/health-library/conditions-and-treatments/high-ankle-sprain"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Ankle Sprain",
+   "url": "https://www.footcaremd.org/conditions-treatments/ankle/ankle-sprain"
+  },
+  {
+   "title": "FootCareMD (AOFAS): High Ankle Sprain",
+   "url": "https://www.footcaremd.org/conditions-treatments/ankle/high-ankle-sprain"
+  },
+  {
+   "title": "MedlinePlus: Ankle sprain, aftercare",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000574.htm"
+  },
+  {
+   "title": "Merck Manual Professional Version: Ankle Sprains",
+   "url": "https://www.merckmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/ankle-sprains"
+  },
+  {
+   "title": "NHS: Sprains and strains",
+   "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+  },
+  {
+   "title": "NHS: Broken ankle",
+   "url": "https://www.nhs.uk/conditions/broken-ankle/"
+  }
+ ],
+ "about": "This page summarizes published guidance from American Family Physician, Harvard Health, HSS, FootCareMD, MedlinePlus, the Merck Manual and the NHS. The checker was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/foot-injuries.webp",
+ "rail_default": "tools"
+}

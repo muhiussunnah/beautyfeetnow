@@ -1,0 +1,27 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/sprained-or-broken-ankle-infographic.webp",
+ "slug": "sprained-or-broken-ankle",
+ "kicker": "Ankle injury",
+ "title": "Sprained or broken ankle?",
+ "subtitle": "What points each way, how good the published X-ray rule is, and what to do while you wait to be seen.",
+ "hero": {"value": "4", "label": "steps. If you could not take them right after the injury and still cannot, get an X-ray", "note": "Ottawa ankle rules, Merck Manual"},
+ "sections": [
+  {"type": "compare", "title": "Which way do the signs point?", "icon": "info",
+   "left": {"title": "More like a sprain", "icon": "check", "points": ["Sorest over the soft ligament", "You can take some steps", "Ankle is swollen but in line"]},
+   "right": {"title": "More like a break", "icon": "alert", "points": ["Sorest over the bone itself", "You cannot take weight", "Crooked or at an odd angle"]},
+   "note": "Swelling and bruising are common in both. Merck Manual, NHS."},
+  {"type": "bars", "title": "Share of fractures the Ottawa rules caught", "icon": "percent", "unit": "%", "max": 100,
+   "items": [{"label": "2003 review, 27 studies", "value": 97.6, "text": "97.6%", "tone": "blue"}, {"label": "2022 review, adults only", "value": 91, "text": "91%", "tone": "cyan"}],
+   "note": "Checks done by clinicians. Bachmann 2003 (AFP summary), Gomes 2022."},
+  {"type": "steps", "title": "While you wait to be seen", "icon": "clock",
+   "items": [
+    {"title": "Take the weight off", "text": "Do not keep testing it.", "icon": "check"},
+    {"title": "Raise it and ice it", "text": "Wrapped ice, 15 to 20 minutes, every 2 to 3 hours.", "icon": "thermo"},
+    {"title": "Wrap it loosely", "text": "Not if it sits at an odd angle.", "icon": "shield"},
+    {"title": "Do not eat or drink", "text": "In case you need surgery.", "icon": "alert"}],
+   "note": "NHS advice for a suspected broken ankle."},
+  {"type": "fact", "title": "Go to the ER now", "text": "The ankle is at an odd angle, bone shows, there is a bad cut, or the toes are numb, cold, blue or pale.", "icon": "alert", "tone": "red"}
+ ],
+ "sources": ["Merck Manual", "American Family Physician", "Gomes 2022, BMC Musculoskelet Disord", "NHS"]
+}

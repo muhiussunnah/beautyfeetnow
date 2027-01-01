@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/sprained-or-broken-ankle-diagram.webp",
+  "slug": "sprained-or-broken-ankle", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Ottawa ankle rules",
+  "title": "Five signs that an injured ankle needs an X-ray",
+  "subtitle": "There is pain around the ankle bones or midfoot, plus any one of these signs",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Sign", "Where to check", "X-ray of"],
+     "rows": [
+       ["1. Outer ankle bone is tender", "Back edge or tip, lowest 6 cm", "Ankle"],
+       ["2. Inner ankle bone is tender", "Back edge or tip, lowest 6 cm", "Ankle"],
+       ["3. Fifth metatarsal is tender", "Bump on the outer edge of the foot", "Foot"],
+       ["4. Navicular is tender", "Bony point, inner side of the midfoot", "Foot"],
+       ["5. Cannot take 4 steps", "Right after the injury and at the exam", "Painful area"]
+     ]},
+    {"type": "callout", "tone": "bad", "label": "One sign is enough:", "text": "Having none of them makes a break less likely, but a home check cannot rule it out."}
+  ],
+  "source": "Merck Manual, MDCalc, American Family Physician"
+}

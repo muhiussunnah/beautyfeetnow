@@ -20,7 +20,7 @@ import subprocess
 import tempfile
 
 esc = lambda s: html_lib.escape(str(s), quote=True)
-JS_VERSION = '3'
+JS_VERSION = '4'
 LEVELS = ('ok', 'caution', 'stop')
 
 
@@ -37,18 +37,23 @@ def _uniq(items, slug, what):
     return set(ids)
 
 
-def _stops(t, slug):
-    """Health flags the reader can tick. Returns (chips html, notes html)."""
+def _stops(t, slug, split=False):
+    """Health flags the reader can tick. Returns one html string, or (chips with their notes, all notes) when split."""
     st = t.get('stops') or []
     if not st:
-        return ''
+        return ('', '') if split else ''
     _uniq(st, slug, 'stop')
     chips = ''.join(f'<button type="button" class="bf-pm-chip bf-t-flag" data-stop="{esc(s["id"])}" '
                     f'aria-pressed="false">{esc(s["label"])}</button>' for s in st if s.get('label'))
     notes = ''.join(f'<div class="bf-t-stop bf-t-{s.get("level", "stop")}" data-stop="{esc(s["id"])}">'
                     f'<p><strong>{esc(s.get("title") or s["label"])}</strong></p>{s["html"]}</div>' for s in st)
     head = f'<p class="bf-pm-lh">{esc(t.get("stops_label", "Tap anything that applies to you"))}</p>'
-    return f'<div class="bf-pm-chips bf-t-flags">{head}{chips}</div>{notes}' if chips else notes
+    box = f'<div class="bf-pm-chips bf-t-flags">{head}{chips}</div>' if chips else ''
+    if split:
+        top = ''.join(f'<div class="bf-t-stop bf-t-{s.get("level", "stop")}" data-stop="{esc(s["id"])}" data-chip="1" hidden>'
+                      f'<p><strong>{esc(s.get("title") or s["label"])}</strong></p>{s["html"]}</div>' for s in st if s.get('label'))
+        return box + top, notes
+    return box + notes
 
 
 def _wrap(kind, t, slug, inner, attrs=''):
@@ -296,9 +301,12 @@ def checker(t, slug):
     res = ''.join(f'<div class="bf-t-r bf-t-{r.get("level", "ok")}" data-r="{esc(r["id"])}"><p class="bf-t-rh">{esc(r["title"])}'
                   f'<span class="bf-t-fit"></span></p><p class="bf-t-why"></p>{r["html"]}</div>' for r in t['results'])
     sh = t.get('result_label', 'What your answers point to')
-    return _wrap('checker', t, slug, f"""{''.join(qs)}
-{_stops(t, slug)}
+    # warning chips come before the questions; their notes show there and again above the result
+    chips, notes = _stops(t, slug, split=True)
+    return _wrap('checker', t, slug, f"""{chips}{''.join(qs)}
+{notes}
 <div class="bf-qz-out" aria-live="polite"><p class="bf-pm-lh">{esc(sh)}</p>
+<p class="bf-t-first">Your answers include a warning sign. Follow the red box first.</p>
 <p class="bf-t-empty">Answer the questions above to see your result.</p>{res}
 <button type="button" class="bf-qz-reset bf-t-reset">Start again</button></div>""",
                  f' data-top="{int(t.get("top", 1))}" data-min="{int(t.get("min", 1))}"')

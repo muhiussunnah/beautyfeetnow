@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ankle-sprain-recovery-time-diagram.webp",
+  "slug": "ankle-sprain-recovery-time", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Ankle sprain recovery",
+  "title": "How many weeks does each ankle sprain take?",
+  "subtitle": "Typical recovery in weeks, by grade and by source",
+  "blocks": [
+    {"type": "ranges", "unit": " wk", "min": 0, "max": 13,
+     "items": [
+       {"label": "Grade 1 (AFP, HSS)", "lo": 1, "hi": 2, "tone": "ok"},
+       {"label": "Grade 1 (Harvard)", "lo": 1, "hi": 3, "tone": "ok"},
+       {"label": "Grade 2 (AFP)", "lo": 2, "hi": 4, "tone": "warn"},
+       {"label": "Grade 2 (FootCareMD)", "lo": 3, "hi": 6, "tone": "warn"},
+       {"label": "Grade 3 (AFP, HSS)", "lo": 6, "hi": 8, "tone": "bad"},
+       {"label": "High sprain (FootCareMD)", "lo": 6, "hi": 8, "tone": "teal"},
+       {"label": "High sprain (AFP)", "lo": 8, "hi": 12, "tone": "teal"}
+     ]},
+    {"type": "callout", "tone": "warn", "label": "Some take longer:", "text": "a full tear can need several months (Harvard Health, FootCareMD)."}
+  ],
+  "source": "American Family Physician (AFP) 2025, HSS, Harvard Health, FootCareMD"
+}

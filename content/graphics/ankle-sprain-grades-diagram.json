@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ankle-sprain-grades-diagram.webp",
+  "slug": "ankle-sprain-grades", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Ankle sprain grades",
+  "title": "Grade 1, 2 or 3: how the signs change",
+  "subtitle": "The same five signs, read across the three grades of a low ankle sprain",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Sign", "Grade 1 (mild)", "Grade 2 (moderate)", "Grade 3 (severe)"],
+     "rows": [
+       ["Ligament", "Stretched", "Partly torn", "Fully torn"],
+       ["Walking", "Can walk", "Walks with a limp", "Often cannot walk"],
+       ["Pain and swelling", "Minimal", "Moderate", "Severe"],
+       ["Bruising", "Usually none", "Common", "Yes"],
+       ["Looseness", "None", "Mild to moderate", "Considerable"]
+     ]},
+    {"type": "callout", "tone": "bad", "label": "X-ray first:", "text": "if you cannot take 4 steps, or if the ankle bone itself is sore."}
+  ],
+  "source": "American Family Physician (2006), HSS, Harvard Health"
+}

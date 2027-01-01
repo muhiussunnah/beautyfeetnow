@@ -402,6 +402,8 @@
 .bf-t-r { background: none; border: 0; border-left: 3px solid var(--bf-act); border-radius: 0; padding: 2px 0 2px 12px; margin: 0 0 14px; }
 .bf-t-r.bf-t-caution { border-left-color: var(--bf-amber-line); }
 .bf-t-r.bf-t-stop { background: none; border-left-color: #C4583F; }
+.bf-t-first { display: none; font-weight: 700; margin: 0 0 8px; font-size: .93rem; } .bf-t.stop .bf-t-first { display: block; }
+.bf-t.stop .bf-qz-out .bf-t-r { opacity: .55; } .bf-t.stop .bf-qz-out .bf-t-r.bf-t-stop { opacity: 1; } .bf-t.stop .bf-qz-out .bf-t-r.bf-t-ok { display: none; }
 .bf-t-r p { margin: 0 0 6px; font-size: .93rem; }
 .bf-t-rh { font-weight: 700; font-size: 1.05rem !important; }
 .bf-t-fit { margin-left: 8px; font-size: .72rem; font-weight: 700; color: var(--bf-act); text-transform: uppercase; letter-spacing: .04em; }

@@ -1,0 +1,472 @@
+{
+ "slug": "ankle-anatomy",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Ankle Anatomy: Tap the Bones, Ligaments and Tendons",
+ "card_title": "Ankle Anatomy: Tap the Bones, Ligaments and Tendons",
+ "meta_description": "Ankle anatomy on a tap map: 18 bones, joints, ligaments, tendons and nerves on the outer and inner ankle, what each one does, and a quiz to test yourself.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-anatomy",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "map",
+ "date_published": "2027-01-11T11:09:53+00:00",
+ "date_modified": "2027-01-11T11:09:53+00:00",
+ "answer": "<p><strong>The ankle is a hinge joint where three bones meet: the tibia, the fibula and the talus. Three sets of ligaments hold them together, tendons move the foot, and nerves pass close to the ankle bones.</strong> Tap a number on our map to see what each part does and how it gets hurt. The joint just below, the subtalar joint, tilts the foot in and out. See a doctor if you cannot put weight on an injured ankle or if it looks out of place.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Three bones form the ankle joint: the tibia, the fibula and the talus.</li><li>The ankle joint moves the foot up and down, and the subtalar joint below it tilts the foot in and out.</li><li>The outer ankle has three separate ligaments, and the front one (ATFL) is sprained most often.</li><li>The inner ankle has one fan-shaped group, the deltoid ligament, involved in about 15% of ankle sprains.</li><li>The peroneal tendons run behind the outer ankle bone, and the tibial nerve runs behind the inner one.</li></ul>",
+ "tools": {
+  "map": {
+   "type": "hotmap",
+   "heading": "Ankle anatomy map: tap a part to name it",
+   "lead": "Tap a number on the drawing or a name in the list to see what the part is, what it does and how it gets hurt. Use the chips to light up only the bones, joints, ligaments, tendons or nerves, or press Quiz me to practice.",
+   "quiz": true,
+   "made_from": "anatomy pages by Cleveland Clinic, OpenStax, TeachMeAnatomy and FootCareMD, plus the ankle ligament review by Golan&oacute; and colleagues (2010)",
+   "views": [
+    {
+     "view": "outer"
+    },
+    {
+     "view": "inner"
+    },
+    {
+     "view": "bones"
+    }
+   ],
+   "chips_label": "Light up one type",
+   "chips": [
+    {
+     "tag": "bone",
+     "label": "Bones"
+    },
+    {
+     "tag": "joint",
+     "label": "Joints"
+    },
+    {
+     "tag": "ligament",
+     "label": "Ligaments"
+    },
+    {
+     "tag": "tendon",
+     "label": "Tendons"
+    },
+    {
+     "tag": "nerve",
+     "label": "Nerves"
+    }
+   ],
+   "points": [
+    {
+     "id": "fibula",
+     "view": "outer",
+     "x": 146,
+     "y": 138,
+     "label": "Outer ankle bone (lateral malleolus)",
+     "html": "<p><strong>What it is:</strong> the lower end of the fibula, the thinner of the two lower leg bones. It is the bump on the outside of your ankle.</p><p><strong>What it does:</strong> it forms the outer wall of the ankle socket. The three outer ankle ligaments start here (Cleveland Clinic).</p><p><strong>After a twist:</strong> tenderness on the back edge or tip of this bone is one of the Ottawa signs that an X-ray is needed (Merck Manual).</p>",
+     "tags": [
+      "bone"
+     ],
+     "r": 17
+    },
+    {
+     "id": "aitfl",
+     "view": "outer",
+     "x": 173,
+     "y": 106,
+     "label": "Front syndesmosis ligament (AITFL)",
+     "html": "<p><strong>Joins:</strong> the front of the tibia to the front of the fibula, just above the ankle joint.</p><p><strong>What it does:</strong> with the ligaments behind and between the bones, it stops the tibia and fibula from spreading apart.</p><p><strong>Injury:</strong> a tear here is a high ankle sprain. It often follows a twist with the foot turned out (FootCareMD).</p>",
+     "tags": [
+      "ligament"
+     ],
+     "rx": 20,
+     "ry": 8,
+     "rot": -48
+    },
+    {
+     "id": "atfl",
+     "view": "outer",
+     "x": 181,
+     "y": 145,
+     "label": "Anterior talofibular ligament (ATFL)",
+     "html": "<p><strong>Joins:</strong> the front edge of the outer ankle bone to the talus.</p><p><strong>What it does:</strong> it limits how far the talus slides forward. It comes under strain when the toes point down (Golan&oacute; 2010).</p><p><strong>Injury:</strong> this is the ankle ligament people sprain most often, usually when the foot rolls inward.</p>",
+     "tags": [
+      "ligament"
+     ],
+     "rx": 21,
+     "ry": 8,
+     "rot": 14
+    },
+    {
+     "id": "cfl",
+     "view": "outer",
+     "x": 130,
+     "y": 180,
+     "label": "Calcaneofibular ligament (CFL)",
+     "html": "<p><strong>Joins:</strong> the outer ankle bone to the side of the heel bone. It runs down and back, under the peroneal tendons.</p><p><strong>What it does:</strong> it is the only ligament that crosses both the ankle joint and the subtalar joint (Golan&oacute; 2010).</p><p><strong>Injury:</strong> it tends to tear together with the ATFL. A tear of this ligament alone is very rare.</p>",
+     "tags": [
+      "ligament"
+     ],
+     "rx": 23,
+     "ry": 8,
+     "rot": -58
+    },
+    {
+     "id": "ptfl",
+     "view": "outer",
+     "x": 119,
+     "y": 152,
+     "label": "Posterior talofibular ligament (PTFL)",
+     "html": "<p><strong>Joins:</strong> the inner face of the outer ankle bone to the back of the talus. It sits deep, behind the bump.</p><p><strong>What it does:</strong> it is relaxed in most positions and tightens when you pull the foot up (Golan&oacute; 2010).</p><p><strong>Injury:</strong> it is usually spared unless the ankle dislocates.</p>",
+     "tags": [
+      "ligament"
+     ],
+     "rx": 17,
+     "ry": 7
+    },
+    {
+     "id": "peroneal",
+     "view": "outer",
+     "x": 121,
+     "y": 114,
+     "label": "Peroneal (fibularis) tendons",
+     "html": "<p><strong>What they are:</strong> two tendons that run down behind the outer ankle bone. The short one attaches to the fifth metatarsal. The long one passes under the foot to the inner side.</p><p><strong>What they do:</strong> they turn the sole outward and help stop the foot from rolling in (TeachMeAnatomy).</p><p><strong>Injury:</strong> a torn peroneal tendon can be mistaken for an ankle sprain (FootCareMD).</p>",
+     "tags": [
+      "tendon"
+     ],
+     "rx": 7,
+     "ry": 22
+    },
+    {
+     "id": "achilles",
+     "view": "outer",
+     "x": 117,
+     "y": 56,
+     "label": "Achilles tendon",
+     "html": "<p><strong>What it is:</strong> the thick cord at the back of the ankle. It joins the calf muscles to the heel bone.</p><p><strong>What it does:</strong> it pulls the heel up, so you can push off and stand on your toes.</p><p><strong>Injury:</strong> after a full tear, pushing the foot down is weak and most people cannot rise onto the toes of that leg (TeachMeAnatomy). See a doctor right away.</p>",
+     "tags": [
+      "tendon"
+     ],
+     "rx": 8,
+     "ry": 36
+    },
+    {
+     "id": "spn",
+     "view": "outer",
+     "x": 180,
+     "y": 58,
+     "label": "Superficial peroneal (fibular) nerve",
+     "html": "<p><strong>What it is:</strong> a skin nerve that comes to the surface in the lower third of the leg and runs over the front of the ankle.</p><p><strong>What it does:</strong> it gives feeling to the front outer side of the lower leg and most of the top of the foot. The web between the first two toes is the exception (TeachMeAnatomy).</p>",
+     "tags": [
+      "nerve"
+     ],
+     "rx": 6,
+     "ry": 32
+    },
+    {
+     "id": "subtalar",
+     "view": "outer",
+     "x": 172,
+     "y": 182,
+     "label": "Subtalar joint",
+     "html": "<p><strong>What it is:</strong> the joint under the ankle joint, between the talus and the heel bone.</p><p><strong>What it does:</strong> it tilts the foot in (inversion) and out (eversion). It plays no part in pointing the foot up or down (TeachMeAnatomy).</p><p><strong>When it hurts:</strong> walking on uneven ground can be the painful part, because the foot has to tilt (TeachMeAnatomy).</p>",
+     "tags": [
+      "joint"
+     ],
+     "rx": 20,
+     "ry": 7,
+     "rot": 10
+    },
+    {
+     "id": "fifth",
+     "view": "outer",
+     "x": 228,
+     "y": 222,
+     "label": "Base of the fifth metatarsal",
+     "html": "<p><strong>What it is:</strong> the bony bump halfway along the outer edge of the foot. The short peroneal tendon attaches here.</p><p><strong>Injury:</strong> when the foot rolls in hard, that tendon can pull a piece of bone off. This break is easy to take for a sprain.</p><p><strong>After a twist:</strong> tenderness on this bump is one of the Ottawa foot signs that an X-ray is needed (Merck Manual).</p>",
+     "tags": [
+      "bone"
+     ],
+     "rx": 18,
+     "ry": 10,
+     "rot": 10
+    },
+    {
+     "id": "tibia",
+     "view": "inner",
+     "x": 150,
+     "y": 128,
+     "label": "Inner ankle bone (medial malleolus)",
+     "html": "<p><strong>What it is:</strong> the lower end of the tibia (shin bone). It is the bump on the inside of your ankle.</p><p><strong>What it does:</strong> it forms the inner wall of the ankle socket. The deltoid ligament starts here (Cleveland Clinic).</p><p><strong>After a twist:</strong> tenderness on the back edge or tip of this bone is one of the Ottawa signs that an X-ray is needed (Merck Manual).</p>",
+     "tags": [
+      "bone"
+     ],
+     "r": 17
+    },
+    {
+     "id": "deltoid",
+     "view": "inner",
+     "x": 160,
+     "y": 166,
+     "label": "Deltoid ligament",
+     "html": "<p><strong>Joins:</strong> the inner ankle bone to the talus, the heel bone and the navicular. It is a fan of four ligaments in two layers (Cleveland Clinic).</p><p><strong>What it does:</strong> it stops the foot from tilting too far outward.</p><p><strong>Injury:</strong> it is stronger than the outer ligaments. Only about 15% of ankle sprains involve it (Cleveland Clinic).</p>",
+     "tags": [
+      "ligament"
+     ],
+     "rx": 26,
+     "ry": 13
+    },
+    {
+     "id": "ptt",
+     "view": "inner",
+     "x": 123,
+     "y": 134,
+     "label": "Posterior tibial tendon",
+     "html": "<p><strong>What it is:</strong> the tendon that runs right behind the inner ankle bone and attaches to the bones on the inner side of the foot, including the navicular.</p><p><strong>What it does:</strong> it points the foot down, turns it in and helps hold up the arch (TeachMeAnatomy).</p><p><strong>When it hurts:</strong> pain behind or below the inner ankle bone with a sinking arch needs a visit.</p>",
+     "tags": [
+      "tendon"
+     ],
+     "rx": 7,
+     "ry": 20,
+     "rot": -8
+    },
+    {
+     "id": "tibial-nerve",
+     "view": "inner",
+     "x": 110,
+     "y": 170,
+     "label": "Tibial nerve in the tarsal tunnel",
+     "html": "<p><strong>What it is:</strong> the main nerve to the sole. It passes behind and below the inner ankle bone through a narrow passage, the tarsal tunnel.</p><p><strong>What shares the tunnel:</strong> from front to back, the posterior tibial tendon, the long toe flexor, the artery and vein, this nerve, then the big toe flexor (TeachMeAnatomy).</p><p><strong>When it is squeezed:</strong> burning, tingling or numbness in the sole points to {{link:tarsal-tunnel-syndrome|tarsal tunnel syndrome}}.</p>",
+     "tags": [
+      "nerve"
+     ],
+     "rx": 8,
+     "ry": 20,
+     "rot": -35
+    },
+    {
+     "id": "ankle-joint",
+     "view": "inner",
+     "x": 182,
+     "y": 108,
+     "label": "Ankle joint (talocrural joint)",
+     "html": "<p><strong>What it is:</strong> the joint where the tibia, the fibula and the talus meet.</p><p><strong>What it does:</strong> it works like a hinge. It lets the foot move up (dorsiflexion) and down (plantarflexion), and not side to side (OpenStax).</p><p><strong>Good to know:</strong> the talus is wider in front, so the joint is more stable with the foot up and less stable with the toes pointed down (TeachMeAnatomy).</p>",
+     "tags": [
+      "joint"
+     ],
+     "rx": 19,
+     "ry": 7
+    },
+    {
+     "id": "tib-ant",
+     "view": "inner",
+     "x": 212,
+     "y": 150,
+     "label": "Tibialis anterior tendon",
+     "html": "<p><strong>What it is:</strong> the cord that stands out at the front of the ankle when you pull the foot up. It attaches to the inner side of the midfoot.</p><p><strong>What it does:</strong> it belongs to the strongest muscle that lifts the foot, and it also turns the foot in (TeachMeAnatomy).</p><p><strong>Warning sign:</strong> a foot that drops or drags when you walk needs a medical check.</p>",
+     "tags": [
+      "tendon"
+     ],
+     "rx": 24,
+     "ry": 7,
+     "rot": 48
+    },
+    {
+     "id": "talus",
+     "view": "bones",
+     "bones": [
+      "talus"
+     ],
+     "label": "Talus (ankle bone)",
+     "html": "<p><strong>What it is:</strong> the bone between your lower leg and your heel bone. It is the lower half of the ankle joint and the upper half of the subtalar joint.</p><p><strong>What it does:</strong> it passes your whole body weight to the foot. Many ligaments attach to it, but no muscle does (TeachMeAnatomy).</p>",
+     "tags": [
+      "bone"
+     ]
+    },
+    {
+     "id": "calcaneus",
+     "view": "bones",
+     "bones": [
+      "calcaneus"
+     ],
+     "label": "Calcaneus (heel bone)",
+     "html": "<p><strong>What it is:</strong> the largest bone in the back half of the foot. The Achilles tendon attaches to its back.</p><p><strong>What it does:</strong> it takes the load when your heel lands. It is not part of the ankle joint itself, but it forms the subtalar joint with the talus (TeachMeAnatomy).</p>",
+     "tags": [
+      "bone"
+     ]
+    }
+   ],
+   "stops_label": "Looking because your ankle hurts? Tap anything that applies",
+   "stops": [
+    {
+     "id": "walk",
+     "label": "I cannot take 4 steps on it after an injury",
+     "title": "Get the ankle checked today",
+     "html": "<p>Not being able to take 4 steps, both right after the injury and now, is one of the published Ottawa signs that an X-ray is needed. Keep weight off it and see a doctor or an urgent care clinic today.</p>"
+    },
+    {
+     "id": "shape",
+     "label": "It looks crooked, or the foot is numb, cold, blue or pale",
+     "title": "This is an emergency",
+     "html": "<p>A changed shape, numbness, or a cold, blue, gray or pale foot after an injury needs emergency care now (NHS). Call 911 or have someone drive you. Do not try to straighten the ankle.</p>"
+    },
+    {
+     "id": "calf",
+     "label": "One calf is swollen and painful",
+     "title": "One swollen, painful calf can be a blood clot",
+     "html": "<p>Throbbing pain and swelling in one leg can be a deep vein thrombosis and needs medical help the same day. Call 911 if you also have chest pain or feel short of breath (NHS).</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes or numb feet",
+     "level": "caution",
+     "title": "Do not judge the injury by how much it hurts",
+     "html": "<p>Reduced feeling can hide a broken bone. The Merck Manual notes that people with neuropathy may need an X-ray whatever the standard rules say. Have any ankle injury checked.</p>"
+    }
+   ],
+   "note": "<p>The drawing shows the surface of an average foot, so each point is approximate. Deep parts such as the PTFL sit under other tissue. The map names structures. It cannot tell you which one is injured.</p>"
+  }
+ },
+ "body": "<h2>What bones make up the ankle?</h2>\n<p>Three bones make up the ankle joint: the tibia (shin bone), the fibula (the thinner bone beside it) and the talus. The lower ends of the tibia and fibula form a bracket-shaped socket, called the mortise. The talus sits inside it.</p>\n{{figure:labeled}}\n<p>You can feel two of these bones yourself. The bump on the inside of the ankle is the medial malleolus, the end of the tibia. The bump on the outside is the lateral malleolus, the end of the fibula. The talus is hidden between them.</p>\n<p>The heel bone (calcaneus) sits under the talus. TeachMeAnatomy notes that it is not part of the ankle joint itself. For the rest of the foot, see our map of the {{link:bones-of-the-foot|bones of the foot}}.</p>\n\n<h2>What is the difference between the ankle joint and the subtalar joint?</h2>\n<p>The ankle joint moves the foot up and down, and the subtalar joint just below it tilts the foot in and out. People often call both of them \"the ankle\", because they work together on every step.</p>\n{{figure:diagram}}\n<p>OpenStax describes the ankle joint as a hinge that works in one plane only. The two ankle bones grip the sides of the talus, so it cannot slide sideways. The side-to-side tilt you feel on a rough path comes from the subtalar joint and its neighbors in the midfoot.</p>\n<p>The shape of the talus matters too. It is wider at the front. When you pull the foot up, the wide part fills the socket and the joint is steady. When the toes point down, the narrow part is in the socket and the joint is less stable. Many sprains happen in that position, for example when you land from a jump.</p>\n\n<h2>What is on the outer side of the ankle?</h2>\n<p>The outer (lateral) ankle holds the end of the fibula, three ligaments and the two peroneal tendons. This is the side that gets hurt in most ankle sprains.</p>\n<ul>\n<li><strong>Anterior talofibular ligament (ATFL).</strong> It runs forward from the outer ankle bone to the talus. It is the most frequently injured ankle ligament (Golan&oacute; 2010).</li>\n<li><strong>Calcaneofibular ligament (CFL).</strong> It runs down and back to the heel bone and is about 20 mm long (Golan&oacute; 2010).</li>\n<li><strong>Posterior talofibular ligament (PTFL).</strong> It sits deep at the back and is rarely injured.</li>\n<li><strong>Peroneal tendons.</strong> They pass behind the outer ankle bone. The short one ends on the fifth metatarsal, the bump halfway along the outer edge of the foot.</li>\n</ul>\n<p>Soreness lower down, along the edge of the foot, has its own list of causes. See {{link:pain-on-outside-of-foot|pain on the outside of the foot}}.</p>\n\n<h2>What is on the inner side of the ankle?</h2>\n<p>The inner (medial) ankle holds the end of the tibia, the deltoid ligament and the tarsal tunnel. The tunnel is a narrow passage behind and below the inner ankle bone.</p>\n<p>The deltoid ligament is a triangle of four bands. It fans out to the talus, the heel bone and the navicular. It is stronger than the outer ligaments, so it takes part in only about 15% of ankle sprains (Cleveland Clinic).</p>\n<p>TeachMeAnatomy lists what runs through the tarsal tunnel, from front to back: the posterior tibial tendon, the flexor digitorum longus tendon, the posterior tibial artery and vein, the tibial nerve and the flexor hallucis longus tendon.</p>\n\n<h2>Which ligaments hold the ankle together?</h2>\n<p>Three sets of ligaments hold the ankle together: the lateral set on the outside, the deltoid on the inside and the syndesmosis just above the joint. Ligaments join bone to bone. Tendons join muscle to bone.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Ligament set</th><th scope=\"col\">Where it is</th><th scope=\"col\">Bones it joins</th><th scope=\"col\">What it stops</th></tr></thead><tbody><tr><td>Lateral (ATFL, CFL, PTFL)</td><td>Outer ankle</td><td>Fibula to talus and heel bone</td><td>The foot rolling in too far</td></tr><tr><td>Deltoid (medial)</td><td>Inner ankle</td><td>Tibia to talus, heel bone and navicular</td><td>The foot tilting out too far</td></tr><tr><td>Syndesmosis</td><td>Just above the joint</td><td>Tibia to fibula</td><td>The two leg bones spreading apart</td></tr></tbody></table></div>\n<p>Sources count the syndesmosis differently. FootCareMD names three main parts, and Cleveland Clinic's ankle ligament page names five. The extra names are smaller bands at the back of the same group. For injury patterns in each one, see our guide to the {{link:ankle-ligaments|ankle ligaments}}.</p>\n\n<h2>Which tendons and nerves cross the ankle?</h2>\n<p>Tendons cross the ankle on all four sides, and each group moves the foot in its own direction. The position tells you the job: front tendons lift the foot, and back tendons point it down. Some sources say fibular instead of peroneal. Both words mean the same nerve or tendon.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Where</th><th scope=\"col\">Main tendons</th><th scope=\"col\">What they do</th><th scope=\"col\">Nerve that works the muscles</th></tr></thead><tbody><tr><td>Front</td><td>Tibialis anterior, long toe extensors</td><td>Lift the foot and the toes</td><td>Deep peroneal nerve</td></tr><tr><td>Back</td><td>Achilles</td><td>Points the foot down, lifts the heel</td><td>Tibial nerve</td></tr><tr><td>Outer side</td><td>Peroneus longus and brevis</td><td>Turn the sole outward</td><td>Superficial peroneal nerve</td></tr><tr><td>Inner side</td><td>Posterior tibial, two toe flexors</td><td>Turn the sole inward, bend the toes, support the arch</td><td>Tibial nerve</td></tr></tbody></table></div>\n<p>For the tendons and ligaments beyond the ankle, tap through our {{link:foot-tendons-and-ligaments-diagram|foot tendons and ligaments diagram}}. Pain in the thick cord at the back has its own guide: {{link:achilles-tendonitis|Achilles tendonitis}}.</p>\n\n<h2>How do you match a sore spot to ankle anatomy?</h2>\n<p>You match a sore spot to ankle anatomy by finding the two ankle bones first and then working outward with one fingertip. Do this only if you can walk and the ankle looks normal.</p>\n<ol>\n<li><strong>Find the two bumps.</strong> The inner one is the end of the tibia, and the outer one is the end of the fibula.</li>\n<li><strong>Press on bone, then beside it.</strong> Merck Manual says tenderness that is greater over bone than over ligament suggests a fracture. Stop and get checked if the bone itself is the sore part.</li>\n<li><strong>Check the soft spot in front of the outer bump.</strong> That is where the ATFL runs.</li>\n<li><strong>Check behind each bump.</strong> Behind the outer one are the peroneal tendons. Behind the inner one are the posterior tibial tendon and the tibial nerve.</li>\n<li><strong>Move up a little.</strong> Pain at the front, just above the joint line, is where a high ankle sprain hurts.</li>\n<li><strong>Tap the nearest number on the map</strong> to read about that part.</li>\n</ol>\n<h3>How we built this map</h3>\n<p>We picked 18 parts that Cleveland Clinic, OpenStax, TeachMeAnatomy and FootCareMD describe at the ankle, and placed them on a drawn foot. Ligament details come from a dissection review by Golan&oacute; and colleagues. Bodies vary. In that review, one small outer ligament between the talus and the heel bone was missing in 42% of cases. The map shows where parts usually lie. It cannot show what is damaged.</p>\n\n<h2>When should you see a doctor about ankle pain?</h2>\n<p>See a doctor the same day if you cannot take 4 steps on an injured ankle, or if one of the ankle bones is tender to touch. Our {{link:sprained-or-broken-ankle|sprained or broken ankle checker}} walks through the published X-ray rule.</p>\n<ul>\n<li><strong>Call 911 or go to the ER</strong> if the ankle has changed shape, bone shows, or the foot is numb, cold, blue or pale.</li>\n<li><strong>Get same-day help</strong> for throbbing pain and swelling in one calf, which can be a blood clot (NHS).</li>\n<li><strong>Book a visit</strong> if ankle pain lasts for more than a week (Cleveland Clinic).</li>\n<li><strong>Ask sooner</strong> if you have diabetes, numb feet or poor circulation.</li>\n</ul>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/ankle-anatomy-diagram.webp",
+   "alt": "Table comparing the ankle joint and the subtalar joint. The ankle joint is formed by the tibia, fibula and talus, works as a hinge and moves the foot up and down. The subtalar joint is formed by the talus and the heel bone and tilts the foot in and out.",
+   "caption": "Figure 1: The ankle joint and the subtalar joint compared. Sources: OpenStax Anatomy and Physiology 2e, TeachMeAnatomy, Cleveland Clinic.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/ankle-anatomy-infographic.webp",
+   "alt": "Infographic on ankle anatomy: 3 bones form the ankle joint. Ligament sets on the outer side, inner side and above the joint. The order of parts in the tarsal tunnel from front to back. Tendons by position and what they do. When to get an ankle checked.",
+   "caption": "Infographic: ankle anatomy at a glance. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3147
+  },
+  "labeled": {
+   "src": "/assets/images/diagrams/ankle-anatomy-labeled.webp",
+   "alt": "Ankle Anatomy, Labeled, labeled drawing: Outer ankle bone (lateral malleolus), Front syndesmosis ligament (AITFL), Anterior talofibular ligament (ATFL), Calcaneofibular ligament (CFL), Posterior talofibular ligament (PTFL), Peroneal (fibularis) tendons, Achilles tendon, Superficial peroneal (fibular) nerve, Subtalar joint, Base of the fifth metatarsal, Inner ankle bone (medial malleolus), Deltoid ligament, Posterior tibial tendon, Tibial nerve in the tarsal tunnel, Ankle joint (talocrural joint), Tibialis anterior tendon.",
+   "caption": "Labeled drawing with 16 names, made by our team from the same data as the tap map above.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 1548
+  }
+ },
+ "rail": [],
+ "related": [
+  "ankle-ligaments",
+  "foot-tendons-and-ligaments-diagram",
+  "pain-on-outside-of-foot",
+  "tarsal-tunnel-syndrome"
+ ],
+ "faqs": [
+  {
+   "q": "What are the 3 bones that make up the ankle?",
+   "a": "The tibia, the fibula and the talus. The tibia and fibula are the two lower leg bones, and their ends form the bumps on each side of the ankle. The talus sits between them. The heel bone lies under the talus and is part of the subtalar joint, not the ankle joint."
+  },
+  {
+   "q": "What is the bone on the outside of the ankle called?",
+   "a": "It is the lateral malleolus, the lower end of the fibula. Three outer ankle ligaments start there. Tenderness on its back edge or tip after a twist is one of the Ottawa signs that an X-ray is needed."
+  },
+  {
+   "q": "What tendons are on the outside of the ankle?",
+   "a": "The peroneus longus and peroneus brevis tendons, also called the fibularis tendons. They run behind the outer ankle bone and turn the sole outward. FootCareMD notes that a tear in them can be mistaken for an ankle sprain."
+  },
+  {
+   "q": "How many ligaments are in the ankle?",
+   "a": "It depends on how you count the bands. Cleveland Clinic lists three lateral ligaments, four medial (deltoid) ligaments and five syndesmotic ligaments. Other sources group the syndesmosis into three parts, so totals differ. All of them agree on three main sets."
+  },
+  {
+   "q": "Which ankle ligament is injured most often?",
+   "a": "The anterior talofibular ligament (ATFL), on the front of the outer ankle. It tightens when the toes point down, which is the position many people are in when the foot rolls inward. The calcaneofibular ligament is next in line."
+  },
+  {
+   "q": "Is the talus part of the foot or the ankle?",
+   "a": "Both. The talus is one of the seven tarsal bones of the foot, and its top surface forms the lower half of the ankle joint. It passes your body weight from the leg to the heel bone and the rest of the foot."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cleveland Clinic: Ankle Joint",
+   "url": "https://my.clevelandclinic.org/health/body/24909-ankle-joint"
+  },
+  {
+   "title": "Cleveland Clinic: Ankle Ligament",
+   "url": "https://my.clevelandclinic.org/health/body/21609-ankle-ligament"
+  },
+  {
+   "title": "Cleveland Clinic: Deltoid Ligament",
+   "url": "https://my.clevelandclinic.org/health/body/22407-deltoid-ligament"
+  },
+  {
+   "title": "OpenStax Anatomy and Physiology 2e: Anatomy of Selected Synovial Joints",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints"
+  },
+  {
+   "title": "TeachMeAnatomy: The Ankle Joint",
+   "url": "https://teachmeanatomy.info/lower-limb/joints/ankle-joint/"
+  },
+  {
+   "title": "TeachMeAnatomy: The Subtalar Joint",
+   "url": "https://teachmeanatomy.info/lower-limb/joints/subtalar/"
+  },
+  {
+   "title": "TeachMeAnatomy: The Tarsal Tunnel",
+   "url": "https://teachmeanatomy.info/lower-limb/areas/tarsal-tunnel/"
+  },
+  {
+   "title": "TeachMeAnatomy: Bones of the Foot",
+   "url": "https://teachmeanatomy.info/lower-limb/bones/bones-of-the-foot-tarsals-metatarsals-and-phalanges/"
+  },
+  {
+   "title": "TeachMeAnatomy: Muscles in the Lateral Compartment of the Leg",
+   "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/"
+  },
+  {
+   "title": "TeachMeAnatomy: Muscles in the Anterior Compartment of the Leg",
+   "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/anterior-compartment/"
+  },
+  {
+   "title": "TeachMeAnatomy: Muscles in the Posterior Compartment of the Leg",
+   "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/"
+  },
+  {
+   "title": "TeachMeAnatomy: The Superficial Fibular Nerve",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/superficial-fibular-nerve/"
+  },
+  {
+   "title": "Golanó and colleagues, 2010: Anatomy of the ankle ligaments, a pictorial essay",
+   "url": "https://link.springer.com/article/10.1007/s00167-010-1100-x"
+  },
+  {
+   "title": "FootCareMD (AOFAS): High Ankle Sprain",
+   "url": "https://www.footcaremd.org/conditions-treatments/ankle/high-ankle-sprain"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Ankle Sprain",
+   "url": "https://www.footcaremd.org/conditions-treatments/ankle/ankle-sprain"
+  },
+  {
+   "title": "Merck Manual Professional Version: Ankle Sprains",
+   "url": "https://www.merckmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/ankle-sprains"
+  },
+  {
+   "title": "NHS: Sprains and strains",
+   "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+  },
+  {
+   "title": "NHS: DVT (deep vein thrombosis)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  }
+ ],
+ "about": "This page summarizes published anatomy and guidance from Cleveland Clinic, OpenStax, TeachMeAnatomy, FootCareMD, the Merck Manual and the NHS. The map was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "labeled": {
+  "skip": [
+   "bones"
+  ],
+  "wide": true,
+  "title": "Ankle Anatomy, Labeled"
+ },
+ "thumb": "/assets/images/thumbs/foot-anatomy.webp"
+}

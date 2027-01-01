@@ -1,0 +1,466 @@
+{
+ "slug": "ankle-ligaments",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Ankle Ligaments: Which One Did You Sprain?",
+ "card_title": "Ankle Ligaments: Which One Did You Sprain?",
+ "meta_description": "Lateral ankle ligaments, the deltoid and the high ankle ligaments explained. Use our checker to match your sore spot to the ligament you may have sprained.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-injuries",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "ligament",
+ "date_published": "2027-01-15T15:53:22+00:00",
+ "date_modified": "2027-01-15T15:53:22+00:00",
+ "answer": "<p><strong>The ankle has three ligament groups: the lateral ligaments on the outside (ATFL, CFL, PTFL), the deltoid on the inside and the syndesmosis above the joint. Most sprains hit the ATFL, in front of the outer ankle bone.</strong> Our checker matches your sore spot and the way your foot rolled to one of them. Pain on the bone itself, or an ankle that cannot take 4 steps, needs an X-ray before you think about ligaments.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>The three lateral ankle ligaments are the ATFL, the CFL and the PTFL.</li><li>The ATFL is injured most often, usually when the foot rolls in with the toes down.</li><li>The deltoid ligament on the inner side is involved in about 15% of ankle sprains.</li><li>Pain above the joint points to the syndesmosis, known as a high ankle sprain.</li><li>A deltoid sprain often comes with a break on the outer side, so it needs an exam.</li></ul>",
+ "tools": {
+  "ligament": {
+   "type": "checker",
+   "heading": "Which ankle ligament did you sprain?",
+   "lead": "Answer 5 questions about warning signs, the sore spot, the way your foot moved and what hurts now. The checker names the ligament or tendon that fits those signs, and it tells you when a check-up comes first.",
+   "top": 1,
+   "min": 5,
+   "result_label": "The part that fits your answers",
+   "made_from": "ligament and injury pages by FootCareMD, Cleveland Clinic, HSS and American Family Physician, and the ankle ligament review by Golan&oacute; and colleagues (2010)",
+   "questions": [
+    {
+     "id": "first",
+     "q": "Before anything else, is any of this true?",
+     "help": "The first two are emergencies. If one of them fits, stop here and call 911 or go to the emergency room now.",
+     "multi": true,
+     "options": [
+      {
+       "id": "emerg",
+       "label": "It looks crooked, bone shows, or I heard a crack",
+       "points": {
+        "er": 10000
+       },
+       "stop": "emerg"
+      },
+      {
+       "id": "cold",
+       "label": "The foot is numb, tingling, cold, blue, gray or pale",
+       "points": {
+        "er": 10000
+       },
+       "stop": "cold"
+      },
+      {
+       "id": "calf",
+       "label": "My calf is swollen and painful",
+       "points": {
+        "exam": 500
+       },
+       "stop": "calf"
+      },
+      {
+       "id": "dm",
+       "label": "I have diabetes, numb feet or poor circulation",
+       "points": {
+        "exam": 500
+       },
+       "stop": "dm"
+      },
+      {
+       "id": "child",
+       "label": "It is a child",
+       "points": {
+        "exam": 500
+       },
+       "stop": "child"
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {
+        "atfl": 0
+       }
+      }
+     ]
+    },
+    {
+     "id": "where",
+     "q": "Where is the sorest spot?",
+     "help": "Use one fingertip. Pick the closest match.",
+     "options": [
+      {
+       "id": "front",
+       "label": "Soft area in front of the outer ankle bone",
+       "points": {
+        "atfl": 6
+       }
+      },
+      {
+       "id": "below",
+       "label": "Soft area straight below the outer ankle bone",
+       "points": {
+        "cfl": 6,
+        "atfl": 1
+       }
+      },
+      {
+       "id": "behind",
+       "label": "Behind the outer ankle bone",
+       "points": {
+        "tendon": 7
+       }
+      },
+      {
+       "id": "inner",
+       "label": "Inner side, below the inner ankle bone",
+       "points": {
+        "deltoid": 7
+       }
+      },
+      {
+       "id": "above",
+       "label": "At the front, above the ankle joint, between the two leg bones",
+       "points": {
+        "synd": 20
+       }
+      },
+      {
+       "id": "bone",
+       "label": "On the ankle bone itself, or on the bump on the outer edge of the foot",
+       "points": {
+        "xray": 100
+       },
+       "stop": "bone"
+      }
+     ]
+    },
+    {
+     "id": "roll",
+     "q": "How did your foot move?",
+     "options": [
+      {
+       "id": "indown",
+       "label": "It rolled inward with the toes pointing down, like a bad landing",
+       "points": {
+        "atfl": 3
+       }
+      },
+      {
+       "id": "inflat",
+       "label": "It rolled inward with the foot level",
+       "points": {
+        "cfl": 2,
+        "atfl": 2
+       }
+      },
+      {
+       "id": "out",
+       "label": "It tipped outward, so the inner side was stretched",
+       "points": {
+        "deltoid": 3
+       }
+      },
+      {
+       "id": "twist",
+       "label": "It was planted and turned outward while my leg twisted",
+       "points": {
+        "synd": 4
+       }
+      },
+      {
+       "id": "none",
+       "label": "There was no clear injury, it came on slowly",
+       "points": {
+        "tendon": 3
+       }
+      },
+      {
+       "id": "unsure",
+       "label": "I am not sure",
+       "points": {
+        "atfl": 0
+       }
+      }
+     ]
+    },
+    {
+     "id": "move",
+     "q": "What hurts most now?",
+     "options": [
+      {
+       "id": "pointin",
+       "label": "Pointing the toes down and in",
+       "points": {
+        "atfl": 2
+       }
+      },
+      {
+       "id": "soleint",
+       "label": "Turning the sole inward with the foot level",
+       "points": {
+        "cfl": 2,
+        "atfl": 1,
+        "tendon": 1
+       }
+      },
+      {
+       "id": "soleout",
+       "label": "Tipping the sole outward",
+       "points": {
+        "deltoid": 3
+       }
+      },
+      {
+       "id": "up",
+       "label": "Climbing stairs or bending the foot up",
+       "points": {
+        "synd": 3
+       }
+      },
+      {
+       "id": "push",
+       "label": "Pushing the sole outward against something",
+       "points": {
+        "tendon": 3
+       }
+      },
+      {
+       "id": "all",
+       "label": "Everything hurts about the same",
+       "points": {
+        "atfl": 0
+       }
+      }
+     ]
+    },
+    {
+     "id": "walk",
+     "q": "Can you take 4 steps on it?",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes, even with a limp",
+       "points": {
+        "atfl": 0
+       }
+      },
+      {
+       "id": "no",
+       "label": "No",
+       "points": {
+        "xray": 100
+       },
+       "stop": "walk"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "er",
+     "title": "Emergency sign: go to the emergency room now",
+     "level": "stop",
+     "html": "<p>You picked an emergency sign in question 1. That comes before any ligament, whatever your other answers are. Call 911 or have someone drive you to the emergency room now.</p>"
+    },
+    {
+     "id": "exam",
+     "title": "No match here: see a clinician first",
+     "level": "caution",
+     "html": "<p>Something you picked in question 1 needs a clinician before you try to name the ligament. Read the note above for how soon to go, and do not judge the injury by how mild it feels.</p>"
+    },
+    {
+     "id": "atfl",
+     "title": "Closest match: ATFL, the front outer ligament",
+     "level": "caution",
+     "html": "<p><strong>What it is:</strong> the anterior talofibular ligament, from the outer ankle bone to the talus. It is the ankle ligament that gets injured most often.</p><p><strong>Why it fits:</strong> it tightens when the toes point down, and it tears when the foot rolls in from there (Golan&oacute; 2010).</p><p><strong>Next step:</strong> protect it, ice it, wrap it and raise it for the first 2 to 3 days. Then check how bad it is with our guide to {{link:ankle-sprain-grades|ankle sprain grades}}.</p>"
+    },
+    {
+     "id": "cfl",
+     "title": "Closest match: CFL, often together with the ATFL",
+     "level": "caution",
+     "html": "<p><strong>What it is:</strong> the calcaneofibular ligament, from the outer ankle bone down to the heel bone.</p><p><strong>Why it fits:</strong> it resists an inward roll when the foot is level or bent up (Orthobullets). A tear of this ligament alone is very rare, so the ATFL is usually hurt as well (Golan&oacute; 2010).</p><p><strong>Next step:</strong> two torn ligaments make a looser ankle. See a doctor within a few days, and wear support until then.</p>"
+    },
+    {
+     "id": "deltoid",
+     "title": "Closest match: the deltoid ligament on the inner side",
+     "level": "caution",
+     "html": "<p><strong>What it is:</strong> a strong fan of four bands from the inner ankle bone to the talus, heel bone and navicular.</p><p><strong>Why it matters:</strong> it is rarely hurt on its own. Cleveland Clinic says a broken bone on the outside of the ankle is the most common cause of a deltoid sprain.</p><p><strong>Next step:</strong> have it examined today or tomorrow, and ask whether you need an X-ray.</p>"
+    },
+    {
+     "id": "synd",
+     "title": "Possible high ankle sprain (syndesmosis)",
+     "level": "caution",
+     "html": "<p><strong>What it is:</strong> the ligaments that hold the tibia and fibula together just above the joint.</p><p><strong>Why it fits:</strong> the pain sits higher than in a common sprain, and stairs or bending the foot up make it worse (FootCareMD). Swelling can be small.</p><p><strong>Next step:</strong> see a doctor within a day or two. The bones can spread apart, and the fibula can break near the knee.</p>"
+    },
+    {
+     "id": "tendon",
+     "title": "This may be a tendon, not a ligament",
+     "level": "caution",
+     "html": "<p><strong>What it is:</strong> the peroneal tendons run right behind the outer ankle bone. Pain there, slightly behind the bone, points to them (FootCareMD).</p><p><strong>Why it matters:</strong> FootCareMD warns that a torn peroneal tendon can hide behind the word \"sprain\".</p><p><strong>Next step:</strong> see a doctor if it followed an injury, snaps, feels weak or lasts more than a week.</p>"
+    },
+    {
+     "id": "xray",
+     "title": "Check for a break before the ligaments",
+     "level": "caution",
+     "html": "<p><strong>Why:</strong> a sore bone, or an ankle that cannot take 4 steps, can mean a fracture. The Merck Manual says tenderness that is greater over the bone than over the ligaments suggests one.</p><p><strong>Next step:</strong> have it checked today and ask about an X-ray. Our {{link:sprained-or-broken-ankle|sprained or broken ankle checker}} lists the exact spots.</p>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "emerg",
+     "title": "Go to the emergency room now",
+     "html": "<p>A changed shape, bone through the skin or a crack at the moment of injury can mean a broken bone (NHS). Call 911 or have someone drive you. Do not walk on it.</p>"
+    },
+    {
+     "id": "cold",
+     "title": "This is an emergency",
+     "html": "<p>Numbness, tingling, or cold, blue, gray or pale skin after an injury needs emergency care now (NHS). Call 911 or go to the emergency room.</p>"
+    },
+    {
+     "id": "calf",
+     "title": "One swollen, painful calf can be a blood clot",
+     "html": "<p>Throbbing pain and swelling in one leg can be a deep vein thrombosis. Get medical help the same day. Call 911 if you also have chest pain or feel short of breath (NHS).</p>"
+    },
+    {
+     "id": "dm",
+     "title": "Have a clinician check it first",
+     "html": "<p>Reduced feeling can hide a break, and the checker relies on what you can feel. American Family Physician lists diabetes as a reason for an urgent check after an ankle injury. Call your doctor today.</p>"
+    },
+    {
+     "id": "child",
+     "level": "caution",
+     "title": "Call the pediatrician",
+     "html": "<p>This checker is based on guidance for adults. For a child with a sore or swollen ankle, call the pediatrician or go to urgent care.</p>"
+    },
+    {
+     "id": "walk",
+     "title": "Not being able to take 4 steps needs an X-ray check",
+     "html": "<p>If you could not take 4 steps right after the injury and still cannot, that is a published Ottawa sign (Merck Manual). Keep weight off the ankle and go to an urgent care clinic or an emergency room today.</p>"
+    },
+    {
+     "id": "bone",
+     "title": "A sore bone comes before any ligament",
+     "html": "<p>Tenderness on the back edge or tip of an ankle bone, or on the bump on the outer edge of the foot, is a published sign that an X-ray is needed (Merck Manual). Have it checked today.</p>"
+    }
+   ],
+   "note": "<p>The points behind each answer are our own matching weights, and the sore spot counts most. Sprains often involve more than one ligament. Only an exam, and sometimes an MRI, can show which ones are torn.</p>"
+  }
+ },
+ "body": "<h2>What are the ankle ligaments?</h2>\n<p>The ankle ligaments are strong bands that tie the two lower leg bones to each other and to the bones of the foot. They let the ankle hinge up and down and stop it from tipping too far to either side.</p>\n<p>Cleveland Clinic names 12 of them in three sets: 3 lateral, 4 medial and 5 syndesmotic. Other sources count the last set differently. FootCareMD describes 3 main parts there. To see where each one sits, tap through our {{link:ankle-anatomy|ankle anatomy map}}.</p>\n\n<h2>Which ankle ligament did you sprain?</h2>\n<p>The sore spot and the direction of the roll point to the ligament you sprained. Front outer pain after an inward roll fits the ATFL, inner pain after an outward tip fits the deltoid, and pain above the joint fits a high sprain.</p>\n{{figure:diagram}}\n<p>To check yourself, use this order:</p>\n<ol>\n<li><strong>Rule out a break first.</strong> If you cannot take 4 steps, or if the bone is sore, stop and get an X-ray. See our {{link:sprained-or-broken-ankle|sprained or broken ankle}} page.</li>\n<li><strong>Find the outer ankle bone.</strong> Press the soft dip just in front of it. That is the ATFL.</li>\n<li><strong>Slide straight down.</strong> Soreness between the bone and the heel fits the CFL.</li>\n<li><strong>Check behind the bone.</strong> Pain there is more likely a peroneal tendon.</li>\n<li><strong>Check the inner side.</strong> Soreness below the inner bump fits the deltoid.</li>\n<li><strong>Move up to the front of the shin,</strong> just above the joint. Pain there is a reason to ask about a high sprain.</li>\n</ol>\n<h3>How we built the checker</h3>\n<p>We matched each sore spot and movement to the ligament that published sources tie to it. We set the points ourselves, and the sore spot counts most. A warning sign, a sore bone or an ankle that cannot take 4 steps replaces the ligament result. Nobody has measured how often it agrees with an MRI, so use it to describe your pain to a doctor and not to replace one.</p>\n\n<h2>What are the lateral ankle ligaments?</h2>\n<p>The lateral ankle ligaments are the three outside ankle ligaments: the ATFL in front, the CFL below and the PTFL at the back. All of them start at the outer ankle bone, the end of the fibula.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Ligament</th><th scope=\"col\">Bones it joins</th><th scope=\"col\">Motion it stops</th><th scope=\"col\">How it gets hurt</th></tr></thead><tbody><tr><td>ATFL</td><td>Fibula to talus</td><td>Talus sliding forward, foot rolling in with the toes down</td><td>Inward roll with the toes pointing down</td></tr><tr><td>CFL</td><td>Fibula to heel bone</td><td>Foot rolling in when it is level or bent up</td><td>Harder inward roll, usually after the ATFL</td></tr><tr><td>PTFL</td><td>Fibula to talus, at the back</td><td>Tightens when the foot bends up</td><td>Rarely, mostly when the ankle dislocates</td></tr><tr><td>Deltoid</td><td>Tibia to talus, heel bone and navicular</td><td>Foot tipping out</td><td>Direct blow, or together with a broken fibula</td></tr><tr><td>Syndesmosis</td><td>Tibia to fibula</td><td>Leg bones spreading apart</td><td>Foot turned outward while the leg twists</td></tr></tbody></table></div>\n<p>Sources: Golan&oacute; 2010, Orthobullets, Cleveland Clinic and FootCareMD. The CFL is a cord about 20 mm long and 6 to 8 mm thick. It is the only one that crosses both the ankle joint and the subtalar joint (Golan&oacute; 2010).</p>\n\n<h2>What are the medial or deltoid ankle ligaments?</h2>\n<p>The medial ankle ligaments are four bands on the inner side that together form the deltoid ligament. They fan out from the inner ankle bone to the talus, the heel bone and the navicular.</p>\n<p>Cleveland Clinic calls this group stronger than the lateral ligaments and links it to about 15% of ankle sprains. Most of these injuries come from a direct hit, and a broken outer ankle bone is the most common cause. That is why inner pain after a twist deserves an exam, even when you can walk.</p>\n<p>Burning or tingling in the sole is a different problem. It points to the nerve that passes under the same spot. See {{link:tarsal-tunnel-syndrome|tarsal tunnel syndrome}}.</p>\n\n<h2>What are the anterior ankle ligaments?</h2>\n<p>The anterior ankle ligaments are the ones at the front: the ATFL on the outer side, the AITFL just above the joint and the front part of the deltoid on the inner side. \"Anterior\" only means front.</p>\n<p>Two of the names look alike. The ATFL joins the fibula to the talus, and it is the common sprain. The AITFL joins the tibia to the fibula, and it is part of a high ankle sprain. They sit close together, so pressing with one fingertip helps to tell them apart. Soreness across the top of the foot can be a tendon problem instead, such as {{link:extensor-tendonitis-foot|extensor tendonitis}}.</p>\n\n<h2>Can you sprain more than one ankle ligament?</h2>\n<p>Yes, one twist can hurt two or more ankle ligaments. The usual order on the outer side is the ATFL first, then the CFL, and the PTFL last.</p>\n<p>In older surgical findings cited by Golan&oacute; and colleagues, the ATFL and CFL were torn together in about 20% of cases. A strong outward twist can tear the deltoid and the syndesmosis in one go and break the fibula near the knee (FootCareMD). More torn ligaments mean a looser ankle and usually a longer recovery. Our planner for {{link:ankle-sprain-recovery-time|ankle sprain recovery time}} shows the ranges.</p>\n\n<h2>How are sprained ankle ligaments treated?</h2>\n<p>Most sprained ankle ligaments are treated without surgery: support, early movement and exercise. The first step is the same for all of them, and the follow-up differs.</p>\n<ul>\n<li><strong>Lateral ligaments.</strong> American Family Physician (2012) favors a lace-up support, or a stirrup brace with an elastic wrap, and early movement over long rest.</li>\n<li><strong>Deltoid.</strong> The plan depends on whether a bone is broken too, so the X-ray comes first.</li>\n<li><strong>Syndesmosis.</strong> HSS describes about two weeks of protected weight-bearing before physical therapy. Surgery may be needed if the bones have spread apart (FootCareMD).</li>\n</ul>\n<p>Balance training matters for every type. American Family Physician advises it because an earlier sprain is the biggest risk factor for the next one.</p>\n\n<h2>When should you see a doctor about an ankle ligament?</h2>\n<p>See a doctor the same day if you cannot take 4 steps or if the bone is sore. Pain on the inner side or above the joint after a twist needs an exam within a day or two.</p>\n<ul>\n<li><strong>Emergency room now:</strong> crooked ankle, bone showing, a crack at the time of injury, or a numb, cold, blue or pale foot (NHS).</li>\n<li><strong>Same day:</strong> one swollen, painful calf, or any ankle injury if you have diabetes or poor feeling.</li>\n<li><strong>Within a week:</strong> a sprain that does not feel any better after 5 to 7 days (MedlinePlus).</li>\n<li><strong>Later:</strong> an ankle that keeps giving way. After 6 months this is called chronic ankle instability (American Family Physician).</li>\n</ul>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/ankle-ligaments-diagram.webp",
+   "alt": "Table matching pain and movement to ankle ligaments. In front of the outer ankle bone after rolling in with toes down: ATFL. Below the outer ankle bone after rolling in with the foot level: CFL, often with the ATFL. Inner side after tipping outward: deltoid. Above the joint after the foot turned outward: syndesmosis. Behind the outer ankle bone: peroneal tendons.",
+   "caption": "Figure 1: Sore spot and foot movement matched to the ligament. Sources: FootCareMD, Cleveland Clinic, Golanó 2010, Orthobullets.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/ankle-ligaments-infographic.webp",
+   "alt": "Infographic on ankle ligaments: 12 named ligaments in three sets. Which bones each one joins. Share of ankle sprains: deltoid about 15 percent, high ankle sprain about 14 percent at HSS and up to 10 percent in American Family Physician. ATFL and AITFL compared. When to get an X-ray.",
+   "caption": "Infographic: ankle ligaments at a glance. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2711
+  }
+ },
+ "rail": [],
+ "related": [
+  "ankle-anatomy",
+  "ankle-sprain-grades",
+  "pain-on-outside-of-foot",
+  "tarsal-tunnel-syndrome"
+ ],
+ "faqs": [
+  {
+   "q": "What are the 3 lateral ankle ligaments?",
+   "a": "They are the anterior talofibular ligament (ATFL), the calcaneofibular ligament (CFL) and the posterior talofibular ligament (PTFL). All three start at the outer ankle bone. The ATFL and PTFL run to the talus, and the CFL runs to the heel bone."
+  },
+  {
+   "q": "What is the most commonly sprained ankle ligament?",
+   "a": "The ATFL. It sits at the front of the outer ankle and tightens when the toes point down, which is how the foot often lands in a bad step. The CFL is the next one to go."
+  },
+  {
+   "q": "What does a torn ATFL feel like?",
+   "a": "Most people feel pain and swelling just in front of the outer ankle bone, and a bruise may follow over several days. Turning the sole inward hurts. With a full tear the ankle can feel loose or give way. An exam is needed to confirm it."
+  },
+  {
+   "q": "How long does a deltoid ligament sprain take to heal?",
+   "a": "The recovery ranges we found are given by grade and not by ligament: about 1 to 3 weeks for mild, 2 to 6 weeks for moderate, and 6 to 8 weeks or longer for severe sprains. A deltoid injury that comes with a break follows the break."
+  },
+  {
+   "q": "Is the ATFL the same as the AITFL?",
+   "a": "No. The ATFL joins the fibula to the talus and is hurt in common sprains. The AITFL joins the tibia to the fibula just above the joint and is hurt in high ankle sprains. The two spots are close, so they are easy to mix up."
+  },
+  {
+   "q": "Can torn ankle ligaments heal without surgery?",
+   "a": "Usually, yes. HSS describes care without surgery as the standard treatment for lateral ankle sprains, including full tears. Surgery is considered when the ankle stays unstable after rehab, or when a high sprain lets the leg bones separate."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cleveland Clinic: Ankle Ligament",
+   "url": "https://my.clevelandclinic.org/health/body/21609-ankle-ligament"
+  },
+  {
+   "title": "Cleveland Clinic: Deltoid Ligament",
+   "url": "https://my.clevelandclinic.org/health/body/22407-deltoid-ligament"
+  },
+  {
+   "title": "Golanó and colleagues, 2010: Anatomy of the ankle ligaments, a pictorial essay",
+   "url": "https://link.springer.com/article/10.1007/s00167-010-1100-x"
+  },
+  {
+   "title": "Orthobullets: Ankle Ligaments",
+   "url": "https://www.orthobullets.com/foot-and-ankle/7005/ankle-ligaments"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Ankle Sprain",
+   "url": "https://www.footcaremd.org/conditions-treatments/ankle/ankle-sprain"
+  },
+  {
+   "title": "FootCareMD (AOFAS): High Ankle Sprain",
+   "url": "https://www.footcaremd.org/conditions-treatments/ankle/high-ankle-sprain"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Peroneal Tendinosis",
+   "url": "https://www.footcaremd.org/conditions-treatments/ankle/peroneal-tendinosis"
+  },
+  {
+   "title": "HSS: High Ankle Sprain",
+   "url": "https://www.hss.edu/health-library/conditions-and-treatments/high-ankle-sprain"
+  },
+  {
+   "title": "HSS: Types of Ankle Sprains and their Treatments",
+   "url": "https://www.hss.edu/health-library/conditions-and-treatments/ankle-sprain-types-treatments"
+  },
+  {
+   "title": "American Family Physician, 2012: Update on Acute Ankle Sprains",
+   "url": "https://www.aafp.org/pubs/afp/issues/2012/0615/p1170.html"
+  },
+  {
+   "title": "American Family Physician, 2006: Acute Ankle Sprain, An Update",
+   "url": "https://www.aafp.org/pubs/afp/issues/2006/1115/p1714.html"
+  },
+  {
+   "title": "American Family Physician, 2025: Ankle Sprain, patient information",
+   "url": "https://www.aafp.org/afp/2025/1200/patient-information-ankle-sprain"
+  },
+  {
+   "title": "Merck Manual Professional Version: Ankle Sprains",
+   "url": "https://www.merckmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/ankle-sprains"
+  },
+  {
+   "title": "MedlinePlus: Ankle sprain, aftercare",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000574.htm"
+  },
+  {
+   "title": "NHS: Sprains and strains",
+   "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+  },
+  {
+   "title": "NHS: DVT (deep vein thrombosis)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  }
+ ],
+ "about": "This page summarizes published guidance from Cleveland Clinic, FootCareMD, HSS, American Family Physician, Orthobullets, the Merck Manual, MedlinePlus and the NHS. The checker was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/foot-injuries.webp",
+ "rail_default": "tools"
+}
