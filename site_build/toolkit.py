@@ -20,7 +20,7 @@ import subprocess
 import tempfile
 
 esc = lambda s: html_lib.escape(str(s), quote=True)
-JS_VERSION = '1'
+JS_VERSION = '2'
 LEVELS = ('ok', 'caution', 'stop')
 
 

@@ -193,7 +193,7 @@
       var s = start(), td = new Date(), today = new Date(td.getFullYear(), td.getMonth(), td.getDate()), n = s ? Math.round((today - s) / DAY) : null, here = '';
       lines.forEach(function (l) {
         l.hidden = l.dataset.v !== cur;
-        all(l, 'li').forEach(function (li) {
+        all(l, 'li[data-from]').forEach(function (li) {
           var a = +li.dataset.from, b = li.dataset.to === '' ? null : +li.dataset.to;
           one(li, '.bf-t-date').textContent = s ? fmt(add(s, a)) + (b !== null && b !== a ? ' to ' + fmt(add(s, b)) : '') : '';
           var is = s && n >= a && n <= (b === null ? a : b); li.classList.toggle('now', !!is);
@@ -208,7 +208,7 @@
       var s = start(); if (!s) return;
       var l = lines.filter(function (x) { return x.dataset.v === cur; })[0], day = function (d) { return iso(d).replace(/-/g, ''); };
       var out = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Beauty Feet Now//Planner//EN'];
-      all(l, 'li').forEach(function (li, i) {
+      all(l, 'li[data-from]').forEach(function (li, i) {
         var d = add(s, +li.dataset.from);
         out.push('BEGIN:VEVENT', 'UID:' + root.dataset.slug + '-' + cur + '-' + i + '-' + day(s) + '@beautyfeetnow.com', 'DTSTAMP:' + day(new Date()) + 'T000000Z', 'DTSTART;VALUE=DATE:' + day(d),
           'SUMMARY:' + one(li, '.bf-t-pt').textContent.replace(/([,;\\])/g, '\\$1'), 'DESCRIPTION:Typical timing only. Follow your own clinician. beautyfeetnow.com/' + root.dataset.slug + '/', 'END:VEVENT');
