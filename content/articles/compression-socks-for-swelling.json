@@ -1,0 +1,470 @@
+{
+ "slug": "compression-socks-for-swelling",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Compression Socks for Swelling: Which Pressure to Ask About",
+ "card_title": "Compression Socks for Swelling: Which Pressure to Ask About",
+ "meta_description": "Edema and compression socks: answer five questions to see which mmHg to ask about, when a light pair is enough, and when a leg needs a check first.",
+ "category": "foot-massagers-and-spas",
+ "cluster": "compression",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "pressurecheck",
+ "date_published": "2027-01-14T15:49:06+00:00",
+ "date_modified": "2027-01-14T15:49:06+00:00",
+ "answer": "<p><strong>For edema in both legs that builds by evening and fades overnight, light compression socks of 8 to 15 or 15 to 20 mmHg are the usual start. Firmer pairs of 20 to 30 mmHg should be a clinician's choice.</strong> Ask before any pair if you have diabetes, artery disease, heart failure, numb feet or a skin wound. Swelling in one leg, or swelling that starts suddenly, needs a same-day check instead of a sock.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Cleveland Clinic lists mild socks as 8 to 15 mmHg, moderate as 15 to 20, firm as 20 to 30 and extra firm as 30 to 40.</li><li>In 11 pooled trials, 10 to 20 mmHg already had a clear effect on leg swelling and symptoms.</li><li>A dent that stays after you press the skin is a reason to book a visit before you buy socks.</li><li>A 2020 expert consensus says no compression stockings when the ankle-brachial index is below 0.6.</li><li>Socks go on in the morning and come off at bedtime (Cleveland Clinic). MedlinePlus says to replace them every 3 to 6 months.</li></ul>",
+ "tools": {
+  "pressurecheck": {
+   "type": "checker",
+   "heading": "Which compression pressure should you ask about?",
+   "lead": "Answer five questions about your swelling. You get one of five answers: a light class to start with, a firmer class to ask about, a cause to find first, a pregnancy note, or a reason to wait.",
+   "top": 1,
+   "min": 5,
+   "result_label": "What to do next",
+   "made_from": "Cleveland Clinic's pressure levels, NHS swelling advice and the 2020 international consensus on compression risks (Rabe and colleagues)",
+   "questions": [
+    {
+     "id": "legs",
+     "q": "Which leg swells?",
+     "options": [
+      {
+       "id": "both",
+       "label": "Both legs about the same",
+       "points": {
+        "mild": 2,
+        "firm": 1
+       }
+      },
+      {
+       "id": "one",
+       "label": "One leg, and nobody has checked why",
+       "points": {
+        "hold": 60
+       },
+       "stop": "oneleg"
+      },
+      {
+       "id": "onek",
+       "label": "One leg, and a clinician has already found the cause",
+       "points": {
+        "firm": 14
+       }
+      }
+     ]
+    },
+    {
+     "id": "when",
+     "q": "When is the swelling there?",
+     "options": [
+      {
+       "id": "eve",
+       "label": "It builds during the day and is gone by morning",
+       "points": {
+        "mild": 3,
+        "firm": 1
+       }
+      },
+      {
+       "id": "all",
+       "label": "It is still there when I wake up",
+       "points": {
+        "find": 10,
+        "firm": 1
+       }
+      },
+      {
+       "id": "sud",
+       "label": "It came on suddenly, or it is severe or painful",
+       "points": {
+        "hold": 60
+       },
+       "stop": "sudden"
+      }
+     ]
+    },
+    {
+     "id": "pit",
+     "q": "Press a thumb on the swollen skin for 5 seconds. What do you see?",
+     "help": "Clinicians press for 5 to 15 seconds (Cleveland Clinic).",
+     "options": [
+      {
+       "id": "no",
+       "label": "No dent",
+       "points": {
+        "mild": 2,
+        "firm": 1
+       }
+      },
+      {
+       "id": "short",
+       "label": "A small dent that fills in within seconds",
+       "points": {
+        "find": 12,
+        "firm": 1
+       },
+       "stop": "dent"
+      },
+      {
+       "id": "deep",
+       "label": "A deep dent that is slow to fill",
+       "points": {
+        "find": 10,
+        "firm": 1
+       },
+       "stop": "dent"
+      }
+     ]
+    },
+    {
+     "id": "cause",
+     "q": "What fits the cause best?",
+     "options": [
+      {
+       "id": "still",
+       "label": "Long hours of sitting, standing or travel",
+       "points": {
+        "mild": 3
+       }
+      },
+      {
+       "id": "vein",
+       "label": "Varicose veins or venous insufficiency, already diagnosed",
+       "points": {
+        "firm": 24
+       }
+      },
+      {
+       "id": "lymph",
+       "label": "Lymphedema, already diagnosed",
+       "points": {
+        "firm": 24
+       }
+      },
+      {
+       "id": "preg",
+       "label": "I am pregnant or gave birth in the last 6 weeks",
+       "points": {
+        "preg": 45
+       }
+      },
+      {
+       "id": "med",
+       "label": "It started after a new medicine",
+       "points": {
+        "find": 14
+       }
+      },
+      {
+       "id": "unk",
+       "label": "I do not know",
+       "points": {
+        "find": 14
+       }
+      }
+     ]
+    },
+    {
+     "id": "health",
+     "q": "Which of these do you have?",
+     "multi": true,
+     "options": [
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {
+        "mild": 1,
+        "firm": 1
+       }
+      },
+      {
+       "id": "pad",
+       "label": "Artery disease in the legs, or leg bypass surgery",
+       "points": {
+        "hold": 60
+       },
+       "stop": "artery"
+      },
+      {
+       "id": "claud",
+       "label": "Calf pain on walking that stops with rest, or a cold, pale or blue foot",
+       "points": {
+        "hold": 60
+       },
+       "stop": "artery"
+      },
+      {
+       "id": "numb",
+       "label": "Numb feet, from diabetes or another nerve problem",
+       "points": {
+        "hold": 60
+       },
+       "stop": "numb"
+      },
+      {
+       "id": "dm",
+       "label": "Diabetes, with normal feeling in my feet",
+       "points": {
+        "hold": 60
+       },
+       "stop": "dm"
+      },
+      {
+       "id": "heart",
+       "label": "Heart failure, kidney disease or liver disease",
+       "points": {
+        "hold": 60
+       },
+       "stop": "heart"
+      },
+      {
+       "id": "skin",
+       "label": "An open sore, a skin infection or very fragile skin",
+       "points": {
+        "hold": 60
+       },
+       "stop": "skin"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "mild",
+     "title": "A light class is a reasonable place to start",
+     "level": "ok",
+     "html": "<p>Your answers fit everyday swelling from gravity. Cleveland Clinic lists two lighter levels: mild, 8 to 15 mmHg, and moderate, 15 to 20 mmHg. In a review of 11 trials, 10 to 20 mmHg already had a clear effect on swelling.</p><p>Measure your ankle and calf in the morning, pick a knee-high pair by those numbers, and stop if you feel pain, numbness or tingling. Cleveland Clinic still advises a quick check with your provider before you start.</p>"
+    },
+    {
+     "id": "firm",
+     "title": "Ask your clinician which firmer class fits",
+     "level": "caution",
+     "html": "<p>You already have a diagnosis, so the pressure should come from the person who treats it. The class to ask about is often firm, 20 to 30 mmHg. Extra firm, 30 to 40 mmHg, belongs under a doctor's supervision (Cleveland Clinic).</p><p>Ask three things: which pressure, knee-high or longer, and whether your foot pulses or ankle-brachial index were checked.</p>"
+    },
+    {
+     "id": "find",
+     "title": "Find the cause before you choose a sock",
+     "level": "caution",
+     "html": "<p>Swelling that lasts overnight, leaves a dent, follows a new medicine or has no clear reason needs a visit first. Heart, kidney, liver and vein problems and some medicines can all cause it. A sock can hide the swelling without treating the reason.</p><p>Do not stop a medicine on your own. Bring a list of what you take, and ask whether compression suits you once the cause is known.</p>"
+    },
+    {
+     "id": "preg",
+     "title": "Ask your midwife or doctor about the class",
+     "level": "caution",
+     "html": "<p>Some swelling is common in pregnancy, and compression is often suggested. The right class is your midwife's or doctor's call. Our {{link:compression-socks-during-pregnancy|week-by-week planner for compression socks in pregnancy}} shows when to ask.</p><p>Call right away for sudden swelling of the face, hands or feet, a severe headache or vision changes.</p>"
+    },
+    {
+     "id": "hold",
+     "title": "Do not put on compression before a check",
+     "level": "stop",
+     "html": "<p>Pressure on a leg can do harm when the blood supply, the feeling in the foot or the skin is already in trouble. Leave the socks in the drawer and call your clinician. Ask for a pulse check or an ankle-brachial index, and ask whether any compression suits you.</p>"
+    }
+   ],
+   "stops_label": "Tap if this is happening now",
+   "stops": [
+    {
+     "id": "chest",
+     "label": "Chest pain, short breath or coughing up blood",
+     "title": "Call 911 now",
+     "html": "<p>Swelling with chest pain, short breath, coughing up blood or feeling faint can mean a blood clot in the lungs (NHS). Do not drive yourself.</p>"
+    },
+    {
+     "id": "hot",
+     "label": "Red or hot skin over the swelling, or a fever",
+     "title": "Red, hot skin or a fever: same-day care",
+     "html": "<p>The NHS lists swelling that is red or hot to the touch, or that comes with a high temperature or shivering, as a reason for an urgent appointment. It can be an infection or a clot. Do not pull a sock over it.</p>"
+    },
+    {
+     "id": "face",
+     "label": "My face or belly is swelling too",
+     "title": "Swelling beyond the legs: get seen today",
+     "html": "<p>Swelling that also shows in the face or tummy is on the NHS list for an urgent appointment. It points to a cause that no sock can treat.</p>"
+    },
+    {
+     "id": "oneleg",
+     "title": "One swollen leg needs a same-day check",
+     "html": "<p>Swelling in one leg without a known cause can be a deep vein clot, above all with throbbing calf or thigh pain and red or darker skin (NHS). Get urgent care today. Do not start with a sock.</p>"
+    },
+    {
+     "id": "sudden",
+     "title": "Sudden, severe or painful swelling needs urgent care",
+     "html": "<p>The NHS lists swelling that is severe, painful or starts very suddenly as a reason for an urgent appointment. In pregnancy, sudden swelling of the face, hands or feet can be preeclampsia: call your maternity unit now.</p>"
+    },
+    {
+     "id": "artery",
+     "title": "Poor artery flow: no compression without a check",
+     "html": "<p>The 2020 consensus lists severe artery disease as a reason not to wear compression stockings: an ankle-brachial index below 0.6, an ankle pressure below 60 mmHg or a toe pressure below 30 mmHg. A foot that suddenly turns cold, pale or blue is an emergency.</p>"
+    },
+    {
+     "id": "numb",
+     "title": "Numb feet cannot warn you",
+     "html": "<p>If you cannot feel a sock that digs in, it can damage the skin before you notice. The 2020 consensus lists severe diabetic neuropathy with loss of feeling as a contraindication. With milder nerve trouble, let your clinician choose the class and check your feet.</p>"
+    },
+    {
+     "id": "dm",
+     "title": "Diabetes and swollen feet: get seen first",
+     "html": "<p>The NHS says to ask for an urgent appointment if you have diabetes and your feet, ankles or legs are swollen. Ask for a check of the pulses and the feeling in your feet. Your clinician can then tell you whether compression suits you.</p>"
+    },
+    {
+     "id": "heart",
+     "title": "Heart, kidney or liver disease: your care team decides",
+     "html": "<p>Cleveland Clinic says to ask first if swelling comes from a condition such as heart failure or kidney disease. The 2020 consensus advises against compression in the most severe heart failure (NYHA IV). Call promptly if swelling gets worse or your breathing changes.</p>"
+    },
+    {
+     "id": "skin",
+     "title": "Not over a wound or an infection",
+     "html": "<p>Cleveland Clinic warns against compression socks over open wounds, skin infections or extremely fragile skin. Spreading redness, pus or fever needs a same-day call. With diabetes, have any foot wound seen right away.</p>"
+    },
+    {
+     "id": "dent",
+     "title": "A dent that stays: book a check",
+     "level": "caution",
+     "html": "<p>Cleveland Clinic says it is very important to see a provider if pressing leaves a pit, above all when it is new or has no clear cause. Our {{link:pitting-edema-scale|pitting edema grades from 1+ to 4+}} help you describe it on the phone.</p>"
+    }
+   ],
+   "note": "<p>The points behind this checker are our own matching weights, not a medical score. It cannot feel a pulse, measure a leg or tell a clot from a strain.</p>"
+  }
+ },
+ "body": "<h2>Do compression socks help edema?</h2>\n<p>Yes, for swelling caused by gravity and weak veins, graduated compression socks reduce the fluid that collects around the ankles. They squeeze hardest at the ankle and ease off higher up the leg.</p>\n<p>The evidence is strongest for everyday swelling. A 2008 meta-analysis by Amsler and Blättler pooled 11 randomized trials with 1,453 people. Stockings of 10 to 20 mmHg had a clear effect on swelling and symptoms compared with less than 10 mmHg, placebo stockings or nothing.</p>\n<p>Socks treat the swelling, not the reason for it. NHS guidance names kidney, liver and heart problems, blood clots and infections among the causes. That is why our checker asks about the cause before it names a pressure. For the full list, see our guide to {{link:swollen-feet-and-ankles|swollen feet and ankles}}.</p>\n\n<h2>What mmHg compression is right for leg swelling?</h2>\n<p>For swelling that builds up by evening and is gone by morning, the lighter levels are the usual start: 8 to 15 or 15 to 20 mmHg. Firmer socks are a question for your clinician.</p>\n{{figure:diagram}}\n<p>More pressure is not always better. In the Amsler and Blättler review, no study showed a difference between 10 to 20 mmHg and more than 20 mmHg. Another study points the other way: in 58 workers, 20 to 30 mmHg reduced evening swelling more than 15 to 20 mmHg, above all in people who sat all day (Belczak and colleagues, 2018).</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Pressure</th><th scope=\"col\">Cleveland Clinic's name</th><th scope=\"col\">What a study of swelling found</th><th scope=\"col\">Who should choose it</th></tr></thead><tbody>\n<tr><td>8 to 15 mmHg</td><td>Mild</td><td>In 12 volunteers, stockings of 11 to 21 mmHg reduced or fully prevented evening swelling (Partsch, 2004)</td><td>You, if the checker shows no warning</td></tr>\n<tr><td>15 to 20 mmHg</td><td>Moderate</td><td>In 40 security guards, leg swelling after 12-hour standing shifts was no longer significant (Garcia, 2023)</td><td>You, after measuring; ask if you have any condition</td></tr>\n<tr><td>20 to 30 mmHg</td><td>Firm</td><td>Similar benefit to 15 to 20 mmHg in the same guards, so the lower level may be enough</td><td>Your clinician</td></tr>\n<tr><td>30 to 40 mmHg</td><td>Extra firm</td><td>Not studied in these trials of everyday swelling</td><td>A doctor, usually by prescription</td></tr>\n</tbody></table></div>\n<p>The number on the box only holds if the size is right. Use our {{link:compression-sock-size-chart|compression sock size chart by ankle and calf}} before you order. If the checker gave you a warning, get that checked before you shop.</p>\n{{shop}}\n\n<h2>Are compression socks right for pitting edema?</h2>\n<p>They can be, but pitting edema needs a visit first. Pitting means a dent stays when you press the skin. Cleveland Clinic calls it a cause for concern and suggests compression only after you check with your provider.</p>\n<p>A ring around the leg where your sock ended is an easy sign to spot. Note how deep the dent is and how long it takes to fill, then tell your clinician.</p>\n<p>Long-term leg swelling also raises the risk of a skin infection called cellulitis. In a small 2020 trial of 84 adults who kept getting it, cellulitis came back in 15% of those who wore compression and 40% of those who only got advice (Webb and colleagues, New England Journal of Medicine).</p>\n\n<h2>Who should not wear compression socks without a check?</h2>\n<p>Anyone with poor artery flow, numb feet, severe heart failure or broken skin should be checked first. An international panel of 15 experts reviewed the harms in 2020 and listed these as the main reasons to hold off:</p>\n<ul>\n<li><strong>Severe artery disease.</strong> An ankle-brachial index below 0.6, ankle pressure below 60 mmHg or toe pressure below 30 mmHg. Signs include calf pain on walking that eases with rest. Read more about {{link:poor-circulation-in-feet|poor circulation in the feet}}.</li>\n<li><strong>Severe heart failure.</strong> The panel advises against compression in NYHA class IV and against routine use in class III.</li>\n<li><strong>Severe nerve damage from diabetes.</strong> A foot without feeling cannot report a fold that cuts in.</li>\n<li><strong>A true allergy</strong> to the sock material.</li>\n</ul>\n<p>Diabetes alone does not rule out compression. A 4-week trial that 77 people with diabetes and swollen legs completed compared compression socks with plain ones. Socks of 18 to 25 mmHg shrank the calves and ankles without lowering circulation readings (Wu and colleagues, 2017). The trial team tracked blood flow and saw people every week. Ask your clinician for a circulation check before you try it.</p>\n\n<h2>How do you wear compression socks for swelling?</h2>\n<p>Put them on in the morning, before the swelling starts, and take them off before bed. These steps come from MedlinePlus and Cleveland Clinic:</p>\n<ol>\n<li><strong>Measure in the morning.</strong> Your legs are at their smallest then.</li>\n<li><strong>Roll the sock down to the heel</strong> and seat your own heel in the heel pocket.</li>\n<li><strong>Unroll it up the leg.</strong> Rubber gloves or a stocking donner help if your grip is weak.</li>\n<li><strong>Smooth every wrinkle.</strong> A knee-high sock should end two fingers below the bend of the knee.</li>\n<li><strong>Pay attention to how they feel.</strong> Take the socks off if you feel pain, numbness or tingling, if the skin changes color, or if swelling gets worse.</li>\n<li><strong>Wash daily and replace on time.</strong> MedlinePlus says every 3 to 6 months, because the fabric loses its squeeze.</li>\n</ol>\n\n<h2>Do compression socks help aching legs and water retention?</h2>\n<p>Often, when the ache comes from long hours on your feet or in a chair. In the Partsch study, mainly stockings above 10 mmHg improved how the legs felt.</p>\n<p>Flights are a special case. A 2021 Cochrane review of trials on flights longer than five hours found 3 symptomless clots in people who wore stockings and 47 in people who did not, out of 2,637 followed. It rated the evidence for less leg swelling as low certainty.</p>\n<p>Water retention in the whole body is different. If your face or belly swells too, a sock will not fix it. The NHS lists that as a reason for an urgent appointment. If the ache comes with visible veins or brown skin at the ankle, read what trials found on {{link:compression-socks-for-venous-insufficiency|compression for venous insufficiency by stage}}.</p>\n\n<h2>When should you see a doctor about leg swelling?</h2>\n<p>Call 911 if leg swelling comes with chest pain, short breath or coughing up blood. Get same-day care for any of these (NHS):</p>\n<ul>\n<li>Swelling in {{link:one-swollen-foot|only one foot or leg}} with no known cause.</li>\n<li>Swelling that is severe, painful or started suddenly.</li>\n<li>Red, hot skin, or a fever.</li>\n<li>Swelling in your face or belly too.</li>\n<li>Swollen feet or legs when you have diabetes.</li>\n</ul>\n<p>Book a normal visit if both legs stay swollen after a few days of home care, or if you have a heart, kidney or vein condition.</p>\n\n<h2>How did we build this checker?</h2>\n<p>We matched each answer to a rule in a published source. The pressure levels are Cleveland Clinic's. The urgent signs are from the NHS. The reasons to wait are from the 2020 consensus paper by Rabe and colleagues; its authors report ties to sock makers, including Sigvaris. The checker cannot measure your artery flow, and that is the one check that matters most before firm compression.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/compression-socks-for-swelling-diagram.webp",
+   "alt": "Chart of four compression sock pressure levels in mmHg: mild 8 to 15, moderate 15 to 20, firm 20 to 30 and extra firm 30 to 40, with who should choose each level, and a warning to get checked first with diabetes, artery disease, heart failure, numb feet, a wound or sudden or one-sided swelling",
+   "caption": "Figure 1: Compression sock pressure levels and who should choose them. Sources: Cleveland Clinic; Rabe and colleagues 2020; NHS.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/compression-socks-for-swelling-infographic.webp",
+   "alt": "Infographic on compression socks for swelling: 10 to 20 mmHg had a clear effect in 11 trials; guards on 12-hour shifts had no significant swelling in compression; 3 versus 47 symptomless clots on long flights; cellulitis returned in 15% with compression and 40% without; four steps to put socks on; and who should ask first",
+   "caption": "Infographic: compression socks for swelling, what the studies found. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3158
+  }
+ },
+ "rail": [],
+ "related": [
+  "swollen-feet-and-ankles",
+  "poor-circulation-in-feet",
+  "compression-socks-for-venous-insufficiency",
+  "compression-sock-size-chart"
+ ],
+ "faqs": [
+  {
+   "q": "Should you wear compression socks if you have edema?",
+   "a": "Often yes, once you know why the leg swells. MedlinePlus lists support stockings among home steps for leg swelling, and Cleveland Clinic says to check with your provider first. Skip them until you are seen if one leg is swollen, the swelling is sudden, or you have diabetes, artery disease or numb feet."
+  },
+  {
+   "q": "Is 15 to 20 or 20 to 30 mmHg better for swelling?",
+   "a": "For everyday swelling, 15 to 20 mmHg may be enough. In a trial of 40 guards on 12-hour standing shifts, both levels gave similar benefits. A study of 58 workers found 20 to 30 mmHg reduced evening swelling more, above all in people who sat all day. Let a clinician decide on 20 to 30."
+  },
+  {
+   "q": "Can compression socks make swelling worse?",
+   "a": "Yes, in some cases. The 2020 consensus notes that lower-leg compression can leave the knee or the front of the foot puffy, and that a sock that rolls or slips presses too hard in one place. Take them off and call your provider if swelling gets worse or you feel pain, numbness or tingling."
+  },
+  {
+   "q": "How long does it take compression socks to reduce swelling?",
+   "a": "They work the same day on swelling that builds while you sit or stand. In the trials of workers, swelling was measured at the end of one shift and was already smaller. Long-term swelling takes longer and depends on treating the cause."
+  },
+  {
+   "q": "Can you sleep in compression socks for edema?",
+   "a": "Usually not. Cleveland Clinic advises taking them off before bed, apart from a short nap, because nonstop wear is hard on the skin. Raise your legs at night instead. Follow your care team if they gave you other instructions, for example for a leg ulcer."
+  },
+  {
+   "q": "Are compression socks safe with heart failure?",
+   "a": "Only if your heart team agrees. The 2020 consensus says careful, light compression is possible in milder heart failure. It advises against it in the most severe class, NYHA IV. New or worse swelling with heart failure is a reason to call the clinic the same day."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cleveland Clinic: What You Need To Know About Compression Socks",
+   "url": "https://health.clevelandclinic.org/what-you-should-know-about-compression-socks/"
+  },
+  {
+   "title": "Cleveland Clinic: Pitting Edema",
+   "url": "https://my.clevelandclinic.org/health/symptoms/pitting-edema"
+  },
+  {
+   "title": "NHS: Swollen ankles, feet and legs (oedema)",
+   "url": "https://www.nhs.uk/conditions/oedema/"
+  },
+  {
+   "title": "NHS: DVT (deep vein thrombosis)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  },
+  {
+   "title": "MedlinePlus: Compression stockings",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000597.htm"
+  },
+  {
+   "title": "MedlinePlus: Foot, leg, and ankle swelling",
+   "url": "https://medlineplus.gov/ency/article/003104.htm"
+  },
+  {
+   "title": "NHLBI: Peripheral Artery Disease Symptoms",
+   "url": "https://www.nhlbi.nih.gov/health/peripheral-artery-disease/symptoms"
+  },
+  {
+   "title": "Phlebology (PubMed): Risks and contraindications of medical compression treatment, an international consensus statement",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32122269/"
+  },
+  {
+   "title": "European Journal of Vascular and Endovascular Surgery (PubMed): Compression therapy for occupational leg symptoms, a meta-analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18063393/"
+  },
+  {
+   "title": "Dermatologic Surgery (PubMed): Compression stockings reduce occupational leg swelling",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15099316/"
+  },
+  {
+   "title": "Human Factors (PubMed): Two compression stockings and regular socks during prolonged standing work",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34078143/"
+  },
+  {
+   "title": "International Journal of Vascular Medicine (PubMed): 15-20 mmHg versus 20-30 mmHg compression stockings",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30364041/"
+  },
+  {
+   "title": "Cochrane (PubMed): Compression stockings for preventing deep vein thrombosis in airline passengers",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33878207/"
+  },
+  {
+   "title": "New England Journal of Medicine (PubMed): Compression therapy to prevent recurrent cellulitis of the leg",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32786188/"
+  },
+  {
+   "title": "Diabetes Research and Clinical Practice (PubMed): Mild compression diabetic socks, a randomized trial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28315576/"
+  }
+ ],
+ "about": "This page summarizes published guidance from Cleveland Clinic, the NHS and MedlinePlus, a 2020 international consensus on compression risks, and the trials listed above, which we read as abstracts on PubMed. The checker was built by our team from those sources. We did not try any socks ourselves. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "Sock types to look for on Amazon",
+  "items": [
+   {
+    "name": "8 to 15 mmHg knee-high socks",
+    "why": "The mild level, for swelling that comes with long days or travel and is gone by morning.",
+    "q": "compression socks 8-15 mmhg knee high"
+   },
+   {
+    "name": "15 to 20 mmHg knee-high socks",
+    "why": "The moderate level, used in the trials of standing and seated workers above.",
+    "q": "compression socks 15-20 mmhg knee high"
+   },
+   {
+    "name": "20 to 30 mmHg knee-high socks",
+    "why": "The firm level. Order it after your clinician names this class for you.",
+    "q": "compression socks 20-30 mmhg knee high"
+   },
+   {
+    "name": "Stocking donner",
+    "why": "A frame that holds the sock open if you cannot bend far or grip well.",
+    "q": "compression stocking donner aid"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/compression.webp",
+ "rail_default": "tools"
+}

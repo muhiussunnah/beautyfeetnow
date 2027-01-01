@@ -1,0 +1,826 @@
+{
+ "slug": "compression-socks-for-pots",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Compression Socks for POTS: What the Studies Tested",
+ "card_title": "Compression Socks for POTS: What the Studies Tested",
+ "meta_description": "Compression socks for POTS lower the heart rate less than garments that cover the belly. Search our study table by garment, mmHg and condition.",
+ "category": "foot-massagers-and-spas",
+ "cluster": "compression",
+ "role": "support",
+ "kicker": "Dataset",
+ "centerpiece": "potstable",
+ "date_published": "2027-01-22T18:52:04+00:00",
+ "date_modified": "2027-01-22T18:52:04+00:00",
+ "answer": "<p><strong>Compression socks for POTS help a little. In a trial of 30 adults, lower-leg compression cut the upright heart rate by 6 beats per minute, while belly and full-leg compression cut it by 17.</strong> Waist-high tights and belly shapewear also worked at home. Ask the clinician who treats your POTS first, and call 911 for a faint with chest pain or during exercise.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Waist-high tights lowered the upright heart rate from 119 to 105 beats per minute in a home study of 26 people.</li><li>Belly garments alone, such as shapewear or shorts, took it from 118 to 103 in 18 people.</li><li>An inflatable belly binder did not lower heart rate in another POTS trial, so results are not all the same.</li><li>For blood pressure that drops on standing, an 11-paper review found belly and full-length compression better than knee or thigh length.</li><li>Thigh-high stockings did not clearly prevent common fainting in a one-year trial of 266 adults.</li></ul>",
+ "tools": {
+  "potstable": {
+   "type": "datatable",
+   "heading": "Compression for POTS, low blood pressure and fainting: the studies",
+   "lead": "We put 26 study results and expert statements side by side. Pick your condition, then pick where the garment sits. Heart rates are beats per minute while upright.",
+   "checked": "2027-01-01",
+   "compiled_from": "trial abstracts and open papers on PubMed, NINDS, the NHS, the AAFP and the Cleveland Clinic Journal of Medicine",
+   "search": "Search the table (for example: tights, binder, Parkinson)",
+   "source_head": "Source",
+   "row_note": "Tap a source to open the study record or the health page behind that row.",
+   "columns": [
+    {
+     "key": "g",
+     "label": "What was worn",
+     "sort": "text"
+    },
+    {
+     "key": "mm",
+     "label": "Pressure (mmHg)",
+     "sort": "num"
+    },
+    {
+     "key": "out",
+     "label": "What happened"
+    },
+    {
+     "key": "who",
+     "label": "Who and how",
+     "sort": "text"
+    }
+   ],
+   "rows": [
+    {
+     "id": "leg21",
+     "cells": {
+      "g": "Lower legs only",
+      "mm": {
+       "v": 20,
+       "t": "20 to 40"
+      },
+      "out": "Upright heart rate 103, against 109 with nothing. The smallest effect of the three set-ups",
+      "who": "POTS. Trial, 30 adults, 10 minutes on a tilt table"
+     },
+     "tags": [
+      "pots",
+      "leg"
+     ],
+     "source": {
+      "label": "Bourne 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33478652/"
+     }
+    },
+    {
+     "id": "abd21",
+     "cells": {
+      "g": "Belly, hips and upper thighs",
+      "mm": {
+       "v": 20,
+       "t": "20 to 40"
+      },
+      "out": "Upright heart rate 97, against 109 with nothing. Blood pressure held up better than with leg compression",
+      "who": "POTS. Same trial, 30 adults"
+     },
+     "tags": [
+      "pots",
+      "belly"
+     ],
+     "source": {
+      "label": "Bourne 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33478652/"
+     }
+    },
+    {
+     "id": "full21",
+     "cells": {
+      "g": "Belly and whole legs",
+      "mm": {
+       "v": 20,
+       "t": "20 to 40"
+      },
+      "out": "Upright heart rate 92, against 109 with nothing. Symptoms eased the most",
+      "who": "POTS. Same trial, 30 adults"
+     },
+     "tags": [
+      "pots",
+      "full"
+     ],
+     "source": {
+      "label": "Bourne 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33478652/"
+     }
+    },
+    {
+     "id": "tights",
+     "cells": {
+      "g": "Waist-high tights people already owned",
+      "mm": {
+       "v": 15,
+       "t": "15 to 40"
+      },
+      "out": "Upright heart rate 105 against 119 without heart medicines, and 84 against 89 with them. Symptoms eased both times",
+      "who": "POTS. Home study, 26 adults, morning and afternoon stand checks"
+     },
+     "tags": [
+      "pots",
+      "full"
+     ],
+     "source": {
+      "label": "Bourne 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39614865/"
+     }
+    },
+    {
+     "id": "shape",
+     "cells": {
+      "g": "Belly shapewear, shorts, binder or corset",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Upright heart rate 103, against 118 without. Symptom score 29, against 35 (scale 0 to 90)",
+      "who": "POTS. One-day home study, 18 adults counted"
+     },
+     "tags": [
+      "pots",
+      "belly"
+     ],
+     "source": {
+      "label": "Bourne 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41338488/"
+     }
+    },
+    {
+     "id": "infl",
+     "cells": {
+      "g": "Inflatable belly binder",
+      "mm": {
+       "v": 40,
+       "t": "40"
+      },
+      "out": "No change in upright heart rate (96 against 98) or symptoms. It kept blood pressure up, and helped symptoms only when added to propranolol",
+      "who": "POTS. Trial, 18 adults"
+     },
+     "tags": [
+      "pots",
+      "belly"
+     ],
+     "source": {
+      "label": "Smith 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32673517/"
+     }
+    },
+    {
+     "id": "youth",
+     "cells": {
+      "g": "Belly and legs",
+      "mm": {
+       "v": 20,
+       "t": "20 to 40"
+      },
+      "out": "Less of a heart rate jump and fewer symptoms on the tilt table",
+      "who": "POTS. 20 young people aged 13 to 19"
+     },
+     "tags": [
+      "pots",
+      "full"
+     ],
+     "source": {
+      "label": "Heyer 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24840763/"
+     }
+    },
+    {
+     "id": "survey",
+     "cells": {
+      "g": "Leg garments, belly garments, shapewear",
+      "mm": {
+       "v": 999,
+       "t": "Mixed"
+      },
+      "out": "65.4% used leg garments most often. Comfort out of 5: legs 3.05, belly 2.94, shapewear 2.67",
+      "who": "POTS or nerve-related low blood pressure. Survey, 358 people"
+     },
+     "tags": [
+      "pots",
+      "oh",
+      "leg",
+      "belly"
+     ],
+     "source": {
+      "label": "Mitra 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39685762/"
+     }
+    },
+    {
+     "id": "talk",
+     "cells": {
+      "g": "Any garment",
+      "mm": {
+       "v": 999,
+       "t": "Mostly 30 to 40"
+      },
+      "out": "Some people felt a clear benefit, some felt none. Heat, clothing and cost decided use",
+      "who": "POTS. Survey of 27 and interviews with 20 people"
+     },
+     "tags": [
+      "pots"
+     ],
+     "source": {
+      "label": "Bourne 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39582711/"
+     }
+    },
+    {
+     "id": "ninds",
+     "cells": {
+      "g": "Garments up to the waist",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Says they can help blood flow and lower heart rate on standing",
+      "who": "POTS. US government health page"
+     },
+     "tags": [
+      "pots",
+      "full",
+      "guide"
+     ],
+     "source": {
+      "label": "NINDS",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/postural-tachycardia-syndrome-pots"
+     }
+    },
+    {
+     "id": "hrs",
+     "cells": {
+      "g": "Compression garments, type not named",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Lists them among the non-drug steps to try first",
+      "who": "POTS. Heart Rhythm Society consensus"
+     },
+     "tags": [
+      "pots",
+      "guide"
+     ],
+     "source": {
+      "label": "HRS 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25980576/"
+     }
+    },
+    {
+     "id": "jama",
+     "cells": {
+      "g": "Lower-body garments",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Names them as first-line care, next to fluids, salt and exercise training",
+      "who": "POTS. Medical review"
+     },
+     "tags": [
+      "pots",
+      "guide"
+     ],
+     "source": {
+      "label": "JAMA 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42635998/"
+     }
+    },
+    {
+     "id": "rev",
+     "cells": {
+      "g": "Compression garments",
+      "mm": {
+       "v": 999,
+       "t": "Varied"
+      },
+      "out": "Says they could be a first step because they are easy to start, and that large trials are missing",
+      "who": "POTS. Review of 45 studies"
+     },
+     "tags": [
+      "pots",
+      "guide"
+     ],
+     "source": {
+      "label": "Schiweck 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41225175/"
+     }
+    },
+    {
+     "id": "pod",
+     "cells": {
+      "g": "Leg wraps, then a belly wrap as well",
+      "mm": {
+       "v": 40,
+       "t": "Legs 40 to 60, belly 20 to 30"
+      },
+      "out": "90% stayed free of symptoms, against 53% with a sham wrap. Top blood pressure number 127, against 106",
+      "who": "Blood pressure drop on standing. Trial, 21 older adults"
+     },
+     "tags": [
+      "oh",
+      "full"
+     ],
+     "source": {
+      "label": "Podoleanu 2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17010806/"
+     }
+    },
+    {
+     "id": "pod2",
+     "cells": {
+      "g": "Leg stockings for 1 month",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Symptom score fell from 35.2 to 22.5. No comparison group for this part",
+      "who": "Blood pressure drop on standing. Same 21 people"
+     },
+     "tags": [
+      "oh",
+      "leg"
+     ],
+     "source": {
+      "label": "Podoleanu 2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17010806/"
+     }
+    },
+    {
+     "id": "denq",
+     "cells": {
+      "g": "Calves, thighs, belly, or all",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "All areas: top number 115.9, against 89.6 with none. The belly was the only single area that helped on its own",
+      "who": "Nerve-related blood pressure drop. 14 people"
+     },
+     "tags": [
+      "oh",
+      "leg",
+      "belly",
+      "full"
+     ],
+     "source": {
+      "label": "Denq 1997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9430805/"
+     }
+    },
+    {
+     "id": "fig",
+     "cells": {
+      "g": "Belly binder, put on before getting up",
+      "mm": {
+       "v": 10,
+       "t": "10"
+      },
+      "out": "The top number fell 50 points instead of 57. Pulling it tighter once upright added nothing",
+      "who": "Nerve-related blood pressure drop. Trial, 13 people"
+     },
+     "tags": [
+      "oh",
+      "belly"
+     ],
+     "source": {
+      "label": "Figueroa 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25448247/"
+     }
+    },
+    {
+     "id": "oka",
+     "cells": {
+      "g": "Automatic inflatable belly binder",
+      "mm": {
+       "v": 40,
+       "t": "40"
+      },
+      "out": "Held blood pressure up about as well as the drug midodrine. Symptoms eased",
+      "who": "Nerve-related blood pressure drop. Trial, 19 people"
+     },
+     "tags": [
+      "oh",
+      "belly"
+     ],
+     "source": {
+      "label": "Okamoto 2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27271310/"
+     }
+    },
+    {
+     "id": "park",
+     "cells": {
+      "g": "Belly binder, or compression stockings",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Scores for symptoms on standing improved with the binder but not with the stockings. Neither made people more active",
+      "who": "Parkinson's with a blood pressure drop. Trial, 16 people"
+     },
+     "tags": [
+      "oh",
+      "leg",
+      "belly"
+     ],
+     "source": {
+      "label": "Paschen 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36278359/"
+     }
+    },
+    {
+     "id": "seat",
+     "cells": {
+      "g": "Firm leg wraps",
+      "mm": {
+       "v": 999,
+       "t": "High, not given"
+      },
+      "out": "Blood pressure fell on sitting up in 27% with wraps and 51% without",
+      "who": "Older hospital patients. 200 people, two groups"
+     },
+     "tags": [
+      "oh",
+      "leg"
+     ],
+     "source": {
+      "label": "Papismadov 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31078324/"
+     }
+    },
+    {
+     "id": "smeenk",
+     "cells": {
+      "g": "Knee, thigh, full length, or belly",
+      "mm": {
+       "v": 999,
+       "t": "Varied"
+      },
+      "out": "Full length and belly only beat knee and thigh length. Study quality was poor",
+      "who": "Blood pressure drop on standing. Review of 11 papers"
+     },
+     "tags": [
+      "oh",
+      "leg",
+      "belly",
+      "full",
+      "guide"
+     ],
+     "source": {
+      "label": "Smeenk 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24659590/"
+     }
+    },
+    {
+     "id": "logan",
+     "cells": {
+      "g": "Leg wraps, or belly compression",
+      "mm": {
+       "v": 999,
+       "t": "Varied"
+      },
+      "out": "Pooled leg wraps: no significant effect. Belly compression helped in single studies",
+      "who": "Older adults and nerve conditions. Review of 43 studies"
+     },
+     "tags": [
+      "oh",
+      "leg",
+      "belly",
+      "guide"
+     ],
+     "source": {
+      "label": "Logan 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32773495/"
+     }
+    },
+    {
+     "id": "aafp",
+     "cells": {
+      "g": "Waist-high garments",
+      "mm": {
+       "v": 30,
+       "t": "30 to 40"
+      },
+      "out": "May be used to cut pooling in the legs and belly. Many people stop wearing them",
+      "who": "Blood pressure drop on standing. Family medicine review"
+     },
+     "tags": [
+      "oh",
+      "full",
+      "guide"
+     ],
+     "source": {
+      "label": "AAFP 2022",
+      "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html"
+     }
+    },
+    {
+     "id": "nhs",
+     "cells": {
+      "g": "Support stockings",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Says a doctor may suggest them, as they can raise blood pressure",
+      "who": "Low blood pressure. Patient page"
+     },
+     "tags": [
+      "oh",
+      "leg",
+      "guide"
+     ],
+     "source": {
+      "label": "NHS",
+      "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/"
+     }
+    },
+    {
+     "id": "vvs",
+     "cells": {
+      "g": "Thigh-high stockings",
+      "mm": {
+       "v": 25,
+       "t": "25 to 30"
+      },
+      "out": "29.1% fainted again within 12 months, against 34.8% with sham stockings. Not a significant gap",
+      "who": "Common (vasovagal) fainting. Trial, 266 adults"
+     },
+     "tags": [
+      "faint",
+      "leg"
+     ],
+     "source": {
+      "label": "Tavolinejad 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40769669/"
+     }
+    },
+    {
+     "id": "ccjm",
+     "cells": {
+      "g": "Compression garments",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "US guideline: moderate support (class IIa) for a blood pressure drop on standing. Not studied enough for common fainting",
+      "who": "Summary of the 2017 US fainting guideline"
+     },
+     "tags": [
+      "faint",
+      "oh",
+      "guide"
+     ],
+     "source": {
+      "label": "CCJM 2018",
+      "url": "https://www.ccjm.org/content/85/12/920"
+     }
+    }
+   ],
+   "filters": {
+    "label": "Pick a condition and a garment, or tap a warning that fits you",
+    "mode": "all",
+    "chips": [
+     {
+      "tag": "pots",
+      "label": "POTS"
+     },
+     {
+      "tag": "oh",
+      "label": "Blood pressure drops on standing"
+     },
+     {
+      "tag": "faint",
+      "label": "Vasovagal fainting"
+     },
+     {
+      "tag": "leg",
+      "label": "Legs only"
+     },
+     {
+      "tag": "belly",
+      "label": "Belly only"
+     },
+     {
+      "tag": "full",
+      "label": "Belly and legs"
+     },
+     {
+      "tag": "guide",
+      "label": "Guidelines and reviews"
+     },
+     {
+      "tag": "nodx",
+      "label": "I have no diagnosis yet",
+      "stop": "<p>See a doctor before you buy anything. The NHS says the symptoms of POTS can look like other conditions, such as low blood pressure. Heart, thyroid and blood problems can also make the heart race, and they need their own treatment.</p>"
+     },
+     {
+      "tag": "out",
+      "label": "I have passed out",
+      "stop": "<p>Get checked, even if you feel fine now. Call 911 if you fainted during exercise or while lying down, if you had chest pain or a pounding heartbeat, if you shook or had a seizure, if you were badly hurt, or if you have not fully recovered (NHS list).</p>"
+     },
+     {
+      "tag": "dvt",
+      "label": "One leg is swollen, sore or warm",
+      "stop": "<p>That can be a blood clot, so do not put a tight garment on it. Get seen today. Call 911 if you also have chest pain or trouble breathing.</p>"
+     },
+     {
+      "tag": "pad",
+      "label": "I have artery disease, heart failure, diabetes, numb feet or a foot sore",
+      "stop": "<p>Do not start compression on your own. Severe artery disease, severe heart failure and severe diabetic nerve damage are on the 2020 international list of reasons not to use compression stockings. An open sore needs care first. Your clinician decides.</p>"
+     },
+     {
+      "tag": "preg",
+      "label": "I am pregnant",
+      "stop": "<p>Ask your midwife or doctor first. The three Calgary garment trials left out pregnant people, so the results here do not cover you. A tight belly garment is not something to try on your own in pregnancy.</p>"
+     }
+    ]
+   },
+   "note": "<p>The 20 to 40 mmHg for the 2021 trial and the youth study comes from a 2026 review, and the 15 to 40 mmHg for the home tights study comes from its public registration. Most other papers were read as abstracts. Where a source is silent, the cell says so.</p>"
+  }
+ },
+ "body": "<h2>Do compression socks help POTS?</h2>\n<p>A little, if they stop at the knee. Garments that also squeeze the belly and thighs do more. In a trial of 30 adults with POTS, lower-leg compression took the upright heart rate from 109 to 103 beats per minute. Belly and full-leg compression took it to 92 (Bourne and colleagues, 2021).</p>\n<p>The reason is where the blood goes. Gravity pulls it into the legs, hips and belly when you stand, and in POTS the heart races to make up for it. A knee sock only covers the last few inches of that space. NINDS, the US nerve health institute, describes garments that go up to the waist.</p>\n\n<h2>Which garment lowers the heart rate most?</h2>\n<p>Full coverage had the largest effect on the tilt table, and belly-only garments came close in daily life.</p>\n{{figure:diagram}}\n<p>The two home studies are the ones to read first, because people wore their own clothes. Waist-high tights lowered the upright heart rate by 14 beats, and shapewear, compression shorts or a binder lowered it by 15. Both effects faded when the garment came off after several hours.</p>\n<p>One study disagrees. An inflatable belly binder set to 40 mmHg did not change heart rate or symptoms in 18 people with POTS (Smith and colleagues, 2020). It did hold blood pressure up. The Calgary team behind the home studies says a possible reason is that shorts and shapewear also press on the pelvis.</p>\n\n<h2>What compression level do POTS studies use?</h2>\n<p>Mostly 20 to 40 mmHg, which is firmer than most travel socks. The home tights study accepted anything from 15 to 40 mmHg. In a survey of 27 people with POTS, 17 had worn a garment in the past year, and 59% of their most-worn garments were 30 to 40 mmHg.</p>\n<p>No study we found compared two pressures of the same garment in POTS. So nobody can say that 30 mmHg beats 20. Shapewear often has no mmHg label at all. Your clinician picks the level, and a {{link:compression-sock-size-chart|compression sock size chart}} only tells you the size.</p>\n\n<h2>Do compression socks help low blood pressure?</h2>\n<p>They can, when the problem is a drop on standing, and here too the belly matters. Doctors call this orthostatic hypotension: a fall of 20 points in the top number, or 10 in the bottom one, within three minutes of standing.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Condition</th><th scope=\"col\">What happens on standing</th><th scope=\"col\">Leg garments alone</th><th scope=\"col\">With the belly covered</th></tr></thead><tbody>\n<tr><td>POTS</td><td>Heart rate jumps 30 beats or more (40 in teens), blood pressure holds</td><td>Small drop in heart rate</td><td>Larger drop, fewer symptoms in most studies</td></tr>\n<tr><td>Orthostatic hypotension</td><td>Blood pressure falls 20/10 or more</td><td>Mixed results</td><td>Better than knee or thigh length in an 11-paper review</td></tr>\n<tr><td>Vasovagal fainting</td><td>A sudden reflex faint, often set off by heat, pain or long standing</td><td>No clear benefit in a 266-person trial</td><td>Not studied well yet</td></tr>\n</tbody></table></div>\n<p>The leg results split. In 21 older adults, firm leg wraps of 40 to 60 mmHg held blood pressure up within 10 minutes, before the belly wrap went on. But when a 2020 review pooled the leg-wrap studies, the effect was not significant.</p>\n<p>Low readings all day, without a drop on standing, are a different question. The NHS says a doctor may suggest support stockings, but the first step is to find the cause, which is often a medicine.</p>\n\n<h2>Can compression socks prevent vasovagal syncope?</h2>\n<p>Not reliably. In the largest trial, 29.1% of people with 25 to 30 mmHg thigh-high stockings fainted again within a year, against 34.8% with sham stockings. That gap could be chance (Tavolinejad and colleagues, 2025).</p>\n<p>Fewer faints happened while the stockings were on: 32.7% of episodes against 45.1% in the sham group. More than a third of each group gave up wearing them. The authors do not support routine use, and they ask for trials of garments that cover the belly.</p>\n\n<h2>Are knee-high socks still worth wearing?</h2>\n<p>They can be the fallback when a bigger garment is too hot or too hard to put on. In interviews, some people with POTS said they switch to knee-highs in summer, because waist-high tights overheat them.</p>\n<p>In a survey of 358 people with POTS or nerve-related low blood pressure, 65.4% used leg garments most often and rated them the most comfortable. So the garment people like most is not the one with the strongest results. Knee-highs also have other jobs, such as {{link:compression-socks-for-venous-insufficiency|easing swelling from vein disease}}. If puffy ankles are your real problem, use our {{link:compression-socks-for-swelling|swelling and compression checker}}.</p>\n\n<h2>How can you check whether a garment helps you?</h2>\n<p>Copy the home studies, with your clinician's approval: compare the same stand with and without the garment on one day. Do not do this alone if you have ever passed out.</p>\n<ol>\n<li><strong>Get the diagnosis first.</strong> Ask which garment and pressure fit your case.</li>\n<li><strong>Lie down.</strong> Rest for a few minutes, then write down your pulse.</li>\n<li><strong>Stand still near a bed or chair.</strong> Note your pulse and symptoms for up to 10 minutes. Sit down at once if you feel faint.</li>\n<li><strong>Put the garment on and repeat.</strong> The home study left 30 minutes between dressing and the second stand.</li>\n<li><strong>Repeat in the afternoon.</strong> Symptoms of POTS are often worse in the morning, so compare like with like.</li>\n<li><strong>Take the notes to your visit.</strong> Do not change a medicine because of them.</li>\n</ol>\n<p>A belly binder may work better when it goes on before you get up. In 13 people with nerve-related low blood pressure, a light 10 mmHg binder put on lying down softened the drop, and pulling it tighter while standing added nothing.</p>\n{{shop}}\n\n<h2>When should you see a doctor or call 911?</h2>\n<p>See a doctor for any faint, and for dizziness or a racing heart that keeps coming back when you stand. The NHS lists these as emergencies:</p>\n<ul>\n<li>A faint during exercise or while lying down.</li>\n<li>A faint with chest pain, or with a pounding or uneven heartbeat.</li>\n<li>Trouble speaking or moving, a seizure, or a bad injury.</li>\n<li>Someone who cannot be woken within a minute.</li>\n</ul>\n<p>Take the garment off and call your clinic if you get numb toes, new pain or a color change. Ask before you start if you have heart failure, diabetes, numb feet, a foot sore or {{link:poor-circulation-in-feet|poor circulation in the feet}}. If you are expecting, read about {{link:compression-socks-during-pregnancy|compression socks in pregnancy}} and ask your midwife or doctor, because the three Calgary trials of POTS garments left out pregnant people.</p>\n\n<h2>How did we compile the table?</h2>\n<p>We searched PubMed for trials, reviews and society statements on compression for POTS, orthostatic hypotension and vasovagal fainting. We copied the garment, pressure and result from each. Most were read as abstracts, a few as full papers. We could not open the full US fainting guideline, so that row cites a journal summary. The beats in Figure 1 are our own subtraction of the published averages (medians in the two home studies). Most studies had 13 to 30 people and lasted minutes or a day, and nobody can be fully blinded to a tight garment. The table cannot tell you which condition you have.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/compression-socks-for-pots-diagram.webp",
+   "alt": "Bar chart of how many beats per minute lower the upright heart rate was with compression in POTS: lower legs only 6, belly and thighs 12, belly and whole legs 17, waist-high tights 14, shapewear or shorts or binder 15, inflatable belly binder 2",
+   "caption": "Figure 1: Drop in upright heart rate with compression in four POTS studies. The subtraction is ours. Sources: Bourne 2021, 2025 and 2026; Smith 2020.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/compression-socks-for-pots-infographic.webp",
+   "alt": "Infographic on compression for low blood pressure and fainting: 90% against 53% free of symptoms with legs and belly wrapped; systolic pressure 115.9 against 89.6 mmHg; thigh-high stockings 29.1% against 34.8% fainted again; pressures used in trials; and when to call 911 after a faint",
+   "caption": "Infographic: compression when blood pressure drops, from trials on orthostatic hypotension and fainting. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2761
+  }
+ },
+ "rail": [],
+ "related": [
+  "compression-socks-for-swelling",
+  "compression-sock-size-chart",
+  "compression-socks-for-venous-insufficiency",
+  "poor-circulation-in-feet"
+ ],
+ "faqs": [
+  {
+   "q": "What kind of compression is right for POTS?",
+   "a": "Studies favor garments that cover the belly and thighs, such as waist-high tights, compression shorts or shapewear. Lower-leg compression alone had the smallest effect on heart rate in the 2021 trial. Your clinician can match the garment to your blood pressure and comfort."
+  },
+  {
+   "q": "Is 15 to 20 mmHg enough for POTS?",
+   "a": "Nobody has compared pressures head to head in POTS. The main trial used 20 to 40 mmHg, and the home tights study allowed 15 to 40 mmHg. A lighter pair you can stand all day may do more for you than a firm pair you take off."
+  },
+  {
+   "q": "Should I wear compression all day with POTS?",
+   "a": "There is no set rule. In the home studies the benefit was still there after several hours and faded once the garment came off. Many people save it for long standing, travel or bad days. Take it off for sleep unless your clinic says otherwise."
+  },
+  {
+   "q": "Can compression socks raise blood pressure too much?",
+   "a": "In the studies here, they mainly limited the drop on standing. In one trial, a belly binder that only inflated on standing left the seated reading about the same as a dummy pill did, while the drug midodrine raised it by 31 points. If you have high blood pressure when lying down, ask your clinician how to use a garment."
+  },
+  {
+   "q": "Do compression socks work for orthostatic hypotension?",
+   "a": "Leg garments alone give mixed results. A review of 11 papers found that full-length or belly compression limited the blood pressure drop better than knee or thigh length. The American Family Physician review names waist-high garments of 30 to 40 mmHg."
+  },
+  {
+   "q": "Can I wear a belly binder and compression socks together?",
+   "a": "Covering both areas had the largest effect on the tilt table, but that was one garment made for the job. We found no study of a binder worn over store-bought socks. Ask your clinician before you stack garments, and stop if you feel pain, numbness or short of breath."
+  }
+ ],
+ "sources": [
+  {
+   "title": "JACC (PubMed): Compression garment reduces orthostatic tachycardia and symptoms in POTS",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33478652/"
+  },
+  {
+   "title": "JACC Clinical Electrophysiology (PubMed): Community trial of compression tights in POTS",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39614865/"
+  },
+  {
+   "title": "Canadian Journal of Cardiology (PubMed): Abdominal-only compression garments in POTS",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41338488/"
+  },
+  {
+   "title": "Journal of the American Heart Association (PubMed): Splanchnic compression and propranolol in POTS",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32673517/"
+  },
+  {
+   "title": "Journal of Pediatrics (PubMed): Abdominal and leg compression in youth with POTS",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24840763/"
+  },
+  {
+   "title": "Clinical Autonomic Research (PubMed): Systematic review of POTS treatment",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41225175/"
+  },
+  {
+   "title": "JAMA (PubMed): Postural Orthostatic Tachycardia Syndrome, a review",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42635998/"
+  },
+  {
+   "title": "Heart Rhythm (PubMed): 2015 consensus statement on POTS and vasovagal syncope",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25980576/"
+  },
+  {
+   "title": "ClinicalTrials.gov: Compression garments in the community with POTS",
+   "url": "https://clinicaltrials.gov/study/NCT04881318"
+  },
+  {
+   "title": "NINDS: Postural Tachycardia Syndrome",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/postural-tachycardia-syndrome-pots"
+  },
+  {
+   "title": "NHS: Postural tachycardia syndrome (PoTS)",
+   "url": "https://www.nhs.uk/conditions/postural-tachycardia-syndrome/"
+  },
+  {
+   "title": "Journal of Clinical Medicine (PubMed): Compression products for POTS and low blood pressure, survey",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39685762/"
+  },
+  {
+   "title": "CJC Open (PubMed): Compression garment use in patients with POTS",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39582711/"
+  },
+  {
+   "title": "JACC (PubMed): Leg and abdominal bandages for orthostatic hypotension in older adults",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17010806/"
+  },
+  {
+   "title": "Clinical Autonomic Research (PubMed): Compression of calves, thighs and abdomen",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9430805/"
+  },
+  {
+   "title": "Archives of Physical Medicine and Rehabilitation (PubMed): Patient-controlled abdominal compression",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25448247/"
+  },
+  {
+   "title": "Hypertension (PubMed): Automated abdominal binder compared with midodrine",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27271310/"
+  },
+  {
+   "title": "Netherlands Journal of Medicine (PubMed): Compression for orthostatic hypotension, systematic review",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24659590/"
+  },
+  {
+   "title": "JBI Evidence Synthesis (PubMed): Non-drug treatment of orthostatic hypotension",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32773495/"
+  },
+  {
+   "title": "Journal of Parkinson's Disease (PubMed): Leg or abdominal compression for orthostatic hypotension",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36278359/"
+  },
+  {
+   "title": "American Family Physician: Orthostatic Hypotension, A Practical Approach",
+   "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html"
+  },
+  {
+   "title": "JACC (PubMed): Compression stockings to prevent vasovagal syncope, sham-controlled trial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40769669/"
+  },
+  {
+   "title": "Cleveland Clinic Journal of Medicine: When first-line measures are not enough for vasovagal syncope",
+   "url": "https://www.ccjm.org/content/85/12/920"
+  },
+  {
+   "title": "Phlebology (PubMed): Risks and contraindications of medical compression treatment",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32122269/"
+  },
+  {
+   "title": "NHS: Fainting",
+   "url": "https://www.nhs.uk/symptoms/fainting/"
+  },
+  {
+   "title": "NHS: Low blood pressure (hypotension)",
+   "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/"
+  }
+ ],
+ "about": "This page summarizes trials, reviews and society statements on compression for POTS, orthostatic hypotension and vasovagal fainting, plus patient pages from NINDS and the NHS. Most papers were read as abstracts, and the heart rate differences are our own arithmetic. Use it to prepare for a visit: it cannot diagnose you, and the clinician who treats you decides. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "If your clinician suggests trying a garment",
+  "items": [
+   {
+    "name": "Waist-high compression tights",
+    "why": "The garment in the larger home study. Pick one with a printed mmHg level and a size by leg measurements.",
+    "q": "waist high compression tights 20-30 mmhg women"
+   },
+   {
+    "name": "High-waist compression shorts",
+    "why": "They cover the belly, hips and thighs and are cooler than full tights.",
+    "q": "high waist compression shorts firm control"
+   },
+   {
+    "name": "Elastic abdominal binder",
+    "why": "Easy to loosen when you sit. Put it on before you stand up.",
+    "q": "elastic abdominal binder adjustable"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/compression.webp",
+ "rail_default": "tools"
+}

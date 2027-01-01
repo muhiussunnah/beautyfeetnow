@@ -1,0 +1,51 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/compression-socks-for-swelling-diagram.webp",
+ "slug": "compression-socks-for-swelling",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Compression socks",
+ "title": "Sock pressure for swollen legs: who decides at each level",
+ "subtitle": "Common US pressure levels as Cleveland Clinic lists them, in mmHg at the ankle",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " mmHg",
+   "min": 0,
+   "max": 40,
+   "items": [
+    {
+     "label": "Mild: for long days and trips",
+     "lo": 8,
+     "hi": 15,
+     "tone": "ok"
+    },
+    {
+     "label": "Moderate: get measured first",
+     "lo": 15,
+     "hi": 20,
+     "tone": "teal"
+    },
+    {
+     "label": "Firm: let a clinician choose it",
+     "lo": 20,
+     "hi": 30,
+     "tone": "warn"
+    },
+    {
+     "label": "Extra firm: doctor's supervision only",
+     "lo": 30,
+     "hi": 40,
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Check first:",
+   "text": "diabetes, artery disease, heart failure, numb feet, a skin wound, or swelling that is sudden or in one leg.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic (compression socks); Rabe and colleagues, Phlebology 2020; NHS (oedema)"
+}

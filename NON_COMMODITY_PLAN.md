@@ -73,7 +73,7 @@ So we may only use non-commodity levers that are true:
 | Plantar fasciitis | Printable stretch-plan generator (A) plus an evidence scoreboard from systematic reviews (C) | Supports a strong live cluster | Planned |
 | Whole site | Search-demand study, "What Americans search about their feet, month by month" (B, our Ubersuggest data). Example: cracked heels peak in winter, sweaty feet in summer. | Link magnet for digital PR and AI citations | Planned |
 | Safety | Recall list for foot spas, massagers and callus removers (B, from CPSC and FDA) | Unique, trust-building | Planned |
-| Outer bridge (user's call) | Shoe size converter (A). Examples: "shoe size chart 41 in us" 14,800, SD 13; "shoe size chart chinese to us" 5,400, SD 10. | Big volume, but outside the core; bridge via insole sizing | Ask the user |
+| Outer bridge (user's call) | Shoe size converter (A). Examples: "shoe size chart 41 in us" 14,800, SD 13; "shoe size chart chinese to us" 5,400, SD 10. | Big volume, but outside the core; bridge via insole sizing | 7 size pages scheduled Jan 21 to Feb 3, 2027; the user can still drop them |
 
 ## 5. Rule for every new page from now on
 
@@ -91,4 +91,28 @@ Also:
 
 - **D: real product use.** Buy 3 to 5 core products (an electric callus remover, a urea 40% cream, two insoles) and photograph real use. Then the "best" pages can carry authentic first-hand sections.
 - **E: podiatrist review.** A paid review of the top 10 pages by a licensed DPM, with name and license shown.
-- **Shoe size converter.** Build it as an outer bridge, or leave it.
+- **Shoe and sock sizes.** Seven fit pages are scheduled (Jan 21 to Feb 3, 2027). They are an outer bridge. The user can still drop any of them before its date.
+
+## 7. The 60 tool pages, January 6 to February 4, 2027
+
+Built on 2026-12-31 and 2027-01-01. The list with keywords, volume, SD, tool and date is in TOPICAL_MAP.md section 4d and `content/graphics/plan-60.json`. Two pages a day at irregular times. Next free day: February 5, 2027.
+
+How a new tool page is made:
+
+1. Write `content/articles/<slug>.json` with `centerpiece` and `tools`. Tool types and every field: `site_build/TOOLKIT.md`. Writing rules: `content/graphics/BUILDER_BRIEF.md`.
+2. Anatomy maps: `labeled_map.py <slug> --write` draws the labeled picture from the same points as the tap map.
+3. Check: `render.py --check <slug>`, `validate_batch.py <slug>` and, for checkers, `checker_sim.py <slug>`. The simulation plays every answer set and finds mild results beside a red flag.
+4. Have a second reader compare every number with its source. In this batch that step found errors on almost every page that the writer had missed.
+5. `schedule_batch.py <slug>` adds it to the manifest without rendering it.
+
+Rules learned in this batch:
+
+- A checker with a red-flag question needs an answer to every question before it shows a result.
+- Warning chips come before the questions. A red stop hides mild results.
+- Pages on clots, diabetes, nerves, fractures, gout and children show our tools in the sidebar, not products (`rail_default: tools`).
+- Size tables: cover the exact inch value, or a lookup can jump one size.
+
+To redo by date:
+
+- Every January: the Medicare Part B deductible on `diabetic-shoes-medicare`.
+- Once a year: maker size charts (socks, compression, shoes, ski boots) and DailyMed labels (nail creams, foot powders, diabetic creams).

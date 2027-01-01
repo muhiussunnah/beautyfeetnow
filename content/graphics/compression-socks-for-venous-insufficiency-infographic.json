@@ -1,0 +1,106 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/compression-socks-for-venous-insufficiency-infographic.webp",
+ "slug": "compression-socks-for-venous-insufficiency",
+ "kicker": "Vein disease",
+ "title": "Do stockings keep a healed leg ulcer from coming back?",
+ "subtitle": "The best-studied reason to wear compression, trial by trial.",
+ "hero": {
+  "value": "1.77x",
+  "label": "as likely to heal fully within 12 months with compression than without it",
+  "note": "Cochrane 2021, open venous leg ulcers, moderate certainty"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Ulcers that came back within 10 years",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "18-25 mmHg",
+     "value": 96,
+     "text": "96%",
+     "tone": "red"
+    },
+    {
+     "label": "25-35 mmHg",
+     "value": 66.9,
+     "text": "66.9%",
+     "tone": "amber"
+    },
+    {
+     "label": "35-50 mmHg",
+     "value": 24.5,
+     "text": "24.5%",
+     "tone": "green"
+    }
+   ],
+   "note": "Milic 2023: one center, 477 people, not blinded."
+  },
+  {
+   "type": "compare",
+   "title": "Higher pressure only helps if you wear it",
+   "icon": "layers",
+   "left": {
+    "title": "UK class 2",
+    "value": "18-24",
+    "points": [
+     "39% had a new ulcer in 5 years",
+     "28% did not keep wearing it"
+    ]
+   },
+   "right": {
+    "title": "UK class 3",
+    "value": "25-35",
+    "points": [
+     "32% had a new ulcer in 5 years",
+     "42% did not keep wearing it"
+    ]
+   },
+   "note": "Nelson 2006, 300 people. Values in mmHg. The ulcer difference was not statistically significant."
+  },
+  {
+   "type": "table",
+   "title": "Class numbers do not match between countries",
+   "icon": "table",
+   "columns": [
+    "Class",
+    "European, mmHg",
+    "UK, mmHg"
+   ],
+   "rows": [
+    [
+     "Class 1",
+     "18-21",
+     "Not listed"
+    ],
+    [
+     "Class 2",
+     "23-32",
+     "18-24"
+    ],
+    [
+     "Class 3",
+     "34-46",
+     "25-35"
+    ]
+   ],
+   "note": "Ranges as given for the trials in Rabe 2018. Ask for a pressure in mmHg, not a class."
+  },
+  {
+   "type": "fact",
+   "title": "No stocking before an artery check",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Compression stockings are ruled out when the ankle-brachial index is below 0.6 or the ankle pressure is below 60 mmHg (2020 international consensus)."
+  }
+ ],
+ "sources": [
+  "Shi, Cochrane 2021",
+  "Milic, Phlebology 2023",
+  "Nelson, J Vasc Surg 2006",
+  "Rabe, Phlebology 2018 and 2020"
+ ]
+}

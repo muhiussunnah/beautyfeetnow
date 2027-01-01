@@ -1,0 +1,920 @@
+{
+ "slug": "compression-sock-size-chart",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Compression Sock Size Chart: Match Your Ankle and Calf",
+ "card_title": "Compression Sock Size Chart: Match Your Ankle and Calf",
+ "meta_description": "Compression sock size chart for 6 makers in one size matcher: enter your ankle and calf in inches or cm to see your size, and what to do between sizes.",
+ "category": "foot-massagers-and-spas",
+ "cluster": "compression",
+ "role": "support",
+ "kicker": "Size matcher",
+ "centerpiece": "sizer",
+ "date_published": "2027-02-03T12:50:14+00:00",
+ "date_modified": "2027-02-03T12:50:14+00:00",
+ "answer": "<p><strong>To find your size on a compression sock size chart, measure your ankle at its narrowest and your calf at its widest, then find the row that holds both numbers. Use that maker's own chart.</strong> The same leg can be a Medium at Sigvaris and a Large at Jobst. Some everyday makers use calf and shoe size instead. Ask a clinician first if you have diabetes, numb feet, poor circulation, heart failure or a foot wound.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Measure soon after waking, when your legs are least swollen.</li><li>A 9.9-inch ankle is a Large at Jobst but a Medium at Sigvaris.</li><li>CEP sizes its tall socks by the calf alone: size III is 12.5 to 15 inches.</li><li>Between sizes, makers disagree: Sockwell says size down, while CEP says it depends on the use.</li><li>In one hospital study, 26% of 142 patients wore compression stockings in the wrong size.</li></ul>",
+ "tools": {
+  "sizer": {
+   "type": "sizer",
+   "mode": "ranges",
+   "heading": "Compression sock size matcher for 6 makers",
+   "lead": "Type your ankle at its narrowest and your calf at its widest, in inches or centimeters. Every size that fits comes up with the maker's own numbers. Switch to the second group for socks sold by calf and shoe size.",
+   "group_label": "Which kind of sock?",
+   "groups": [
+    {
+     "id": "both",
+     "label": "Ankle and calf: medi, Jobst, Sigvaris"
+    },
+    {
+     "id": "calf",
+     "label": "Calf: CEP, Comrad, VIM & VIGR"
+    }
+   ],
+   "columns": [
+    {
+     "key": "maker",
+     "label": "Maker"
+    },
+    {
+     "key": "size",
+     "label": "Sock size",
+     "main": true
+    },
+    {
+     "key": "ankle",
+     "label": "Ankle",
+     "unit": "in",
+     "input": "number",
+     "alt": {
+      "unit": "cm",
+      "factor": 0.3937007874
+     },
+     "step": 0.1,
+     "default": 9.9
+    },
+    {
+     "key": "calf",
+     "label": "Calf",
+     "unit": "in",
+     "input": "number",
+     "alt": {
+      "unit": "cm",
+      "factor": 0.3937007874
+     },
+     "step": 0.1,
+     "default": 16
+    },
+    {
+     "key": "also",
+     "label": "Length or shoe size"
+    }
+   ],
+   "rows": [
+    {
+     "group": "both",
+     "cells": {
+      "maker": "medi",
+      "size": "I",
+      "ankle": {
+       "min": 7.086,
+       "max": 7.875,
+       "t": "18 to 20 cm = 7.1 to 7.9"
+      },
+      "calf": {
+       "min": 11.023,
+       "max": 13.386,
+       "t": "28 to 34 cm = 11.0 to 13.4"
+      },
+      "also": "Petite 34 to 38 cm, regular 39 to 44 cm"
+     },
+     "note": "medi prints centimeters. These numbers are for its mediven plus stocking."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "medi",
+      "size": "II",
+      "ankle": {
+       "min": 7.874,
+       "max": 8.662,
+       "t": "20 to 22 cm = 7.9 to 8.7"
+      },
+      "calf": {
+       "min": 11.811,
+       "max": 14.567,
+       "t": "30 to 37 cm = 11.8 to 14.6"
+      },
+      "also": "Petite 34 to 38 cm, regular 39 to 44 cm"
+     },
+     "note": "medi prints centimeters. These numbers are for its mediven plus stocking."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "medi",
+      "size": "III",
+      "ankle": {
+       "min": 8.661,
+       "max": 9.449,
+       "t": "22 to 24 cm = 8.7 to 9.4"
+      },
+      "calf": {
+       "min": 12.992,
+       "max": 15.749,
+       "t": "33 to 40 cm = 13.0 to 15.7"
+      },
+      "also": "Petite 34 to 38 cm, regular 39 to 44 cm"
+     },
+     "note": "medi prints centimeters. These numbers are for its mediven plus stocking."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "medi",
+      "size": "IV",
+      "ankle": {
+       "min": 9.448,
+       "max": 10.237,
+       "t": "24 to 26 cm = 9.4 to 10.2"
+      },
+      "calf": {
+       "min": 13.779,
+       "max": 16.93,
+       "t": "35 to 43 cm = 13.8 to 16.9"
+      },
+      "also": "Petite 34 to 38 cm, regular 39 to 44 cm"
+     },
+     "note": "medi prints centimeters. These numbers are for its mediven plus stocking."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "medi",
+      "size": "V",
+      "ankle": {
+       "min": 10.236,
+       "max": 11.024,
+       "t": "26 to 28 cm = 10.2 to 11.0"
+      },
+      "calf": {
+       "min": 14.566,
+       "max": 18.111,
+       "t": "37 to 46 cm = 14.6 to 18.1"
+      },
+      "also": "Petite 34 to 38 cm, regular 39 to 44 cm"
+     },
+     "note": "medi prints centimeters. These numbers are for its mediven plus stocking."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "medi",
+      "size": "VI",
+      "ankle": {
+       "min": 11.023,
+       "max": 11.812,
+       "t": "28 to 30 cm = 11.0 to 11.8"
+      },
+      "calf": {
+       "min": 15.354,
+       "max": 19.292,
+       "t": "39 to 49 cm = 15.4 to 19.3"
+      },
+      "also": "Petite 34 to 38 cm, regular 39 to 44 cm"
+     },
+     "note": "medi prints centimeters. These numbers are for its mediven plus stocking."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "medi",
+      "size": "VII",
+      "ankle": {
+       "min": 11.811,
+       "max": 12.599,
+       "t": "30 to 32 cm = 11.8 to 12.6"
+      },
+      "calf": {
+       "min": 16.141,
+       "max": 20.079,
+       "t": "41 to 51 cm = 16.1 to 20.1"
+      },
+      "also": "Petite 34 to 38 cm, regular 39 to 44 cm"
+     },
+     "note": "medi prints centimeters. These numbers are for its mediven plus stocking."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Jobst",
+      "size": "S",
+      "ankle": {
+       "min": 7.086,
+       "max": 8.268,
+       "t": "18 to 21 cm = 7.1 to 8.3"
+      },
+      "calf": {
+       "min": 11.023,
+       "max": 14.961,
+       "t": "28 to 38 cm = 11.0 to 15.0"
+      },
+      "also": "Petite up to 38 cm, regular over 38, tall over 50"
+     },
+     "note": "Jobst prints centimeters in its Canadian catalog. Not every style comes in every size."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Jobst",
+      "size": "M",
+      "ankle": {
+       "min": 8.267,
+       "max": 9.843,
+       "t": "21 to 25 cm = 8.3 to 9.8"
+      },
+      "calf": {
+       "min": 11.811,
+       "max": 16.536,
+       "t": "30 to 42 cm = 11.8 to 16.5"
+      },
+      "also": "Petite up to 38 cm, regular over 38, tall over 50"
+     },
+     "note": "Jobst prints centimeters in its Canadian catalog. Not every style comes in every size."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Jobst",
+      "size": "L",
+      "ankle": {
+       "min": 9.842,
+       "max": 11.418,
+       "t": "25 to 29 cm = 9.8 to 11.4"
+      },
+      "calf": {
+       "min": 12.598,
+       "max": 18.111,
+       "t": "32 to 46 cm = 12.6 to 18.1"
+      },
+      "also": "Petite up to 38 cm, regular over 38, tall over 50"
+     },
+     "note": "Jobst prints centimeters in its Canadian catalog. Not every style comes in every size."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Jobst",
+      "size": "XL",
+      "ankle": {
+       "min": 11.417,
+       "max": 12.993,
+       "t": "29 to 33 cm = 11.4 to 13.0"
+      },
+      "calf": {
+       "min": 13.385,
+       "max": 19.686,
+       "t": "34 to 50 cm = 13.4 to 19.7"
+      },
+      "also": "Petite up to 38 cm, regular over 38, tall over 50"
+     },
+     "note": "Jobst prints centimeters in its Canadian catalog. Not every style comes in every size."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Jobst",
+      "size": "L Full Calf",
+      "ankle": {
+       "min": 9.842,
+       "max": 11.812,
+       "t": "25 to 30 cm = 9.8 to 11.8"
+      },
+      "calf": {
+       "min": 18.11,
+       "max": 24.016,
+       "t": "46 to 61 cm = 18.1 to 24.0"
+      },
+      "also": "Petite up to 38 cm, regular over 38, tall over 50"
+     },
+     "note": "Jobst prints centimeters in its Canadian catalog. Not every style comes in every size."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Jobst",
+      "size": "XL Full Calf",
+      "ankle": {
+       "min": 11.811,
+       "max": 14.174,
+       "t": "30 to 36 cm = 11.8 to 14.2"
+      },
+      "calf": {
+       "min": 18.11,
+       "max": 24.016,
+       "t": "46 to 61 cm = 18.1 to 24.0"
+      },
+      "also": "Petite up to 38 cm, regular over 38, tall over 50"
+     },
+     "note": "Jobst prints centimeters in its Canadian catalog. Not every style comes in every size."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Sigvaris",
+      "size": "S",
+      "ankle": {
+       "min": 7,
+       "max": 8.5,
+       "t": "7 to 8.5"
+      },
+      "calf": {
+       "min": 11,
+       "max": 15.5,
+       "t": "11 to 15.5"
+      },
+      "also": "Short up to 16 in, long over 16 in"
+     },
+     "note": "Sigvaris says to pick the size by the ankle first, then check the calf."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Sigvaris",
+      "size": "M",
+      "ankle": {
+       "min": 8.5,
+       "max": 10,
+       "t": "8.5 to 10"
+      },
+      "calf": {
+       "min": 12.5,
+       "max": 17.5,
+       "t": "12.5 to 17.5"
+      },
+      "also": "Short up to 16 in, long over 16 in"
+     },
+     "note": "Sigvaris says to pick the size by the ankle first, then check the calf."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Sigvaris",
+      "size": "L",
+      "ankle": {
+       "min": 10,
+       "max": 11.5,
+       "t": "10 to 11.5"
+      },
+      "calf": {
+       "min": 14,
+       "max": 20,
+       "t": "14 to 20"
+      },
+      "also": "Short up to 16 in, long over 16 in"
+     },
+     "note": "Sigvaris says to pick the size by the ankle first, then check the calf."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Sigvaris",
+      "size": "XL",
+      "ankle": {
+       "min": 11.5,
+       "max": 14,
+       "t": "11.5 to 14"
+      },
+      "calf": {
+       "min": 16,
+       "max": 24,
+       "t": "16 to 24"
+      },
+      "also": "Short up to 16 in, long over 16 in"
+     },
+     "note": "Sigvaris says to pick the size by the ankle first, then check the calf."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Sigvaris",
+      "size": "M Calf Plus",
+      "ankle": {
+       "min": 8.5,
+       "max": 10,
+       "t": "8.5 to 10"
+      },
+      "calf": {
+       "min": 15.5,
+       "max": 21,
+       "t": "15.5 to 21"
+      },
+      "also": "Short up to 16 in, long over 16 in"
+     },
+     "note": "Calf Plus is a fuller-calf version of its Essential Opaque stocking, with a grip top."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Sigvaris",
+      "size": "L Calf Plus",
+      "ankle": {
+       "min": 10,
+       "max": 11.5,
+       "t": "10 to 11.5"
+      },
+      "calf": {
+       "min": 18,
+       "max": 24,
+       "t": "18 to 24"
+      },
+      "also": "Short up to 16 in, long over 16 in"
+     },
+     "note": "Calf Plus is a fuller-calf version of its Essential Opaque stocking, with a grip top."
+    },
+    {
+     "group": "both",
+     "cells": {
+      "maker": "Sigvaris",
+      "size": "XL Calf Plus",
+      "ankle": {
+       "min": 11.5,
+       "max": 14,
+       "t": "11.5 to 14"
+      },
+      "calf": {
+       "min": 20,
+       "max": 28,
+       "t": "20 to 28"
+      },
+      "also": "Short up to 16 in, long over 16 in"
+     },
+     "note": "Calf Plus is a fuller-calf version of its Essential Opaque stocking, with a grip top."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "CEP",
+      "size": "II",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 9.5,
+       "max": 12,
+       "t": "9.5 to 12"
+      },
+      "also": "–"
+     },
+     "note": "Women's sizes only. CEP's tall socks and calf sleeves. Its recovery socks go by the ankle instead."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "CEP",
+      "size": "III",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 12.5,
+       "max": 15,
+       "t": "12.5 to 15"
+      },
+      "also": "–"
+     },
+     "note": "Women's and men's. CEP's tall socks and calf sleeves. Its recovery socks go by the ankle instead."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "CEP",
+      "size": "IV",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 15.5,
+       "max": 17.5,
+       "t": "15.5 to 17.5"
+      },
+      "also": "–"
+     },
+     "note": "Women's and men's. CEP's tall socks and calf sleeves. Its recovery socks go by the ankle instead."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "CEP",
+      "size": "V",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 18,
+       "max": 20,
+       "t": "18 to 20"
+      },
+      "also": "–"
+     },
+     "note": "Men's sizes only. CEP's tall socks and calf sleeves. Its recovery socks go by the ankle instead."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "Comrad",
+      "size": "S",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 10,
+       "max": 14,
+       "t": "10 to 14"
+      },
+      "also": "Women 4 to 7.5, men 3 to 5.5"
+     },
+     "note": "Knee-high socks. Your shoe size has to fit too."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "Comrad",
+      "size": "S Wide",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 12,
+       "max": 15,
+       "t": "12 to 15"
+      },
+      "also": "Women 4 to 7.5, men 3 to 5.5"
+     },
+     "note": "Knee-high socks. Your shoe size has to fit too."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "Comrad",
+      "size": "M",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 12,
+       "max": 14,
+       "t": "12 to 14"
+      },
+      "also": "Women 8 to 10.5, men 6 to 8.5"
+     },
+     "note": "Knee-high socks. Your shoe size has to fit too."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "Comrad",
+      "size": "M Wide",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 14,
+       "max": 16,
+       "t": "14 to 16"
+      },
+      "also": "Women 8 to 10.5, men 6 to 8.5"
+     },
+     "note": "Knee-high socks. Your shoe size has to fit too."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "Comrad",
+      "size": "L",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 15,
+       "max": 17,
+       "t": "15 to 17"
+      },
+      "also": "Women 11 and up, men 9 to 12"
+     },
+     "note": "Knee-high socks. Your shoe size has to fit too."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "Comrad",
+      "size": "L Wide",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 17,
+       "max": 19,
+       "t": "17 to 19"
+      },
+      "also": "Women 11 and up, men 9 to 12"
+     },
+     "note": "Knee-high socks. Your shoe size has to fit too."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "Comrad",
+      "size": "XL",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 18,
+       "max": 20,
+       "t": "18 to 20"
+      },
+      "also": "Men 13 and up"
+     },
+     "note": "Knee-high socks. Your shoe size has to fit too."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "VIM & VIGR",
+      "size": "S/M",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 12,
+       "max": 16,
+       "t": "12 to 16"
+      },
+      "also": "Women 5 to 8, men 3.5 to 6.5"
+     },
+     "note": "Your shoe size decides which of these you order."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "VIM & VIGR",
+      "size": "M/L",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 13,
+       "max": 17,
+       "t": "13 to 17"
+      },
+      "also": "Women 8.5 to 11.5, men 7 to 10"
+     },
+     "note": "Your shoe size decides which of these you order."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "VIM & VIGR",
+      "size": "L/XL",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 14,
+       "max": 18,
+       "t": "14 to 18"
+      },
+      "also": "Women 12 to 15, men 10.5 to 13.5"
+     },
+     "note": "Your shoe size decides which of these you order."
+    },
+    {
+     "group": "calf",
+     "cells": {
+      "maker": "VIM & VIGR",
+      "size": "Any size, Wide Calf",
+      "ankle": {
+       "min": 0,
+       "max": 99,
+       "t": "–"
+      },
+      "calf": {
+       "min": 17,
+       "max": 21,
+       "t": "17 to 21"
+      },
+      "also": "Picks S/M, M/L or L/XL"
+     },
+     "note": "Your shoe size decides which of these you order."
+    }
+   ],
+   "between": "No size in this group fits those numbers. First check the tape and the unit. If both are right, try the other group, or ask a medical supply store about made-to-measure stockings. Any rows marked below match only part of what you typed, so do not order from them.",
+   "outside": "No size in this group fits those numbers. Check the tape and the unit, then ask a medical supply store about made-to-measure stockings.",
+   "empty": "Type your ankle and calf to see your size at each maker.",
+   "stops_label": "Tap if one of these is you",
+   "stops": [
+    {
+     "id": "one",
+     "label": "One leg is newly swollen or sore",
+     "title": "Get that leg checked today, before you size it",
+     "html": "<p>New swelling in one leg, with throbbing pain, warmth or a color change, can be a deep vein clot (NHS). Do not buy a bigger sock for it. Call 911 if you also have chest pain or short breath.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, numb feet, poor circulation, heart failure or a foot wound",
+     "title": "Do not order yet: see your clinician first",
+     "html": "<p>A size from this chart does not mean the sock is safe for you. Numb feet may not feel a sock that is too tight. Severe artery disease, severe heart failure or an open wound can rule out compression altogether. Ask for a check of your pulses, your feet and your skin first.</p>"
+    },
+    {
+     "id": "toes",
+     "label": "Toes go numb, cold, pale or blue in the sock",
+     "title": "Take the sock off now",
+     "html": "<p>Numbness or tingling means the fit is too tight or the pressure too strong, CEP says. If the color or feeling does not come back soon, get medical help.</p>"
+    },
+    {
+     "id": "preg",
+     "label": "I am pregnant",
+     "title": "Check with your midwife or doctor first",
+     "html": "<p>They can say if socks suit you and at what pressure. Leg size can change in pregnancy, so CEP advises measuring again from time to time.</p>",
+     "level": "caution"
+    }
+   ],
+   "note": "<p>Sizes are copied from each maker. Centimeters are turned into inches at 2.54 cm to the inch, to one decimal. A dash means the maker does not ask for that number. Makers change charts and some styles differ, so check the label of the exact sock.</p>",
+   "made_from": "the size charts of medi, Jobst Canada, Sigvaris US, CEP, Comrad and VIM & VIGR, read in January 2027"
+  }
+ },
+ "body": "<h2>What size compression socks do I need?</h2>\n<p>You need the size whose ankle range and calf range both hold your numbers on that maker's chart. If only one of the two fits, it is not your size.</p>\n<p>The letter on the pack tells you very little alone. Take a leg with a 9.9-inch ankle and a 16-inch calf. By our reading of the charts it is size IV at medi, Large at Jobst and Medium at Sigvaris. So measure first and choose the maker second.</p>\n<p>Size is not pressure. Each size is made in several mmHg levels, and a bigger size is not a lighter one. Our guide to {{link:compression-socks-for-swelling|compression socks for swelling}} helps with the level.</p>\n\n<h2>How do you measure your legs for compression socks?</h2>\n<p>Measure both bare legs soon after you wake up, with a soft tape and your feet flat on the floor.</p>\n{{figure:diagram}}\n<ol>\n<li><strong>Pick the right time.</strong> Sigvaris and medi both want early measurements, when swelling is lowest.</li>\n<li><strong>Measure the ankle.</strong> Go around the narrowest part, just above the ankle bone.</li>\n<li><strong>Measure the calf.</strong> Go around the widest part. CEP puts it about halfway between ankle and knee.</li>\n<li><strong>Keep the tape level and snug.</strong> It should not dig in, and it should not sag.</li>\n<li><strong>Measure the length.</strong> Go from the floor to the bend behind the knee. Sigvaris runs the tape up the outside of the leg instead, to the bony bump below the knee.</li>\n<li><strong>Repeat on the other leg.</strong> If they differ, CEP says to use the larger number.</li>\n</ol>\n<p>Sources disagree on swollen legs. CEP's guide says people with marked swelling should measure in the evening, at the peak. The medical makers say morning. If your legs change a lot in a day, let a fitter decide, and use the {{link:pitting-edema-scale|pitting edema scale}} to describe the swelling.</p>\n\n<h2>Why is the same leg a Medium in one brand and a Large in another?</h2>\n<p>Each maker draws its own lines, and there is no shared standard behind the letters. Jobst's Medium ends at a 25 cm ankle (9.8 inches). Sigvaris's Medium runs on to 10 inches.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Maker</th><th scope=\"col\">What it asks for</th><th scope=\"col\">Sizes on its chart</th><th scope=\"col\">Our sample leg (9.9 in ankle, 16 in calf)</th></tr></thead><tbody>\n<tr><th scope=\"row\">medi (mediven plus)</th><td>Ankle, calf, length</td><td>I to VII</td><td>IV</td></tr>\n<tr><th scope=\"row\">Jobst</th><td>Ankle, calf, length</td><td>S to XL, plus 2 Full Calf sizes</td><td>L</td></tr>\n<tr><th scope=\"row\">Sigvaris</th><td>Ankle, calf, length</td><td>S to XL, plus 3 Calf Plus sizes</td><td>M, or M Calf Plus</td></tr>\n<tr><th scope=\"row\">CEP tall socks</th><td>Calf</td><td>II to V</td><td>IV</td></tr>\n<tr><th scope=\"row\">Comrad</th><td>Calf, shoe size</td><td>S to XL, plus 3 Wide sizes</td><td>L or M Wide, by shoe size</td></tr>\n<tr><th scope=\"row\">VIM &amp; VIGR</th><td>Calf, shoe size</td><td>S/M, M/L, L/XL, each also in Wide Calf</td><td>Any of the 3, by shoe size</td></tr>\n<tr><th scope=\"row\">Sockwell</th><td>Shoe size only</td><td>S/M to XXL</td><td>Not decided by the leg</td></tr>\n</tbody></table></div>\n<p><strong>How the matcher works.</strong> We copied each maker's ranges and check your numbers against every row. It cannot see your leg shape, your skin or your blood flow, and it does not know which pressure you need.</p>\n\n<h2>What is the CEP compression sock size chart?</h2>\n<p>CEP uses Roman numerals, and its tall socks go by the calf alone. Women's sizes are II to IV and men's are III to V.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">CEP size</th><th scope=\"col\">Tall socks and calf sleeves: calf</th><th scope=\"col\">Recovery socks: ankle</th></tr></thead><tbody>\n<tr><th scope=\"row\">II</th><td>9.5 to 12 in</td><td>7 to 8 in</td></tr>\n<tr><th scope=\"row\">III</th><td>12.5 to 15 in</td><td>8.5 to 9 in</td></tr>\n<tr><th scope=\"row\">IV</th><td>15.5 to 17.5 in</td><td>9.5 to 10 in</td></tr>\n<tr><th scope=\"row\">V</th><td>18 to 20 in</td><td>10.5 to 11.5 in</td></tr>\n</tbody></table></div>\n<p>The chart moves in half inches, so a 12.25-inch calf sits in a gap and our matcher shows no CEP size for it. Use the between-sizes advice below. Also note that the same person can be a III in one CEP sock and a IV in another.</p>\n\n<h2>Can you choose compression socks by shoe size?</h2>\n<p>Only when the maker built its chart that way, and then mostly for light everyday pairs. Sockwell tells buyers to put the tape measure away and go by shoe size. Comrad and VIM &amp; VIGR use shoe size together with the calf.</p>\n<p>CEP takes the other side: two people with the same shoe size can need very different compression sizes. For a pair prescribed for {{link:compression-socks-for-venous-insufficiency|venous insufficiency}}, go by the leg. For plain socks, our {{link:sock-size-chart|sock size chart}} turns shoe size into sock size.</p>\n\n<h2>What should you do if you are between two sizes?</h2>\n<p>Follow the maker's own rule, because they do not agree with each other.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Maker</th><th scope=\"col\">Its advice between sizes</th></tr></thead><tbody>\n<tr><th scope=\"row\">CEP</th><td>Smaller for firmer pressure on runs, larger for all-day comfort</td></tr>\n<tr><th scope=\"row\">Comrad</th><td>Size chart: down for a tighter feel, up for comfort. Its journal: the smallest size that fits your measurements</td></tr>\n<tr><th scope=\"row\">VIM &amp; VIGR</th><td>Go by whether you usually size up or down in clothes, but do not buy too loose</td></tr>\n<tr><th scope=\"row\">Sockwell</th><td>Size down</td></tr>\n<tr><th scope=\"row\">Sigvaris</th><td>No rule in its measuring guide. The ankle comes first, then the calf</td></tr>\n<tr><th scope=\"row\">medi</th><td>Trained staff choose the size. Made to measure when the ankle is large for the calf</td></tr>\n<tr><th scope=\"row\">Jobst</th><td>No rule next to its size chart</td></tr>\n</tbody></table></div>\n<p>Do not go up a size just to make a prescribed pair easier to pull on. CEP warns that sizing up for comfort costs you much of the graduated pressure.</p>\n\n<h2>What if your calf is too wide for the chart?</h2>\n<p>Look for a wide or full-calf version that keeps your ankle size, rather than a bigger regular sock.</p>\n<ul>\n<li><strong>Comrad</strong> points you to Wide above 14 inches in a Medium and above 17 inches in a Large.</li>\n<li><strong>VIM &amp; VIGR</strong> Wide Calf runs from 17 to 21 inches.</li>\n<li><strong>Jobst</strong> Full Calf runs from 46 to 61 cm (18.1 to 24 inches).</li>\n<li><strong>Sigvaris</strong> Calf Plus runs from 15.5 to 28 inches, by ankle size.</li>\n<li><strong>Sockwell</strong> says its wide calf socks stretch about 15 to 20% wider.</li>\n</ul>\n<p>Calves can also change size. Measure again late in pregnancy, as our guide to {{link:compression-socks-during-pregnancy|compression socks during pregnancy}} explains. CEP suggests every 3 to 6 months for regular wearers.</p>\n{{shop}}\n\n<h2>How can you tell that compression socks are the wrong size?</h2>\n<p>A top band that slides down points to a size too large. Numbness, tingling or a fight to get them on points to one too small. CEP adds that wrinkles can mean the wrong length.</p>\n<p>Mistakes happen even in hospitals. In a 2008 study of 142 patients after surgery, 26% wore the wrong size and 29% wore the stockings wrongly, for example wrinkled. A 2013 study of 52 patients found a lower rate, 10% or less. In a third study, of 100 legs, stockings meant to give 18 mmHg at the ankle gave a median of 13 mmHg.</p>\n<p>The 2008 authors warn that a wrong size can harm the skin and may even raise clot risk. So a poor fit is a reason to stop, not to push on.</p>\n\n<h2>When should a doctor or a trained fitter size you?</h2>\n<p>Ask for help before you order if you have diabetes, numb feet, poor circulation, heart failure, an open sore, or a prescription for 20 mmHg or more. Cleveland Clinic says a pharmacist or a medical supply store can take the measurements.</p>\n<ul>\n<li><strong>Same day:</strong> new swelling, pain, warmth or a color change in one leg.</li>\n<li><strong>Call 911:</strong> leg swelling with chest pain or trouble breathing.</li>\n<li><strong>Call your clinician:</strong> skin damage, skin color changes or worse swelling while you wear the socks.</li>\n</ul>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/compression-sock-size-chart-diagram.webp",
+   "alt": "Range chart of calf circumference in inches for a Medium or size III compression sock: Comrad M 12 to 14, CEP III 12.5 to 15, medi III 13 to 15.7, VIM and VIGR M/L 13 to 17, Jobst M 11.8 to 16.5, Sigvaris M 12.5 to 17.5.",
+   "caption": "Figure 1: The same letter or number covers a different calf at each maker. Sources: size charts of Comrad, CEP, medi, VIM & VIGR, Jobst Canada and Sigvaris US.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/compression-sock-size-chart-infographic.webp",
+   "alt": "Infographic on compression sock sizing: four measuring steps, the size one sample leg gets at six makers, how often hospital stockings were the wrong size, and when to take the socks off.",
+   "caption": "Infographic: measure once, then look up each maker's own chart. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2962
+  }
+ },
+ "rail": [],
+ "related": [
+  "compression-socks-for-swelling",
+  "compression-socks-for-venous-insufficiency",
+  "sock-size-chart",
+  "compression-socks-during-pregnancy"
+ ],
+ "faqs": [
+  {
+   "q": "What size compression socks do I need for a 16-inch calf?",
+   "a": "At CEP it is a IV. At Comrad it is an L or an M Wide, depending on your shoe size. At VIM & VIGR all three regular sizes cover 16 inches, so shoe size decides. Medi, Jobst and Sigvaris also need your ankle."
+  },
+  {
+   "q": "Should compression socks be measured in the morning or at night?",
+   "a": "In the morning for most people. Sigvaris and medi both say to measure early, when swelling is lowest. CEP's guide makes an exception for marked swelling and suggests the evening peak. If that is you, ask a fitter."
+  },
+  {
+   "q": "Should you size up or down in compression socks?",
+   "a": "Check the maker's rule. Sockwell says size down. CEP says smaller for firm pressure and larger for all-day comfort. Do not size up only because a pair is hard to put on, since a loose sock gives less pressure."
+  },
+  {
+   "q": "What if my two legs are different sizes?",
+   "a": "Measure both. CEP says to choose by the larger leg, so that neither sock is too tight. If the difference is new, or one leg is painful, warm or discolored, have it checked the same day instead of buying socks."
+  },
+  {
+   "q": "Are one-size compression socks any good?",
+   "a": "CEP says one-size socks give inconsistent pressure, because graduated compression depends on your own measurements. CEP sells sized socks, so it has an interest here. For a pair a clinician told you to wear, choose a sized one."
+  },
+  {
+   "q": "What does petite or short mean on a compression sock chart?",
+   "a": "It is about leg length, not foot size. At Sigvaris, short means up to 16 inches and long means over 16 inches. At Jobst, petite is up to 38 cm. Medi's petite is 34 to 38 cm."
+  }
+ ],
+ "sources": [
+  {
+   "title": "medi: mediven plus compression stockings, size chart",
+   "url": "https://www.medi.de/en/products/mediven-plus/"
+  },
+  {
+   "title": "medi: Measuring compression stockings",
+   "url": "https://www.medi.de/en/faq/compression-garments/measuring-charts-round-knit"
+  },
+  {
+   "title": "Jobst Canada (Essity): phlebology catalog with sizing charts (PDF)",
+   "url": "https://tena-images.essity.com/images-c5/328/657328/original/ca-jobst-phlebology-catalogue.pdf"
+  },
+  {
+   "title": "Sigvaris Group: US catalog with sizing charts and measuring guide (PDF)",
+   "url": "https://assets.sigvaris.com/m/6412edb168dc615e/original/DOC_CAT_MCS_NA-US"
+  },
+  {
+   "title": "CEP: Compression size charts",
+   "url": "https://ceprunning.com/pages/cep-compression-size-charts"
+  },
+  {
+   "title": "CEP: How to measure for compression socks",
+   "url": "https://ceprunning.com/blogs/news/how-to-measure-compression-socks-for-good-fit"
+  },
+  {
+   "title": "Comrad: Size chart",
+   "url": "https://www.comradsocks.com/pages/size-chart"
+  },
+  {
+   "title": "Comrad: How do I measure for compression socks?",
+   "url": "https://comradsocks.com/blogs/journal/how-do-i-measure-for-compression-socks"
+  },
+  {
+   "title": "VIM & VIGR: Compression levels and sizes",
+   "url": "https://vimvigr.com/pages/compression-levels"
+  },
+  {
+   "title": "VIM & VIGR: How to measure for compression socks",
+   "url": "https://vimvigr.com/blogs/our-blog/how-to-measure-for-compression-socks"
+  },
+  {
+   "title": "Sockwell: Size chart",
+   "url": "https://sockwellusa.com/pages/size-chart"
+  },
+  {
+   "title": "American Journal of Nursing (PubMed): Compression stockings after surgery, correctness of usage and size",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18756156/"
+  },
+  {
+   "title": "Medsurg Nursing (PubMed): Incorrectly sized compression stockings and skin problems",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24600933/"
+  },
+  {
+   "title": "Phlebology (PubMed): Pressure measured under hospital stockings",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24990877/"
+  },
+  {
+   "title": "Phlebology (PubMed): Risks and contraindications of compression, consensus statement",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32122269/"
+  },
+  {
+   "title": "Cleveland Clinic: What You Need To Know About Compression Socks",
+   "url": "https://health.clevelandclinic.org/what-you-should-know-about-compression-socks/"
+  },
+  {
+   "title": "NHS: DVT (deep vein thrombosis)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  }
+ ],
+ "about": "This page puts the published size charts of six compression sock makers side by side, plus a seventh that sizes by shoe. The matcher was put together by our team from those charts. We do not sell socks or fit them in person, and the sample leg is a worked example, not a real person. This is general information and does not replace a fitting. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What helps you get the size right",
+  "items": [
+   {
+    "name": "Soft tape measure, inches and centimeters",
+    "why": "Some makers print inches and others centimeters, so a two-sided tape saves the math.",
+    "q": "soft tape measure body inches and cm"
+   },
+   {
+    "name": "Wide-calf compression socks, 15 to 20 mmHg",
+    "why": "For calves past the end of a regular chart, without going up in the ankle.",
+    "q": "wide calf compression socks 15-20 mmhg"
+   },
+   {
+    "name": "Sock aid for compression stockings",
+    "why": "Helps when a correct size is still hard to pull on, so you do not size up just for that.",
+    "q": "compression stocking donner sock aid"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/compression.webp",
+ "rail_default": "tools"
+}

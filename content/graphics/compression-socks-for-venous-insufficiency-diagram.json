@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/compression-socks-for-venous-insufficiency-diagram.webp",
+ "slug": "compression-socks-for-venous-insufficiency",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Venous insufficiency",
+ "title": "Compression pressure in the evidence, by vein stage",
+ "subtitle": "What each study or guideline used, in mmHg at the ankle. Stages follow the CEAP scale, C1 to C6",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " mmHg",
+   "min": 0,
+   "max": 50,
+   "items": [
+    {
+     "label": "C1 to C3: aching, early swelling (trial)",
+     "lo": 10,
+     "hi": 15,
+     "tone": "ok"
+    },
+    {
+     "label": "C1: after spider vein injections (trial)",
+     "lo": 23,
+     "hi": 32,
+     "tone": "teal"
+    },
+    {
+     "label": "C3: venous swelling (trial)",
+     "lo": 23,
+     "hi": 32,
+     "tone": "teal"
+    },
+    {
+     "label": "C4b: hardened skin (ESVS guideline)",
+     "lo": 20,
+     "hi": 40,
+     "tone": "warn"
+    },
+    {
+     "label": "C5: healed ulcer (AAFP review)",
+     "lo": 20,
+     "hi": 40,
+     "tone": "warn"
+    },
+    {
+     "label": "After a deep vein clot (two trials)",
+     "lo": 30,
+     "hi": 40,
+     "tone": "bad"
+    }
+   ]
+  }
+ ],
+ "source": "Benigni 2003; Kern 2007; Mosti 2012; ESVS 2022; AAFP 2019; SOX 2014; IDEAL DVT 2018"
+}

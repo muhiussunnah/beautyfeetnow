@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/compression-sock-size-chart-diagram.webp",
+ "slug": "compression-sock-size-chart",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Size chart",
+ "title": "The calf each maker means by Medium or size III",
+ "subtitle": "Widest part of the calf, in inches. medi and Jobst print centimeters, converted here",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " in",
+   "min": 10,
+   "max": 20,
+   "items": [
+    {
+     "label": "Comrad M",
+     "lo": 12,
+     "hi": 14,
+     "tone": "teal"
+    },
+    {
+     "label": "CEP III",
+     "lo": 12.5,
+     "hi": 15,
+     "tone": "teal"
+    },
+    {
+     "label": "medi III",
+     "lo": 13,
+     "hi": 15.7,
+     "tone": "ok"
+    },
+    {
+     "label": "VIM & VIGR M/L",
+     "lo": 13,
+     "hi": 17,
+     "tone": "teal"
+    },
+    {
+     "label": "Jobst M",
+     "lo": 11.8,
+     "hi": 16.5,
+     "tone": "ok"
+    },
+    {
+     "label": "Sigvaris M",
+     "lo": 12.5,
+     "hi": 17.5,
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "Green bars:",
+   "text": "these three makers also need your ankle. Blue bars go by the calf, plus shoe size at Comrad and VIM & VIGR."
+  }
+ ],
+ "source": "Size charts of Comrad, CEP, medi, VIM & VIGR, Jobst Canada and Sigvaris US"
+}

@@ -1,0 +1,335 @@
+{
+ "slug": "compression-socks-during-pregnancy",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Compression Socks During Pregnancy: Week-by-Week Planner",
+ "card_title": "Compression Socks During Pregnancy: Week-by-Week Planner",
+ "meta_description": "Compression socks for edema in pregnancy: enter your last period in the planner for a dated plan by week, from first visit to flights and after birth.",
+ "category": "foot-massagers-and-spas",
+ "cluster": "compression",
+ "role": "support",
+ "kicker": "Date planner",
+ "centerpiece": "sockplanner",
+ "date_published": "2027-01-29T13:15:11+00:00",
+ "date_modified": "2027-01-29T13:15:11+00:00",
+ "answer": "<p><strong>Compression socks can ease normal edema in pregnancy. In one small study, a week of wear around week 37 lowered the swelling grade from 1.79 to 1.04 on a 0 to 3 scale.</strong> Put them on in the morning and take them off at night. Ask your midwife or doctor first, and call right away for sudden swelling, a bad headache, vision changes or pain in one leg.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Pregnancy studies used 18 to 32 mmHg at the ankle, a medical level that calls for your clinician's approval.</li><li>Normal swelling peaks in the third trimester, and so does restless legs.</li><li>In a 63-person trial, compression eased restless legs in pregnancy more than plain stockings did.</li><li>Any trip of 4 hours or more doubles clot risk (ACOG), so ask about stockings before you book.</li><li>Clot risk stays raised for about 3 months after birth (CDC), even when the swelling has gone.</li></ul>",
+ "tools": {
+  "sockplanner": {
+   "type": "planner",
+   "heading": "Compression sock planner for pregnancy",
+   "lead": "Enter the first day of your last period. You get a dated plan with what changes, what to ask and when to measure again. Weeks follow the usual 40-week count.",
+   "date_label": "First day of your last period",
+   "date_help": "Dated by ultrasound? Count back 280 days from your due date and enter that day. Nothing you enter leaves this page.",
+   "variant_label": "Has anyone told you that you have a higher clot risk?",
+   "variants": [
+    {
+     "id": "std",
+     "label": "No, or I am not sure",
+     "html": "<p>This plan is for a pregnancy without a known clot risk. If you are not sure, ask at your next visit. The answer decides whether a shop sock is enough.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 55,
+       "span": "Weeks 1 to 7",
+       "title": "First weeks: raise it at your first visit",
+       "html": "<p>Most people do not need compression yet. Tell your midwife or doctor about past clots, clots in the family, varicose veins, diabetes or poor circulation. Ask whether socks are fine for you.</p>"
+      },
+      {
+       "from": 56,
+       "to": 97,
+       "span": "Weeks 8 to 13",
+       "title": "Nausea, dizziness or heavy legs",
+       "html": "<p>In a 74-person trial that started between weeks 8 and 14, calf stockings of 23 to 32 mmHg eased nausea and dizziness a little. That is a firm level, so ask before you copy it.</p>"
+      },
+      {
+       "from": 98,
+       "to": 195,
+       "span": "Weeks 14 to 27",
+       "title": "Travel window: sort out socks before you book",
+       "html": "<p>ACOG calls weeks 14 to 28 the easiest time to travel. Any trip of 4 hours or more doubles clot risk, by car as well as by plane. Ask your clinic about stockings at a visit 4 to 6 weeks before you go, and have them sized.</p><p>From week 20, learn the preeclampsia signs in the warnings above.</p>"
+      },
+      {
+       "from": 196,
+       "to": 251,
+       "span": "Weeks 28 to 35",
+       "title": "Swelling builds: measure your legs again",
+       "html": "<p>Ankles usually swell more as the due date gets closer, and more at the end of the day. Put socks on in the morning, before the swelling starts. If last month's pair now leaves deep marks, measure again and go up a size. Restless legs also peak in these months.</p>"
+      },
+      {
+       "from": 252,
+       "to": 279,
+       "span": "Weeks 36 to 39",
+       "title": "Peak swelling, and the hospital bag",
+       "html": "<p>In two small studies, a week of stockings at this stage cut ankle swelling and sped up the blood flow in the leg vein. Most US airlines stop flying you at about 36 weeks (ACOG). Pack the pair you wear now, and ask what the hospital supplies.</p>"
+      },
+      {
+       "from": 280,
+       "to": 286,
+       "span": "From the due date: birth week",
+       "title": "Labor, birth and the hospital stay",
+       "html": "<p>Few babies arrive on the due date, so start this step on the day it happens. The staff decide what goes on your legs. After a C-section, you may wear special stockings or inflatable boots, sometimes until you go home. French guidance asks for stockings for at least 7 days after a C-section.</p>"
+      },
+      {
+       "from": 287,
+       "to": 364,
+       "span": "First 3 months after birth",
+       "title": "After birth: swelling fades, clot risk stays",
+       "html": "<p>Swelling can get worse in the first week, then usually fades within a few weeks. Clot risk is highest just after birth (RCOG) and stays raised for about 3 months (CDC). Keep walking, drink enough, and ask how long to wear your socks.</p><p>Preeclampsia can also start in the weeks after birth.</p>"
+      }
+     ]
+    },
+    {
+     "id": "risk",
+     "label": "Yes, or I have had a clot before",
+     "html": "<p>Your clinic's plan comes first. Use these dates as reminders of what to ask, not as a schedule for wearing socks.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 55,
+       "span": "Weeks 1 to 7",
+       "title": "First weeks: call early about your clot risk",
+       "html": "<p>Do not wait for a routine visit. A clot can form at any time in pregnancy, including the first 3 months (RCOG). Ask which stocking, which size, and whether you also need clot-prevention injections. A shop sock does not replace that plan.</p>"
+      },
+      {
+       "from": 56,
+       "to": 97,
+       "span": "Weeks 8 to 13",
+       "title": "Nausea, dizziness or heavy legs",
+       "html": "<p>In a 74-person trial that started between weeks 8 and 14, calf stockings of 23 to 32 mmHg eased nausea and dizziness a little. That is a firm level, so ask before you copy it.</p><p>If vomiting keeps you from drinking or puts you in bed, call your clinic. Both raise clot risk (RCOG).</p>"
+      },
+      {
+       "from": 98,
+       "to": 195,
+       "span": "Weeks 14 to 27",
+       "title": "Travel window: sort out socks before you book",
+       "html": "<p>Get a written travel plan from your clinic before any trip of 4 hours or more. Some people with extra risk are given injections for the journey, even for a short flight (RCOG).</p><p>From week 20, learn the preeclampsia signs in the warnings above.</p>"
+      },
+      {
+       "from": 196,
+       "to": 251,
+       "span": "Weeks 28 to 35",
+       "title": "Swelling builds: measure your legs again",
+       "html": "<p>Ankles usually swell more as the due date gets closer, and more at the end of the day. Put socks on in the morning, before the swelling starts. If last month's pair now leaves deep marks, measure again and go up a size. Restless legs also peak in these months.</p>"
+      },
+      {
+       "from": 252,
+       "to": 279,
+       "span": "Weeks 36 to 39",
+       "title": "Peak swelling, and the hospital bag",
+       "html": "<p>In two small studies, a week of stockings at this stage cut ankle swelling and sped up the blood flow in the leg vein. Most US airlines stop flying you at about 36 weeks (ACOG). Pack the pair you wear now, and ask what the hospital supplies.</p><p>If you take clotting injections, ask exactly when to stop before labor or a planned C-section.</p>"
+      },
+      {
+       "from": 280,
+       "to": 286,
+       "span": "From the due date: birth week",
+       "title": "Labor, birth and the hospital stay",
+       "html": "<p>Few babies arrive on the due date, so start this step on the day it happens. The staff decide what goes on your legs. After a C-section, you may wear special stockings or inflatable boots, sometimes until you go home. French guidance asks for stockings for at least 7 days after a C-section.</p>"
+      },
+      {
+       "from": 287,
+       "to": 364,
+       "span": "First 3 months after birth",
+       "title": "After birth: swelling fades, clot risk stays",
+       "html": "<p>Clot risk is highest just after birth. Some people need clot-prevention injections for up to 6 weeks (RCOG), so ask about those and about stockings. Do not stop on your own when the swelling goes.</p><p>Preeclampsia can also start in the weeks after birth.</p>"
+      }
+     ]
+    }
+   ],
+   "stops_label": "Tap anything you have right now",
+   "stops": [
+    {
+     "id": "pre",
+     "label": "Sudden swelling, bad headache or vision changes",
+     "title": "Call your midwife, doctor or labor unit now",
+     "html": "<p>Sudden swelling of the face, hands or feet, a very bad headache, blurred sight or flashing lights, or pain just under the ribs can be preeclampsia. It can also start in the weeks after birth. If you cannot reach them, go to the emergency room. Do not try a sock first.</p>"
+    },
+    {
+     "id": "clot",
+     "label": "Pain or swelling in one leg",
+     "title": "Get checked today for a blood clot",
+     "html": "<p>Throbbing pain, swelling, warmth or a color change in one leg can be a deep vein clot. Do not put a compression sock on it and do not massage it. Call your maternity unit or urgent care now.</p>"
+    },
+    {
+     "id": "lung",
+     "label": "Chest pain or short of breath",
+     "title": "Call 911",
+     "html": "<p>A clot may have moved to the lungs. Say that you are pregnant or have just given birth.</p>"
+    },
+    {
+     "id": "ask",
+     "label": "Diabetes, numb feet, poor circulation, a heart condition or an open sore",
+     "title": "Ask before you wear any compression",
+     "html": "<p>ACOG says some people should not wear these stockings, for example with diabetes or circulation problems. A heart condition, or a sore on your leg or foot, needs a check first too. Your clinic can look at your legs and decide.</p>"
+    }
+   ],
+   "note": "<p>Typical ranges, not medical orders. Your own clinician's dates and advice win. The plan assumes a 40-week pregnancy with one baby. With twins, or a baby expected early, ask for your own dates.</p>",
+   "made_from": "ACOG, RCOG, NHS and CDC patient pages, plus the pregnancy trials listed in our sources"
+  }
+ },
+ "body": "<h2>Do compression socks reduce edema in pregnancy?</h2>\n<p>Yes, a little, for the normal kind of swelling that builds up over the day. In 24 pregnant women, the average swelling grade went from 1.79 to 1.04 (on a 0 to 3 scale) after one week of stockings (Banba and colleagues, 2022). There was no comparison group.</p>\n<p>The older evidence is thinner. A 2015 Cochrane review found one compression trial, in 35 women, with no clear difference in leg volume against simple rest. That device was an inflatable one, not a sock. So think comfort, not treatment.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Reason to wear them</th><th scope=\"col\">What the study found</th><th scope=\"col\">How strong is it?</th></tr></thead><tbody>\n<tr><td>Ankle swelling</td><td>Lower swelling grade after 1 week</td><td>24 women, before and after</td></tr>\n<tr><td>Slow blood flow</td><td>Faster flow in the vein behind the knee</td><td>43 women with swelling, not randomized</td></tr>\n<tr><td>Restless legs</td><td>Bigger drop in symptoms than with plain stockings</td><td>63 women, randomized</td></tr>\n<tr><td>Nausea and dizziness</td><td>Small improvement over 2 weeks</td><td>58 women finished, not blinded</td></tr>\n<tr><td>Preventing varicose veins</td><td>No effect on new veins, but legs felt better</td><td>42 women, randomized</td></tr>\n<tr><td>Preventing blood clots</td><td>Advised by RCOG, not proven by these studies</td><td>Expert advice</td></tr>\n</tbody></table></div>\n\n<h2>When during pregnancy do compression socks help most?</h2>\n<p>Most often in the third trimester, when normal swelling peaks. Long trips and restless legs can bring the date forward.</p>\n{{figure:diagram}}\n<p>In French insurance records of 7,252 births, 43% of the women were given a compression garment during pregnancy, and the fifth month was the most common time. The French health authority recommends compression in pregnancy. ACOG mainly brings it up for travel and surgery.</p>\n<p>The planner above turns these weeks into dates. It also keeps the warning signs in view, because the weeks when ankles swell are the same weeks when preeclampsia is most likely.</p>\n\n<h2>What compression level is used in pregnancy?</h2>\n<p>The pregnancy trials used 18 to 32 mmHg at the ankle, which is a medical level. No study we found compared a light shop sock with a firm one in pregnancy.</p>\n<p>That does not make firm stockings the starting point. The women in the trials were measured and checked first. Many people begin with a light pair, and you can read what each level means in our {{link:compression-socks-for-swelling|compression socks for swelling guide}}. Ask your midwife or doctor before you go to 20 mmHg or more.</p>\n<p>The fit counts as much as the number. ACOG warns that stockings that are too tight or worn wrongly can raise clot risk. Compare your ankle and calf with a {{link:compression-sock-size-chart|compression sock size chart}}, not with your shoe size.</p>\n\n<h2>Can compression socks calm restless legs in pregnancy?</h2>\n<p>They helped in one trial. Sixty-three women between weeks 27 and 37 wore either 23 to 32 mmHg knee-high stockings or plain ones for 3 weeks. The severity score fell from 21.3 to 8.9 with compression and from 21.0 to 12.2 with plain stockings (Kaplan and colleagues, 2024).</p>\n<p>Both groups got much better, so part of the effect may be the routine or hope. The real stockings still did better. They were worn by day and taken off for sleep.</p>\n<p>Restless legs in pregnancy can also go with low iron. Tell your clinician about it rather than only buying socks. NINDS says the symptoms usually go away after delivery.</p>\n\n<h2>Should you wear compression socks on a flight while pregnant?</h2>\n<p>Ask about it for any trip of 4 hours or more. ACOG says such trips double the risk of a deep vein clot, by car, train, bus or plane, and pregnancy adds to that risk.</p>\n<p>RCOG advises graduated stockings for long flights, in a size and type that your midwife or doctor supplies, because they differ from standard flight socks. Walk the aisle, move your feet often and drink water as well. Most US airlines let you fly until about 36 weeks.</p>\n\n<h2>Do you wear compression socks during labor and after birth?</h2>\n<p>The hospital decides during labor, and after birth they can still be useful. ACOG describes special stockings or inflatable boots around surgery. French guidance asks for stockings from the morning of a C-section and for at least 7 days.</p>\n<p>Leg swelling can get worse in the first week after birth and usually fades within a few weeks. Clot risk lasts longer: the CDC names the 3 months after delivery. That is why a clinic may ask you to keep stockings on after your ankles look normal.</p>\n\n<h2>How do you put compression socks on with a bump?</h2>\n<p>Do it in the morning, sitting down, before your ankles fill. These steps combine the trial instructions with Cleveland Clinic and MedlinePlus advice:</p>\n<ol>\n<li><strong>Put them on before you get up and about.</strong> The restless legs trial had women do it before leaving bed.</li>\n<li><strong>Dry your skin fully.</strong> Damp skin grips the fabric.</li>\n<li><strong>Gather the sock down to the heel.</strong> Slip in your toes, then your heel.</li>\n<li><strong>Work it up in small pulls.</strong> Smooth out every wrinkle. Do not fold the top over.</li>\n<li><strong>Ask for help, or use a sock aid.</strong> Reaching past a bump is hard, and a fall is not worth it.</li>\n<li><strong>Take them off at bedtime.</strong> Look for deep marks, sore spots or color changes.</li>\n</ol>\n{{shop}}\n<p>Knee-high is the simplest choice late in pregnancy, and it is the length most of these trials used. Our page on {{link:swollen-feet-during-pregnancy|swollen feet during pregnancy}} covers the other things that ease the swelling, such as raising your legs.</p>\n\n<h2>When should you call your midwife or doctor?</h2>\n<p>Call right away if swelling comes on suddenly or sits in your face or hands. That pattern can mean preeclampsia, and no sock treats it.</p>\n<ul>\n<li><strong>Possible preeclampsia:</strong> a headache that will not go away, blurred sight or flashing lights, pain under the ribs, or sudden swelling.</li>\n<li><strong>Possible blood clot:</strong> {{link:one-swollen-foot|swelling in one foot or leg}}, with throbbing pain, warmth or a color change.</li>\n<li><strong>Call 911:</strong> chest pain, trouble breathing or coughing up blood.</li>\n<li><strong>Take the socks off and ask:</strong> numb toes, new pain or skin that looks pale or blue.</li>\n</ul>\n\n<h2>How did we build the planner?</h2>\n<p>We took the weeks from ACOG, RCOG, NHS and CDC pages and from six pregnancy studies, then placed them on a 40-week calendar. The birth week is set at the due date, which is a guess for everyone. The planner does not know your blood pressure, your clot risk or your leg size, and it cannot tell normal swelling from preeclampsia.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/compression-socks-during-pregnancy-diagram.webp",
+   "alt": "Chart of pregnancy weeks: nausea trial started at weeks 8 to 14, easiest travel weeks 14 to 28, restless legs trial weeks 27 to 37, ankle swelling studies weeks 36 to 38, preeclampsia most likely from week 20 to 40, higher blood clot risk from the start to 3 months after birth",
+   "caption": "Figure 1: When compression comes up in pregnancy, by week. Sources: Mendoza 2017; ACOG; Kaplan 2024; Banba 2022; Mori 2025; NHS; CDC.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/compression-socks-during-pregnancy-infographic.webp",
+   "alt": "Infographic on compression in pregnancy: 43% of women in French data were given a garment; swelling grade 1.77 and 1.79 without socks and 1.04 after a week with them; restless legs score 8.9 with compression and 12.2 with plain stockings; pressures used in each study; and the preeclampsia warning signs",
+   "caption": "Infographic: what compression did for pregnant legs, from small studies. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2682
+  }
+ },
+ "rail": [],
+ "related": [
+  "swollen-feet-during-pregnancy",
+  "compression-socks-for-swelling",
+  "compression-sock-size-chart",
+  "one-swollen-foot"
+ ],
+ "faqs": [
+  {
+   "q": "Is it safe to wear compression socks while pregnant?",
+   "a": "For most people with healthy circulation, yes, when they fit. ACOG says to talk with your ob-gyn first, because some people should not wear them, such as those with diabetes or circulation problems. Socks that are too tight can do harm."
+  },
+  {
+   "q": "How many hours a day should you wear compression socks in pregnancy?",
+   "a": "During the day, then off at night. In the restless legs trial, women wore them from before getting up until bedtime. In the nausea trial, at least 5 hours a day was the minimum. Take a break if they hurt or leave deep marks."
+  },
+  {
+   "q": "Can I sleep in compression socks while pregnant?",
+   "a": "Usually there is no need. Your legs are level in bed, so less fluid pools. The trials we read had women take them off at night. The exception is a hospital stay, where staff may ask you to keep special stockings on."
+  },
+  {
+   "q": "When should I start wearing compression socks in pregnancy?",
+   "a": "When you have a reason: swelling, aching veins, restless legs or a long trip. For many people that is the third trimester. If you have had a clot before, ask at your first visit, because the clinic may want stockings or injections early."
+  },
+  {
+   "q": "Do compression socks prevent varicose veins in pregnancy?",
+   "a": "No. In a trial of 42 women who started before week 12, new varicose veins appeared as often with stockings as without. But more of the women who wore them said their legs felt better. The NHS also says they ease symptoms rather than prevent veins."
+  },
+  {
+   "q": "How long should I wear compression socks after birth?",
+   "a": "Ask your clinic, because it depends on your clot risk and the type of birth. French guidance says at least 7 days after a C-section. Swelling alone usually fades within a few weeks, and then most people can stop."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Healthcare (PubMed): Stockings for leg edema in pregnancy, skin thickness study",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36141365/"
+  },
+  {
+   "title": "Healthcare (PubMed): Stockings and deep vein flow in late pregnancy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39942403/"
+  },
+  {
+   "title": "Cochrane (PubMed): Interventions for varicose veins and leg oedema in pregnancy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26477632/"
+  },
+  {
+   "title": "Revista da Associação Médica Brasileira (PubMed): Compression stockings and restless legs in pregnancy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39166663/"
+  },
+  {
+   "title": "International Journal of Women's Health (PubMed): Compression stockings for nausea in early pregnancy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28260949/"
+  },
+  {
+   "title": "Swiss Medical Weekly (PubMed): Compression stockings and varicose veins in pregnancy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11835115/"
+  },
+  {
+   "title": "European Journal of Obstetrics and Gynecology (PubMed): Compression use in pregnancy, French insurance data",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38531180/"
+  },
+  {
+   "title": "European Journal of Obstetrics and Gynecology (PubMed): French postpartum practice guidelines",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27155443/"
+  },
+  {
+   "title": "ACOG: Travel During Pregnancy",
+   "url": "https://www.acog.org/womens-health/faqs/travel-during-pregnancy"
+  },
+  {
+   "title": "ACOG: Preventing Deep Vein Thrombosis",
+   "url": "https://www.acog.org/womens-health/faqs/preventing-deep-vein-thrombosis"
+  },
+  {
+   "title": "RCOG: Reducing the risk of venous thrombosis in pregnancy and after birth",
+   "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/reducing-the-risk-of-venous-thrombosis-in-pregnancy-and-after-birth/"
+  },
+  {
+   "title": "RCOG: Air travel and pregnancy",
+   "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/air-travel-and-pregnancy/"
+  },
+  {
+   "title": "CDC: Pregnancy and blood clots",
+   "url": "https://www.cdc.gov/blood-clots/risk-factors/pregnancy.html"
+  },
+  {
+   "title": "NHS: Swollen ankles, feet and fingers in pregnancy",
+   "url": "https://www.nhs.uk/pregnancy/common-symptoms/swollen-ankles-feet-and-fingers/"
+  },
+  {
+   "title": "NHS: Pre-eclampsia",
+   "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+  },
+  {
+   "title": "NHS: DVT (deep vein thrombosis)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  },
+  {
+   "title": "NHS: Common health problems in pregnancy, varicose veins",
+   "url": "https://www.nhs.uk/pregnancy/common-symptoms/common-health-problems/"
+  },
+  {
+   "title": "Merck Manual: Swelling During Late Pregnancy",
+   "url": "https://www.merckmanuals.com/home/women-s-health-issues/symptoms-during-pregnancy/swelling-during-late-pregnancy"
+  },
+  {
+   "title": "NINDS: Restless Legs Syndrome",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/restless-legs-syndrome"
+  },
+  {
+   "title": "Cleveland Clinic: Compression Therapy",
+   "url": "https://my.clevelandclinic.org/health/treatments/23449-compression-therapy"
+  },
+  {
+   "title": "MedlinePlus: Compression stockings",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000597.htm"
+  },
+  {
+   "title": "WebMD: Postpartum Swelling",
+   "url": "https://www.webmd.com/baby/postpartum-swelling-what-is-it"
+  }
+ ],
+ "about": "This page summarizes patient guidance from ACOG, RCOG, the NHS and the CDC, and small trials of compression stockings in pregnancy, mostly read as PubMed abstracts. The planner was put together by our team from those sources. It is general information, not prenatal care, and your midwife or doctor's advice comes first. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "If your midwife or doctor says socks are fine",
+  "items": [
+   {
+    "name": "Maternity knee-high compression socks, 15 to 20 mmHg",
+    "why": "A lighter level than the trials used. Buy by ankle and calf size, and measure again late in pregnancy.",
+    "q": "maternity compression socks 15-20 mmhg knee high"
+   },
+   {
+    "name": "Wide-calf compression socks",
+    "why": "More room at the top band if your calves swell.",
+    "q": "wide calf compression socks 15-20 mmhg women"
+   },
+   {
+    "name": "Long-handled sock aid",
+    "why": "Holds the sock open so you do not have to bend over the bump.",
+    "q": "compression sock aid long handle"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/compression.webp",
+ "rail_default": "tools"
+}

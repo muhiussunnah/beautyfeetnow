@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/compression-socks-during-pregnancy-diagram.webp",
+ "slug": "compression-socks-during-pregnancy",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Pregnancy",
+ "title": "Pregnancy by week: when compression comes up",
+ "subtitle": "Weeks counted from the last period. Weeks 41 to 52 are the three months after birth",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " weeks",
+   "min": 0,
+   "max": 52,
+   "items": [
+    {
+     "label": "Nausea trial: weeks at the start",
+     "lo": 8,
+     "hi": 14,
+     "tone": "teal"
+    },
+    {
+     "label": "Easiest weeks to travel (ACOG)",
+     "lo": 14,
+     "hi": 28,
+     "tone": "ok"
+    },
+    {
+     "label": "Restless legs trial: weeks at the start",
+     "lo": 27,
+     "hi": 37,
+     "tone": "teal"
+    },
+    {
+     "label": "Ankle swelling studies",
+     "lo": 36,
+     "hi": 38,
+     "tone": "teal"
+    },
+    {
+     "label": "Preeclampsia most likely (NHS)",
+     "lo": 20,
+     "hi": 40,
+     "tone": "bad"
+    },
+    {
+     "label": "Higher blood clot risk (CDC)",
+     "lo": 0,
+     "hi": 52,
+     "tone": "warn"
+    }
+   ]
+  }
+ ],
+ "source": "Mendoza 2017; ACOG; Kaplan 2024; Banba 2022; Mori 2025; NHS; CDC"
+}

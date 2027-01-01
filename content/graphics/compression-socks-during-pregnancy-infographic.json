@@ -1,0 +1,113 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/compression-socks-during-pregnancy-infographic.webp",
+ "slug": "compression-socks-during-pregnancy",
+ "kicker": "Pregnancy",
+ "title": "What compression did for pregnant legs",
+ "subtitle": "Small studies, real numbers, and the signs that are not for a sock.",
+ "hero": {
+  "value": "43%",
+  "label": "of women who gave birth were given a compression garment during pregnancy",
+  "note": "French health insurance data, 7,252 births (Joassard 2024)"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Ankle swelling grade, on a 0 to 3 scale",
+   "icon": "gauge",
+   "unit": "",
+   "max": 3,
+   "items": [
+    {
+     "label": "Week 36, no socks",
+     "value": 1.77,
+     "text": "1.77",
+     "tone": "amber"
+    },
+    {
+     "label": "Week 37, no socks",
+     "value": 1.79,
+     "text": "1.79",
+     "tone": "amber"
+    },
+    {
+     "label": "Week 38, after 1 week with socks",
+     "value": 1.04,
+     "text": "1.04",
+     "tone": "green"
+    }
+   ],
+   "note": "Banba 2022: 24 women, before and after, no comparison group."
+  },
+  {
+   "type": "compare",
+   "title": "Restless legs score after 3 weeks",
+   "icon": "layers",
+   "left": {
+    "title": "Compression",
+    "value": "8.9",
+    "points": [
+     "23 to 32 mmHg, below the knee",
+     "Started at 21.3"
+    ]
+   },
+   "right": {
+    "title": "Plain stockings",
+    "value": "12.2",
+    "points": [
+     "No compression effect",
+     "Started at 21.0"
+    ]
+   },
+   "note": "Kaplan 2024, 63 women. Lower is better."
+  },
+  {
+   "type": "table",
+   "title": "Pressure worn in the studies",
+   "icon": "table",
+   "columns": [
+    "Reason",
+    "mmHg at ankle",
+    "Weeks"
+   ],
+   "rows": [
+    [
+     "Nausea",
+     "23 to 32",
+     "From 8 to 14"
+    ],
+    [
+     "Restless legs",
+     "23 to 32",
+     "From 27 to 37"
+    ],
+    [
+     "Swelling",
+     "27",
+     "36 to 38"
+    ],
+    [
+     "Varicose veins",
+     "18 to 21 or 25 to 32",
+     "Before 12 to birth"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Not a job for a sock",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Sudden swelling of the face, hands or feet, a headache that will not go away, or vision changes: call your midwife or labor unit right away (NHS)."
+  }
+ ],
+ "sources": [
+  "Joassard 2024",
+  "Banba 2022",
+  "Kaplan 2024",
+  "Mendoza 2017",
+  "Mori 2025",
+  "Thaler 2001",
+  "NHS"
+ ]
+}

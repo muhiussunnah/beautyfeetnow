@@ -1,0 +1,111 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/compression-socks-for-pots-infographic.webp",
+ "slug": "compression-socks-for-pots",
+ "kicker": "Low blood pressure and fainting",
+ "title": "Compression when blood pressure drops",
+ "subtitle": "Results from trials on dizziness after standing and on common fainting.",
+ "hero": {
+  "value": "90%",
+  "label": "stayed free of symptoms upright with legs and belly wrapped, against 53% with a sham wrap",
+  "note": "Podoleanu 2006, 21 older adults with orthostatic hypotension"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Top blood pressure number (mmHg), tilted upright",
+   "icon": "gauge",
+   "unit": "",
+   "max": 140,
+   "items": [
+    {
+     "label": "No compression",
+     "value": 89.6,
+     "text": "89.6",
+     "tone": "red"
+    },
+    {
+     "label": "Whole lower body",
+     "value": 115.9,
+     "text": "115.9",
+     "tone": "green"
+    }
+   ],
+   "note": "Denq 1997: 14 people with nerve-related low blood pressure. The belly was the only single area that helped on its own."
+  },
+  {
+   "type": "compare",
+   "title": "Thigh-high stockings did not stop common faints",
+   "icon": "layers",
+   "left": {
+    "title": "Real stockings",
+    "value": "29.1%",
+    "points": [
+     "25 to 30 mmHg",
+     "Fainted again within 12 months"
+    ]
+   },
+   "right": {
+    "title": "Sham stockings",
+    "value": "34.8%",
+    "points": [
+     "10 mmHg or less",
+     "Fainted again within 12 months"
+    ]
+   },
+   "note": "Tavolinejad 2025, 266 adults. The gap was not statistically significant."
+  },
+  {
+   "type": "table",
+   "title": "What people wore in the trials",
+   "icon": "table",
+   "columns": [
+    "Garment",
+    "Pressure, mmHg",
+    "Condition"
+   ],
+   "rows": [
+    [
+     "Belly binder",
+     "10",
+     "Low blood pressure"
+    ],
+    [
+     "Leg wraps",
+     "40 to 60",
+     "Low blood pressure"
+    ],
+    [
+     "Belly wrap",
+     "20 to 30",
+     "Low blood pressure"
+    ],
+    [
+     "Thigh-high stockings",
+     "25 to 30",
+     "Common fainting"
+    ],
+    [
+     "Waist-high tights",
+     "15 to 40",
+     "POTS"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Call 911 after a faint like this",
+   "icon": "alert",
+   "tone": "red",
+   "text": "It happened during exercise or while lying down, or it came with chest pain, a pounding heartbeat, a seizure or a bad injury (NHS emergency list)."
+  }
+ ],
+ "sources": [
+  "Podoleanu, JACC 2006",
+  "Denq, Clin Auton Res 1997",
+  "Figueroa, Arch Phys Med Rehabil 2015",
+  "Tavolinejad, JACC 2025",
+  "ClinicalTrials.gov NCT04881318",
+  "NHS, Fainting"
+ ]
+}

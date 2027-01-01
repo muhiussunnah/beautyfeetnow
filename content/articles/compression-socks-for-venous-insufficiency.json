@@ -1,0 +1,732 @@
+{
+ "slug": "compression-socks-for-venous-insufficiency",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Compression Socks for Venous Insufficiency: What Guidelines Say by Stage",
+ "card_title": "Compression Socks for Venous Insufficiency: What Guidelines Say by Stage",
+ "meta_description": "Compression socks for venous insufficiency: a searchable table of guidelines and trials by stage C1 to C6, with the mmHg used, wear time and results.",
+ "category": "foot-massagers-and-spas",
+ "cluster": "compression",
+ "role": "support",
+ "kicker": "Dataset",
+ "centerpiece": "stagetable",
+ "date_published": "2027-01-17T22:39:07+00:00",
+ "date_modified": "2027-01-17T22:39:07+00:00",
+ "answer": "<p><strong>Compression socks for venous insufficiency ease swelling and aching and help leg ulcers heal and stay healed. Trials used 10 to 15 mmHg for early symptoms and mostly 20 to 40 mmHg for swelling, skin changes and ulcers.</strong> They do not repair the veins. Have your artery flow checked before you wear a firm pair, ask first if you have heart failure, and do not cover an open sore on your own.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>In early vein disease, 10 to 15 mmHg eased symptoms twice as well as a look-alike stocking.</li><li>A 2021 Cochrane review found too little good evidence that stockings work as the only treatment for varicose veins.</li><li>European guidance for hardened skin is a below-knee stocking of 20 to 40 mmHg.</li><li>With an open venous ulcer, full healing within 12 months was 1.77 times as likely with compression (Cochrane).</li><li>After a deep vein clot, the largest placebo trial found no benefit from 2 years of 30 to 40 mmHg stockings.</li></ul>",
+ "tools": {
+  "stagetable": {
+   "type": "datatable",
+   "heading": "Compression for vein disease: pressure and result by stage",
+   "lead": "We compiled 22 guideline statements, reviews and trials into one table. Tap your stage to see which pressure was used, how long it was worn and what happened. Use one stage chip at a time.",
+   "checked": "2027-01-01",
+   "compiled_from": "guidelines, Cochrane reviews and trial abstracts on PubMed, the AAD and the AAFP",
+   "search": "Search the table (for example: swelling, ulcer, class)",
+   "source_head": "Source",
+   "row_note": "Each row links to the page we read, or to the PubMed record of the paper.",
+   "columns": [
+    {
+     "key": "stage",
+     "label": "Stage or condition",
+     "sort": "text"
+    },
+    {
+     "key": "mm",
+     "label": "Pressure (mmHg)",
+     "sort": "num"
+    },
+    {
+     "key": "out",
+     "label": "What it found or advised"
+    },
+    {
+     "key": "kind",
+     "label": "Evidence and wear time",
+     "sort": "text"
+    }
+   ],
+   "rows": [
+    {
+     "id": "c1kern",
+     "cells": {
+      "stage": "C1: spider and reticular veins, after injection treatment",
+      "mm": {
+       "v": 23,
+       "t": "23 to 32"
+      },
+      "out": "Treated veins cleared better with stockings. Patient satisfaction was the same in both groups",
+      "kind": "Trial, 96 women. Details: every day for 3 weeks. Length not stated in the abstract"
+     },
+     "tags": [
+      "c1"
+     ],
+     "source": {
+      "label": "Kern 2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17467226/"
+     }
+    },
+    {
+     "id": "c1scl",
+     "cells": {
+      "stage": "C1 with aching legs, no injection",
+      "mm": {
+       "v": 20,
+       "t": "20 to 30"
+      },
+      "out": "Less aching, pain and leg cramps. Injection treatment eased more symptoms",
+      "kind": "Trial, described in a consensus paper. Details: thigh-high. Time not stated"
+     },
+     "tags": [
+      "c1"
+     ],
+     "source": {
+      "label": "Rabe 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28549402/"
+     }
+    },
+    {
+     "id": "ben",
+     "cells": {
+      "stage": "C1 to C3: early vein disease with symptoms",
+      "mm": {
+       "v": 10,
+       "t": "10 to 15"
+      },
+      "out": "Symptom relief was twice that of a look-alike stocking",
+      "kind": "Trial, 125 women. Details: 15 days, counted when worn at least 6 hours a day"
+     },
+     "tags": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "source": {
+      "label": "Benigni 2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15153823/"
+     }
+    },
+    {
+     "id": "coch2",
+     "cells": {
+      "stage": "C2 to C4: varicose veins, no ulcer",
+      "mm": {
+       "v": 10,
+       "t": "10 to 50"
+      },
+      "out": "Not enough good evidence that stockings work as the only treatment, or that one type is better",
+      "kind": "Cochrane review, 13 trials, 1,021 people. Details: mostly knee-high"
+     },
+     "tags": [
+      "c2",
+      "c3",
+      "c4",
+      "guide"
+     ],
+     "source": {
+      "label": "Cochrane 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34271595/"
+     }
+    },
+    {
+     "id": "svs",
+     "cells": {
+      "stage": "C2: varicose veins with symptoms",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Stockings are fine if you prefer no procedure. A vein procedure is recommended over long-term stockings for those fit for it",
+      "kind": "US guideline (SVS, AVF, AVLS)"
+     },
+     "tags": [
+      "c2",
+      "guide"
+     ],
+     "source": {
+      "label": "US guideline 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37652254/"
+     }
+    },
+    {
+     "id": "uip",
+     "cells": {
+      "stage": "C2 to C6",
+      "mm": {
+       "v": 999,
+       "t": "Individual"
+      },
+      "out": "Advises compression for symptomatic varicose veins and for C3 and above",
+      "kind": "International one-page guideline (UIP)"
+     },
+     "tags": [
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "guide"
+     ],
+     "source": {
+      "label": "UIP 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38101949/"
+     }
+    },
+    {
+     "id": "mosti",
+     "cells": {
+      "stage": "C3: long-term swelling from vein disease",
+      "mm": {
+       "v": 23,
+       "t": "23 to 32"
+      },
+      "out": "Leg volume fell 13.2%, against 15.6% with strong bandages. The gap was not significant",
+      "kind": "Trial, 42 legs. Details: 7 days"
+     },
+     "tags": [
+      "c3"
+     ],
+     "source": {
+      "label": "Mosti 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22090466/"
+     }
+    },
+    {
+     "id": "rabe5",
+     "cells": {
+      "stage": "C4: eczema and other skin changes",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Suggests stockings, and says trial evidence for skin changes is thin",
+      "kind": "International consensus"
+     },
+     "tags": [
+      "c4",
+      "guide"
+     ],
+     "source": {
+      "label": "Rabe 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28549402/"
+     }
+    },
+    {
+     "id": "aad",
+     "cells": {
+      "stage": "C4: stasis dermatitis",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Used to bring down swelling, often with a steroid cream and leg raising",
+      "kind": "Dermatology society advice. Details: a stocking or wrap, worn all day"
+     },
+     "tags": [
+      "c4",
+      "guide"
+     ],
+     "source": {
+      "label": "AAD",
+      "url": "https://www.aad.org/public/diseases/eczema/types/stasis-dermatitis/treatment"
+     }
+    },
+    {
+     "id": "esvs",
+     "cells": {
+      "stage": "C4b: hardened skin (lipodermatosclerosis)",
+      "mm": {
+       "v": 20,
+       "t": "20 to 40"
+      },
+      "out": "Recommended to soften the hardened skin. Class I, Level B",
+      "kind": "European guideline (ESVS), quoted in a review. Details: below the knee"
+     },
+     "tags": [
+      "c4",
+      "guide"
+     ],
+     "source": {
+      "label": "ESVS text in a review",
+      "url": "https://www.phlebolymphology.org/management-of-hypodermitis-or-lipodermatosclerosis-an-up-to-date-review/"
+     }
+    },
+    {
+     "id": "vand",
+     "cells": {
+      "stage": "C4 to C5: hardened skin after a healed ulcer",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "The hardened area was smaller at 6 and 12 months than without stockings",
+      "kind": "Trial, 153 people, described in a consensus paper. Details: below the knee, 12 months"
+     },
+     "tags": [
+      "c4",
+      "c5"
+     ],
+     "source": {
+      "label": "Rabe 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28549402/"
+     }
+    },
+    {
+     "id": "coch5",
+     "cells": {
+      "stage": "C5: healed venous ulcer",
+      "mm": {
+       "v": 999,
+       "t": "Given as classes"
+      },
+      "out": "European class 3 may roughly halve new ulcers over 6 months against no compression (risk ratio 0.46). Low certainty",
+      "kind": "Cochrane review, 8 trials, 1,995 people. Details: 6 months to 10 years"
+     },
+     "tags": [
+      "c5",
+      "guide"
+     ],
+     "source": {
+      "label": "Cochrane 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38451842/"
+     }
+    },
+    {
+     "id": "nel",
+     "cells": {
+      "stage": "C5: healed venous ulcer",
+      "mm": {
+       "v": 18,
+       "t": "18 to 24 or 25 to 35"
+      },
+      "out": "New ulcer in 39% with the lower class and 32% with the higher one. Not a significant gap. More people gave up the higher class",
+      "kind": "Trial, 300 people. Details: 5 years, refitted every 4 months"
+     },
+     "tags": [
+      "c5"
+     ],
+     "source": {
+      "label": "Nelson 2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17012004/"
+     }
+    },
+    {
+     "id": "clar",
+     "cells": {
+      "stage": "C5: healed venous ulcer",
+      "mm": {
+       "v": 18,
+       "t": "18 to 21 or 23 to 32"
+      },
+      "out": "16.1% had a new ulcer. Those who kept wearing either class did best",
+      "kind": "Trial, 100 people. Details: 12 months"
+     },
+     "tags": [
+      "c5"
+     ],
+     "source": {
+      "label": "Clarke-Moloney 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23078587/"
+     }
+    },
+    {
+     "id": "mil",
+     "cells": {
+      "stage": "C5: healed venous ulcer",
+      "mm": {
+       "v": 18,
+       "t": "18 to 25, 25 to 35 or 35 to 50"
+      },
+      "out": "New ulcer in 96%, 66.9% and 24.5%, from the lowest to the highest pressure. The highest group wore a multilayer system, not a sock",
+      "kind": "Trial, 477 people. Details: 10 years"
+     },
+     "tags": [
+      "c5"
+     ],
+     "source": {
+      "label": "Milic 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37343246/"
+     }
+    },
+    {
+     "id": "aafp",
+     "cells": {
+      "stage": "C5 and C6: ulcer healing and after",
+      "mm": {
+       "v": 20,
+       "t": "At least 20 to 30, 30 to 40 preferred"
+      },
+      "out": "Advises stockings for good after an ulcer heals",
+      "kind": "Family medicine review. Details: off at night. New pair every 6 months"
+     },
+     "tags": [
+      "c5",
+      "c6",
+      "guide"
+     ],
+     "source": {
+      "label": "AAFP 2019",
+      "url": "https://www.aafp.org/pubs/afp/issues/2019/0901/p298.html"
+     }
+    },
+    {
+     "id": "coch6",
+     "cells": {
+      "stage": "C6: open venous ulcer",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Full healing within 12 months was more likely (risk ratio 1.77). Less pain. Moderate certainty",
+      "kind": "Cochrane review, 14 trials, 1,391 people. Details: bandages or stockings. Median follow-up 12 weeks"
+     },
+     "tags": [
+      "c6",
+      "guide"
+     ],
+     "source": {
+      "label": "Cochrane 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34308565/"
+     }
+    },
+    {
+     "id": "venus",
+     "cells": {
+      "stage": "C6: open venous ulcer",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Median healing time was 99 days with stockings and 98 days with bandages",
+      "kind": "Trial, 457 people. Details: two-layer stockings or four-layer bandage, up to 12 months"
+     },
+     "tags": [
+      "c6"
+     ],
+     "source": {
+      "label": "VenUS IV 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24315520/"
+     }
+    },
+    {
+     "id": "cochd",
+     "cells": {
+      "stage": "After a deep vein clot: preventing long-term trouble",
+      "mm": {
+       "v": 20,
+       "t": "20 to 40"
+      },
+      "out": "Stockings may lower the rate of post-thrombotic syndrome (risk ratio 0.62). Low quality",
+      "kind": "Cochrane review, 10 trials, 2,361 people. Details: two years looked better than one in a single trial. Thigh-high was no better than knee-high"
+     },
+     "tags": [
+      "dvt",
+      "guide"
+     ],
+     "source": {
+      "label": "Cochrane 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28950030/"
+     }
+    },
+    {
+     "id": "sox",
+     "cells": {
+      "stage": "After a first deep vein clot",
+      "mm": {
+       "v": 30,
+       "t": "30 to 40"
+      },
+      "out": "No benefit: 14.2% had post-thrombotic syndrome, against 12.7% with placebo stockings",
+      "kind": "Trial, 806 people. Details: 2 years"
+     },
+     "tags": [
+      "dvt"
+     ],
+     "source": {
+      "label": "SOX 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24315521/"
+     }
+    },
+    {
+     "id": "ideal",
+     "cells": {
+      "stage": "After a deep vein clot",
+      "mm": {
+       "v": 30,
+       "t": "30 to 40"
+      },
+      "out": "Stopping early did as well: 29% against 28% had post-thrombotic syndrome",
+      "kind": "Trial, 865 people. Details: 6 months for all, then stop early if few symptoms, or go on to 24 months"
+     },
+     "tags": [
+      "dvt"
+     ],
+     "source": {
+      "label": "IDEAL DVT 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29217387/"
+     }
+    },
+    {
+     "id": "cochp",
+     "cells": {
+      "stage": "Post-thrombotic syndrome, already present",
+      "mm": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "out": "Two small stocking trials disagreed. Very low certainty",
+      "kind": "Cochrane review, 4 trials, 116 people. Details: short trials"
+     },
+     "tags": [
+      "dvt",
+      "guide"
+     ],
+     "source": {
+      "label": "Cochrane 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31531971/"
+     }
+    }
+   ],
+   "filters": {
+    "label": "Show my stage, or tap a warning that fits you",
+    "mode": "all",
+    "chips": [
+     {
+      "tag": "c1",
+      "label": "C1 spider veins"
+     },
+     {
+      "tag": "c2",
+      "label": "C2 varicose veins"
+     },
+     {
+      "tag": "c3",
+      "label": "C3 swelling"
+     },
+     {
+      "tag": "c4",
+      "label": "C4 skin changes"
+     },
+     {
+      "tag": "c5",
+      "label": "C5 healed ulcer"
+     },
+     {
+      "tag": "c6",
+      "label": "C6 open ulcer"
+     },
+     {
+      "tag": "dvt",
+      "label": "After a deep vein clot"
+     },
+     {
+      "tag": "guide",
+      "label": "Guidelines and reviews only"
+     },
+     {
+      "tag": "pad",
+      "label": "I have artery disease or cold, pale feet",
+      "stop": "<p>Get an artery check before you try any row in this table. It compares the blood pressure in your ankle and arm. Below a ratio of 0.6, the 2020 international consensus rules stockings out. Call 911 if a foot suddenly turns cold, pale or blue.</p>"
+     },
+     {
+      "tag": "wound",
+      "label": "I have an open sore on my leg",
+      "stop": "<p>Let a clinician treat the sore and choose the compression. The NHS says a venous leg ulcer will not usually heal on its own. Get same-day care if it is hot, red, smelly or full of pus, if it grows fast, or if you have a fever. With diabetes, have any leg or foot wound seen right away.</p>"
+     },
+     {
+      "tag": "numb",
+      "label": "I have diabetes or numb feet",
+      "stop": "<p>Ask your clinician before any compression. Numb skin will not warn you when a sock cuts in. Severe diabetic nerve damage is on the 2020 consensus list of reasons not to use stockings.</p>"
+     },
+     {
+      "tag": "hf",
+      "label": "I have heart failure",
+      "stop": "<p>Ask your heart team before any compression. The 2020 consensus advises against it in the most severe class (NYHA IV) and against routine use in class III. Call the same day if the swelling is new or getting worse. Call 911 if you struggle to breathe.</p>"
+     },
+     {
+      "tag": "clot",
+      "label": "One leg is newly swollen and painful",
+      "stop": "<p>Get urgent care today and leave the stocking off. It can be a deep vein clot. Call 911 if you also have chest pain or short breath.</p>"
+     }
+    ]
+   },
+   "note": "<p>European class 2, UK class 2 and US class names stand for different pressures, so the table shows mmHg when the source gives it. Most papers were read as abstracts. Where an abstract is silent, the cell says so.</p>"
+  }
+ },
+ "body": "<h2>Do compression socks help chronic venous insufficiency?</h2>\n<p>Yes, they ease swelling and aching, and they help ulcers heal and stay healed. They do not repair the vein valves. Compression squeezes the lower leg so blood moves up instead of pooling.</p>\n<p>How sure the evidence is depends on the stage. An international panel made 25 recommendations on compression stockings in 2018. It found robust evidence for treating and preventing venous leg ulcers and fairly good evidence for swelling. It found no trial showing that stockings stop vein disease from getting worse (Rabe and colleagues).</p>\n<p>So the useful question is not \"do they work\" but \"what are they for in my leg\". That is what the table above sorts out.</p>\n\n<h2>Which compression level is used at each stage?</h2>\n<p>Lighter pressure of 10 to 15 mmHg has helped early aching, while trials and guidelines for swelling, skin changes and ulcers mostly use 20 to 40 mmHg.</p>\n{{figure:diagram}}\n<p>Doctors grade vein disease from C0 to C6 on the CEAP scale. Cleveland Clinic counts C3 and above as chronic venous insufficiency. Varicose veins alone do not make the cut.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">What you can see</th><th scope=\"col\">Main reason for compression</th><th scope=\"col\">Open question</th></tr></thead><tbody>\n<tr><td>C1</td><td>Spider veins</td><td>Aching, or the weeks after injections</td><td>No proof that it prevents new veins</td></tr>\n<tr><td>C2</td><td>Varicose veins 3 mm or wider</td><td>Aching, if you skip or wait for a procedure</td><td>Weak evidence as the only treatment</td></tr>\n<tr><td>C3</td><td>Swelling, normal skin</td><td>Less swelling</td><td>How strong it must be</td></tr>\n<tr><td>C4</td><td>Brown, itchy, scaly or hard skin</td><td>Less swelling, softer skin</td><td>Few trials on the rash itself</td></tr>\n<tr><td>C5</td><td>A healed ulcer</td><td>Keeping the ulcer from coming back</td><td>Which pressure you will keep wearing</td></tr>\n<tr><td>C6</td><td>An open ulcer</td><td>Faster healing, less pain</td><td>Bandage or stocking: your clinic decides</td></tr>\n</tbody></table></div>\n<p>Ask for a pressure in mmHg, not a class. A European class 2 stocking is 23 to 32 mmHg. A UK class 2 stocking is 18 to 24 mmHg. If you only have swelling and no vein diagnosis, start with our {{link:compression-socks-for-swelling|compression socks for swelling checker}} instead.</p>\n\n<h2>Do compression socks help spider veins?</h2>\n<p>They can ease aching, but no study we found shows that they remove spider veins or stop new ones. Their clearest role is after injection treatment.</p>\n<p>In a trial of 96 women, stockings of 23 to 32 mmHg worn daily for 3 weeks after the injections helped the treated veins clear better (Kern and colleagues, 2007). In a second trial of people with spider veins and aching legs, thigh-high stockings of 20 to 30 mmHg eased aching and cramps. The injections eased more symptoms.</p>\n\n<h2>Do compression stockings treat stasis dermatitis?</h2>\n<p>They treat the cause of it, which is fluid and pressure in the lower leg. The itchy skin needs its own care. The American Academy of Dermatology describes a compression stocking or wrap worn all day, leg raising, and often a steroid cream for a few weeks.</p>\n<p>The trial evidence here is thin. The 2018 panel suggests stockings for skin changes but says the proof is low level. For hardened skin, the European guideline is firmer: below-knee stockings of 20 to 40 mmHg.</p>\n<p>A red, itchy lower leg is easy to mistake for an infection. Spreading redness, heat or fever needs a same-day visit.</p>\n\n<h2>Can compression stop a venous ulcer from coming back?</h2>\n<p>It lowers the odds, and the pair you keep wearing is the one that counts. In a trial of 300 people over 5 years, a new ulcer formed in 39% with 18 to 24 mmHg and 32% with 25 to 35 mmHg. But 42% gave up the stronger pair, against 28% for the lighter one (Nelson and colleagues, 2006).</p>\n<p>A 10-year trial from one center found a much wider gap: 96% of people had a new ulcer with an 18 to 25 mmHg stocking and 24.5% with a multilayer system of 35 to 50 mmHg (Milic and colleagues, 2023). The 2024 Cochrane review rates this whole body of evidence as low certainty.</p>\n<p>For an open ulcer, compression is standard care. Cochrane found full healing within 12 months was more likely with it (risk ratio 1.77). A nurse or doctor should apply it after checking the arteries.</p>\n\n<h2>Should you wear compression stockings after a DVT?</h2>\n<p>For comfort and swelling, often yes. As a routine to prevent long-term damage, the trials disagree. The largest placebo trial found no benefit from 30 to 40 mmHg worn for 2 years: 14.2% developed post-thrombotic syndrome, against 12.7% with placebo stockings (SOX, 2014).</p>\n<p>A 2017 Cochrane review that pooled 5 trials leaned the other way, with low-quality evidence. A later trial found that people with few symptoms could stop after 6 or 12 months and do as well as those who wore stockings for 2 years. Your clinic will set the time for you.</p>\n\n<h2>How do you wear them so that they work?</h2>\n<p>Put them on when you get up and take them off at bedtime, unless your clinic says otherwise. These steps combine NHS, MedlinePlus, AAFP and AAD advice:</p>\n<ol>\n<li><strong>Get measured.</strong> A nurse or fitter should measure both legs. Our {{link:compression-sock-size-chart|ankle and calf size chart}} shows how makers' sizes differ.</li>\n<li><strong>Start with dry, moisturized skin.</strong> Let the cream soak in first.</li>\n<li><strong>Pull them all the way up.</strong> A rolled top digs in like a tight band.</li>\n<li><strong>Raise your legs too.</strong> The AAD suggests 15 minutes above heart level every 2 hours while awake.</li>\n<li><strong>Replace them.</strong> The NHS says every 3 to 6 months. The AAFP says every 6 months.</li>\n<li><strong>Say so if you cannot wear them.</strong> The team behind the 300-person ulcer trial advises the highest level you find comfortable.</li>\n</ol>\n{{shop}}\n\n<h2>When should you see a doctor before or after starting?</h2>\n<p>See a doctor before you start at stage C3 or above. Cleveland Clinic says many people with chronic venous insufficiency also have artery disease, and that can limit or rule out compression. Read about the signs of {{link:poor-circulation-in-feet|poor artery circulation in the feet}}.</p>\n<ul>\n<li><strong>Call 911</strong> for chest pain, short breath or coughing up blood.</li>\n<li><strong>Go the same day</strong> for {{link:one-swollen-foot|one foot or leg that swells}} with pain, or for a hot, red or oozing sore.</li>\n<li><strong>Take the stockings off and call</strong> for numb toes, a color change or new pain.</li>\n<li><strong>Ask your heart team first</strong> if you have heart failure.</li>\n<li><strong>Ask about a procedure</strong> if varicose veins ache. The US guideline recommends treatment over long-term stockings for people who are fit for it, and does not ask for a 3-month stocking trial first. Your insurer may.</li>\n</ul>\n<p>Before the visit, note how deep a thumb press leaves a dent. Our page on {{link:pitting-edema-scale|grading pitting edema}} shows how.</p>\n\n<h2>How did we compile the table?</h2>\n<p>We searched PubMed for Cochrane reviews, society guidelines and trials of compression in vein disease, and we copied the pressure, wear time and result from each. We could not open the full European guideline, so that row links to a review that quotes it. Two rows describe trials as the 2018 consensus reports them. We left out studies of bandages alone and of travel socks. The table cannot tell you your stage: that takes an exam and often an ultrasound.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/compression-socks-for-venous-insufficiency-diagram.webp",
+   "alt": "Chart of compression pressure by vein stage in mmHg: C1 to C3 early symptoms 10 to 15, C1 after spider vein injections 23 to 32, C3 swelling 23 to 32, C4b hardened skin 20 to 40, C5 healed ulcer 20 to 40, after a deep vein clot 30 to 40",
+   "caption": "Figure 1: Compression pressure used in studies and guidelines, by vein stage. Sources: Benigni 2003; Kern 2007; Mosti 2012; ESVS 2022 as quoted in Phlebolymphology; AAFP 2019; SOX 2014; IDEAL DVT 2018.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/compression-socks-for-venous-insufficiency-infographic.webp",
+   "alt": "Infographic on compression and venous leg ulcers: healing 1.77 times as likely with compression; ulcers came back within 10 years in 96% at 18 to 25 mmHg, 66.9% at 25 to 35 and 24.5% at 35 to 50; UK class 2 versus class 3 results over 5 years; European and UK class ranges; and the ankle-brachial index limit of 0.6",
+   "caption": "Infographic: compression stockings and venous leg ulcers, trial by trial. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2717
+  }
+ },
+ "rail": [],
+ "related": [
+  "compression-socks-for-swelling",
+  "poor-circulation-in-feet",
+  "swollen-feet-and-ankles",
+  "compression-sock-size-chart"
+ ],
+ "faqs": [
+  {
+   "q": "What level of compression is right for venous insufficiency?",
+   "a": "No single level is right for every stage. Early aching has improved with 10 to 15 mmHg. For swelling, hard skin and healed ulcers, trials and guidelines mostly use 20 to 40 mmHg. The stronger the pair, the more you need an artery check and a clinician's choice."
+  },
+  {
+   "q": "Can compression socks make venous insufficiency worse?",
+   "a": "Usually not, if they fit and your arteries are healthy. Harm comes from a wrong size, a rolled top that cuts in, or compression on a leg with poor artery flow. Take them off and call if you get pain, numbness or a color change."
+  },
+  {
+   "q": "How many hours a day should you wear compression socks for venous insufficiency?",
+   "a": "All day, from getting up to bedtime, is the usual advice from the NHS and the AAD. In one trial of early vein disease, a day counted when the stockings were on for at least 6 hours. Your clinic may set other hours after an ulcer."
+  },
+  {
+   "q": "Are knee-high or thigh-high stockings better?",
+   "a": "Knee-high is what most trials used: 11 of the 13 in the 2021 Cochrane review of varicose veins. After a deep vein clot, thigh-high stockings did not protect better than knee-high ones in one trial, and they were harder to tolerate. The European guideline for hardened skin also names below-knee stockings."
+  },
+  {
+   "q": "Will compression socks get rid of spider veins?",
+   "a": "No. They can ease aching, but they do not remove veins you can see. After injection treatment, 3 weeks of 23 to 32 mmHg stockings helped the treated veins clear better in a trial of 96 women."
+  },
+  {
+   "q": "Do I need a prescription for compression stockings?",
+   "a": "For strong ones, often yes. Cleveland Clinic says very tight stockings need a prescription. Lighter pairs are sold without one. A prescription can also help if you want to ask your insurer about coverage."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cochrane (PubMed): Graduated compression stockings for varicose veins without venous ulceration",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34271595/"
+  },
+  {
+   "title": "Cochrane (PubMed): Compression for preventing recurrence of venous ulcers",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451842/"
+  },
+  {
+   "title": "Cochrane (PubMed): Compression bandages or stockings versus no compression for venous leg ulcers",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34308565/"
+  },
+  {
+   "title": "Cochrane (PubMed): Compression therapy for prevention of post-thrombotic syndrome",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28950030/"
+  },
+  {
+   "title": "Cochrane (PubMed): Compression therapy for treating post-thrombotic syndrome",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31531971/"
+  },
+  {
+   "title": "Phlebology (PubMed): Indications for medical compression stockings, consensus statement",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28549402/"
+  },
+  {
+   "title": "Phlebology (PubMed): Risks and contraindications of medical compression treatment",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32122269/"
+  },
+  {
+   "title": "Journal of Vascular Surgery (PubMed): SVS, AVF and AVLS guidelines for varicose veins, Part II",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37652254/"
+  },
+  {
+   "title": "Phlebology (PubMed): UIP one-page guideline on compression therapy for varicose veins",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38101949/"
+  },
+  {
+   "title": "Phlebolymphology: Management of lipodermatosclerosis, quoting the ESVS guideline",
+   "url": "https://www.phlebolymphology.org/management-of-hypodermitis-or-lipodermatosclerosis-an-up-to-date-review/"
+  },
+  {
+   "title": "American Family Physician: Venous Ulcers, Diagnosis and Treatment",
+   "url": "https://www.aafp.org/pubs/afp/issues/2019/0901/p298.html"
+  },
+  {
+   "title": "American Academy of Dermatology: Stasis dermatitis, diagnosis and treatment",
+   "url": "https://www.aad.org/public/diseases/eczema/types/stasis-dermatitis/treatment"
+  },
+  {
+   "title": "Cleveland Clinic: Chronic Venous Insufficiency",
+   "url": "https://my.clevelandclinic.org/health/diseases/16872-chronic-venous-insufficiency-cvi"
+  },
+  {
+   "title": "NHS: Varicose eczema, treatment",
+   "url": "https://www.nhs.uk/conditions/varicose-eczema/treatment/"
+  },
+  {
+   "title": "NHS: Venous leg ulcer",
+   "url": "https://www.nhs.uk/conditions/venous-leg-ulcer/"
+  },
+  {
+   "title": "Journal of Vascular Surgery (PubMed): Compression after sclerotherapy for telangiectasias",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17467226/"
+  },
+  {
+   "title": "International Angiology (PubMed): Class 1 stockings in early chronic venous disease",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15153823/"
+  },
+  {
+   "title": "Journal of Vascular Surgery (PubMed): Class 2 and class 3 compression after a healed ulcer",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17012004/"
+  },
+  {
+   "title": "Phlebology (PubMed): Ten-year follow-up of three compression pressures after a venous ulcer",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37343246/"
+  },
+  {
+   "title": "Lancet (PubMed): Compression stockings to prevent post-thrombotic syndrome (SOX)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24315521/"
+  },
+  {
+   "title": "Lancet Haematology (PubMed): Individualised duration of compression after DVT (IDEAL DVT)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29217387/"
+  },
+  {
+   "title": "MedlinePlus: Compression stockings",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000597.htm"
+  },
+  {
+   "title": "Phlebology (PubMed): Stockings with moderate pressure and chronic leg swelling",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22090466/"
+  },
+  {
+   "title": "International Wound Journal (PubMed): European class 1 against class 2 after a healed ulcer",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23078587/"
+  },
+  {
+   "title": "Lancet (PubMed): Compression hosiery against bandages for venous ulcers (VenUS IV)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24315520/"
+  }
+ ],
+ "about": "This page summarizes Cochrane reviews, society guidelines and trials of compression in vein disease, plus patient guidance from Cleveland Clinic, the NHS and the American Academy of Dermatology. The table was compiled by our team from those sources, mostly from PubMed abstracts. It is general information, not a diagnosis, and it cannot tell you your stage. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "Once your clinician names a pressure",
+  "items": [
+   {
+    "name": "20 to 30 mmHg knee-high stockings",
+    "why": "The firm level. A trial for swelling from vein disease used a close match, 23 to 32 mmHg. Buy by ankle and calf size.",
+    "q": "compression stockings 20-30 mmhg knee high"
+   },
+   {
+    "name": "Open-toe compression stockings",
+    "why": "Some stockings stop before the toes, which gives wide or sore toes more room.",
+    "q": "open toe compression stockings 20-30 mmhg"
+   },
+   {
+    "name": "Donning gloves",
+    "why": "Grippy gloves help you smooth a firm stocking without tearing it.",
+    "q": "compression stocking donning gloves"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/compression.webp",
+ "rail_default": "tools"
+}

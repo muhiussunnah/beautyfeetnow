@@ -1,0 +1,81 @@
+{
+ "slug": "compression-socks-for-pots",
+ "kicker": "POTS",
+ "title": "How much compression lowered the upright heart rate",
+ "subtitle": "Beats per minute lower with the garment than without it, in people with POTS. We did the subtraction.",
+ "source": "Bourne, JACC 2021; Bourne, JACC Clin Electrophysiol 2025; Bourne, Can J Cardiol 2026; Smith, J Am Heart Assoc 2020",
+ "axis": "Beats per minute lower while upright",
+ "max": 20,
+ "step": 5,
+ "tag": "Our dataset",
+ "right_pad": 190,
+ "series": [
+  {
+   "name": "Lower by",
+   "color": "#00866A"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Lower legs only",
+   "sub": "Tilt table, 30 people",
+   "values": [
+    6
+   ],
+   "texts": [
+    "6 (109 to 103)"
+   ]
+  },
+  {
+   "label": "Belly and thighs",
+   "sub": "Tilt table, 30 people",
+   "values": [
+    12
+   ],
+   "texts": [
+    "12 (109 to 97)"
+   ]
+  },
+  {
+   "label": "Belly and whole legs",
+   "sub": "Tilt table, 30 people",
+   "values": [
+    17
+   ],
+   "texts": [
+    "17 (109 to 92)"
+   ]
+  },
+  {
+   "label": "Waist-high tights",
+   "sub": "At home, 26 people",
+   "values": [
+    14
+   ],
+   "texts": [
+    "14 (119 to 105)"
+   ]
+  },
+  {
+   "label": "Shapewear, shorts or binder",
+   "sub": "At home, 18 people",
+   "values": [
+    15
+   ],
+   "texts": [
+    "15 (118 to 103)"
+   ]
+  },
+  {
+   "label": "Inflatable belly binder",
+   "sub": "In clinic, 18 people",
+   "values": [
+    2
+   ],
+   "texts": [
+    "2 (no real change)"
+   ]
+  }
+ ],
+ "note": "Heart medicines were paused in the two home studies. Small studies, so treat the gaps as rough."
+}

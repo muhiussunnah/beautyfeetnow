@@ -1,0 +1,122 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/compression-sock-size-chart-infographic.webp",
+ "slug": "compression-sock-size-chart",
+ "kicker": "Size chart",
+ "title": "Measure once, then read each maker's own chart",
+ "subtitle": "Where the tape goes, and what one leg is called at six makers.",
+ "hero": {
+  "value": "3",
+  "label": "numbers to write down for each leg: ankle, calf and floor to knee",
+  "note": "CEP tall socks need only the calf"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How to measure",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Soon after you wake up",
+     "text": "Legs are least swollen then. Bare skin, foot flat on the floor."
+    },
+    {
+     "title": "Ankle: the narrowest part",
+     "text": "Just above the ankle bone."
+    },
+    {
+     "title": "Calf: the widest part",
+     "text": "Tape level, snug, not digging in."
+    },
+    {
+     "title": "Length: floor to knee",
+     "text": "To the bend behind the knee. Sigvaris measures on the outer side."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "One leg: 9.9 in ankle, 16 in calf",
+   "icon": "table",
+   "columns": [
+    "Maker",
+    "Size",
+    "What decides"
+   ],
+   "rows": [
+    [
+     "medi",
+     "IV",
+     "Ankle and calf"
+    ],
+    [
+     "Jobst",
+     "L",
+     "Ankle and calf"
+    ],
+    [
+     "Sigvaris",
+     "M or M Calf Plus",
+     "Ankle and calf"
+    ],
+    [
+     "CEP",
+     "IV",
+     "Calf"
+    ],
+    [
+     "Comrad",
+     "L or M Wide",
+     "Calf and shoe"
+    ],
+    [
+     "VIM & VIGR",
+     "S/M, M/L or L/XL",
+     "Calf and shoe"
+    ]
+   ],
+   "note": "Our own reading of the six published charts."
+  },
+  {
+   "type": "bars",
+   "title": "Hospital stockings: how often the fit was off",
+   "icon": "gauge",
+   "unit": "%",
+   "max": 50,
+   "items": [
+    {
+     "label": "Wrong size",
+     "value": 26,
+     "text": "26%",
+     "tone": "red"
+    },
+    {
+     "label": "Worn wrongly, for example wrinkled",
+     "value": 29,
+     "text": "29%",
+     "tone": "amber"
+    }
+   ],
+   "note": "142 patients after surgery (Winslow 2008). A later study of 52 patients found 10% or fewer in the wrong size."
+  },
+  {
+   "type": "fact",
+   "title": "Take the socks off",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Numb, tingling or discolored toes mean the sock is not right for you. New swelling in one leg needs a same-day check, not a bigger size."
+  }
+ ],
+ "sources": [
+  "medi",
+  "Jobst Canada",
+  "Sigvaris US",
+  "CEP",
+  "Comrad",
+  "VIM & VIGR",
+  "Winslow 2008",
+  "Ohayon 2013",
+  "Cleveland Clinic",
+  "NHS"
+ ]
+}

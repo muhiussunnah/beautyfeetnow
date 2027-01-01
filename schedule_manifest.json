@@ -2694,5 +2694,60 @@
     "archetype": "tool",
     "scheduled_publish_utc": "2027-02-04T16:47:56Z",
     "status": "scheduled"
+  },
+  {
+    "id": 231,
+    "keyword": "edema and compression socks",
+    "title": "Compression Socks for Swelling: Which Pressure to Ask About",
+    "slug": "compression-socks-for-swelling",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Checker for the compression cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-14T15:49:06Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 232,
+    "keyword": "compression socks venous insufficiency",
+    "title": "Compression Socks for Venous Insufficiency: What Guidelines Say by Stage",
+    "slug": "compression-socks-for-venous-insufficiency",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Dataset for the compression cluster (non-commodity page)",
+    "archetype": "data",
+    "scheduled_publish_utc": "2027-01-17T22:39:07Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 233,
+    "keyword": "compression socks for pots",
+    "title": "Compression Socks for POTS: What the Studies Tested",
+    "slug": "compression-socks-for-pots",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Dataset for the compression cluster (non-commodity page)",
+    "archetype": "data",
+    "scheduled_publish_utc": "2027-01-22T18:52:04Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 234,
+    "keyword": "compression socks edema pregnancy",
+    "title": "Compression Socks During Pregnancy: Week-by-Week Planner",
+    "slug": "compression-socks-during-pregnancy",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Date planner for the compression cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-29T13:15:11Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 235,
+    "keyword": "compression sock size chart",
+    "title": "Compression Sock Size Chart: Match Your Ankle and Calf",
+    "slug": "compression-sock-size-chart",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Size matcher for the compression cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-02-03T12:50:14Z",
+    "status": "scheduled"
   }
 ]

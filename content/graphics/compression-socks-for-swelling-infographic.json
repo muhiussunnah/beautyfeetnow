@@ -1,0 +1,129 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/compression-socks-for-swelling-infographic.webp",
+ "slug": "compression-socks-for-swelling",
+ "kicker": "Swollen legs",
+ "title": "Compression socks for swelling: what the studies found",
+ "subtitle": "Light to moderate socks already work on everyday swelling. The cause decides the rest.",
+ "hero": {
+  "value": "11",
+  "label": "randomized trials pooled: 10 to 20 mmHg had a clear effect on swelling and symptoms",
+  "note": "Amsler and Blättler, 2008: 1,453 people"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "What the trials measured",
+   "icon": "info",
+   "items": [
+    {
+     "value": "12 hr",
+     "label": "standing shifts: guards in 15-20 or 20-30 mmHg socks had no significant leg swelling",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "3 vs 47",
+     "label": "symptomless clots on long flights, with and without stockings",
+     "icon": "shield",
+     "tone": "green"
+    },
+    {
+     "value": "77",
+     "label": "people with diabetes finished a 4-week trial of 18-25 mmHg vs plain socks",
+     "icon": "check",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Garcia 2023; Cochrane 2021 (2,637 flyers with follow-up); Wu 2017."
+  },
+  {
+   "type": "bars",
+   "title": "Cellulitis came back less often with compression",
+   "icon": "percent",
+   "unit": "%",
+   "max": 50,
+   "items": [
+    {
+     "label": "Compression plus education",
+     "value": 15,
+     "text": "15%",
+     "tone": "green"
+    },
+    {
+     "label": "Education alone",
+     "value": 40,
+     "text": "40%",
+     "tone": "amber"
+    }
+   ],
+   "note": "Webb 2020: 84 adults with long-term leg swelling and repeat cellulitis."
+  },
+  {
+   "type": "steps",
+   "title": "Put them on the easy way",
+   "icon": "check",
+   "items": [
+    {
+     "title": "First thing in the morning",
+     "text": "Before your feet and ankles start to swell.",
+     "icon": "sun"
+    },
+    {
+     "title": "Dry skin, then roll up",
+     "text": "Seat the heel first and unroll the sock over the leg.",
+     "icon": "layers"
+    },
+    {
+     "title": "No wrinkles or folds",
+     "text": "Stop two fingers below the knee bend.",
+     "icon": "eye"
+    },
+    {
+     "title": "Off at bedtime",
+     "text": "Call your provider if the skin has changed color or broken.",
+     "icon": "moon"
+    }
+   ],
+   "note": "MedlinePlus; Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "Start, or ask first?",
+   "icon": "alert",
+   "left": {
+    "title": "Everyday swelling",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Both legs",
+     "Comes on by evening",
+     "Gone by morning",
+     "No condition from the other list"
+    ]
+   },
+   "right": {
+    "title": "Ask first",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "One leg, or sudden swelling",
+     "Artery disease or heart failure",
+     "Diabetes or numb feet",
+     "Broken or infected skin"
+    ]
+   },
+   "note": "NHS; Cleveland Clinic; Rabe 2020."
+  }
+ ],
+ "sources": [
+  "Amsler and Blättler, Eur J Vasc Endovasc Surg 2008",
+  "Garcia, Hum Factors 2023",
+  "Clarke, Cochrane 2021",
+  "Wu, Diabetes Res Clin Pract 2017",
+  "Webb, N Engl J Med 2020",
+  "Cleveland Clinic",
+  "MedlinePlus",
+  "NHS: Oedema"
+ ]
+}
