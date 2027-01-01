@@ -1,0 +1,151 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ingrown-toenail-epsom-salt-soak-infographic.webp",
+ "slug": "ingrown-toenail-epsom-salt-soak",
+ "kicker": "Ingrown toenail",
+ "title": "Epsom salt soak for an ingrown toenail",
+ "subtitle": "What 81 labels say, how to do one soak, and when to get help.",
+ "hero": {
+  "value": "0",
+  "label": "of 81 US Epsom salt labels mention an ingrown toenail",
+  "note": "Our count of Drug Facts labels on DailyMed, January 1, 2027"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "What those 81 labels do say",
+   "icon": "table",
+   "unit": "",
+   "max": 81,
+   "items": [
+    {
+     "label": "Mention sprains",
+     "value": 64,
+     "text": "64",
+     "tone": "blue"
+    },
+    {
+     "label": "Warn people with diabetes about warm soaks",
+     "value": 45,
+     "text": "45",
+     "tone": "amber"
+    },
+    {
+     "label": "Say stop at signs of infection",
+     "value": 40,
+     "text": "40",
+     "tone": "red"
+    },
+    {
+     "label": "Give a foot soak time of 15 to 20 minutes",
+     "value": 6,
+     "text": "6",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Some labels are older listings. Count by the Beauty Feet Now team."
+  },
+  {
+   "type": "steps",
+   "title": "One soak, step by step",
+   "icon": "drop",
+   "items": [
+    {
+     "title": "Check the toe",
+     "text": "Mild soreness and redness only. No pus.",
+     "icon": "eye"
+    },
+    {
+     "title": "Soak 15 to 20 minutes",
+     "text": "Warm water, with Epsom salt or mild soap. Two to three times a day (Cleveland Clinic).",
+     "icon": "clock"
+    },
+    {
+     "title": "Dry the toe fully",
+     "text": "Use a clean towel, then a thin layer of petroleum jelly and a loose bandage.",
+     "icon": "check"
+    },
+    {
+     "title": "Keep it roomy",
+     "text": "Sandals or wide shoes until it settles.",
+     "icon": "shield"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Salt or plain water?",
+   "icon": "info",
+   "left": {
+    "title": "What is known",
+    "icon": "check",
+    "tone": "green",
+    "value": "Warm",
+    "caption": "soaks are standard home advice",
+    "points": [
+     "Cleveland Clinic, MedlinePlus and the NHS all suggest soaking",
+     "Used for mild to moderate cases (AAFP)"
+    ]
+   },
+   "right": {
+    "title": "What is not",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "Salt",
+    "caption": "has no proven extra effect",
+    "points": [
+     "No scientific evidence it improves pain or healing (Harvard Health)",
+     "No trials prove home care works (AAFP, 2009)"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "When to stop soaking",
+   "icon": "clock",
+   "columns": [
+    "Time",
+    "What to look for",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Any day",
+     "Pus, spreading redness, fever",
+     "Get care now"
+    ],
+    [
+     "A few days",
+     "No progress",
+     "Call your doctor (Harvard Health)"
+    ],
+    [
+     "About 1 week",
+     "Not healed",
+     "See a podiatrist (WebMD)"
+    ],
+    [
+     "2 to 12 weeks",
+     "Nail grows past the skin edge",
+     "Trim straight across (AAFP)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Skip the soak",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Diabetes, numb feet or poor circulation? Do not treat an ingrown nail at home. Contact your provider right away (MedlinePlus)."
+  }
+ ],
+ "sources": [
+  "DailyMed",
+  "Cleveland Clinic",
+  "Harvard Health",
+  "AAFP 2009 and 2019",
+  "MedlinePlus",
+  "WebMD",
+  "NHS"
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-tendons-and-ligaments-diagram-infographic.webp",
+ "slug": "foot-tendons-and-ligaments-diagram",
+ "kicker": "Foot tendons and ligaments",
+ "title": "What holds up your foot",
+ "subtitle": "Tendons move the foot. Ligaments hold it together.",
+ "hero": {
+  "value": "25%",
+  "label": "less arch stiffness after the plantar fascia was cut in a lab study of 12 donor feet",
+  "note": "Huang et al., Foot & Ankle (1993)."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Tendon or ligament?",
+   "icon": "layers",
+   "left": {
+    "title": "Tendon",
+    "icon": "bolt",
+    "tone": "blue",
+    "points": [
+     "Joins muscle to bone",
+     "Moves the foot",
+     "Problem: tendonitis or a tear"
+    ]
+   },
+   "right": {
+    "title": "Ligament",
+    "icon": "shield",
+    "tone": "green",
+    "points": [
+     "Joins bone to bone",
+     "Keeps joints stable",
+     "Problem: a sprain"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "What supports the arch most",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Plantar fascia",
+     "text": "The largest share of arch support.",
+     "icon": "check"
+    },
+    {
+     "title": "Long and short plantar ligaments",
+     "text": "Second in the same study.",
+     "icon": "check"
+    },
+    {
+     "title": "Spring ligament",
+     "text": "Third in the same study.",
+     "icon": "check"
+    }
+   ],
+   "note": "Huang et al. (1993), 12 donor feet under load."
+  },
+  {
+   "type": "stats",
+   "title": "The Achilles tendon in numbers",
+   "icon": "spark",
+   "items": [
+    {
+     "value": "6–10 in",
+     "label": "usual length in adults (15 to 26 cm)",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "4x",
+     "label": "body weight, about the force it can support",
+     "icon": "spark",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Cleveland Clinic."
+  },
+  {
+   "type": "table",
+   "title": "Where it hurts, what may be sore",
+   "icon": "alert",
+   "columns": [
+    "Spot",
+    "Often involved"
+   ],
+   "rows": [
+    [
+     "Back of the heel",
+     "Achilles tendon"
+    ],
+    [
+     "Top of the foot",
+     "Toe extensor tendons"
+    ],
+    [
+     "Under the heel",
+     "Plantar fascia"
+    ],
+    [
+     "Inner ankle and arch",
+     "Tibialis posterior tendon"
+    ],
+    [
+     "Behind the outer ankle",
+     "Peroneal tendons"
+    ],
+    [
+     "Base of the second toe",
+     "Plantar plate"
+    ]
+   ],
+   "note": "A guide to the names, not a diagnosis."
+  }
+ ],
+ "sources": [
+  "Huang et al., Foot & Ankle (1993), PubMed 8406252",
+  "Cleveland Clinic: Achilles Tendon, Foot Tendonitis, Foot Ligaments",
+  "TeachMeAnatomy: Arches of the foot"
+ ]
+}

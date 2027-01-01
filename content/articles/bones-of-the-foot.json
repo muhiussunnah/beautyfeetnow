@@ -1,0 +1,577 @@
+{
+ "slug": "bones-of-the-foot",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Bones of the Foot: Interactive Map of All 26 Bones",
+ "card_title": "Bones of the Foot: Interactive Map of All 26 Bones",
+ "meta_description": "See all 26 bones in the foot on a labeled map. Tap a bone for its name, its group, what it connects to and its common problem, then take the quiz.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-anatomy",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "bonemap",
+ "date_published": "2027-01-08T20:50:53+00:00",
+ "date_modified": "2027-01-08T20:50:53+00:00",
+ "answer": "<p><strong>Each foot has 26 bones: 7 tarsals in the heel, ankle and arch, 5 metatarsals in the middle and 14 phalanges in the toes.</strong> Two small sesamoid bones under the big toe joint are usually counted separately. Tap a bone on the map to see its name, what it connects to and a common problem. The map cannot show a break, so get an X-ray if you cannot walk on the foot after an injury.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>The three groups are tarsals (7), metatarsals (5) and phalanges (14), which makes 26.</li><li>The calcaneus, or heel bone, is the largest bone in the foot.</li><li>The big toe has 2 bones, and each other toe has 3.</li><li>In six X-ray studies, 23% to 81% had a little toe with only two bones.</li><li>Toe bones are the foot bones that break most often (AAFP).</li></ul>",
+ "tools": {
+  "bonemap": {
+   "type": "hotmap",
+   "heading": "Tap a bone to see its name",
+   "lead": "Tap any bone in this right foot, or pick it from the list. You get its group, the bones it connects to and a problem that often affects it. Press Quiz me to practice all 26.",
+   "quiz": true,
+   "views": [
+    {
+     "view": "bones"
+    }
+   ],
+   "chips_label": "Highlight a group",
+   "chips": [
+    {
+     "tag": "tarsals",
+     "label": "7 tarsals"
+    },
+    {
+     "tag": "metatarsals",
+     "label": "5 metatarsals"
+    },
+    {
+     "tag": "phalanges",
+     "label": "14 phalanges"
+    }
+   ],
+   "points": [
+    {
+     "id": "talus",
+     "view": "bones",
+     "bones": [
+      "talus"
+     ],
+     "label": "Talus",
+     "tags": [
+      "tarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Tarsal bone. The top bone of the foot. It passes your body weight down to the heel bone.</p><p><strong>Connects to:</strong> the tibia and fibula at the ankle joint, the calcaneus below and the navicular in front.</p><p><strong>Common problem:</strong> Breaks are usually high-energy injuries, and about half are in the neck of the bone (TeachMeAnatomy). See {{link:sprained-or-broken-ankle|a sprained or broken ankle}}.</p>"
+    },
+    {
+     "id": "calcaneus",
+     "view": "bones",
+     "bones": [
+      "calcaneus"
+     ],
+     "label": "Calcaneus (heel bone)",
+     "tags": [
+      "tarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Tarsal bone. The largest bone in the foot.</p><p><strong>Connects to:</strong> the talus above and the cuboid in front. The Achilles tendon attaches at the back.</p><p><strong>Common problem:</strong> It often breaks in a fall from a height. Daily heel pain has other causes, such as {{link:heel-spur|a heel spur}} or {{link:plantar-fasciitis-symptoms|plantar fasciitis}}.</p>"
+    },
+    {
+     "id": "navicular",
+     "view": "bones",
+     "bones": [
+      "navicular"
+     ],
+     "label": "Navicular",
+     "tags": [
+      "tarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Tarsal bone. A boat-shaped bone on the inner side of the arch.</p><p><strong>Connects to:</strong> the talus behind and the three cuneiforms in front. It often touches the cuboid too.</p><p><strong>Common problem:</strong> Some people have an extra bone beside it, called an {{link:accessory-navicular|accessory navicular}}.</p>"
+    },
+    {
+     "id": "cuboid",
+     "view": "bones",
+     "bones": [
+      "cuboid"
+     ],
+     "label": "Cuboid",
+     "tags": [
+      "tarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Tarsal bone. The cube-shaped bone on the outer side.</p><p><strong>Connects to:</strong> the calcaneus behind, the lateral cuneiform and navicular beside it, and the fourth and fifth metatarsals in front.</p><p><strong>Common problem:</strong> An ankle sprain can pull it slightly out of line. That is {{link:cuboid-syndrome|cuboid syndrome}}.</p>"
+    },
+    {
+     "id": "medial-cuneiform",
+     "view": "bones",
+     "bones": [
+      "medial-cuneiform"
+     ],
+     "label": "Medial cuneiform",
+     "tags": [
+      "tarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Tarsal bone. The inner wedge bone of the arch.</p><p><strong>Connects to:</strong> the navicular, the intermediate cuneiform and the first and second metatarsals.</p><p><strong>Common problem:</strong> A hard twist can injure the Lisfranc joint, where the wedge bones meet the metatarsals. See {{link:broken-foot|signs of a broken foot}}.</p>"
+    },
+    {
+     "id": "intermediate-cuneiform",
+     "view": "bones",
+     "bones": [
+      "intermediate-cuneiform"
+     ],
+     "label": "Intermediate cuneiform",
+     "tags": [
+      "tarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Tarsal bone. The smallest of the three wedge bones.</p><p><strong>Connects to:</strong> the navicular, the two other cuneiforms and the second metatarsal.</p><p><strong>Common problem:</strong> It is part of the Lisfranc joint line. Pain across the midfoot after a twist needs an X-ray. See {{link:top-of-foot-pain|top of foot pain}}.</p>"
+    },
+    {
+     "id": "lateral-cuneiform",
+     "view": "bones",
+     "bones": [
+      "lateral-cuneiform"
+     ],
+     "label": "Lateral cuneiform",
+     "tags": [
+      "tarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Tarsal bone. The outer wedge bone, next to the cuboid.</p><p><strong>Connects to:</strong> the navicular, the intermediate cuneiform, the cuboid and the second, third and fourth metatarsals.</p><p><strong>Common problem:</strong> The Merck Manual lists the cuneiforms among the foot bones that falls and direct hits can break.</p>"
+    },
+    {
+     "id": "mt1",
+     "view": "bones",
+     "bones": [
+      "metatarsal-1"
+     ],
+     "label": "First metatarsal",
+     "tags": [
+      "metatarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Metatarsal. The shortest and thickest of the five.</p><p><strong>Connects to:</strong> the medial cuneiform behind and the big toe in front. Two sesamoid bones sit under its head.</p><p><strong>Common problem:</strong> It drifts inward when {{link:what-is-a-bunion|a bunion}} forms. The small bones below it can get sore: {{link:sesamoiditis|sesamoiditis}}.</p>"
+    },
+    {
+     "id": "mt2",
+     "view": "bones",
+     "bones": [
+      "metatarsal-2"
+     ],
+     "label": "Second metatarsal",
+     "tags": [
+      "metatarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Metatarsal. The longest metatarsal.</p><p><strong>Connects to:</strong> all three cuneiforms, the third metatarsal and the second toe.</p><p><strong>Common problem:</strong> Its neck is a common place for a stress fracture (TeachMeAnatomy). See {{link:stress-fracture-foot-signs|stress fracture signs}}.</p>"
+    },
+    {
+     "id": "mt3",
+     "view": "bones",
+     "bones": [
+      "metatarsal-3"
+     ],
+     "label": "Third metatarsal",
+     "tags": [
+      "metatarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Metatarsal. The middle one.</p><p><strong>Connects to:</strong> the lateral cuneiform, its two neighbors and the third toe.</p><p><strong>Common problem:</strong> It is the second most often broken metatarsal, after the fifth (AAFP). The nerve between it and the fourth can thicken: {{link:mortons-neuroma|Morton’s neuroma}}.</p>"
+    },
+    {
+     "id": "mt4",
+     "view": "bones",
+     "bones": [
+      "metatarsal-4"
+     ],
+     "label": "Fourth metatarsal",
+     "tags": [
+      "metatarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Metatarsal. A little smaller than the third.</p><p><strong>Connects to:</strong> the cuboid and the edge of the lateral cuneiform, its two neighbors and the fourth toe.</p><p><strong>Common problem:</strong> Pain under its head is one form of {{link:ball-of-foot-pain-metatarsalgia|ball of foot pain}}.</p>"
+    },
+    {
+     "id": "mt5",
+     "view": "bones",
+     "bones": [
+      "metatarsal-5"
+     ],
+     "label": "Fifth metatarsal",
+     "tags": [
+      "metatarsals"
+     ],
+     "html": "<p><strong>Group:</strong> Metatarsal. You can feel its wide base as a bump on the outer edge of the foot.</p><p><strong>Connects to:</strong> the cuboid, the fourth metatarsal and the little toe.</p><p><strong>Common problem:</strong> It breaks more often than any other metatarsal (AAFP). At the toe end, {{link:tailors-bunion|a tailor’s bunion}} can form.</p>"
+    },
+    {
+     "id": "p1",
+     "view": "bones",
+     "bones": [
+      "proximal-phalanx-1"
+     ],
+     "label": "Big toe, proximal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The first of only two bones in the big toe.</p><p><strong>Connects to:</strong> the first metatarsal behind and the tip bone in front.</p><p><strong>Common problem:</strong> The joint behind it can stiffen with arthritis: {{link:hallux-rigidus|hallux rigidus}}.</p>"
+    },
+    {
+     "id": "d1",
+     "view": "bones",
+     "bones": [
+      "distal-phalanx-1"
+     ],
+     "label": "Big toe, distal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The tip bone, under the big toenail.</p><p><strong>Connects to:</strong> the proximal phalanx. The big toe has no middle bone.</p><p><strong>Common problem:</strong> Stubbing it or dropping something on it can break it. See {{link:broken-toe-symptoms|broken toe symptoms}}.</p>",
+     "x": 76,
+     "y": 56
+    },
+    {
+     "id": "p2",
+     "view": "bones",
+     "bones": [
+      "proximal-phalanx-2"
+     ],
+     "label": "Second toe, proximal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 110,
+     "y": 108,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The bone closest to the foot.</p><p><strong>Connects to:</strong> the second metatarsal behind and the middle phalanx in front.</p><p><strong>Common problem:</strong> It can slip upward when the tissue under its joint tears: {{link:plantar-plate-tear|plantar plate tear}}.</p>"
+    },
+    {
+     "id": "m2",
+     "view": "bones",
+     "bones": [
+      "middle-phalanx-2"
+     ],
+     "label": "Second toe, middle phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 113,
+     "y": 76,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The short middle bone.</p><p><strong>Connects to:</strong> the proximal phalanx behind and the distal phalanx in front.</p><p><strong>Common problem:</strong> A bend between this bone and the first one is {{link:hammer-toe|a hammer toe}}.</p>"
+    },
+    {
+     "id": "d2",
+     "view": "bones",
+     "bones": [
+      "distal-phalanx-2"
+     ],
+     "label": "Second toe, distal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 114,
+     "y": 46,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The tip bone, which supports the nail and the toe pad.</p><p><strong>Connects to:</strong> the middle phalanx.</p><p><strong>Common problem:</strong> A bend at the joint just behind it is called a mallet toe (Cleveland Clinic).</p>"
+    },
+    {
+     "id": "p3",
+     "view": "bones",
+     "bones": [
+      "proximal-phalanx-3"
+     ],
+     "label": "Third toe, proximal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 134,
+     "y": 118,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The bone closest to the foot.</p><p><strong>Connects to:</strong> the third metatarsal behind and the middle phalanx in front.</p><p><strong>Common problem:</strong> Most toe breaks come from stubbing or a crush (AAFP). See {{link:broken-toe-healing-time|broken toe healing time}}.</p>"
+    },
+    {
+     "id": "m3",
+     "view": "bones",
+     "bones": [
+      "middle-phalanx-3"
+     ],
+     "label": "Third toe, middle phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 139,
+     "y": 90,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The short middle bone.</p><p><strong>Connects to:</strong> the proximal phalanx behind and the distal phalanx in front.</p><p><strong>Common problem:</strong> Like the second toe, it bends up in a hammer toe.</p>"
+    },
+    {
+     "id": "d3",
+     "view": "bones",
+     "bones": [
+      "distal-phalanx-3"
+     ],
+     "label": "Third toe, distal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 145,
+     "y": 62,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The tip bone, which supports the nail and the toe pad.</p><p><strong>Connects to:</strong> the middle phalanx.</p><p><strong>Common problem:</strong> Pressure on a bent toe tip can lead to {{link:callus-on-toe|a callus on the toe}}.</p>"
+    },
+    {
+     "id": "p4",
+     "view": "bones",
+     "bones": [
+      "proximal-phalanx-4"
+     ],
+     "label": "Fourth toe, proximal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 157,
+     "y": 133,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The bone closest to the foot.</p><p><strong>Connects to:</strong> the fourth metatarsal behind and the middle phalanx in front.</p><p><strong>Common problem:</strong> Breaks in the smaller toes are about twice as common as breaks in the big toe (AAFP).</p>"
+    },
+    {
+     "id": "m4",
+     "view": "bones",
+     "bones": [
+      "middle-phalanx-4"
+     ],
+     "label": "Fourth toe, middle phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 162,
+     "y": 106,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The short middle bone.</p><p><strong>Connects to:</strong> the proximal phalanx behind and the distal phalanx in front.</p><p><strong>Common problem:</strong> In some feet it is joined to the tip bone. X-ray studies found this in about 1% to 16% of fourth toes.</p>"
+    },
+    {
+     "id": "d4",
+     "view": "bones",
+     "bones": [
+      "distal-phalanx-4"
+     ],
+     "label": "Fourth toe, distal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 170,
+     "y": 80,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The tip bone, which supports the nail and the toe pad.</p><p><strong>Connects to:</strong> the middle phalanx.</p><p><strong>Common problem:</strong> Toe tip pain has many causes. See {{link:toe-pain|toe pain}}.</p>"
+    },
+    {
+     "id": "p5",
+     "view": "bones",
+     "bones": [
+      "proximal-phalanx-5"
+     ],
+     "label": "Little toe, proximal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 176,
+     "y": 152,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The bone closest to the foot.</p><p><strong>Connects to:</strong> the fifth metatarsal behind and the middle phalanx in front.</p><p><strong>Common problem:</strong> Toe breaks are most common in the fifth toe, usually from stubbing it or dropping something on it (Kenhub).</p>"
+    },
+    {
+     "id": "m5",
+     "view": "bones",
+     "bones": [
+      "middle-phalanx-5"
+     ],
+     "label": "Little toe, middle phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 185,
+     "y": 128,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The short middle bone.</p><p><strong>Connects to:</strong> the proximal phalanx behind and the distal phalanx in front.</p><p><strong>Common problem:</strong> Often joined to the tip bone, so the little toe has two bones instead of three. X-ray studies found this in 23% to 81% of people or feet.</p>"
+    },
+    {
+     "id": "d5",
+     "view": "bones",
+     "bones": [
+      "distal-phalanx-5"
+     ],
+     "label": "Little toe, distal phalanx",
+     "tags": [
+      "phalanges"
+     ],
+     "x": 194,
+     "y": 104,
+     "html": "<p><strong>Group:</strong> Toe bone (phalanx). The tip bone, which supports the nail and the toe pad.</p><p><strong>Connects to:</strong> the middle phalanx.</p><p><strong>Common problem:</strong> Shoe pressure over this small bone can cause {{link:corn-on-pinky-toe|a corn on the pinky toe}}.</p>"
+    }
+   ],
+   "stops_label": "Is this about an injury?",
+   "stops": [
+    {
+     "id": "injury",
+     "label": "I cannot put weight on it, or it looks out of shape",
+     "title": "Get this foot checked now",
+     "html": "<p>Do not work it out from a map. The NHS says to get urgent help if you cannot walk, if the foot has changed shape or points at an odd angle, if you heard a snap, grind or pop at the injury, or if the foot is hot and swollen or you feel feverish.</p>"
+    },
+    {
+     "id": "diabetes",
+     "label": "I have diabetes or numb feet and there is a sore",
+     "title": "Show any sore to your care team",
+     "html": "<p>Diabetes can damage the nerves and blood vessels of the feet, so an injury may not hurt and may heal slowly (MedlinePlus). Do not treat a sore, blister or hot spot by yourself. Call your doctor or podiatrist.</p>"
+    }
+   ],
+   "made_from": "OpenStax Anatomy and Physiology, TeachMeAnatomy, Kenhub, American Family Physician and X-ray studies on PubMed",
+   "note": "<p>This is a simple drawing of a right foot from above. The two sesamoid bones sit underneath the first metatarsal, so they are not visible from this side. The map shows names, not injuries. Doctors usually need an X-ray to tell whether a bone is broken.</p>"
+  }
+ },
+ "body": "<h2>How many bones are in the foot?</h2>\n<p>There are 26 bones in each foot, so 52 in both feet. OpenStax and Kenhub split them into the same three groups: 7 tarsals, 5 metatarsals and 14 phalanges.</p>\n{{figure:labeled}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Group</th><th scope=\"col\">Count</th><th scope=\"col\">Bones</th><th scope=\"col\">Region of the foot</th></tr></thead><tbody><tr><td>Tarsals</td><td>7</td><td>Talus, calcaneus, navicular, cuboid, medial, intermediate and lateral cuneiform</td><td>Hindfoot and midfoot</td></tr><tr><td>Metatarsals</td><td>5</td><td>First to fifth, counted from the big toe side</td><td>Forefoot</td></tr><tr><td>Phalanges</td><td>14</td><td>2 in the big toe, 3 in each of the other four toes</td><td>Forefoot</td></tr><tr><td><strong>Total</strong></td><td><strong>26</strong></td><td></td><td></td></tr></tbody></table></div>\n<p>An adult skeleton has 206 bones (OpenStax). By our arithmetic, your two feet hold about one in four of them.</p>\n\n<h2>Does everyone have 26 bones in the foot?</h2>\n<p>No. The textbook number is 26, but many healthy feet differ by a bone or two. The little toe is the usual reason.</p>\n{{figure:diagram}}\n<p>In many people, the middle and tip bones of the little toe are one piece. We compiled six X-ray studies, and the share with a two-bone little toe ran from 23.3% in one Turkish study to 80.6% in a Korean one. Researchers in Poland found it in 41.4% of 913 adults and wrote that it most likely has no effect on how the foot works.</p>\n<p>Extra bones are common too. A study of 1,651 foot X-rays in Turkey found accessory bones in 26.1%. A Korean study of 448 healthy people without symptoms found them in 49.2% of adults. Most people never notice them. One example is the {{link:accessory-navicular|accessory navicular}} on the inner side of the arch.</p>\n\n<h2>What are the 7 tarsal bones?</h2>\n<p>The 7 tarsal bones are the talus, calcaneus, navicular, cuboid and the medial, intermediate and lateral cuneiforms. They form the back half of the foot.</p>\n<ul>\n<li><strong>Talus:</strong> the top bone. It meets the tibia and fibula to form the ankle joint.</li>\n<li><strong>Calcaneus:</strong> the heel bone and the largest bone in the foot. It rests on the ground.</li>\n<li><strong>Navicular:</strong> a boat-shaped bone in front of the talus, on the inner side.</li>\n<li><strong>Cuboid:</strong> a cube-shaped bone in front of the heel bone, on the outer side.</li>\n<li><strong>Cuneiforms:</strong> three wedges in a row. Their shape helps build the arch that runs across the foot.</li>\n</ul>\n<p>So how many bones are in the foot and ankle together? Add the two leg bones of the ankle joint, the tibia and the fibula, and you get 28. {{link:ankle-anatomy|Ankle anatomy}} shows how they fit.</p>\n\n<h2>What are the metatarsal bones?</h2>\n<p>The metatarsals are the five long bones between the tarsals and the toes, numbered 1 to 5 from the big toe side. Their heads rest on the ground and form the ball of the foot (OpenStax).</p>\n<p>The first is the shortest and thickest. The second is the longest. The fifth has a wide base that you can feel as a bump about halfway along the outer edge of the foot. Stress fractures often start in the necks of the second and third (TeachMeAnatomy). Our guide to {{link:stress-fracture-foot-signs|stress fracture signs in the foot}} covers the warning signs.</p>\n\n<h2>How many bones are in each toe, and do sesamoids count?</h2>\n<p>The big toe has 2 bones, and each of the other toes has 3, which makes 14 toe bones. They are called the proximal, middle and distal phalanges. The big toe has no middle one. See {{link:toe-names|the names of the toes}} for each toe’s joints.</p>\n<p>Two more small bones, the sesamoids, sit inside tendons under the big toe joint. Kenhub calls them a constant in humans, yet the usual total of 7 plus 5 plus 14 leaves them out. Count them and you get 28. Sources do not all say this clearly: Cleveland Clinic names the sesamoids in its list of the 26 bones that can break. If a class or a quiz asks for the number, the expected answer is 26.</p>\n\n<h2>Which bones in the foot break most often?</h2>\n<p>Toe bones break most often, followed by the metatarsals. The table shows the usual pattern for each area.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Bone</th><th scope=\"col\">How often or how it breaks</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><td>Toes</td><td>The most common foot fractures. Smaller toes break about twice as often as the big toe</td><td>AAFP</td></tr><tr><td>Metatarsals</td><td>35% of foot fractures. The fifth breaks most often, then the third</td><td>AAFP</td></tr><tr><td>Necks of the second and third metatarsals</td><td>Frequent sites for stress fractures in athletes</td><td>TeachMeAnatomy</td></tr><tr><td>Calcaneus</td><td>Often a fall from a height</td><td>TeachMeAnatomy</td></tr><tr><td>Talus</td><td>High-energy injury. About 50% of talus breaks are in its neck</td><td>TeachMeAnatomy</td></tr></tbody></table></div>\n<p>You cannot tell a break from a bad bruise by looking. The Merck Manual says doctors usually need X-rays to find a foot fracture. The {{link:broken-foot|broken foot}} guide explains when one is needed.</p>\n\n<h2>How can you learn the 26 bones of the foot?</h2>\n<p>You can learn the bones fastest by going from the heel to the toes, one group at a time.</p>\n<ol>\n<li><strong>Start with two:</strong> the calcaneus below and the talus on top.</li>\n<li><strong>Add the navicular</strong> in front of the talus and the cuboid in front of the heel bone.</li>\n<li><strong>Fill the gap</strong> with the three cuneiforms: medial, intermediate, lateral.</li>\n<li><strong>Count the metatarsals</strong> from 1 to 5, starting at the big toe.</li>\n<li><strong>Name the toe bones</strong> proximal, middle, distal. Skip the middle one in the big toe.</li>\n<li><strong>Press Quiz me</strong> on the map and repeat until you miss none.</li>\n</ol>\n<p>Kenhub suggests a memory line for the tarsals: “Tiger Cubs Need MILC”, for talus, calcaneus, navicular, the medial, intermediate and lateral cuneiforms, and cuboid.</p>\n{{shop}}\n<p>We built the map from OpenStax, TeachMeAnatomy and Kenhub, and the problem notes from clinical sources. The drawing is simplified, and it shows the textbook foot, not yours. For the skin-level names, use the map of the {{link:parts-of-the-foot|parts of the foot}}.</p>\n\n<h2>When should you see a doctor about a foot bone?</h2>\n<p>See a doctor for any foot injury that leaves you unable to walk, and for bone pain that does not improve with rest.</p>\n<ul>\n<li><strong>Get urgent help</strong> if you cannot walk, the foot has changed shape or points at an odd angle, you heard a snap, grind or pop, the foot is hot and swollen, or you feel feverish (NHS). Bone showing through a wound is an emergency.</li>\n<li><strong>Book a visit</strong> for pain in one spot that builds with activity, or pain that has not improved after 2 weeks of home care (NHS).</li>\n<li><strong>Diabetes or numb feet:</strong> contact your care team right away about a red, warm or swollen foot, even if it does not hurt (MedlinePlus).</li>\n</ul>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/bones-of-the-foot-diagram.webp",
+   "alt": "Bar chart of six X-ray studies showing how often the little toe has 2 bones instead of 3: Korea 80.6%, Spain 46.3%, Poland 41.4%, Turkey 37.6%, 32.7% and 23.3%.",
+   "caption": "Figure 1: Share of people or feet with a two-bone little toe in six X-ray studies, compiled by our team from PubMed abstracts. Sources: Lee 2020, Gallart 2014, Ceynowa 2018, Candan 2022, Ucpunar 2019, Cingoz 2022.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/bones-of-the-foot-infographic.webp",
+   "alt": "Infographic of the 26 bones of the foot. 52 of 206 adult bones, about one in four, are in the two feet. 7 tarsals, 5 metatarsals, 14 phalanges, plus 2 sesamoids usually counted separately. The seven tarsals are the talus, calcaneus, navicular, cuboid and three cuneiforms. The second metatarsal is the longest and the fifth breaks most often. Four steps to learn the bones from heel to toes.",
+   "caption": "Infographic: the 26 bones of the foot at a glance. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3478
+  },
+  "labeled": {
+   "src": "/assets/images/diagrams/bones-of-the-foot-labeled.webp",
+   "alt": "The 26 Bones of the Foot, Labeled, labeled drawing: Talus, Calcaneus (heel bone), Navicular, Cuboid, Medial cuneiform, Intermediate cuneiform, Lateral cuneiform, First metatarsal, Second metatarsal, Third metatarsal, Fourth metatarsal, Fifth metatarsal, Big toe, proximal phalanx, Big toe, distal phalanx, Second toe, proximal phalanx, Second toe, middle phalanx, Second toe, distal phalanx, Third toe, proximal phalanx, Third toe, middle phalanx, Third toe, distal phalanx, Fourth toe, proximal phalanx, Fourth toe, middle phalanx, Fourth toe, distal phalanx, Little toe, proximal phalanx, Little toe, middle phalanx, Little toe, distal phalanx.",
+   "caption": "Labeled drawing with 26 names, made by our team from the same data as the tap map above.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 1432
+  }
+ },
+ "rail": [],
+ "related": [
+  "parts-of-the-foot",
+  "toe-names",
+  "broken-foot",
+  "accessory-navicular"
+ ],
+ "faqs": [
+  {
+   "q": "How many bones are in the human foot?",
+   "a": "Each foot has 26 bones: 7 tarsals, 5 metatarsals and 14 phalanges. Both feet together have 52. The two sesamoid bones under the big toe joint are usually counted separately."
+  },
+  {
+   "q": "Are there 26 or 28 bones in the foot?",
+   "a": "The standard answer is 26. You reach 28 if you add the two sesamoid bones under the big toe joint. You also reach 28 if you count the tibia and fibula as part of the foot and ankle."
+  },
+  {
+   "q": "What is the largest bone in the foot?",
+   "a": "The calcaneus, or heel bone, is the largest bone in the foot. It carries your weight when the heel lands, and the Achilles tendon attaches to the back of it."
+  },
+  {
+   "q": "What are the bones on top of the foot called?",
+   "a": "The long bones you can feel on top of the foot are the five metatarsals. Closer to the ankle are the navicular, the cuboid and the three cuneiforms. They form the instep."
+  },
+  {
+   "q": "Why does the big toe have only 2 bones?",
+   "a": "The big toe has a proximal and a distal phalanx but no middle one, just like the thumb. That gives it one joint inside the toe instead of two. All the other toes usually have three bones."
+  },
+  {
+   "q": "Can you walk with a broken bone in your foot?",
+   "a": "Sometimes, so being able to walk does not rule out a break. Foot fractures usually hurt more when you put weight on the foot. Doctors usually need an X-ray to be sure."
+  }
+ ],
+ "sources": [
+  {
+   "title": "OpenStax, Anatomy and Physiology 2e: 8.4 Bones of the Lower Limb",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  },
+  {
+   "title": "OpenStax, Anatomy and Physiology 2e: 7.1 Divisions of the Skeletal System",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system"
+  },
+  {
+   "title": "TeachMeAnatomy: Bones of the Foot",
+   "url": "https://teachmeanatomy.info/lower-limb/bones/bones-of-the-foot-tarsals-metatarsals-and-phalanges/"
+  },
+  {
+   "title": "Kenhub: Ankle and foot anatomy",
+   "url": "https://www.kenhub.com/en/library/anatomy/ankle-and-foot-anatomy"
+  },
+  {
+   "title": "Kenhub: Metatarsal bones",
+   "url": "https://www.kenhub.com/en/library/anatomy/metatarsal-bones"
+  },
+  {
+   "title": "Kenhub: Cuneiform bones",
+   "url": "https://www.kenhub.com/en/library/anatomy/cuneiform-bones"
+  },
+  {
+   "title": "Kenhub: Navicular bone",
+   "url": "https://www.kenhub.com/en/library/anatomy/navicular-bone"
+  },
+  {
+   "title": "Kenhub: Phalanges of the foot",
+   "url": "https://www.kenhub.com/en/library/anatomy/phalanges-of-the-foot"
+  },
+  {
+   "title": "American Family Physician (2016): Diagnosis and Management of Common Foot Fractures",
+   "url": "https://www.aafp.org/pubs/afp/issues/2016/0201/p183.html"
+  },
+  {
+   "title": "Merck Manual Consumer Version: Foot Fractures",
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/fractures/foot-fractures"
+  },
+  {
+   "title": "Cleveland Clinic: Broken Foot (Fractured Foot)",
+   "url": "https://my.clevelandclinic.org/health/diseases/broken-foot-fractured-foot"
+  },
+  {
+   "title": "Cleveland Clinic: Foot Ligaments",
+   "url": "https://my.clevelandclinic.org/health/body/21597-foot-ligaments"
+  },
+  {
+   "title": "Cleveland Clinic: Cuboid Syndrome",
+   "url": "https://my.clevelandclinic.org/health/diseases/cuboid-syndrome"
+  },
+  {
+   "title": "Cleveland Clinic: Hammertoes",
+   "url": "https://my.clevelandclinic.org/health/diseases/17038-hammertoes"
+  },
+  {
+   "title": "Lee et al., Clin Orthop Surg (2020): accessory bones in healthy Korean adults",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32489548/"
+  },
+  {
+   "title": "Gallart et al., BMC Musculoskelet Disord (2014): two-bone and three-bone fifth toes",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25192734/"
+  },
+  {
+   "title": "Ceynowa et al., Surg Radiol Anat (2018): two-bone and three-bone lateral toes",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29667031/"
+  },
+  {
+   "title": "Candan et al., Foot Ankle Orthop (2022): accessory ossicles, sesamoids and two-bone toes",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35097490/"
+  },
+  {
+   "title": "Ucpunar et al., J Orthop Surg (2019): two-bone fifth toe in normal feet and foot deformity",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30798769/"
+  },
+  {
+   "title": "Cingoz et al., J Am Podiatr Med Assoc (2022): two-bone toes in the Turkish population",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36525331/"
+  },
+  {
+   "title": "NHS: Pain in the top of the foot",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/pain-in-the-top-of-the-foot/"
+  },
+  {
+   "title": "MedlinePlus: Diabetes, taking care of your feet",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000081.htm"
+  }
+ ],
+ "about": "This page summarizes published anatomy references from OpenStax, TeachMeAnatomy and Kenhub, fracture guidance from American Family Physician and the Merck Manual, and six X-ray studies. The bone map and the bone count table were built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "Studying the foot bones? What to look for on Amazon",
+  "items": [
+   {
+    "name": "Numbered foot skeleton model",
+    "why": "Numbered bones with a key let you check the names on this map in three dimensions.",
+    "q": "foot skeleton model numbered bones"
+   },
+   {
+    "name": "Flexible foot and ankle model",
+    "why": "A model that includes the tibia and fibula shows how the talus fits into the ankle joint.",
+    "q": "foot and ankle skeleton model flexible"
+   },
+   {
+    "name": "Bone anatomy flash cards",
+    "why": "Cards suit short daily practice, one bone group at a time.",
+    "q": "skeletal system anatomy flash cards"
+   }
+  ]
+ },
+ "labeled": {
+  "title": "The 26 Bones of the Foot, Labeled"
+ },
+ "thumb": "/assets/images/thumbs/foot-anatomy.webp"
+}

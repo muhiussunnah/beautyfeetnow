@@ -1,0 +1,527 @@
+{
+ "slug": "parts-of-the-foot",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Parts of the Foot: Tap the Map to Name Each Area",
+ "card_title": "Parts of the Foot: Tap the Map to Name Each Area",
+ "meta_description": "Parts of the foot on a tap-to-name map: 22 areas of the top, sole and sides with plain and medical names, what lies under each one, and a quiz.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-anatomy",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "footmap",
+ "date_published": "2027-01-07T13:20:54+00:00",
+ "date_modified": "2027-01-07T13:20:54+00:00",
+ "answer": "<p><strong>The main parts of the foot are the toes, ball, arch, instep, heel and ankle. Doctors also split the foot into three regions: the forefoot, the midfoot and the hindfoot.</strong> Tap any of the 22 areas on the map below to get its plain name, its medical name and what lies under the skin. The map names parts and cannot diagnose pain. If you cannot put weight on the foot, get medical help.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>The forefoot is the toes and the ball of the foot, the midfoot is the arch and instep, and the hindfoot is the heel area.</li><li>Doctors call the top of the foot the dorsum and the bottom the plantar surface.</li><li>The inner and outer ankle bones are the ends of the leg bones, not foot bones.</li><li>The soles and palms are the only places where the outer skin has a fifth layer (OpenStax).</li><li>Medial means the big toe side, and lateral means the little toe side.</li></ul>",
+ "tools": {
+  "footmap": {
+   "type": "hotmap",
+   "heading": "Foot map: tap an area to name it",
+   "lead": "Tap a number on the drawing, or a name in the list, to get the plain name, the medical name, what lies under the skin and a guide to read next. Press Quiz me to test your memory.",
+   "quiz": true,
+   "views": [
+    {
+     "view": "top"
+    },
+    {
+     "view": "sole"
+    },
+    {
+     "view": "inner"
+    },
+    {
+     "view": "outer"
+    }
+   ],
+   "chips_label": "Highlight a region",
+   "chips": [
+    {
+     "tag": "forefoot",
+     "label": "Forefoot"
+    },
+    {
+     "tag": "midfoot",
+     "label": "Midfoot"
+    },
+    {
+     "tag": "hindfoot",
+     "label": "Hindfoot and ankle"
+    }
+   ],
+   "points": [
+    {
+     "id": "nail",
+     "view": "top",
+     "x": 77,
+     "y": 52,
+     "rx": 12,
+     "ry": 11,
+     "label": "Toenail",
+     "html": "<p><strong>Medical name:</strong> nail plate (nail body), sitting on the nail bed.</p><p><strong>Under the skin:</strong> The nail is packed, dead skin cells. It grows from the nail root and shields the tip of the toe (OpenStax).</p><p><strong>Read next:</strong> {{link:how-to-cut-toenails|how to cut toenails}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "big-toe",
+     "view": "top",
+     "x": 80,
+     "y": 84,
+     "rx": 17,
+     "ry": 17,
+     "label": "Big toe",
+     "html": "<p><strong>Medical name:</strong> hallux, great toe or first toe.</p><p><strong>Under the skin:</strong> Two toe bones. The other toes usually have three.</p><p><strong>Read next:</strong> {{link:big-toe-joint-pain|big toe joint pain}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "web",
+     "view": "top",
+     "x": 104,
+     "y": 111,
+     "r": 10,
+     "label": "Toe web (between the toes)",
+     "html": "<p><strong>Medical name:</strong> interdigital space.</p><p><strong>Under the skin:</strong> Skin and soft tissue, no bone. Small nerves to the toes run in the forefoot just behind the webs.</p><p><strong>Read next:</strong> {{link:peeling-skin-between-toes|peeling skin between the toes}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "middle-toes",
+     "view": "top",
+     "x": 136,
+     "y": 86,
+     "rx": 35,
+     "ry": 19,
+     "rot": 33,
+     "label": "Second, third and fourth toes",
+     "html": "<p><strong>Medical name:</strong> lesser toes, or toes two to four.</p><p><strong>Under the skin:</strong> Three small bones in each toe and two joints that let it bend.</p><p><strong>Read next:</strong> {{link:hammer-toe|hammer toe}} and {{link:toe-pain|toe pain}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "little-toe",
+     "view": "top",
+     "x": 177,
+     "y": 123,
+     "rx": 11,
+     "ry": 15,
+     "rot": 28,
+     "label": "Little toe",
+     "html": "<p><strong>Medical name:</strong> fifth toe.</p><p><strong>Under the skin:</strong> Three small bones in anatomy books. Many people have only two: 41% of fifth toes in an X-ray study of 913 adults (Ceynowa and others).</p><p><strong>Read next:</strong> {{link:corn-on-pinky-toe|corn on the pinky toe}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "bunion",
+     "view": "top",
+     "x": 68,
+     "y": 143,
+     "r": 16,
+     "label": "Big toe joint",
+     "html": "<p><strong>Medical name:</strong> first metatarsophalangeal (MTP) joint.</p><p><strong>Under the skin:</strong> The place where the first metatarsal meets the big toe. A bunion forms on its inner side (OpenStax).</p><p><strong>Read next:</strong> {{link:what-is-a-bunion|what a bunion is}} and {{link:hallux-rigidus|hallux rigidus}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "dorsum",
+     "view": "top",
+     "x": 122,
+     "y": 178,
+     "rx": 42,
+     "ry": 25,
+     "rot": 10,
+     "label": "Top of the foot",
+     "html": "<p><strong>Medical name:</strong> dorsum, or dorsal surface.</p><p><strong>Under the skin:</strong> The tendons that lift the toes run here, just under the skin, over the five metatarsal bones.</p><p><strong>Read next:</strong> {{link:extensor-tendonitis-foot|extensor tendonitis in the foot}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "instep",
+     "view": "top",
+     "x": 118,
+     "y": 258,
+     "rx": 45,
+     "ry": 38,
+     "label": "Instep",
+     "html": "<p><strong>Medical name:</strong> dorsal midfoot, over the tarsal bones.</p><p><strong>Under the skin:</strong> The arched upper middle of the foot, where laces cross. The navicular, cuboid and three cuneiform bones lie below.</p><p><strong>Read next:</strong> {{link:top-of-foot-pain|top of foot pain}} and {{link:lump-on-top-of-foot|a lump on top of the foot}}.</p>",
+     "tags": [
+      "midfoot"
+     ]
+    },
+    {
+     "id": "toe-pads",
+     "view": "sole",
+     "x": 104,
+     "y": 86,
+     "rx": 38,
+     "ry": 19,
+     "rot": -32,
+     "label": "Toe pads",
+     "html": "<p><strong>Medical name:</strong> plantar surface of the toes.</p><p><strong>Under the skin:</strong> Skin and padding under the tip bones of the toes (distal phalanges).</p><p><strong>Read next:</strong> {{link:callus-on-toe|a callus on the toe}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "ball",
+     "view": "sole",
+     "x": 122,
+     "y": 158,
+     "rx": 54,
+     "ry": 23,
+     "rot": -15,
+     "label": "Ball of the foot",
+     "html": "<p><strong>Medical name:</strong> plantar forefoot, under the metatarsal heads.</p><p><strong>Under the skin:</strong> The rounded ends of the five metatarsals. Two tiny bones, the sesamoids, sit under the big toe side.</p><p><strong>Read next:</strong> {{link:ball-of-foot-pain-metatarsalgia|ball of foot pain}} and {{link:sesamoiditis|sesamoiditis}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "arch",
+     "view": "sole",
+     "x": 154,
+     "y": 245,
+     "rx": 20,
+     "ry": 52,
+     "label": "Arch",
+     "html": "<p><strong>Medical name:</strong> medial longitudinal arch.</p><p><strong>Under the skin:</strong> Heel bone, talus, navicular, three cuneiforms and the first three metatarsals, held up by tendons, ligaments and the plantar fascia.</p><p><strong>Read next:</strong> {{link:arch-pain|arch pain}}, {{link:high-arches|high arches}} and {{link:fallen-arches|fallen arches}}.</p>",
+     "tags": [
+      "midfoot"
+     ]
+    },
+    {
+     "id": "outer-edge",
+     "view": "sole",
+     "x": 77,
+     "y": 235,
+     "rx": 14,
+     "ry": 50,
+     "label": "Outer edge of the foot",
+     "html": "<p><strong>Medical name:</strong> lateral border, over the lateral longitudinal arch.</p><p><strong>Under the skin:</strong> The cuboid and the fourth and fifth metatarsals. This arch is flatter and rests on the ground when you stand.</p><p><strong>Read next:</strong> {{link:pain-on-outside-of-foot|pain on the outside of the foot}}.</p>",
+     "tags": [
+      "midfoot"
+     ]
+    },
+    {
+     "id": "sole",
+     "view": "sole",
+     "x": 116,
+     "y": 290,
+     "rx": 19,
+     "ry": 34,
+     "label": "Middle of the sole",
+     "html": "<p><strong>Medical name:</strong> plantar surface.</p><p><strong>Under the skin:</strong> Thick skin, then the plantar fascia, then four layers of small foot muscles.</p><p><strong>Read next:</strong> {{link:bottom-of-foot-pain|bottom of foot pain}} and {{link:plantar-fibroma|plantar fibroma}}.</p>",
+     "tags": [
+      "midfoot"
+     ]
+    },
+    {
+     "id": "heel",
+     "view": "sole",
+     "x": 124,
+     "y": 385,
+     "rx": 37,
+     "ry": 34,
+     "label": "Heel (heel pad)",
+     "html": "<p><strong>Medical name:</strong> calcaneal region; the padding is the heel fat pad.</p><p><strong>Under the skin:</strong> A cushion of fat and elastic fibers that absorbs shock, with the heel bone above it.</p><p><strong>Read next:</strong> {{link:plantar-fasciitis-symptoms|plantar fasciitis symptoms}} and {{link:heel-spur|heel spur}}.</p>",
+     "tags": [
+      "hindfoot"
+     ]
+    },
+    {
+     "id": "achilles",
+     "view": "inner",
+     "x": 117,
+     "y": 70,
+     "rx": 11,
+     "ry": 38,
+     "label": "Achilles tendon",
+     "html": "<p><strong>Medical name:</strong> calcaneal tendon.</p><p><strong>Under the skin:</strong> The thick cord that joins the calf muscles to the heel bone and lifts the heel.</p><p><strong>Read next:</strong> {{link:achilles-tendonitis|Achilles tendonitis}}.</p>",
+     "tags": [
+      "hindfoot"
+     ]
+    },
+    {
+     "id": "inner-ankle",
+     "view": "inner",
+     "x": 150,
+     "y": 128,
+     "r": 18,
+     "label": "Inner ankle bone",
+     "html": "<p><strong>Medical name:</strong> medial malleolus.</p><p><strong>Under the skin:</strong> The lower end of the shin bone (tibia). It is a leg bone, not a foot bone. The tibial nerve passes near it.</p><p><strong>Read next:</strong> {{link:tarsal-tunnel-syndrome|tarsal tunnel syndrome}}.</p>",
+     "tags": [
+      "hindfoot"
+     ]
+    },
+    {
+     "id": "back-heel",
+     "view": "inner",
+     "x": 64,
+     "y": 205,
+     "rx": 17,
+     "ry": 26,
+     "label": "Back of the heel",
+     "html": "<p><strong>Medical name:</strong> posterior heel, at the calcaneal tuberosity.</p><p><strong>Under the skin:</strong> The rear of the heel bone, where the Achilles tendon attaches.</p><p><strong>Read next:</strong> {{link:back-of-heel-pain|back of heel pain}} and {{link:haglunds-deformity|Haglund’s deformity}}.</p>",
+     "tags": [
+      "hindfoot"
+     ]
+    },
+    {
+     "id": "navicular",
+     "view": "inner",
+     "x": 216,
+     "y": 186,
+     "r": 16,
+     "label": "Inner midfoot bump",
+     "html": "<p><strong>Medical name:</strong> navicular tuberosity.</p><p><strong>Under the skin:</strong> The edge of the navicular bone, where part of the posterior tibial tendon attaches. Some people have an extra bone here.</p><p><strong>Read next:</strong> {{link:accessory-navicular|accessory navicular}}.</p>",
+     "tags": [
+      "midfoot"
+     ]
+    },
+    {
+     "id": "ankle-front",
+     "view": "outer",
+     "x": 192,
+     "y": 122,
+     "r": 15,
+     "label": "Front of the ankle",
+     "html": "<p><strong>Medical name:</strong> anterior ankle, over the ankle (talocrural) joint.</p><p><strong>Under the skin:</strong> The joint between the tibia, the fibula and the talus. It moves the foot up and down.</p><p><strong>Read next:</strong> {{link:ankle-anatomy|ankle anatomy}}.</p>",
+     "tags": [
+      "hindfoot"
+     ]
+    },
+    {
+     "id": "outer-ankle",
+     "view": "outer",
+     "x": 146,
+     "y": 138,
+     "r": 18,
+     "label": "Outer ankle bone",
+     "html": "<p><strong>Medical name:</strong> lateral malleolus.</p><p><strong>Under the skin:</strong> The lower end of the fibula, the thin leg bone. Ligaments just below it are the ones usually hurt when the foot rolls inward (Merck Manual).</p><p><strong>Read next:</strong> {{link:sprained-or-broken-ankle|a sprained or broken ankle}}.</p>",
+     "tags": [
+      "hindfoot"
+     ]
+    },
+    {
+     "id": "fifth-base",
+     "view": "outer",
+     "x": 214,
+     "y": 222,
+     "r": 16,
+     "label": "Bump on the outer edge",
+     "html": "<p><strong>Medical name:</strong> base of the fifth metatarsal.</p><p><strong>Under the skin:</strong> The wide end of the fifth metatarsal. You can feel it about halfway along the outer border (OpenStax).</p><p><strong>Read next:</strong> {{link:cuboid-syndrome|cuboid syndrome}} and {{link:broken-foot|signs of a broken foot}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    },
+    {
+     "id": "little-joint",
+     "view": "outer",
+     "x": 270,
+     "y": 234,
+     "r": 16,
+     "label": "Little toe joint",
+     "html": "<p><strong>Medical name:</strong> fifth metatarsophalangeal (MTP) joint.</p><p><strong>Under the skin:</strong> The place where the fifth metatarsal meets the little toe. A tailor’s bunion forms on its outer edge.</p><p><strong>Read next:</strong> {{link:tailors-bunion|tailor’s bunion}}.</p>",
+     "tags": [
+      "forefoot"
+     ]
+    }
+   ],
+   "stops_label": "Does one of these fit you?",
+   "stops": [
+    {
+     "id": "injury",
+     "label": "I cannot put weight on it, or it looks out of shape",
+     "title": "Get this foot checked now",
+     "html": "<p>Do not work it out from a map. The NHS says to get urgent help if you cannot walk, if the foot has changed shape or points at an odd angle, if you heard a snap, grind or pop at the injury, or if the foot is hot and swollen or you feel feverish.</p>"
+    },
+    {
+     "id": "diabetes",
+     "label": "I have diabetes or numb feet and there is a sore",
+     "title": "Show any sore to your care team",
+     "html": "<p>Diabetes can damage the nerves and blood vessels of the feet, so an injury may not hurt and may heal slowly (MedlinePlus). Do not treat a sore, blister or hot spot by yourself. Call your doctor or podiatrist.</p>"
+    }
+   ],
+   "made_from": "OpenStax Anatomy and Physiology, TeachMeAnatomy, the Cleveland Clinic and the Merck Manual",
+   "note": "<p>The drawing is a simple right foot seen from above and below, plus two side views. Real feet differ, so treat each area as a zone, not an exact point. The map names parts. It does not diagnose pain.</p>"
+  }
+ },
+ "body": "<h2>What are the main parts of the foot?</h2>\n<p>The main parts of the foot are the toes, the ball, the arch, the instep, the heel and the ankle. Each one has a plain name and a medical name, and you may hear both in a clinic.</p>\n{{figure:labeled}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Plain name</th><th scope=\"col\">Medical name</th><th scope=\"col\">Region</th><th scope=\"col\">Where it is</th></tr></thead><tbody><tr><td>Toes</td><td>Digits, one to five</td><td>Forefoot</td><td>The five tips of the foot, counted from the big toe</td></tr><tr><td>Big toe</td><td>Hallux</td><td>Forefoot</td><td>The inner toe</td></tr><tr><td>Ball of the foot</td><td>Metatarsal heads</td><td>Forefoot</td><td>The padded area of the sole between the toes and the arch</td></tr><tr><td>Arch</td><td>Medial longitudinal arch</td><td>Midfoot, reaching both ends</td><td>The raised inner curve of the sole</td></tr><tr><td>Instep</td><td>Dorsal midfoot</td><td>Midfoot</td><td>The arched top of the foot between the toes and the ankle</td></tr><tr><td>Top of the foot</td><td>Dorsum</td><td>Forefoot and midfoot</td><td>The surface you see when you look down</td></tr><tr><td>Sole</td><td>Plantar surface</td><td>All three</td><td>The surface you stand on</td></tr><tr><td>Heel</td><td>Calcaneus (the bone)</td><td>Hindfoot</td><td>The rounded back of the foot</td></tr><tr><td>Ankle bumps</td><td>Medial and lateral malleolus</td><td>Ankle</td><td>The bony knobs on the inner and outer side</td></tr></tbody></table></div>\n<p>The word instep causes the most mix-ups. American dictionaries give it as the arched upper surface between the toes and the ankle. The British entry in Collins uses it for the whole middle section that forms the arch. In this guide, instep means the top.</p>\n\n<h2>What are the forefoot, midfoot and hindfoot?</h2>\n<p>The forefoot, midfoot and hindfoot are the three regions doctors use to split the foot from front to back. TeachMeAnatomy puts the metatarsals and toe bones in the forefoot, the navicular, cuboid and cuneiforms in the midfoot, and the talus and calcaneus in the hindfoot.</p>\n{{figure:diagram}}\n<p>Tap the region chips on the map to light up the parts in each one. By our count that is 19 bones in the forefoot, 5 in the midfoot and 2 in the hindfoot. The names describe position, so they work even if you do not know a single bone. If you do want them one by one, see the map of the {{link:bones-of-the-foot|bones of the foot}}.</p>\n\n<h2>What are the parts of the bottom of the foot called?</h2>\n<p>The parts of the bottom of the foot are the toe pads, the ball, the arch, the outer edge and the heel. Together they make the sole, or plantar surface.</p>\n<ul>\n<li><strong>Ball of the foot.</strong> Cleveland Clinic describes it as the area between the arch and the toes. It sits under the metatarsal heads, the bones at the bases of the toes.</li>\n<li><strong>Arch.</strong> The foot has three arches: a high one on the inner side, a flatter one on the outer side and one that runs across the foot (TeachMeAnatomy). People usually mean the inner one.</li>\n<li><strong>Heel pad.</strong> Fatty tissue and elastic fibers cushion the heel bone and absorb shock when you walk, run and jump (Cleveland Clinic).</li>\n<li><strong>Plantar fascia.</strong> This strong band runs from the heel to the ball of the foot and the toes, under the skin of the whole arch.</li>\n</ul>\n<p>The skin itself is different here. Most skin has four layers of cells in its outer part. Only the palms and soles have a fifth layer (OpenStax). If one spot on the sole hurts, the {{link:foot-pain-diagram|foot pain diagram}} matches the place to likely causes.</p>\n\n<h2>What is the top of the foot called?</h2>\n<p>The top of the foot is called the dorsum, and doctors call anything on that side dorsal. It runs from the toes to the front of the ankle.</p>\n<p>The tendons sit close to the surface here. The extensor tendons, which lift the toes, run along the top just below the skin (Cleveland Clinic). Only two small foot muscles belong to the top, compared with ten in the sole (TeachMeAnatomy). You can trace the cords you see when you raise your toes on our {{link:foot-tendons-and-ligaments-diagram|foot tendons and ligaments diagram}}.</p>\n\n<h2>What are the parts of the side of the foot and the ankle?</h2>\n<p>The side parts you can feel are the two ankle bones, the Achilles tendon at the back and a small bump about halfway along the outer edge.</p>\n<ul>\n<li><strong>Inner ankle bone (medial malleolus).</strong> It is the lower end of the tibia, or shin bone.</li>\n<li><strong>Outer ankle bone (lateral malleolus).</strong> It is the lower end of the fibula.</li>\n<li><strong>Outer edge bump.</strong> It is the wide base of the fifth metatarsal. OpenStax places it at the midpoint of the outer border of the foot.</li>\n<li><strong>Achilles tendon.</strong> It joins the calf muscles to the heel bone. Cleveland Clinic calls it the thickest and strongest tendon in the body.</li>\n</ul>\n<p>The ankle bumps belong to the leg, not the foot. They form a socket that grips the talus, the top bone of the foot. {{link:ankle-anatomy|Ankle anatomy}} covers that joint in detail.</p>\n\n<h2>How do you describe a spot on your foot to a doctor?</h2>\n<p>You describe a spot on your foot by naming the side, the surface, the region and the nearest landmark. Write it down before the visit.</p>\n<ol>\n<li><strong>Say which foot:</strong> left, right or both.</li>\n<li><strong>Name the surface:</strong> top (dorsal), sole (plantar), inner side (medial) or outer side (lateral).</li>\n<li><strong>Name the region:</strong> forefoot, midfoot, heel or ankle.</li>\n<li><strong>Add a landmark:</strong> for example “behind the third toe” or “below the outer ankle bone”.</li>\n<li><strong>Point with one finger.</strong> If you cannot, say that the ache is spread out.</li>\n</ol>\n<p>The medical direction words are short. Medial means toward the middle of the body, so it is the big toe side. Lateral means toward the outside, so it is the little toe side. Toes are counted from one to five, starting at the big toe (OpenStax). If numbers confuse you, look up the {{link:toe-names|toe names}}.</p>\n{{shop}}\n\n<h2>How did we build this foot map?</h2>\n<p>We built the foot map from published anatomy references, not from our own examinations. We chose 22 areas that a person can see or feel from the outside. The names and the structures under each one come from OpenStax, TeachMeAnatomy, Cleveland Clinic and the Merck Manual.</p>\n<p>The map has limits. Nerves, blood vessels and deep muscles are left out to keep it readable. The borders between zones are ours, because anatomy books name the parts but do not draw lines on the skin. For the nerve supply, see {{link:foot-nerves|nerves in the foot}}.</p>\n\n<h2>When should you see a doctor about a sore part of the foot?</h2>\n<p>See a doctor if foot pain stops your normal activities, keeps coming back or has not improved after 2 weeks of home care (NHS).</p>\n<ul>\n<li><strong>Get urgent help</strong> if you cannot walk, the foot has changed shape, you heard a snap or pop at the injury, the foot is hot and swollen, or you feel feverish (NHS).</li>\n<li><strong>Diabetes, numbness or poor circulation:</strong> show any sore, blister or color change to your care team. MedlinePlus warns that even small sores can become serious.</li>\n<li><strong>A child with a limp or a painful foot</strong> should see a pediatrician.</li>\n</ul>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/parts-of-the-foot-diagram.webp",
+   "alt": "Table of the three foot regions: 19 bones in the forefoot, 5 in the midfoot and 2 in the hindfoot. Forefoot: toes, toenails, ball of the foot and big toe joint over 5 metatarsals and 14 phalanges. Midfoot: arch, instep and inner midfoot bump over the navicular, cuboid and 3 cuneiforms. Hindfoot: heel, back of the heel and ankle over the talus and calcaneus.",
+   "caption": "Figure 1: The three regions of the foot, the parts in each and the bones underneath. Sources: TeachMeAnatomy, OpenStax, CU Anschutz Orthopedics.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/parts-of-the-foot-infographic.webp",
+   "alt": "Infographic on the parts of the foot. The sole has 5 layers of outer skin where most of the body has 4. Plain and medical names: big toe is hallux, top is dorsum, bottom is plantar surface, heel bone is calcaneus. The top has 2 small muscles and the sole has 10. One foot has 26 bones, 33 joints and more than 100 muscles, tendons and ligaments. Four steps to describe a sore spot.",
+   "caption": "Infographic: parts of the foot in plain and medical words. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3614
+  },
+  "labeled": {
+   "src": "/assets/images/diagrams/parts-of-the-foot-labeled.webp",
+   "alt": "Parts of the Foot, Labeled, labeled drawing: Toenail, Big toe, Toe web (between the toes), Second, third and fourth toes, Little toe, Big toe joint, Top of the foot, Instep, Toe pads, Ball of the foot, Arch, Outer edge of the foot, Middle of the sole, Heel (heel pad), Achilles tendon, Inner ankle bone, Back of the heel, Inner midfoot bump, Front of the ankle, Outer ankle bone, Bump on the outer edge, Little toe joint.",
+   "caption": "Labeled drawing with 22 names, made by our team from the same data as the tap map above.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 1301
+  }
+ },
+ "rail": [],
+ "related": [
+  "foot-pain-diagram",
+  "bones-of-the-foot",
+  "toe-names",
+  "foot-tendons-and-ligaments-diagram"
+ ],
+ "faqs": [
+  {
+   "q": "What is the bottom of the foot called?",
+   "a": "The bottom of the foot is called the sole. The medical term is the plantar surface. It includes the toe pads, the ball of the foot, the arch and the heel."
+  },
+  {
+   "q": "What is the instep of the foot?",
+   "a": "The instep is the arched upper part of the foot between the toes and the ankle. It is the area under your shoelaces. Some British dictionaries use the word for the whole middle of the foot, including the arch."
+  },
+  {
+   "q": "What are the 3 main parts of the foot?",
+   "a": "The three main parts are the forefoot, the midfoot and the hindfoot. The forefoot holds the toes and metatarsals. The midfoot holds the arch bones, and the hindfoot holds the heel bone and the talus."
+  },
+  {
+   "q": "What is the side of the foot called?",
+   "a": "The inner side, by the big toe, is the medial side. The outer side, by the little toe, is the lateral side. Doctors use these words instead of left and right, so they work for both feet."
+  },
+  {
+   "q": "Is the ankle part of the foot?",
+   "a": "Partly. The ankle joint is formed by two leg bones, the tibia and fibula, and one foot bone, the talus. The bumps on each side of the ankle are the ends of the leg bones."
+  },
+  {
+   "q": "What is the ball of the foot?",
+   "a": "The ball of the foot is the padded area of the sole between the toes and the arch. It lies under the heads of the five metatarsal bones and takes weight when you push off or stand on your toes."
+  }
+ ],
+ "sources": [
+  {
+   "title": "OpenStax, Anatomy and Physiology 2e: 8.4 Bones of the Lower Limb",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  },
+  {
+   "title": "OpenStax, Anatomy and Physiology 2e: 5.1 Layers of the Skin",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+  },
+  {
+   "title": "OpenStax, Anatomy and Physiology 2e: 5.2 Accessory Structures of the Skin",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin"
+  },
+  {
+   "title": "OpenStax, Anatomy and Physiology 2e: 1.6 Anatomical Terminology",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+  },
+  {
+   "title": "TeachMeAnatomy: Bones of the Foot",
+   "url": "https://teachmeanatomy.info/lower-limb/bones/bones-of-the-foot-tarsals-metatarsals-and-phalanges/"
+  },
+  {
+   "title": "TeachMeAnatomy: The Arches of the Foot",
+   "url": "https://teachmeanatomy.info/lower-limb/misc/foot-arches/"
+  },
+  {
+   "title": "TeachMeAnatomy: Muscles of the Foot",
+   "url": "https://teachmeanatomy.info/lower-limb/muscles/foot/"
+  },
+  {
+   "title": "TeachMeAnatomy: The Ankle Joint",
+   "url": "https://teachmeanatomy.info/lower-limb/joints/ankle-joint/"
+  },
+  {
+   "title": "Hospital for Special Surgery: Foot Pain Causes, Conditions and Treatments",
+   "url": "https://www.hss.edu/health-library/conditions-and-treatments/list/foot-pain-causes"
+  },
+  {
+   "title": "CU Anschutz Orthopedics: Foot and Ankle Anatomy",
+   "url": "https://medschool.cuanschutz.edu/orthopedics/marissa-jamieson-md/specialties/foot"
+  },
+  {
+   "title": "Cleveland Clinic: Metatarsalgia",
+   "url": "https://my.clevelandclinic.org/health/diseases/15890-metatarsalgia"
+  },
+  {
+   "title": "Cleveland Clinic: Heel Fat Pad Syndrome",
+   "url": "https://my.clevelandclinic.org/health/diseases/23275-heel-fat-pad-syndrome"
+  },
+  {
+   "title": "Cleveland Clinic: Achilles Tendon",
+   "url": "https://my.clevelandclinic.org/health/body/achilles-tendon-calcaneal-tendon"
+  },
+  {
+   "title": "Cleveland Clinic: Extensor Tendinitis",
+   "url": "https://my.clevelandclinic.org/health/diseases/23126-extensor-tendinitis"
+  },
+  {
+   "title": "Cleveland Clinic: Plantar Fasciitis",
+   "url": "https://my.clevelandclinic.org/health/diseases/14709-plantar-fasciitis"
+  },
+  {
+   "title": "Merck Manual Professional Version: Common Foot and Ankle Disorders by Anatomic Site",
+   "url": "https://www.merckmanuals.com/professional/multimedia/table/common-foot-and-ankle-disorders-by-anatomic-site"
+  },
+  {
+   "title": "Merck Manual Consumer Version: Ankle Sprains",
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/sprains-and-other-soft-tissue-injuries/ankle-sprains"
+  },
+  {
+   "title": "Dictionary.com: Instep",
+   "url": "https://www.dictionary.com/browse/instep"
+  },
+  {
+   "title": "Ceynowa and others, Surgical and Radiologic Anatomy: Biphalangeal and triphalangeal lateral toes (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29667031/"
+  },
+  {
+   "title": "NHS: Pain in the top of the foot",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/pain-in-the-top-of-the-foot/"
+  },
+  {
+   "title": "MedlinePlus: Diabetes, taking care of your feet",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000081.htm"
+  }
+ ],
+ "about": "This page summarizes published anatomy references from OpenStax, TeachMeAnatomy, the Hospital for Special Surgery, Cleveland Clinic and the Merck Manual. The foot map was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "Learning foot anatomy? What to look for on Amazon",
+  "items": [
+   {
+    "name": "Foot and ankle anatomy chart",
+    "why": "A wall chart shows the same regions and names side by side, which helps when you study them.",
+    "q": "foot and ankle anatomy chart"
+   },
+   {
+    "name": "Foot skeleton model",
+    "why": "A model lets you see how the heel, arch and toes line up in three dimensions.",
+    "q": "foot skeleton model anatomy"
+   },
+   {
+    "name": "Anatomy flash cards",
+    "why": "Cards work like the quiz on this page, for the rest of the body too.",
+    "q": "anatomy flash cards muscles bones"
+   }
+  ]
+ },
+ "labeled": {
+  "title": "Parts of the Foot, Labeled"
+ },
+ "thumb": "/assets/images/thumbs/foot-anatomy.webp"
+}

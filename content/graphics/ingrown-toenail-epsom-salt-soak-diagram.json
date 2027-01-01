@@ -1,0 +1,69 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ingrown-toenail-epsom-salt-soak-diagram.webp",
+ "slug": "ingrown-toenail-epsom-salt-soak",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Ingrown toenail soak",
+ "title": "10 to 20 minutes per soak, in warm water",
+ "subtitle": "What each source says about soaking an ingrown toenail",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Source",
+    "Minutes",
+    "Times a day",
+    "What goes in the water"
+   ],
+   "rows": [
+    [
+     "Cleveland Clinic",
+     "15 to 20",
+     "2 to 3",
+     "Epsom salt or mild soap"
+    ],
+    [
+     "Harvard Health",
+     "15",
+     "2 to 3",
+     "Plain water; Epsom salt optional"
+    ],
+    [
+     "AAFP review (2019)",
+     "10 to 20",
+     "Not stated",
+     "Soap"
+    ],
+    [
+     "WebMD",
+     "20",
+     "A few",
+     "Epsom salt, only if no pus"
+    ],
+    [
+     "MedlinePlus",
+     "Not stated",
+     "3 to 4",
+     "Plain water"
+    ],
+    [
+     "NHS",
+     "Not stated",
+     "Not stated",
+     "Salt"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Do not soak at home:",
+   "text": "pus, spreading redness, diabetes, numb feet or poor circulation. Get care instead.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Cleveland Clinic, Harvard Health, AAFP 2019, WebMD, MedlinePlus, NHS"
+}

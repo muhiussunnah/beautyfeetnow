@@ -1,0 +1,354 @@
+{
+ "slug": "ingrown-toenail-removal-healing-time",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Ingrown Toenail Removal Healing Time: Date Planner",
+ "card_title": "Ingrown Toenail Removal Healing Time: Date Planner",
+ "meta_description": "Nail surgery for an ingrown toenail: pick your procedure date and get a healing planner for dressings, drainage, shoes, work, sport and regrowth.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Date planner",
+ "centerpiece": "healplan",
+ "date_published": "2027-02-02T11:21:43+00:00",
+ "date_modified": "2027-02-02T11:21:43+00:00",
+ "answer": "<p><strong>After ingrown toenail removal with phenol, healing usually takes 4 to 8 weeks if part of the nail was removed and about 8 to 12 weeks for the whole nail, according to NHS leaflets.</strong> Many people return to desk work within days. MedlinePlus expects normal activities within a week or two, and sport a little later. Follow your clinic's dates first, and call them about spreading redness, pus or fever.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Part of a nail heals sooner than a whole nail: Kent NHS gives 4 to 6 weeks against 10 to 12.</li><li>The toe can look worse in weeks 1 to 3 after phenol. Oxford Health calls this a normal reaction to the chemical.</li><li>Plan for 30 to 80 dressings in total, based on Kent's estimate for nail surgery.</li><li>Swimming and hard sport wait until the toe is healed and dry, say Oxford, Kent and Grampian.</li><li>In one study of 117 people, the nail grew in again in 14 percent with phenol and 41 percent with surgical removal of the root only (Cochrane).</li></ul>",
+ "tools": {
+  "healplan": {
+   "type": "planner",
+   "heading": "Ingrown toenail removal healing planner",
+   "lead": "Pick what was done and the date of the procedure. You get dates for the first dressing change, the weeks when the toe may look worse, the healing window and sport.",
+   "date_label": "Date of the procedure",
+   "variant_label": "What was removed?",
+   "made_from": "patient leaflets from Kent, Oxford, Lothian, Grampian, Whittington, Wolverhampton and North Tees NHS services and the Royal Orthopaedic Hospital, plus MedlinePlus, AAFP, DermNet and FootCareMD",
+   "stops_label": "Tap anything that applies to your toe",
+   "stops": [
+    {
+     "id": "inf",
+     "label": "Spreading redness, thick pus, a bad smell or fever",
+     "title": "Call the clinic today",
+     "html": "<p>These can be signs of infection. Call the clinic that did the procedure, or an urgent care if it is closed. Call 911 for confusion, severe shivering or trouble breathing.</p>"
+    },
+    {
+     "id": "bleed",
+     "label": "Bleeding that will not stop",
+     "title": "Press, raise, and get help",
+     "html": "<p>Sit down, raise the foot and press clean gauze over the dressing. If bleeding is heavy or does not stop with steady pressure, get urgent care (Kent Community Health NHS).</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "level": "caution",
+     "title": "Ask for your own follow-up plan",
+     "html": "<p>Healing can take longer, and an infection can turn serious quickly. Ask the clinic who will check the toe and when. Do not wait for the next working day if the toe gets worse.</p>"
+    },
+    {
+     "id": "st",
+     "label": "I have stitches",
+     "level": "caution",
+     "title": "These dates are not for you",
+     "html": "<p>Some surgeons cut out the nail root and close the skin. The Royal Orthopaedic Hospital removes those stitches 10 to 14 days later. Follow your surgeon's dates.</p>"
+    }
+   ],
+   "variants": [
+    {
+     "id": "phenol",
+     "label": "Part of the nail, with phenol",
+     "html": "<p>Also called a partial nail avulsion with chemical matrixectomy. The chemical stops that strip of nail from growing back.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "title": "Rest with the foot up",
+       "html": "<p>The toe stays numb for one to two hours (Oxford Health NHS) or two to three (NHS Lothian). Do not drive while it is numb, and plan to rest for the remainder of the day. Keep the big dressing on and dry. If some blood comes through, add gauze on top.</p>",
+       "to": 0
+      },
+      {
+       "from": 1,
+       "title": "First dressing change",
+       "html": "<p>Keep the first dressing dry until then. Oxford Health says day 1 or 2, Wolverhampton says 2 to 4 days, and North Tees does it at a visit on day 3 to 7. Use the date your clinic gave you.</p><p>Many people go back to desk work or school the next day. After this change, a roomy normal shoe may fit (Kent).</p>",
+       "to": 6,
+       "span": "Days 1 to 6"
+      },
+      {
+       "from": 7,
+       "title": "It may look worse before it looks better",
+       "html": "<p>Redness and weeping are often at their worst around weeks 1 to 3 (Oxford Health). That is a reaction to the phenol. Light yellow or brown fluid is expected.</p><p>Change the dressing daily or every other day, as your clinic told you. Redness that spreads up the toe is not part of this.</p>",
+       "to": 21
+      },
+      {
+       "from": 22,
+       "title": "Weeping slows down",
+       "html": "<p>The fluid should slowly dry up (Whittington Health). Keep a dressing on until it comes off clean two days in a row (Kent).</p>",
+       "to": 27,
+       "span": "Week 4"
+      },
+      {
+       "from": 28,
+       "title": "Typical healing window for part of a nail",
+       "html": "<p>Kent says 4 to 6 weeks, Lothian and Grampian about 6, and Oxford 6 to 8. A scab may form and fall off on its own. Do not pick it.</p><p>Swimming and hard sport can start again once the toe is healed and dry.</p>",
+       "to": 56
+      },
+      {
+       "from": 57,
+       "title": "Not healed yet? Call the clinic",
+       "html": "<p>North Tees says some toes take as long as 12 weeks. Past week 8, have the clinic check a toe that is still open or wet.</p>",
+       "to": 84,
+       "span": "Weeks 8 to 12"
+      },
+      {
+       "from": 85,
+       "title": "Healed: trim with care",
+       "html": "<p>The nail is a little narrower now. The treated strip should not grow back. If a thin spike appears at the edge, show it to the clinic. For soccer and other sports with direct hits to the toe, the Royal Orthopaedic Hospital suggests waiting 3 months.</p>",
+       "span": "After week 12"
+      }
+     ]
+    },
+    {
+     "id": "part",
+     "label": "Part of the nail, no chemical",
+     "html": "<p>Only the ingrown edge was removed. The root was left alone. MedlinePlus, AAFP and DermNet do not give separate dates for this version, so these are their general dates.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "title": "Rest with the foot up",
+       "html": "<p>The toe stays numb for one to two hours (Oxford Health NHS) or two to three (NHS Lothian). Do not drive while it is numb, and plan to rest for the remainder of the day. Keep the big dressing on and dry. If some blood comes through, add gauze on top.</p>",
+       "to": 0
+      },
+      {
+       "from": 1,
+       "title": "First dressing change, then cover day and night",
+       "html": "<p>MedlinePlus says to change the first dressing 12 to 24 hours after the procedure; AAFP says 24 to 48 hours. After that, change it once or twice a day. Keep the wound covered day and night this week.</p><p>Expect a follow-up visit in 2 to 3 days if your clinic asks for one.</p>",
+       "to": 6,
+       "span": "Days 1 to 6"
+      },
+      {
+       "from": 7,
+       "title": "Uncovered at night, easy on the toe",
+       "html": "<p>The toe can usually stay uncovered at night in the second week (MedlinePlus). Wear open-toed or roomy shoes. Many people are back to normal activities within a week or two.</p>",
+       "to": 13,
+       "span": "Week 2"
+      },
+      {
+       "from": 14,
+       "title": "Ease back into sport",
+       "html": "<p>DermNet says to avoid running, jumping and swimming for two weeks. MedlinePlus says sports may take a little longer than daily life. Start when the toe is dry and a closed shoe does not hurt.</p>",
+       "to": 27,
+       "span": "Weeks 3 and 4"
+      },
+      {
+       "from": 28,
+       "title": "Still sore or wet? Get it checked",
+       "html": "<p>AAFP says a toe that heals poorly several weeks after the procedure may need another look. Call the clinic if it is still open.</p>",
+       "to": 59,
+       "span": "After week 4"
+      },
+      {
+       "from": 60,
+       "title": "The nail edge grows back",
+       "html": "<p>MedlinePlus gives 2 to 4 months for the nail to regrow. Trim it straight across and leave the corner long. Nothing was done to the root, so the edge can grow in again.</p>",
+       "to": 120,
+       "span": "Months 2 to 4"
+      }
+     ]
+    },
+    {
+     "id": "whole",
+     "label": "The whole nail",
+     "html": "<p>Dates are for removal with phenol, which is what the NHS leaflets describe.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "title": "Rest with the foot up",
+       "html": "<p>The toe stays numb for one to two hours (Oxford Health NHS) or two to three (NHS Lothian). Do not drive while it is numb, and plan to rest for the remainder of the day. Keep the big dressing on and dry. If some blood comes through, add gauze on top.</p>",
+       "to": 0
+      },
+      {
+       "from": 1,
+       "title": "First dressing change",
+       "html": "<p>Keep the first dressing dry until then. Oxford Health says day 1 or 2, Wolverhampton says 2 to 4 days, and North Tees does it at a visit on day 3 to 7. Use the date your clinic gave you.</p><p>Many people go back to desk work or school the next day. After this change, a roomy normal shoe may fit (Kent).</p>",
+       "to": 6,
+       "span": "Days 1 to 6"
+      },
+      {
+       "from": 7,
+       "title": "It may look worse before it looks better",
+       "html": "<p>Redness and weeping are often at their worst around weeks 1 to 3 (Oxford Health). That is a reaction to the phenol. Light yellow or brown fluid is expected.</p><p>Change the dressing daily or every other day, as your clinic told you. Redness that spreads up the toe is not part of this.</p>",
+       "to": 21
+      },
+      {
+       "from": 22,
+       "title": "Slow drying, then a scab",
+       "html": "<p>A whole nail bed is a bigger wound. NHS Lothian says it starts to dry after 5 to 6 weeks, when a dark scab forms. Let the scab come away by itself.</p><p>Keep changing the dressing, and avoid running and swimming.</p>",
+       "to": 55,
+       "span": "Weeks 4 to 7"
+      },
+      {
+       "from": 56,
+       "title": "Typical healing window for a whole nail",
+       "html": "<p>Lothian says about 8 weeks. Kent and Oxford say 10 to 12. Sport can wait until the skin is closed and dry.</p>",
+       "to": 84
+      },
+      {
+       "from": 85,
+       "title": "Still open? Call the clinic",
+       "html": "<p>Grampian says a whole nail can take 12 weeks or longer. Ask for a check if the skin is not closed by now.</p><p>With phenol, a smooth dip stays where the nail was. Without phenol, a new nail may take 6 to 9 months to grow (FootCareMD).</p>",
+       "span": "After week 12"
+      }
+     ]
+    }
+   ],
+   "note": "<p>These are typical ranges, not a forecast for your toe. Your own clinic's dates and dressing instructions always win. If you do not know whether phenol was used, ask the clinic.</p>"
+  }
+ },
+ "body": "<h2>How long does ingrown toenail removal take to heal?</h2>\n<p>Ingrown toenail removal takes from about 2 weeks to 12 weeks to heal, depending on how much nail was removed and whether phenol was used. Phenol is a strong chemical that stops the nail root from growing. It is also the reason the wound heals slowly (Whittington Health NHS).</p>\n<p>In a partial nail removal, the clinician numbs the toe, puts a tight band around it and takes out the ingrown strip of nail. Phenol may then be applied to the root under that strip. NHS Grampian says the removal itself takes about 5 to 10 minutes, and the whole visit 45 to 60 minutes. You go home the same day.</p>\n<p>US and UK pages seem to disagree at first. Cedars-Sinai says recovery takes 10 to 14 days, while NHS leaflets say 4 to 12 weeks. Part of the gap may be what gets counted. The NHS leaflets count until the wound is closed and dry, and you can walk and work well before that.</p>\n\n<h2>How does nail surgery healing time compare by type?</h2>\n<p>A part of the nail with no chemical usually heals faster, because phenol slows the wound (Whittington Health). A whole nail with phenol takes longest.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Type of removal</th><th scope=\"col\">Healing time</th><th scope=\"col\">What the nail does next</th></tr></thead><tbody><tr><td>Part of the nail, no chemical</td><td>Normal activities in 1 to 2 weeks (MedlinePlus, general advice with or without a chemical)</td><td>Edge regrows in 2 to 4 months (MedlinePlus)</td></tr><tr><td>Part of the nail with phenol</td><td>4 to 8 weeks (Kent, Grampian, Lothian, Oxford)</td><td>Nail stays a little narrower (Royal Orthopaedic Hospital)</td></tr><tr><td>Whole nail with phenol</td><td>8 to 12 weeks or longer (Lothian, Kent, Oxford, Grampian)</td><td>No nail, only a dip in the skin (Royal Orthopaedic Hospital)</td></tr><tr><td>Whole nail, no chemical</td><td>Ask your clinic</td><td>New nail may take 6 to 9 months and can look different (FootCareMD)</td></tr><tr><td>Root cut out, with stitches</td><td>2 to 3 weeks (Royal Wolverhampton)</td><td>Wolverhampton notes more pain and more regrowth</td></tr></tbody></table></div>\n<p>An infection, diabetes or poor circulation can slow all of these down. If a nail came off by itself or after an injury, use our {{link:toenail-falling-off|toenail falling off}} planner instead.</p>\n\n<h2>How do you care for the toe after nail removal?</h2>\n<p>Keep the first dressing dry, then change the dressing on the schedule your clinic gave you. These steps follow the Kent and Oxford leaflets.</p>\n<ol>\n<li>Wash your hands.</li>\n<li>Wet the old dressing if it sticks. Do not pull it off.</li>\n<li>Rinse the toe with cooled salt water, or cleanse it for up to 5 minutes, as you were told.</li>\n<li>Let the wound air-dry. Do not touch it.</li>\n<li>Cover it with a non-stick wound dressing. Kent advises against ordinary sticking plasters, which can trap moisture.</li>\n<li>Stop when the dressing comes off clean two days in a row.</li>\n</ol>\n<p>Ask the clinic about ointment. AAFP's 2019 review uses plain petrolatum gauze, and Kent says no cream or antiseptic is needed. Our page on {{link:ingrown-toenail-antibiotic-cream|ingrown toenail antibiotic cream}} shows what the labels cover.</p>\n{{shop}}\n\n<h2>Should you soak your toe after ingrown toenail surgery?</h2>\n<p>Only soak if your own clinic tells you to, because published instructions conflict.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Source</th><th scope=\"col\">Soaking after the procedure</th></tr></thead><tbody><tr><td>MedlinePlus</td><td>2 to 3 times a day, if your provider recommends it</td></tr><tr><td>AAFP 2019</td><td>Several times a day in warm water, for 1 to 3 weeks</td></tr><tr><td>NHS Lothian</td><td>No more than 5 minutes in warm salt water, daily or every 2 days</td></tr><tr><td>Oxford Health NHS</td><td>Up to 5 minutes in lukewarm salty water, every other day</td></tr><tr><td>Kent Community Health NHS</td><td>Pour cooled salt water over the toe; do not keep it wet for long</td></tr><tr><td>DermNet</td><td>No soaking, baths or swimming for at least 2 weeks</td></tr></tbody></table></div>\n<p>If you were told to soak, the {{link:ingrown-toenail-epsom-salt-soak|Epsom salt soak planner}} has a version for after a procedure.</p>\n\n<h2>When can you work, drive and play sports again?</h2>\n<p>Most people can do desk work or school within a few days, but sport waits until the toe is healed.</p>\n<ul>\n<li><strong>Work or school:</strong> usually the next day, says Oxford Health. Wolverhampton says most people are back to normal after the first dressing change, at 3 to 4 days. Standing or dirty jobs may need longer.</li>\n<li><strong>Driving:</strong> not while the toe is numb. NHS Lothian advises waiting 24 hours.</li>\n<li><strong>Shoes:</strong> open toes at first. Kent says ordinary roomy shoes may fit after the first dressing change.</li>\n<li><strong>Showers:</strong> ask how to keep the toe dry. Oxford Health suggests a waterproof cover for the first few weeks.</li>\n<li><strong>Swimming and running:</strong> after the wound is closed and dry.</li>\n<li><strong>Soccer or other hits to the toe:</strong> after 3 months (Royal Orthopaedic Hospital).</li>\n</ul>\n\n<h2>Will the ingrown toenail come back after surgery?</h2>\n<p>It can, but phenol lowers the chance. In the one study that Cochrane found comparing the two, ingrown nails came back in 14 percent of people after phenol and 41 percent after the root was only cut out.</p>\n<p>Other sources quote lower numbers for phenol: less than 5 percent in AAFP's review, about 1 in 20 in Wolverhampton, and fewer than 10 in 100 in North Tees. AAFP also says phenol should not be used if the patient may be pregnant, so tell the clinic. Good habits still count: see {{link:how-to-cut-toenails|how to cut toenails}} so the other side does not grow in.</p>\n\n<h2>When should you call the doctor after nail removal?</h2>\n<p>Call the clinic the same day if the toe is getting worse instead of slowly better. A little redness and light yellow fluid is expected. These signs are not:</p>\n<ul>\n<li>redness or warmth that spreads</li>\n<li>more swelling or growing pain</li>\n<li>thick yellow, green or cloudy discharge, or a bad smell</li>\n<li>fever, chills or feeling unwell</li>\n<li>bleeding that does not stop with pressure</li>\n<li>a wound that gets larger, or is still open after the expected time</li>\n</ul>\n<p>With diabetes, numb feet or {{link:poor-circulation-in-feet|poor circulation in feet}}, call right away. Call 911 for confusion, severe shivering or severe trouble breathing.</p>\n\n<h2>How did we build the healing planner?</h2>\n<p>Our team read aftercare leaflets from seven NHS services and the Royal Orthopaedic Hospital, along with MedlinePlus, AAFP, DermNet and FootCareMD. We turned their days and weeks into three timelines. Where they disagree, the planner shows each figure with its source. It cannot see your wound or know how your procedure was done. Not had it yet? Try the checker on {{link:how-to-fix-an-ingrown-toenail|how to fix an ingrown toenail}} first.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/ingrown-toenail-removal-healing-time-diagram.webp",
+   "alt": "Chart of weeks until healed after ingrown toenail removal with phenol. Part of the nail: Kent 4 to 6 weeks, Grampian about 6, Lothian around 6, Oxford 6 to 8. Whole nail: Lothian around 8 weeks, Kent 10 to 12, Oxford 10 to 12, Grampian 12 weeks or longer.",
+   "caption": "Figure 1: Healing time after nail removal with phenol, by leaflet. Sources: Kent Community Health, NHS Grampian, NHS Lothian, Oxford Health.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/ingrown-toenail-removal-healing-time-infographic.webp",
+   "alt": "Infographic: after ingrown toenail removal. Kent NHS estimates 30 to 80 dressings. Day 0: feet up. Days 1 to 7: first dressing change. Weeks 1 to 3: more weeping. Weeks 4 to 8: part of a nail heals, a whole nail takes about 8 to 12 weeks. Desk work often the next day; no driving while the toe is numb; swimming and running once healed and dry; toe-impact sports after 3 months. In one study of 117 people the nail grew in again in 14 percent with phenol and 41 percent without. Call the clinic for spreading redness, thick pus, a bad smell, fever, growing pain or bleeding that will not stop.",
+   "caption": "Infographic: what to expect after ingrown toenail removal, from the first day to full healing. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2977
+  }
+ },
+ "rail": [],
+ "related": [
+  "how-to-fix-an-ingrown-toenail",
+  "ingrown-toenail-antibiotic-cream",
+  "how-to-cut-toenails",
+  "ingrown-toenail-epsom-salt-soak"
+ ],
+ "faqs": [
+  {
+   "q": "Is it normal for my toe to ooze after ingrown toenail removal?",
+   "a": "Yes, after phenol. Light yellow or brown fluid is expected for the first 2 to 3 weeks, and it may increase before it slows (Whittington, Kent). Thick, cloudy or green fluid, a bad smell or spreading redness is not normal. Call the clinic."
+  },
+  {
+   "q": "How painful is nail surgery for an ingrown toenail?",
+   "a": "The numbing shot stings, and the removal itself should not hurt. Wolverhampton says pain usually lasts 1 to 2 days afterward and can be eased with your normal painkiller. Kent says to avoid aspirin for the pain because it can increase bleeding, unless you already take it as part of your normal medication."
+  },
+  {
+   "q": "How much does ingrown toenail surgery cost?",
+   "a": "We do not list prices because they depend on your clinic and insurance. Ask for one written total that covers the visit, the numbing shot, the removal, any phenol step and the follow-up. Then ask your insurer what it covers."
+  },
+  {
+   "q": "How long does it take for a toenail to grow back after removal?",
+   "a": "MedlinePlus gives 2 to 4 months for the removed edge. FootCareMD gives 6 to 9 months for a whole nail. If phenol was used, the treated part is not meant to grow back."
+  },
+  {
+   "q": "Can I walk after partial nail removal?",
+   "a": "Yes. Kent and Oxford say you can walk in open-toed shoes or sandals. Keep the foot up for the rest of the first day, and avoid shoes that press on the toe."
+  },
+  {
+   "q": "What should I wear on my foot after nail surgery?",
+   "a": "Bring a sandal, flip flop or open-toed shoe with space for a thick dressing. Once the dressing is smaller, choose wide shoes that do not rub. Pressure on the wound can delay healing (Kent, Lothian)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kent Community Health NHS: Toenail surgery",
+   "url": "https://www.kentcht.nhs.uk/leaflet/toenail-surgery/"
+  },
+  {
+   "title": "Oxford Health NHS: Podiatry toenail surgery (PDF)",
+   "url": "https://www.oxfordhealth.nhs.uk/wp-content/uploads/sites/44/2024/02/OH-010.24-Podiatry-Toenail-surgery.pdf"
+  },
+  {
+   "title": "NHS Lothian: Nail surgery dressing advice (PDF)",
+   "url": "https://policyonline.nhslothian.scot/wp-content/uploads/2023/03/Nail_surgery_dressing_advice.pdf"
+  },
+  {
+   "title": "NHS Lothian: Advice for after your nail surgery (PDF)",
+   "url": "https://policyonline.nhslothian.scot/wp-content/uploads/2023/03/Advice_for_after_your_nail_surgery.pdf"
+  },
+  {
+   "title": "NHS Grampian: Your toenail surgery (PDF)",
+   "url": "https://www.nhsgrampian.org/globalassets/services/podiatry/your-toenail-surgery.pdf"
+  },
+  {
+   "title": "Whittington Health NHS: After nail surgery (PDF)",
+   "url": "https://www.whittington.nhs.uk/document.ashx?id=13460"
+  },
+  {
+   "title": "Royal Wolverhampton NHS: Nail surgery (PDF)",
+   "url": "https://royalwolverhampton.nhs.uk/wp-content/uploads/2025/06/Nail-Surgery.pdf"
+  },
+  {
+   "title": "North Tees and Hartlepool NHS: Nail surgery",
+   "url": "https://www.nth.nhs.uk/resources/nail-surgery/"
+  },
+  {
+   "title": "Royal Orthopaedic Hospital: Nail surgery",
+   "url": "https://roh.nhs.uk/services-information/foot-and-ankle/nail-surgery"
+  },
+  {
+   "title": "MedlinePlus: Ingrown toenail removal, discharge",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000946.htm"
+  },
+  {
+   "title": "MedlinePlus: Ingrown toenail",
+   "url": "https://medlineplus.gov/ency/article/001237.htm"
+  },
+  {
+   "title": "American Family Physician: Ingrown Toenail Management (2019)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2019/0801/p158.html"
+  },
+  {
+   "title": "American Family Physician: Management of the Ingrown Toenail (2009)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2009/0215/p303.html"
+  },
+  {
+   "title": "Cochrane review: Interventions for ingrowing toenails (2012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22513901/"
+  },
+  {
+   "title": "DermNet: Ingrown toenail",
+   "url": "https://dermnetnz.org/topics/ingrown-toenail"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Ingrown Toenail",
+   "url": "https://www.footcaremd.org/foot-and-ankle-conditions/toes/ingrown-toenail"
+  },
+  {
+   "title": "Cedars-Sinai: How to Treat and Prevent Ingrown Toenails",
+   "url": "https://www.cedars-sinai.org/stories-and-insights/expert-advice/happy-feet-5-tips-to-remedy-ingrown-toenails"
+  }
+ ],
+ "about": "This page summarizes patient leaflets from NHS podiatry services and the Royal Orthopaedic Hospital, along with MedlinePlus, AAFP, Cochrane, DermNet, FootCareMD and Cedars-Sinai. Our team built the planner from those published dates. It is general information, not a diagnosis, and it does not replace the instructions from your clinic. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Non-stick sterile wound dressings",
+    "why": "Kent and North Tees both suggest dressings that do not stick to the wound.",
+    "q": "non adherent sterile adhesive wound dressing small"
+   },
+   {
+    "name": "Open-toe surgical shoe",
+    "why": "Leaves room for the thick first dressing and keeps pressure off the toe.",
+    "q": "open toe post op surgical shoe"
+   },
+   {
+    "name": "Waterproof foot cover",
+    "why": "Helps keep the toe dry in the shower, as Oxford Health suggests.",
+    "q": "waterproof foot dressing protector shower"
+   },
+   {
+    "name": "Toe protector sleeve",
+    "why": "Cushions the toe in a roomy shoe once the wound has closed.",
+    "q": "toe protector sleeve big toe"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

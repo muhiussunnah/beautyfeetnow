@@ -1,0 +1,146 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/parts-of-the-foot-infographic.webp",
+ "slug": "parts-of-the-foot",
+ "kicker": "Foot anatomy",
+ "title": "Parts of the foot: plain words, medical words",
+ "subtitle": "The names a clinic uses for the spots you point at, and a simple way to describe where it hurts.",
+ "hero": {
+  "value": "5",
+  "label": "layers of outer skin cover the soles of your feet. Most of the body has four.",
+  "note": "OpenStax: thick skin is found only on the palms and soles."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Say it both ways",
+   "icon": "info",
+   "columns": [
+    "Plain name",
+    "Medical name"
+   ],
+   "rows": [
+    [
+     "Big toe",
+     "Hallux"
+    ],
+    [
+     "Top of the foot",
+     "Dorsum"
+    ],
+    [
+     "Bottom of the foot",
+     "Plantar surface"
+    ],
+    [
+     "Heel bone",
+     "Calcaneus"
+    ],
+    [
+     "Inner ankle bone",
+     "Medial malleolus"
+    ],
+    [
+     "Outer ankle bone",
+     "Lateral malleolus"
+    ],
+    [
+     "Ball of the foot",
+     "Metatarsal heads"
+    ]
+   ],
+   "note": "OpenStax, TeachMeAnatomy and Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "Top or bottom?",
+   "icon": "layers",
+   "left": {
+    "title": "Top (dorsal)",
+    "icon": "sun",
+    "tone": "blue",
+    "points": [
+     "Tendons that lift the toes",
+     "2 small foot muscles",
+     "The instep, where laces cross"
+    ]
+   },
+   "right": {
+    "title": "Sole (plantar)",
+    "icon": "shield",
+    "tone": "green",
+    "points": [
+     "Plantar fascia and heel pad",
+     "10 small muscles in 4 layers",
+     "The arch and the ball of the foot"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "What is inside one foot",
+   "icon": "spark",
+   "items": [
+    {
+     "value": "26",
+     "label": "bones",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "33",
+     "label": "joints",
+     "icon": "tool",
+     "tone": "cyan"
+    },
+    {
+     "value": "100+",
+     "label": "muscles, tendons and ligaments",
+     "icon": "spark",
+     "tone": "navy"
+    },
+    {
+     "value": "3",
+     "label": "arches: two lengthwise, one across",
+     "icon": "info",
+     "tone": "amber"
+    }
+   ],
+   "note": "Hospital for Special Surgery (bones, joints, soft tissue). TeachMeAnatomy (arches)."
+  },
+  {
+   "type": "steps",
+   "title": "How to describe a sore spot",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Which foot",
+     "text": "Left, right or both.",
+     "icon": "info"
+    },
+    {
+     "title": "Which surface",
+     "text": "Top, sole, inner side or outer side.",
+     "icon": "layers"
+    },
+    {
+     "title": "Which region",
+     "text": "Forefoot, midfoot, heel or ankle.",
+     "icon": "eye"
+    },
+    {
+     "title": "Nearest landmark",
+     "text": "Name a toe, an ankle bone or the arch.",
+     "icon": "check"
+    }
+   ],
+   "note": "Our own checklist, built from the standard direction words."
+  }
+ ],
+ "sources": [
+  "OpenStax: Anatomy and Physiology 2e",
+  "TeachMeAnatomy: Bones, arches and muscles of the foot",
+  "Hospital for Special Surgery: Foot Pain",
+  "Cleveland Clinic: Metatarsalgia, Heel Fat Pad Syndrome"
+ ]
+}

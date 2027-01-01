@@ -1,0 +1,136 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/second-toe-longer-than-big-toe-infographic.webp",
+ "slug": "second-toe-longer-than-big-toe",
+ "kicker": "Second toe longer",
+ "title": "Fit your shoes to the longest toe",
+ "subtitle": "What to measure and which shoes to choose when your second toe sticks out.",
+ "hero": {
+  "value": "1/2\"",
+  "label": "is the most toe room AOFAS suggests in front of your longest toe. The least is 3/8 inch.",
+  "note": "American Orthopaedic Foot and Ankle Society shoe fit checklist."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Measure both toes",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Stand on paper",
+     "text": "Heel against a wall, late in the day.",
+     "icon": "info"
+    },
+    {
+     "title": "Mark two toe tips",
+     "text": "The big toe and the second toe, pencil straight up.",
+     "icon": "check"
+    },
+    {
+     "title": "Measure from the wall",
+     "text": "Write down both lengths.",
+     "icon": "tool"
+    },
+    {
+     "title": "Add 3/8 to 1/2 inch",
+     "text": "Use the longer number and the larger foot.",
+     "icon": "spark"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Shoes for a longer second toe",
+   "icon": "layers",
+   "left": {
+    "title": "Look for",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "A stiffer sole",
+     "Room for the longest toe",
+     "Little height difference, heel to toe"
+    ]
+   },
+   "right": {
+    "title": "Go easy on",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Ballet flats and flip-flops",
+     "High heels",
+     "Narrow, pointed fronts"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Foot length to inside shoe length",
+   "icon": "info",
+   "columns": [
+    "Longest toe",
+    "Inside shoe length"
+   ],
+   "rows": [
+    [
+     "23.0 cm (9.1 in)",
+     "24.0 to 24.3 cm"
+    ],
+    [
+     "24.5 cm (9.6 in)",
+     "25.5 to 25.8 cm"
+    ],
+    [
+     "26.0 cm (10.2 in)",
+     "27.0 to 27.3 cm"
+    ],
+    [
+     "27.5 cm (10.8 in)",
+     "28.5 to 28.8 cm"
+    ],
+    [
+     "29.0 cm (11.4 in)",
+     "30.0 to 30.3 cm"
+    ]
+   ],
+   "note": "Our sums: foot length plus 3/8 to 1/2 inch."
+  },
+  {
+   "type": "stats",
+   "title": "True or folklore?",
+   "icon": "alert",
+   "items": [
+    {
+     "value": "True",
+     "label": "it can put more load under the second toe joint",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "True",
+     "label": "it is a normal foot shape",
+     "icon": "check",
+     "tone": "cyan"
+    },
+    {
+     "value": "Myth",
+     "label": "it shows your personality",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "Myth",
+     "label": "it proves Greek or royal blood",
+     "icon": "alert",
+     "tone": "navy"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "AOFAS FootCareMD: 10 Points of Proper Shoe Fit",
+  "Henry Ford Health: A Long Second Toe",
+  "Weber et al., Foot Ankle Int (2012)",
+  "Habib et al., F1000Research (2026)"
+ ]
+}

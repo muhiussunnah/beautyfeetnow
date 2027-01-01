@@ -1,0 +1,59 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/foot-tendons-and-ligaments-diagram-diagram.webp",
+ "slug": "foot-tendons-and-ligaments-diagram",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Foot and ankle tendons",
+ "title": "Which tendons move your foot which way",
+ "subtitle": "Six basic movements and the long tendons that make them. Several tendons do two jobs.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Movement",
+    "Medical word",
+    "Tendons that do it"
+   ],
+   "rows": [
+    [
+     "Foot up",
+     "Dorsiflexion",
+     "Tibialis anterior, both long toe extensors, fibularis tertius"
+    ],
+    [
+     "Foot down",
+     "Plantar flexion",
+     "Achilles, tibialis posterior, fibularis longus"
+    ],
+    [
+     "Sole turns in",
+     "Inversion",
+     "Tibialis anterior, tibialis posterior"
+    ],
+    [
+     "Sole turns out",
+     "Eversion",
+     "Fibularis longus, brevis and tertius"
+    ],
+    [
+     "Toes up",
+     "Toe extension",
+     "Extensor hallucis longus, extensor digitorum longus"
+    ],
+    [
+     "Toes down",
+     "Toe flexion",
+     "Flexor hallucis longus, flexor digitorum longus"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "In these names, hallucis points to the big toe and digitorum to the other toes.",
+   "tone": "teal",
+   "label": "Name tip:"
+  }
+ ],
+ "source": "TeachMeAnatomy: anterior, lateral and posterior compartments of the leg"
+}

@@ -1,0 +1,348 @@
+{
+ "slug": "how-to-cut-toenails",
+ "type": "info",
+ "status": "scheduled",
+ "title": "How to Cut Toenails So They Do Not Grow In: Tap Diagram",
+ "card_title": "How to Cut Toenails So They Do Not Grow In: Tap Diagram",
+ "meta_description": "How to cut toenails and prevent an ingrown toenail: tap the nail map to see where to cut, file or leave alone, plus steps for thick nails and diabetes.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "nailmap",
+ "date_published": "2027-01-16T22:50:21+00:00",
+ "date_modified": "2027-01-16T22:50:21+00:00",
+ "answer": "<p><strong>Cut toenails straight across with toenail clippers, level with the end of the toe, and leave the corners long enough to see. Smooth sharp points with a file instead of clipping into the corner.</strong> Trim after a bath, when nails are softer. If you have diabetes and your nails are thick or you cannot see, feel or reach your feet, have a foot doctor do it (NIDDK). Never cut out a nail that is already ingrown.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Straight across is the one rule all the sources we read share.</li><li>Cutting nails too short is the most common cause of ingrown toenails, according to Foot Health Facts.</li><li>Soak thick nails for 5 to 10 minutes before cutting (AAD), or file them once a week while dry (NHS Lothian).</li><li>Toenails grow slowly: 1.62 mm a month on average in one US study of 22 young adults.</li><li>A V notch in the middle of the nail does not stop it from curving down.</li></ul>",
+ "tools": {
+  "nailmap": {
+   "type": "hotmap",
+   "heading": "Tap the toenail: cut, file or leave alone",
+   "lead": "Tap a number on the nail to see what to do with that part. Use the buttons to light up every place you may cut, file or should leave alone.",
+   "made_from": "the trimming advice of NIDDK, the AAD, AAFP, Foot Health Facts, FootCareMD and three NHS podiatry services, plus Cleveland Clinic's nail anatomy page",
+   "views": [
+    {
+     "view": "nail",
+     "caption": "Big toenail, seen from above"
+    },
+    {
+     "view": "nail-side",
+     "caption": "Toe cut in half, seen from the side"
+    }
+   ],
+   "chips_label": "Light up",
+   "chips": [
+    {
+     "tag": "cut",
+     "label": "Where to cut"
+    },
+    {
+     "tag": "file",
+     "label": "Where to file"
+    },
+    {
+     "tag": "leave",
+     "label": "What to leave alone"
+    }
+   ],
+   "points": [
+    {
+     "id": "edge",
+     "view": "nail",
+     "x": 150,
+     "y": 57,
+     "rx": 33,
+     "ry": 12,
+     "label": "Free edge: cut here",
+     "tags": [
+      "cut"
+     ],
+     "html": "<p><strong>Cut.</strong> Clip straight across, in line with the end of the toe (NHS Lothian). Small clips along the edge are easier to control than one big one.</p><p>Leave some white edge behind. Cedars-Sinai warns that chasing every white bit cuts the nail too short.</p>"
+    },
+    {
+     "id": "corner",
+     "view": "nail",
+     "x": 197,
+     "y": 62,
+     "rx": 13,
+     "ry": 13,
+     "label": "Corners: file, do not clip",
+     "tags": [
+      "file"
+     ],
+     "html": "<p><strong>File.</strong> Leave both corners long enough to see. If a point feels sharp, smooth it with an emery board or a nonsharp file (NIDDK).</p><p>Never clip down into the corner. A hidden spike can grow into the skin.</p>"
+    },
+    {
+     "id": "fold",
+     "view": "nail",
+     "x": 92,
+     "y": 130,
+     "rx": 11,
+     "ry": 38,
+     "label": "Side folds: leave alone",
+     "tags": [
+      "leave"
+     ],
+     "html": "<p><strong>Leave alone.</strong> This skin borders the nail on both sides. An ingrown nail digs in here, most often on the big toe.</p><p>Clean it with a soft nail brush or toothbrush after a wash. Gateshead NHS says not to use sharp tools around or under the nail.</p>"
+    },
+    {
+     "id": "plate",
+     "view": "nail",
+     "x": 150,
+     "y": 122,
+     "rx": 32,
+     "ry": 28,
+     "label": "Nail plate: file only if thick",
+     "tags": [
+      "file"
+     ],
+     "html": "<p><strong>File if it is thick.</strong> The plate is the hard surface you see. File across the whole thickness, not only the edge (Gateshead NHS).</p><p>NHS Lothian suggests once a week, on a dry nail, moving the file toward the tip of the toe. A normal nail needs no filing here.</p>"
+    },
+    {
+     "id": "moon",
+     "view": "nail",
+     "x": 150,
+     "y": 191,
+     "rx": 28,
+     "ry": 10,
+     "label": "Moon (lunula): leave alone",
+     "tags": [
+      "leave"
+     ],
+     "html": "<p><strong>Leave alone.</strong> The pale half-moon is the only part of the nail root you can see (Cleveland Clinic). Not every nail shows it.</p>"
+    },
+    {
+     "id": "cuticle",
+     "view": "nail",
+     "x": 150,
+     "y": 213,
+     "rx": 48,
+     "ry": 9,
+     "label": "Cuticle: leave alone",
+     "tags": [
+      "leave"
+     ],
+     "html": "<p><strong>Leave alone.</strong> The cuticle seals the nail against germs. The AAD says not to cut it or push it back, because that lets bacteria in.</p>"
+    },
+    {
+     "id": "root",
+     "view": "nail-side",
+     "x": 98,
+     "y": 110,
+     "rx": 32,
+     "ry": 13,
+     "label": "Nail root (matrix): leave alone",
+     "tags": [
+      "leave"
+     ],
+     "html": "<p><strong>Leave alone.</strong> New nail is made here, under the skin. No trimming changes how the root makes the nail. That is why cutting the edges again and again does not stop a nail from growing in (Foot Health Facts).</p>"
+    },
+    {
+     "id": "bed",
+     "view": "nail-side",
+     "x": 250,
+     "y": 124,
+     "rx": 66,
+     "ry": 9,
+     "label": "Nail bed: leave alone",
+     "tags": [
+      "leave"
+     ],
+     "html": "<p><strong>Leave alone.</strong> The nail bed is the skin that holds the plate in place. Cutting the nail too short can damage it (Gateshead NHS).</p>"
+    },
+    {
+     "id": "tip",
+     "view": "nail-side",
+     "x": 390,
+     "y": 118,
+     "rx": 15,
+     "ry": 15,
+     "label": "Tip: stop the cut here",
+     "tags": [
+      "cut"
+     ],
+     "html": "<p><strong>Cut down to here, no further.</strong> The nail should end level with the tip of the toe and still pass the skin under it (FootCareMD).</p><p>Simple check from Foot Health Facts: you should be able to get a fingernail under the sides and end of the nail.</p>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "dm",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "title": "Ask who should trim your nails",
+     "html": "<p>NIDDK says people with diabetes should have a foot doctor trim their toenails if they cannot see, feel or reach their feet, if the nails are thick or yellowed, or if the nails curve into the skin. A small cut can turn serious when feeling or blood flow is poor.</p>"
+    },
+    {
+     "id": "in",
+     "label": "The nail is already growing into the skin",
+     "title": "Do not cut it out yourself",
+     "html": "<p>MedlinePlus says cutting out the ingrown part only makes the problem worse. With pus, spreading redness, fever, diabetes, nerve damage or poor circulation, contact your provider right away. Otherwise let the corner grow out.</p>"
+    },
+    {
+     "id": "change",
+     "label": "The nail is dark, loose, crumbling or newly thick",
+     "title": "Have the nail looked at first",
+     "html": "<p>The AAD says to see a dermatologist if the color, texture or shape of a nail changes. Some changes are harmless. Others can be a sign of infection or melanoma.</p>"
+    },
+    {
+     "id": "reach",
+     "label": "I cannot see or reach my toes well",
+     "level": "caution",
+     "title": "Ask for help",
+     "html": "<p>Ask someone you trust, or a podiatrist. If bending is hard, NHS Lothian suggests filing just one or two nails a day.</p>"
+    }
+   ],
+   "stops_label": "Before you cut, tap anything that applies",
+   "note": "<p>The drawing shows a healthy big toenail. Corners and side folds are marked once, but the advice is the same on both sides and on every toe.</p>"
+  }
+ },
+ "body": "<h2>How do you cut toenails the right way?</h2>\n<p>You cut toenails the right way by softening them, clipping straight across in small bites and filing the sharp points. Here is the full method.</p>\n<ol>\n<li><strong>Wash and dry your feet.</strong> Trim right after a bath or shower, or soak for a few minutes in lukewarm water (AAD).</li>\n<li><strong>Sit in good light</strong> with your foot on a stool, so you do not have to stretch.</li>\n<li><strong>Use toenail clippers,</strong> not fingernail clippers.</li>\n<li><strong>Clip straight across.</strong> Take small clips along the free edge instead of one big one.</li>\n<li><strong>Stop at the tip of the toe.</strong> Leave a little white edge.</li>\n<li><strong>Leave the corners alone.</strong> Do not curve the cut around the toe.</li>\n<li><strong>File rough spots.</strong> Move the file in one direction only (AAD).</li>\n<li><strong>Clean the clippers.</strong> The AAD's trimming guide says to disinfect nail tools monthly with 70 to 90 percent isopropyl alcohol. Its nail fungus guide says to do it after each use.</li>\n</ol>\n<p>Do not tear or pick at a nail. That can leave a spike that grows into the skin.</p>\n\n<h2>Which toenail shape prevents ingrown toenails?</h2>\n<p>A straight edge with visible corners prevents most trouble. Curved, short and notched nails are the three shapes to avoid.</p>\n{{figure:diagram}}\n<p>Sources split on one detail: what to do with the corner itself.</p>\n<ul>\n<li>MedlinePlus and AAFP say not to taper or round the corners.</li>\n<li>NIDDK says not to cut into the corners, but to smooth each nail gently with a file.</li>\n<li>APMA allows you to gently round the corners off with a nail file.</li>\n</ul>\n<p>The shared point is easy to follow. The clipper never goes into the corner, and a file may take off a sharp point.</p>\n\n<h2>How short should toenails be?</h2>\n<p>Toenails should end about level with the tip of the toe. Shorter than that, and the skin at the sides can fold over the nail edge.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Source</th><th scope=\"col\">Where the nail should end</th><th scope=\"col\">Corners</th></tr></thead><tbody><tr><td>NHS Lothian</td><td>In line with the end of the toe</td><td>Do not cut down the corners</td></tr><tr><td>APMA</td><td>Not longer than the tip of the toe</td><td>Gently round with a file only</td></tr><tr><td>FootCareMD (AOFAS)</td><td>Level with the top of the toe, past the skin</td><td>No rounded corners</td></tr><tr><td>Foot Health Facts (ACFAS)</td><td>Long enough to get a fingernail under the sides and end</td><td>Fairly straight line</td></tr><tr><td>AAD</td><td>Shorter than the end of the toe</td><td>Straight across</td></tr><tr><td>NIDDK (diabetes)</td><td>Not stated</td><td>Do not cut into them; smooth with a file</td></tr></tbody></table></div>\n<p>None of these sources gives a fixed schedule. Toenails grow more slowly than fingernails, so trim when the nail passes the toe tip. In a 2010 study of 22 healthy US adults, toenails grew 1.62 mm a month and fingernails 3.47 mm.</p>\n\n<h2>How do you prevent an ingrown toenail?</h2>\n<p>You prevent an ingrown toenail by cutting straight across, leaving the corners long and wearing shoes that do not press on the nail. Trimming is the biggest part, but it is not the only one.</p>\n<ul>\n<li><strong>Shoes.</strong> Every daily pair needs plenty of room around the toes (MedlinePlus). Loose shoes cause trouble too, because they also press on the toes when you run or walk fast (Foot Health Facts).</li>\n<li><strong>Socks.</strong> Tight socks press on the nail edge in the same way.</li>\n<li><strong>Bumps.</strong> Running, kicking and stubbed toes can all start an ingrown nail. Protect the toes during sport.</li>\n<li><strong>Pedicures.</strong> Ask the salon not to cut the nails too short, and check that the tools are sterilized (Cleveland Clinic).</li>\n<li><strong>Dry feet.</strong> Wash, then dry well. See {{link:sweaty-feet|sweaty feet}} if your socks are damp by noon.</li>\n</ul>\n<p>Some people inherit curved nails. If yours keep growing in even with careful trimming, a podiatrist can treat the nail root so that edge does not grow back. Our page on {{link:ingrown-toenail-removal-healing-time|ingrown toenail removal healing time}} shows what that involves.</p>\n\n<h2>How do you cut thick toenails?</h2>\n<p>Cut thick toenails by softening them first, then taking several small clips, or skip the clipper and file them thinner over time. Nails often thicken with age (Oxford Health NHS).</p>\n<ul>\n<li><strong>To cut:</strong> soak the feet in warm salt water for 5 to 10 minutes, with 1 teaspoon of salt per pint of water (AAD). Dry them, then clip from one side to the other.</li>\n<li><strong>To file:</strong> work on dry nails, about once a week. Move the file across the surface and edge, away from the body and toward the toe tip (NHS Lothian).</li>\n<li><strong>If bending is hard:</strong> sit on a low step or the bed, or file only one or two nails a day.</li>\n</ul>\n<p>With diabetes, skip both. NIDDK says not to soak your feet, because the skin gets too dry, and to have a foot doctor trim thick nails.</p>\n<p>NHS podiatry teams in Oxford and Gateshead both suggest filing for thick nails. A nail that is suddenly thick, yellow or crumbling may have a fungus. Compare yours with our {{link:toenail-color|toenail color}} guide before you reach for the clippers.</p>\n{{shop}}\n\n<h2>Can you cut an ingrown toenail at home?</h2>\n<p>No, do not cut the ingrown part out at home. MedlinePlus says it only makes the problem worse, and the NHS says to leave the nail to grow out.</p>\n<p>Digging leaves a deeper spike and a break in the skin where bacteria can enter. With diabetes, numb feet, poor circulation or pus, call your provider instead of treating it at home (MedlinePlus). For a mild, sore corner without those, start with warm soaks. Our {{link:ingrown-toenail-epsom-salt-soak|ingrown toenail Epsom salt soak}} planner sets the dates, and the checker on {{link:how-to-fix-an-ingrown-toenail|how to fix an ingrown toenail}} tells you when a podiatrist should take over.</p>\n\n<h2>Who should have a professional cut their toenails?</h2>\n<p>People with diabetes, numb feet or poor circulation should ask their care team who should trim their nails. NIDDK says to have a foot doctor do it if you have diabetes and any of these apply:</p>\n<ul>\n<li>you cannot see, feel or reach your feet</li>\n<li>your toenails are thick or yellowed</li>\n<li>your nails curve and grow into the skin</li>\n</ul>\n<p>Get care soon if you cut the skin and it does not start to heal, or if a toe turns red, hot, swollen or leaks pus. With diabetes or {{link:poor-circulation-in-feet|poor circulation in feet}}, call the same day for any foot wound.</p>\n\n<h2>How did we make the nail map?</h2>\n<p>Our team drew one healthy big toenail and marked nine parts named on Cleveland Clinic's nail anatomy page and in the trimming guides. Each part got one label, cut, file or leave alone, based on what those guides say. The map cannot show your own nail. A curved, thick or damaged nail may need a different plan from a podiatrist.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/how-to-cut-toenails-diagram.webp",
+   "alt": "Drawing of four big toenails cut in different shapes. Straight across, marked correct: level with the end of the toe with visible corners. Rounded corners, marked wrong: the side of the nail can curl into the skin. Too short, marked wrong: skin beside the nail can fold over the edge. V notch, marked wrong: does not stop the nail from curving down.",
+   "caption": "Figure 1: The straight cut to copy and three toenail shapes to avoid. Sources: AAFP 2009, MedlinePlus, Foot Health Facts (ACFAS), NHS podiatry, NIDDK.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/how-to-cut-toenails-infographic.webp",
+   "alt": "Infographic: how to cut toenails, even thick ones. Toenails grew 1.62 mm a month in a study of 22 adults. Six steps: soften, use toenail clippers, cut straight across, file sharp points, leave the cuticle, dry and moisturize. Length: level with the tip of the toe (NHS Lothian, APMA, AOFAS). Thick nails: soak 5 to 10 minutes to cut (AAD) or file dry once a week (NHS Lothian). With diabetes and thick, yellow or ingrown nails, or if you cannot see, feel or reach your feet, let a foot doctor trim them (NIDDK).",
+   "caption": "Infographic: how to cut toenails, how short to go and when to get help. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3610
+  }
+ },
+ "rail": [],
+ "related": [
+  "how-to-fix-an-ingrown-toenail",
+  "ingrown-toenail-epsom-salt-soak",
+  "toenail-color",
+  "toe-pain"
+ ],
+ "faqs": [
+  {
+   "q": "Should toenails be cut straight or curved?",
+   "a": "Straight. MedlinePlus, AAFP and NIDDK all say to trim straight across. Curved cuts can let the side of the nail grow into the skin. If a corner feels sharp, smooth it with a file."
+  },
+  {
+   "q": "How often should you cut your toenails?",
+   "a": "There is no set schedule in the guides we read. Trim when the nail passes the tip of the toe. Toenails grew 1.62 mm a month on average in one small US study, about half the speed of fingernails."
+  },
+  {
+   "q": "How do you cut thick toenails for an elderly person?",
+   "a": "Soften the nails first, use long-handled or wide-opening toenail clippers, and take small clips. Filing one or two dry nails a day is a gentler choice. Anyone with diabetes, numb feet or thick yellow nails should ask a foot doctor to trim them."
+  },
+  {
+   "q": "Does cutting a V in the toenail help an ingrown nail?",
+   "a": "No. Foot Health Facts says a notch does not reduce the tendency of the nail to curve down. Nails grow from the root, not from the edge."
+  },
+  {
+   "q": "Should you cut toenails wet or dry?",
+   "a": "Cut them after a bath or shower, when they are softer. File them dry. NHS Lothian and Gateshead NHS both say filing is easier before the nails get wet."
+  },
+  {
+   "q": "Can a nail salon cut an ingrown toenail?",
+   "a": "No. An ingrown nail needs a clinician, because the skin may be broken or infected. For a normal pedicure, ask for a straight cut and sterilized tools. NIDDK tells people with diabetes to bring their own nail tools."
+  }
+ ],
+ "sources": [
+  {
+   "title": "NIDDK: Diabetes and Foot Problems",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  },
+  {
+   "title": "American Academy of Dermatology: How to trim your nails",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/how-to-trim-nails"
+  },
+  {
+   "title": "American Academy of Dermatology: Tips for healthy nails",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nail-tips"
+  },
+  {
+   "title": "American Academy of Dermatology: 11 tips to prevent nail fungus",
+   "url": "https://www.aad.org/public/diseases/a-z/prevent-another-nail-infection"
+  },
+  {
+   "title": "American Family Physician: Management of the Ingrown Toenail (2009)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2009/0215/p303.html"
+  },
+  {
+   "title": "MedlinePlus: Ingrown toenail",
+   "url": "https://medlineplus.gov/ency/article/001237.htm"
+  },
+  {
+   "title": "Foot Health Facts (ACFAS): Ingrown Toenail",
+   "url": "https://www.foothealthfacts.org/conditions/ingrown-toenail"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Ingrown Toenail",
+   "url": "https://www.footcaremd.org/foot-and-ankle-conditions/toes/ingrown-toenail"
+  },
+  {
+   "title": "American Podiatric Medical Association: Ingrown Toenails",
+   "url": "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/ingrown-toenails/"
+  },
+  {
+   "title": "NHS Lothian: Personal Foot Care (PDF)",
+   "url": "https://policyonline.nhslothian.scot/wp-content/uploads/2023/03/Personal_Foot_Care.pdf"
+  },
+  {
+   "title": "Gateshead Health NHS: General Foot Care (PDF)",
+   "url": "https://www.gatesheadhealth.nhs.uk/wp-content/uploads/2024/02/General-Foot-Care.pdf"
+  },
+  {
+   "title": "Oxford Health NHS: Nail care",
+   "url": "https://oxfordhealth.nhs.uk/podiatry/foot-health/nail-care/"
+  },
+  {
+   "title": "NHS: Ingrown toenail",
+   "url": "https://www.nhs.uk/conditions/ingrown-toenail/"
+  },
+  {
+   "title": "Cleveland Clinic: Nails, anatomy and care",
+   "url": "https://my.clevelandclinic.org/health/body/nail-anatomy"
+  },
+  {
+   "title": "Cleveland Clinic: What Can I Do at Home for an Ingrown Toenail?",
+   "url": "https://health.clevelandclinic.org/how-to-get-rid-of-ingrown-toenails"
+  },
+  {
+   "title": "Cedars-Sinai: How to Treat and Prevent Ingrown Toenails",
+   "url": "https://www.cedars-sinai.org/stories-and-insights/expert-advice/happy-feet-5-tips-to-remedy-ingrown-toenails"
+  },
+  {
+   "title": "Yaemsiri S, et al. Growth rate of human fingernails and toenails in healthy American young adults (2010)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+  }
+ ],
+ "about": "This page summarizes published guidance from NIDDK, the American Academy of Dermatology, AAFP, MedlinePlus, ACFAS, AOFAS, APMA, Cleveland Clinic and NHS podiatry services. Our team drew the nail map and sorted each part from those sources. We did not test any clippers. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Straight-edge toenail clippers",
+    "why": "A straight blade makes it easier to cut across without curving into the corners.",
+    "q": "straight edge toenail clippers"
+   },
+   {
+    "name": "Long-handle toenail clippers",
+    "why": "Longer handles help if bending or reaching your toes is hard.",
+    "q": "long handle toenail clippers for seniors"
+   },
+   {
+    "name": "Wide-opening clippers for thick nails",
+    "why": "A wider jaw fits over a thick nail so you can take small clips.",
+    "q": "wide jaw toenail clippers for thick nails"
+   },
+   {
+    "name": "Emery boards",
+    "why": "For sharp points and for thinning a thick nail a little each week.",
+    "q": "emery boards nail files"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

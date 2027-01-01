@@ -1,0 +1,141 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-fix-an-ingrown-toenail-infographic.webp",
+ "slug": "how-to-fix-an-ingrown-toenail",
+ "kicker": "Ingrown toenail",
+ "title": "How to fix an ingrown toenail",
+ "subtitle": "What to do at home, when to call, and what a podiatrist can change.",
+ "hero": {
+  "value": "3",
+  "label": "stages decide who treats it: mild at home, moderate and severe at a clinic",
+  "note": "Stages from American Family Physician, 2009 and 2019"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home care for a mild toe",
+   "icon": "drop",
+   "items": [
+    {
+     "title": "Soak",
+     "text": "Warm water for 15 to 20 minutes, two to three times a day (Cleveland Clinic).",
+     "icon": "clock"
+    },
+    {
+     "title": "Dry and cover",
+     "text": "Dry fully. Petroleum jelly and a loose bandage.",
+     "icon": "check"
+    },
+    {
+     "title": "Make room",
+     "text": "Sandals or shoes with a wide toe area.",
+     "icon": "shield"
+    },
+    {
+     "title": "Leave the nail alone",
+     "text": "It takes 2 to 12 weeks to grow past the skin edge (AAFP).",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "How long to wait before you call",
+   "icon": "clock",
+   "columns": [
+    "What you see",
+    "How soon to call"
+   ],
+   "rows": [
+    [
+     "Fever with red streaks",
+     "Right away"
+    ],
+    [
+     "Diabetes, numb feet, poor circulation",
+     "Right away, at any stage"
+    ],
+    [
+     "Pus pocket, or whole toe red (child)",
+     "Within 24 hours"
+    ],
+    [
+     "No better after a few days",
+     "Call your provider"
+    ],
+    [
+     "Keeps coming back",
+     "Ask about a procedure"
+    ]
+   ],
+   "note": "WebMD, MedlinePlus, Seattle Children's, Cleveland Clinic"
+  },
+  {
+   "type": "bars",
+   "title": "Did the nail grow in again?",
+   "icon": "percent",
+   "unit": "%",
+   "max": 50,
+   "items": [
+    {
+     "label": "Edge and root cut out, no phenol",
+     "value": 41,
+     "text": "41%",
+     "tone": "amber"
+    },
+    {
+     "label": "Same surgery plus phenol",
+     "value": 14,
+     "text": "14%",
+     "tone": "green"
+    }
+   ],
+   "note": "One trial of 117 people in a 2012 Cochrane review"
+  },
+  {
+   "type": "compare",
+   "title": "At home or at the podiatrist",
+   "icon": "info",
+   "left": {
+    "title": "At home",
+    "icon": "check",
+    "tone": "green",
+    "value": "Stage 1",
+    "caption": "mild, no pus",
+    "points": [
+     "Soak, dry, cover",
+     "Roomy shoes",
+     "Check again in a few days"
+    ]
+   },
+   "right": {
+    "title": "Podiatrist",
+    "icon": "tool",
+    "tone": "navy",
+    "value": "Stage 2-3",
+    "caption": "drainage, extra tissue, repeats",
+    "points": [
+     "Numbing shot first",
+     "Takes out the ingrown strip",
+     "May treat the nail root"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "title": "Do not cut a V",
+   "icon": "alert",
+   "tone": "red",
+   "text": "A notch in the nail does not stop it from curving down (Foot Health Facts, ACFAS). Cutting the corner out yourself can make it worse."
+  }
+ ],
+ "sources": [
+  "AAFP 2009 and 2019",
+  "Cochrane 2012",
+  "Cleveland Clinic",
+  "MedlinePlus",
+  "WebMD",
+  "Seattle Children's",
+  "ACFAS"
+ ]
+}

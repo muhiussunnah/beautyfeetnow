@@ -1,0 +1,120 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ingrown-toenail-antibiotic-cream-infographic.webp",
+ "slug": "ingrown-toenail-antibiotic-cream",
+ "kicker": "Ingrown toenails",
+ "title": "Antibiotic cream on an ingrown toenail",
+ "subtitle": "What the studies and guides say, and how to use an ointment within its label.",
+ "hero": {
+  "value": "0",
+  "label": "of 4 antibiotic labels we read list ingrown toenails as a use",
+  "note": "They cover minor cuts, scrapes and burns. Labels read on DailyMed."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What the guides say",
+   "icon": "info",
+   "columns": [
+    "Source",
+    "What it says"
+   ],
+   "rows": [
+    [
+     "AAFP 2019",
+     "Does not improve outcomes before or after treatment"
+    ],
+    [
+     "AAFP 2009",
+     "Expert opinion: apply after soaks for a few days"
+    ],
+    [
+     "Seattle Children's",
+     "Apply after each soak"
+    ],
+    [
+     "Cleveland Clinic",
+     "Petroleum jelly may be the better choice"
+    ],
+    [
+     "APMA",
+     "Antiseptic and bandage, then see a podiatrist"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Petroleum jelly or bacitracin?",
+   "icon": "layers",
+   "left": {
+    "title": "Petroleum jelly",
+    "icon": "drop",
+    "tone": "green",
+    "value": "0",
+    "caption": "allergic rashes in 440 people",
+    "points": [
+     "Infections: 9 (2.0%)"
+    ]
+   },
+   "right": {
+    "title": "Bacitracin",
+    "icon": "tool",
+    "tone": "amber",
+    "value": "4",
+    "caption": "allergic rashes in 444 people",
+    "points": [
+     "Infections: 4 (0.9%)"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "title": "How to read that trial",
+   "icon": "eye",
+   "tone": "blue",
+   "text": "These were skin surgery wounds, not ingrown nails. Total infections and rashes did not differ significantly (JAMA 1996)."
+  },
+  {
+   "type": "steps",
+   "title": "If you use an ointment",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Soak and dry",
+     "text": "Warm, soapy water for 10 to 20 minutes (AAFP).",
+     "icon": "drop"
+    },
+    {
+     "title": "Use a small amount",
+     "text": "About a fingertip, 1 to 3 times a day.",
+     "icon": "tool"
+    },
+    {
+     "title": "Cover it",
+     "text": "A sterile bandage is fine.",
+     "icon": "shield"
+    },
+    {
+     "title": "Stop at 1 week",
+     "text": "Or sooner if it gets worse or a rash appears.",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Skip the cream and get care",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Pus, spreading redness, fever, diabetes, numb feet or poor circulation."
+  }
+ ],
+ "sources": [
+  "DailyMed",
+  "AAFP",
+  "Seattle Children's",
+  "Cleveland Clinic",
+  "APMA",
+  "Smack 1996, JAMA"
+ ]
+}

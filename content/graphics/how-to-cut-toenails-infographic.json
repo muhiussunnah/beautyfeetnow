@@ -1,0 +1,146 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/how-to-cut-toenails-infographic.webp",
+ "slug": "how-to-cut-toenails",
+ "kicker": "Toenail care",
+ "title": "How to cut toenails, even thick ones",
+ "subtitle": "How short to go, what to do with thick nails, and who should leave it to a clinic.",
+ "hero": {
+  "value": "1.6",
+  "label": "mm a month: the average toenail growth in one US study",
+  "note": "22 healthy young adults, 2010 (1.62 mm a month). Fingernails: 3.47 mm."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Six steps for a normal nail",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Soften",
+     "text": "Trim right after a bath or shower.",
+     "icon": "drop"
+    },
+    {
+     "title": "Use toenail clippers",
+     "text": "Not fingernail clippers. Good light, easy reach.",
+     "icon": "eye"
+    },
+    {
+     "title": "Cut straight across",
+     "text": "Leave the corners long enough to see.",
+     "icon": "check"
+    },
+    {
+     "title": "File the sharp points",
+     "text": "One direction only, with an emery board.",
+     "icon": "spark"
+    },
+    {
+     "title": "Leave the cuticle",
+     "text": "It protects the nail root.",
+     "icon": "shield"
+    },
+    {
+     "title": "Dry and moisturize",
+     "text": "Keep cream out from between the toes.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "How short is short enough?",
+   "icon": "info",
+   "columns": [
+    "Source",
+    "Where the nail should end"
+   ],
+   "rows": [
+    [
+     "NHS Lothian",
+     "In line with the end of the toe"
+    ],
+    [
+     "APMA",
+     "Not longer than the tip of the toe"
+    ],
+    [
+     "FootCareMD (AOFAS)",
+     "Level with the top of the toe, past the skin"
+    ],
+    [
+     "Foot Health Facts",
+     "A fingernail still fits under the sides and end"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Thick nails: soak or file?",
+   "icon": "layers",
+   "left": {
+    "title": "To cut",
+    "icon": "drop",
+    "tone": "cyan",
+    "value": "Soft",
+    "caption": "trim after soaking",
+    "points": [
+     "Warm salt water, 5 to 10 minutes (AAD)",
+     "1 teaspoon of salt per pint"
+    ]
+   },
+   "right": {
+    "title": "To file",
+    "icon": "spark",
+    "tone": "amber",
+    "value": "Dry",
+    "caption": "file before washing",
+    "points": [
+     "Once a week, toward the toe tip (NHS Lothian)",
+     "One or two nails a day is fine"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Let a foot doctor trim them if",
+   "icon": "shield",
+   "columns": [
+    "What applies to you",
+    "Source"
+   ],
+   "rows": [
+    [
+     "You have diabetes and thick or yellow nails",
+     "NIDDK"
+    ],
+    [
+     "You have diabetes and nails that grow into the skin",
+     "NIDDK"
+    ],
+    [
+     "You have diabetes and cannot see, feel or reach your feet",
+     "NIDDK"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Already ingrown?",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Do not cut the ingrown part out yourself. It only makes the problem worse (MedlinePlus)."
+  }
+ ],
+ "sources": [
+  "AAD",
+  "NHS Lothian",
+  "APMA",
+  "AOFAS",
+  "ACFAS",
+  "NIDDK",
+  "MedlinePlus",
+  "Yaemsiri 2010"
+ ]
+}

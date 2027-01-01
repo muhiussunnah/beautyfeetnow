@@ -1,0 +1,80 @@
+{
+ "slug": "bones-of-the-foot",
+ "kicker": "Bone count",
+ "title": "How often the little toe has 2 bones, not 3",
+ "subtitle": "Percent of people or feet with a two-bone little toe in six X-ray studies",
+ "source": "PubMed: 32489548, 25192734, 29667031, 35097490, 30798769, 36525331",
+ "axis": " ",
+ "max": 100,
+ "step": 20,
+ "series": [
+  {
+   "name": "Two-bone little toe",
+   "color": "#00866A"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Korea",
+   "sub": "448 healthy people (Lee, 2020)",
+   "values": [
+    80.6
+   ],
+   "texts": [
+    "80.6%"
+   ]
+  },
+  {
+   "label": "Spain",
+   "sub": "2,494 feet (Gallart, 2014)",
+   "values": [
+    46.3
+   ],
+   "texts": [
+    "46.3%"
+   ]
+  },
+  {
+   "label": "Poland",
+   "sub": "913 adults (Ceynowa, 2018)",
+   "values": [
+    41.4
+   ],
+   "texts": [
+    "41.4%"
+   ]
+  },
+  {
+   "label": "Turkey",
+   "sub": "1,651 X-rays (Candan, 2022)",
+   "values": [
+    37.6
+   ],
+   "texts": [
+    "37.6%"
+   ]
+  },
+  {
+   "label": "Turkey",
+   "sub": "1,004 patients (Ucpunar, 2019)",
+   "values": [
+    32.7
+   ],
+   "texts": [
+    "32.7%"
+   ]
+  },
+  {
+   "label": "Turkey",
+   "sub": "2,881 X-rays (Cingoz, 2022)",
+   "values": [
+    23.3
+   ],
+   "texts": [
+    "23.3%"
+   ]
+  }
+ ],
+ "note": "Studies count people, feet or X-rays, so the bars are a guide, not an exact ranking.",
+ "tag": "Compiled dataset"
+}

@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ingrown-toenail-antibiotic-cream-diagram.webp",
+ "slug": "ingrown-toenail-antibiotic-cream",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "12 drug labels compared",
+ "title": "What each type of cream is labeled for",
+ "subtitle": "Our reading of 12 Drug Facts labels on DailyMed",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Type",
+    "Labeled use",
+    "Names ingrown nails?",
+    "Limit"
+   ],
+   "rows": [
+    [
+     "Antibiotic ointment or cream",
+     "Prevent infection in minor cuts, scrapes, burns",
+     "0 of 4 labels",
+     "1 week"
+    ],
+    [
+     "Antiseptic liquid",
+     "Prevent infection or clean skin wounds",
+     "0 of 3 labels",
+     "7 days on 2 of 3"
+    ],
+    [
+     "Sodium sulfide 1% gel",
+     "Relieve ingrown toenail pain",
+     "2 of 2 labels",
+     "7 days"
+    ],
+    [
+     "Benzocaine 20% liquid",
+     "Relieve pain of minor skin irritation",
+     "0 of 1 label",
+     "7 days"
+    ],
+    [
+     "Toenail drops",
+     "Soften ingrown nails",
+     "2 of 2 labels",
+     "Varies or not stated"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "May ease pain, but does not treat the nail (MedlinePlus).",
+   "text": "Pus, spreading redness, fever or diabetes: see a clinician.",
+   "tone": "bad"
+  }
+ ],
+ "source": "DailyMed labels read January 1, 2027; MedlinePlus"
+}

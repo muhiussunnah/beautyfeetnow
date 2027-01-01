@@ -1,0 +1,114 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/ingrown-toenail-removal-healing-time-infographic.webp",
+ "slug": "ingrown-toenail-removal-healing-time",
+ "kicker": "Ingrown toenails",
+ "title": "After ingrown toenail removal",
+ "subtitle": "What to expect from the day of the procedure until the toe is dry and healed.",
+ "hero": {
+  "value": "30+",
+  "label": "dressings: what most patients go through before the toe has healed",
+  "note": "Kent Community Health NHS estimates 30 to 80 after nail surgery."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The usual order of events",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Day 0: feet up",
+     "text": "Rest and keep the dressing dry. Do not drive with a numb toe.",
+     "icon": "drop"
+    },
+    {
+     "title": "Days 1 to 7: first dressing change",
+     "text": "The clinic tells you who does it and when.",
+     "icon": "shield"
+    },
+    {
+     "title": "Weeks 1 to 3: more weeping",
+     "text": "Red and wet can be normal after phenol. It may look worse first.",
+     "icon": "info"
+    },
+    {
+     "title": "Weeks 4 to 8: part of a nail heals",
+     "text": "A whole nail takes about 8 to 12 weeks.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Back to normal life",
+   "icon": "check",
+   "columns": [
+    "What",
+    "When"
+   ],
+   "rows": [
+    [
+     "Desk work or school",
+     "Often the next day (Oxford, North Tees)"
+    ],
+    [
+     "Driving",
+     "Not while the toe is numb; Lothian says 24 hours"
+    ],
+    [
+     "Normal shoes",
+     "After the first dressing change, if roomy (Kent)"
+    ],
+    [
+     "Swimming and running",
+     "When the toe is healed and dry"
+    ],
+    [
+     "Soccer and toe-impact sports",
+     "3 months (Royal Orthopaedic Hospital)"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Chance the nail grows in again",
+   "icon": "layers",
+   "left": {
+    "title": "With phenol",
+    "icon": "shield",
+    "tone": "green",
+    "value": "14%",
+    "caption": "had it come back",
+    "points": [
+     "Chemical stops the nail edge from growing"
+    ]
+   },
+   "right": {
+    "title": "Cut out, no phenol",
+    "icon": "tool",
+    "tone": "amber",
+    "value": "41%",
+    "caption": "had it come back",
+    "points": [
+     "One study of 117 people (Cochrane 2012)"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "title": "Call the clinic",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Spreading redness, thick green or yellow pus, a bad smell, fever, growing pain, or bleeding that will not stop."
+  }
+ ],
+ "sources": [
+  "Oxford Health NHS",
+  "Kent Community Health NHS",
+  "NHS Lothian",
+  "NHS Grampian",
+  "North Tees NHS",
+  "Royal Orthopaedic Hospital",
+  "Cochrane"
+ ]
+}

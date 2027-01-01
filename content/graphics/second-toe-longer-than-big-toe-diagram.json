@@ -1,0 +1,80 @@
+{
+ "slug": "second-toe-longer-than-big-toe",
+ "kicker": "Morton’s toe",
+ "title": "How common is a longer second toe?",
+ "subtitle": "Percent of people or feet with a second toe longer than the big toe, in six studies",
+ "source": "Five studies reviewed by Habib et al. (2026), PubMed 42311219; Pita-Fernandez et al. (2014), PubMed 25514268",
+ "axis": " ",
+ "max": 100,
+ "step": 20,
+ "series": [
+  {
+   "name": "Share",
+   "color": "#00866A"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Nigeria",
+   "sub": "446 people (Paul, 2024)",
+   "values": [
+    65.9
+   ],
+   "texts": [
+    "65.9%"
+   ]
+  },
+  {
+   "label": "Bulgaria",
+   "sub": "102 people (Marinova, 2022)",
+   "values": [
+    45
+   ],
+   "texts": [
+    "45%"
+   ]
+  },
+  {
+   "label": "Nigeria",
+   "sub": "337 people (Aigbogun, 2019)",
+   "values": [
+    35.3
+   ],
+   "texts": [
+    "35.3%"
+   ]
+  },
+  {
+   "label": "Spain",
+   "sub": "1,002 adults 40+ (Pita-Fernandez, 2014)",
+   "values": [
+    31.4
+   ],
+   "texts": [
+    "31.4%"
+   ]
+  },
+  {
+   "label": "Nigeria",
+   "sub": "384 people (Paul, 2023)",
+   "values": [
+    28.3
+   ],
+   "texts": [
+    "28.3%"
+   ]
+  },
+  {
+   "label": "Bahrain",
+   "sub": "200 feet (Potu, 2023)",
+   "values": [
+    28
+   ],
+   "texts": [
+    "28%"
+   ]
+  }
+ ],
+ "note": "Studies used different methods. The 2019 Nigerian study also counted toes of equal length.",
+ "tag": "Compiled dataset"
+}

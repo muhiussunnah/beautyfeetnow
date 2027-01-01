@@ -1,0 +1,71 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/parts-of-the-foot-diagram.webp",
+ "slug": "parts-of-the-foot",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Foot regions",
+ "title": "The 3 regions of the foot and the parts in each",
+ "subtitle": "Plain names, medical names and the bones that lie underneath",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "19",
+     "label": "bones in the forefoot",
+     "tone": "teal"
+    },
+    {
+     "value": "5",
+     "label": "bones in the midfoot",
+     "tone": "ok"
+    },
+    {
+     "value": "2",
+     "label": "bones in the hindfoot",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Region",
+    "Parts you can see or feel",
+    "Medical words",
+    "Bones underneath"
+   ],
+   "rows": [
+    [
+     "Forefoot",
+     "Toes, toenails, ball of the foot, big toe joint",
+     "Hallux, lesser toes, MTP joints",
+     "5 metatarsals, 14 phalanges"
+    ],
+    [
+     "Midfoot",
+     "Arch, instep, inner midfoot bump",
+     "Medial arch, dorsum, navicular tuberosity",
+     "Navicular, cuboid, 3 cuneiforms"
+    ],
+    [
+     "Hindfoot",
+     "Heel, back of the heel, ankle",
+     "Calcaneus, talocrural joint",
+     "Talus, calcaneus"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "The two ankle bumps are the ends of the leg bones (tibia and fibula). They are not foot bones.",
+   "tone": "teal",
+   "label": "Good to know:"
+  }
+ ],
+ "source": "TeachMeAnatomy, OpenStax Anatomy and Physiology 2e, CU Anschutz Orthopedics"
+}

@@ -1,0 +1,136 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/bones-of-the-foot-infographic.webp",
+ "slug": "bones-of-the-foot",
+ "kicker": "Foot anatomy",
+ "title": "The 26 bones of the foot at a glance",
+ "subtitle": "Seven tarsals, five metatarsals and fourteen toe bones, and the extras that do not make the count.",
+ "hero": {
+  "value": "1/4",
+  "label": "of all the bones in an adult body are in the two feet",
+  "note": "Our arithmetic: 26 x 2 = 52 of the 206 bones in an adult skeleton (OpenStax), about 25%."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Three groups make 26",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "7",
+     "label": "tarsals: heel, ankle and arch bones",
+     "icon": "shield",
+     "tone": "navy"
+    },
+    {
+     "value": "5",
+     "label": "metatarsals: the long bones to the toes",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "14",
+     "label": "phalanges: 2 in the big toe, 3 in each other toe",
+     "icon": "spark",
+     "tone": "cyan"
+    },
+    {
+     "value": "+2",
+     "label": "sesamoids under the big toe joint, usually counted separately",
+     "icon": "info",
+     "tone": "amber"
+    }
+   ],
+   "note": "OpenStax, Kenhub."
+  },
+  {
+   "type": "table",
+   "title": "The 7 tarsal bones",
+   "icon": "info",
+   "columns": [
+    "Bone",
+    "What to remember"
+   ],
+   "rows": [
+    [
+     "Talus",
+     "Top bone, forms the ankle joint"
+    ],
+    [
+     "Calcaneus",
+     "Heel bone, the largest in the foot"
+    ],
+    [
+     "Navicular",
+     "Boat-shaped, inner side"
+    ],
+    [
+     "Cuboid",
+     "Cube-shaped, outer side"
+    ],
+    [
+     "3 cuneiforms",
+     "Wedges: medial, intermediate, lateral"
+    ]
+   ],
+   "note": "OpenStax, TeachMeAnatomy."
+  },
+  {
+   "type": "compare",
+   "title": "Record holders",
+   "icon": "eye",
+   "left": {
+    "title": "Longest metatarsal",
+    "icon": "layers",
+    "tone": "blue",
+    "value": "2nd",
+    "points": [
+     "A common stress fracture site, at its neck"
+    ]
+   },
+   "right": {
+    "title": "Most broken metatarsal",
+    "icon": "alert",
+    "tone": "red",
+    "value": "5th",
+    "points": [
+     "On the outer edge of the foot"
+    ]
+   },
+   "note": "OpenStax, TeachMeAnatomy, American Family Physician (2016)."
+  },
+  {
+   "type": "steps",
+   "title": "Learn them from back to front",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Heel and ankle",
+     "text": "Calcaneus below, talus on top.",
+     "icon": "shield"
+    },
+    {
+     "title": "Arch",
+     "text": "Navicular inside, cuboid outside, three wedges in front.",
+     "icon": "layers"
+    },
+    {
+     "title": "Long bones",
+     "text": "Metatarsals 1 to 5, counted from the big toe.",
+     "icon": "info"
+    },
+    {
+     "title": "Toes",
+     "text": "Proximal, middle, distal. The big toe skips the middle.",
+     "icon": "check"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "OpenStax: Anatomy and Physiology 2e",
+  "TeachMeAnatomy: Bones of the Foot",
+  "Kenhub: Ankle and foot anatomy",
+  "American Family Physician (2016): Common Foot Fractures"
+ ]
+}

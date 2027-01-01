@@ -1,0 +1,47 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/how-to-fix-an-ingrown-toenail-diagram.webp",
+ "slug": "how-to-fix-an-ingrown-toenail",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Ingrown toenail stages",
+ "title": "Mild, moderate or severe: who treats it",
+ "subtitle": "The three stages in the American Family Physician reviews",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Stage",
+    "What you see",
+    "Usual treatment"
+   ],
+   "rows": [
+    [
+     "1. Mild",
+     "Redness, swelling, pain with pressure. No pus.",
+     "Home-type care"
+    ],
+    [
+     "2. Moderate",
+     "More swelling, drainage, infection, open sore on the fold",
+     "Clinic visit: care or small procedure"
+    ],
+    [
+     "3. Severe",
+     "Long-lasting inflammation, extra red tissue, thick skin fold",
+     "Procedure preferred"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Any stage, get care now:",
+   "text": "fever, red streaks, spreading redness, diabetes, numb feet or poor circulation.",
+   "tone": "bad"
+  }
+ ],
+ "source": "American Family Physician 2009 and 2019, DermNet, MedlinePlus"
+}

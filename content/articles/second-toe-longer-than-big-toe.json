@@ -1,0 +1,369 @@
+{
+ "slug": "second-toe-longer-than-big-toe",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Second Toe Longer Than Big Toe: Toe Length Checker and Shoe Fit",
+ "card_title": "Second Toe Longer Than Big Toe: Toe Length Checker and Shoe Fit",
+ "meta_description": "Second toe longer than your big toe? Enter two lengths to see your foot type and the inside shoe length to look for, plus how common it is and when to worry.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-anatomy",
+ "role": "support",
+ "kicker": "Calculator",
+ "centerpiece": "toelength",
+ "date_published": "2027-01-22T15:33:05+00:00",
+ "date_modified": "2027-01-22T15:33:05+00:00",
+ "answer": "<p><strong>A second toe longer than the big toe is a normal foot shape called Morton’s toe. It matters most for shoe fit: leave 3/8 to 1/2 inch in front of the second toe, not the big toe.</strong> The checker compares your two lengths and gives the inside shoe length to look for. It cannot explain pain. See a doctor if the ball of your foot hurts even at rest.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Studies find a longer second toe in 28% to 66% of people or feet.</li><li>The cause is usually a short first metatarsal, not a long toe.</li><li>Shoes should be fitted to the longest toe of the larger foot.</li><li>A longer second toe can put more pressure under the second toe joint.</li><li>Stories about personality or Greek roots are folklore.</li></ul>",
+ "tools": {
+  "toelength": {
+   "type": "calc",
+   "heading": "Which toe is longest, and how long should the shoe be?",
+   "lead": "Measure from the back of your heel to the tip of each toe, while you stand. You get the gap between the toes, your foot type and the inside shoe length to look for.",
+   "inputs": [
+    {
+     "key": "big",
+     "label": "Heel to tip of the big toe",
+     "default": 25,
+     "min": 12,
+     "max": 35,
+     "units": [
+      {
+       "label": "cm",
+       "factor": 1
+      },
+      {
+       "label": "in",
+       "factor": 2.54
+      }
+     ]
+    },
+    {
+     "key": "sec",
+     "label": "Heel to tip of the second toe",
+     "default": 25.5,
+     "min": 12,
+     "max": 35,
+     "units": [
+      {
+       "label": "cm",
+       "factor": 1
+      },
+      {
+       "label": "in",
+       "factor": 2.54
+      }
+     ]
+    }
+   ],
+   "formulas": {
+    "longest": "Math.max(big, sec)",
+    "gap": "Math.round((sec - big) * 100) / 10",
+    "size": "Math.abs(gap)",
+    "low": "longest + 0.9525",
+    "high": "longest + 1.27",
+    "lowin": "low / 2.54",
+    "highin": "high / 2.54"
+   },
+   "outputs": [
+    {
+     "key": "low",
+     "to": "high",
+     "label": "Inside shoe length to look for",
+     "unit": "cm",
+     "decimals": 1,
+     "main": true
+    },
+    {
+     "key": "lowin",
+     "to": "highin",
+     "label": "The same in inches",
+     "unit": "in",
+     "decimals": 1
+    },
+    {
+     "key": "size",
+     "label": "Gap between the two toes",
+     "unit": "mm",
+     "decimals": 0
+    }
+   ],
+   "bands": [
+    {
+     "on": "gap",
+     "rows": [
+      {
+       "max": -2.05,
+       "title": "Your big toe is the longest",
+       "html": "<p>This is the Egyptian foot type. Fit your shoes to the big toe.</p>"
+      },
+      {
+       "max": 2.05,
+       "title": "Your first two toes are about the same length",
+       "html": "<p>This is the square foot type. We count a gap of 2 mm or less as equal, because a pencil mark at home is not more exact than that.</p>"
+      },
+      {
+       "title": "Your second toe is the longest",
+       "html": "<p>This is called Morton’s toe, or the Greek foot type. It is a normal foot shape. Fit your shoes to the second toe. If you measured only to the big toe, the shoe would be too short by the gap shown above.</p>"
+      }
+     ]
+    }
+   ],
+   "when": [
+    {
+     "if": "size > 20",
+     "html": "<p>That gap is large. Measure again and hold the pencil straight up at each toe tip.</p>",
+     "level": "caution"
+    }
+   ],
+   "tests": [
+    {
+     "in": {
+      "big": 25,
+      "sec": 25.5
+     },
+     "out": {
+      "gap": 5,
+      "low": 26.4525,
+      "high": 26.77,
+      "lowin": 10.4144,
+      "highin": 10.5394
+     }
+    },
+    {
+     "in": {
+      "big": 26,
+      "sec": 25
+     },
+     "out": {
+      "gap": -10,
+      "size": 10,
+      "low": 26.9525,
+      "high": 27.27,
+      "lowin": 10.6112,
+      "highin": 10.7362
+     }
+    },
+    {
+     "in": {
+      "big": 24,
+      "sec": 24.1
+     },
+     "out": {
+      "gap": 1,
+      "longest": 24.1,
+      "low": 25.0525,
+      "high": 25.37
+     }
+    },
+    {
+     "in": {
+      "big": 22.86,
+      "sec": 23.368
+     },
+     "out": {
+      "gap": 5.1,
+      "lowin": 9.575,
+      "highin": 9.7
+     }
+    }
+   ],
+   "examples": {
+    "caption": "Worked examples",
+    "cols": [
+     "Big toe",
+     "Second toe",
+     "Longest toe",
+     "Inside shoe length"
+    ],
+    "rows": [
+     [
+      "24.0 cm",
+      "24.1 cm",
+      "About equal",
+      "25.1 to 25.4 cm (9.9 to 10.0 in)"
+     ],
+     [
+      "25.0 cm",
+      "25.5 cm",
+      "Second toe, by 5 mm",
+      "26.5 to 26.8 cm (10.4 to 10.5 in)"
+     ],
+     [
+      "26.0 cm",
+      "25.0 cm",
+      "Big toe, by 10 mm",
+      "27.0 to 27.3 cm (10.6 to 10.7 in)"
+     ]
+    ]
+   },
+   "method": "the longer of the two lengths plus 3/8 to 1/2 inch (0.95 to 1.27 cm) of toe room, the space named by the American Orthopaedic Foot and Ankle Society.",
+   "stops_label": "Tap if one of these fits you",
+   "stops": [
+    {
+     "id": "injury",
+     "label": "I cannot put weight on it, or it looks out of shape",
+     "title": "Get this foot checked now",
+     "html": "<p>A length checker cannot help here. The NHS says to get urgent help if you cannot walk, if the foot has changed shape or points at an odd angle, if you heard a snap, grind or pop at the injury, or if the foot is hot and swollen or you feel feverish.</p>"
+    },
+    {
+     "id": "ball",
+     "label": "The ball of my foot hurts even at rest",
+     "title": "See a foot specialist",
+     "html": "<p>Henry Ford Health says to see a foot specialist if the pain is not going away even when you rest and ice the foot. Extra load under the second toe can lead to a stress fracture, so do not walk through it.</p>"
+    },
+    {
+     "id": "diabetes",
+     "label": "I have diabetes or numb feet",
+     "title": "Have your shoes fitted by your care team",
+     "html": "<p>Diabetes can reduce feeling in the feet, so you may not notice a shoe that rubs (MedlinePlus). Ask your doctor or podiatrist to check your shoe fit, and show them any callus, sore or red spot before you treat it.</p>"
+    }
+   ],
+   "made_from": "the AOFAS shoe fit checklist, Henry Ford Health and toe length studies on PubMed",
+   "note": "<p>The result is the length inside the shoe, not a shoe size. Brands size differently. Use the larger foot if your feet differ. For a child, ask the pediatrician or a trained shoe fitter.</p>"
+  }
+ },
+ "body": "<h2>What does it mean when your second toe is longer than your big toe?</h2>\n<p>A second toe that is longer than the big toe is called Morton’s toe, and it is a normal foot shape. The toe itself is often not long at all. Henry Ford Health explains that the first metatarsal, the long bone behind the big toe, is shorter than the second one. That makes the second toe stick out.</p>\n<p>You are born with it, and it usually affects both feet (Henry Ford Health). It is not the same as {{link:mortons-neuroma|Morton’s neuroma}}, a swollen nerve between the toes. The two are named after two different people (Healthline).</p>\n\n<h2>How common is a longer second toe?</h2>\n<p>A longer second toe is common, but studies disagree a lot, from 28% to 66%. A 2026 review pooled five studies with 2,636 feet and came to 40% (Habib, 2026).</p>\n{{figure:diagram}}\n<p>We added a sixth study from Spain, which found it in 31.4% of 1,002 adults aged 40 or older. A foot specialist at Henry Ford Health gives a lower range, around 10% to 30%. The gap may come from who was measured and how. Some teams counted people and some counted feet. One used footprints, and one counted toes of equal length too. Women and men had it about equally often in the pooled review.</p>\n\n<h2>How do you measure your toe length at home?</h2>\n<p>Stand on paper with your heel against a wall, mark both toe tips, and measure from the wall to each mark.</p>\n<ol>\n<li><strong>Pick the time.</strong> Measure late in the day, when feet are largest (AOFAS).</li>\n<li><strong>Tape paper to the floor</strong> so that one edge touches the wall.</li>\n<li><strong>Stand with your heel against the wall</strong> and your weight on both feet.</li>\n<li><strong>Mark the tips</strong> of the big toe and the second toe. Hold the pencil straight up.</li>\n<li><strong>Measure both lines</strong> from the wall, then enter them in the checker above.</li>\n<li><strong>Repeat with the other foot.</strong> AOFAS says to fit shoes to the larger foot.</li>\n</ol>\n<p><strong>A worked example.</strong> Big toe 25.0 cm, second toe 25.5 cm. The second toe wins by 5 mm. Add 0.95 to 1.27 cm to 25.5, and you need about 26.5 to 26.8 cm inside the shoe. With the big toe as your guide, you would have ended up 5 mm short.</p>\n\n<h2>How should shoes fit when the second toe is longer?</h2>\n<p>Shoes should leave 3/8 to 1/2 inch in front of your longest toe while you stand, and that toe is the second one. This is the American Orthopaedic Foot and Ankle Society (AOFAS) rule, and it is the rule our checker uses.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Shoe feature</th><th scope=\"col\">Why it matters with a longer second toe</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><td>3/8 to 1/2 inch in front of the longest toe</td><td>Keeps the second toe from hitting the front</td><td>AOFAS</td></tr><tr><td>A wide, deep toe box</td><td>A tight front pinches the toes, and rubbing can lead to a hammer toe</td><td>Henry Ford Health, AOFAS</td></tr><tr><td>A stiffer sole</td><td>The joint at the ball of the foot bends less</td><td>Henry Ford Health</td></tr><tr><td>Small difference between heel and forefoot height</td><td>High heels overload the joint</td><td>Henry Ford Health</td></tr><tr><td>Laces or straps</td><td>Hold the foot in place while you walk</td><td>AOFAS</td></tr></tbody></table></div>\n<p>To use your result, take out the removable insole and measure its length with a ruler. It is close to the inside length. A longer shoe is not always a wider one, so check your width with the {{link:shoe-width-chart|shoe width chart}}. If your toes are already bent, read about {{link:hammer-toe|hammer toe}}.</p>\n\n<h2>Can a longer second toe cause foot pain?</h2>\n<p>A longer second toe can add to pain in the ball of the foot, but many people never have a problem. The load is the likely reason.</p>\n<ul>\n<li><strong>More pressure:</strong> in a lab study of six donor feet, pressure under the second toe joint rose as the second metatarsal was made longer (Weber, 2012).</li>\n<li><strong>Calluses and stress fractures:</strong> Henry Ford Health says both can form under or in the second metatarsal.</li>\n<li><strong>Ball of foot pain:</strong> Cleveland Clinic lists a longer second toe among the causes of {{link:ball-of-foot-pain-metatarsalgia|metatarsalgia}}.</li>\n<li><strong>Dancers:</strong> ballet students with a longer second toe had more pain and more calluses than the others. Folk dancers did not (Oztekin, 2007).</li>\n</ul>\n<p>Links to other problems are less clear. The 2026 review lists bunions, hammer toes, feet that roll inward and plantar fasciitis. The review cites one study from Bahrain that checked all four. Only the links with hammer toe and bunion were statistically significant.</p>\n\n<h2>Which insoles or pads help with Morton’s toe?</h2>\n<p>The usual choices are a stiff plate under the insole, a metatarsal pad, or a pad under the big toe side of the forefoot. Each one shifts load away from the second toe joint.</p>\n<ul>\n<li><strong>Carbon fiber plate:</strong> Henry Ford Health says it stiffens the shoe and takes some pressure off the joint.</li>\n<li><strong>Metatarsal pad or soft insole:</strong> Cleveland Clinic suggests these for ball of foot pain. See {{link:metatarsal-pads|where to place metatarsal pads}}.</li>\n<li><strong>Pad under the big toe and first metatarsal:</strong> Healthline says a doctor may try this first. It moves more weight to the big toe.</li>\n</ul>\n<p>An insole takes up room, so check the toe space again after you add one. Without pain, you do not need an insole for toe length alone. If a hard spot has formed, see our guide to {{link:callus-on-bottom-of-foot|a callus on the bottom of the foot}}.</p>\n{{shop}}\n\n<h2>Does a longer second toe say anything about personality or ancestry?</h2>\n<p>No. Claims that a longer second toe shows leadership, royal blood, Greek roots or a certain kind of woman are folklore. The name Greek foot is a label for a shape.</p>\n<p>The numbers above show why. The shape turns up in Nigeria, Bulgaria, Spain and Bahrain. It does run in families, but a study of 101 families in Nigeria found that it does not follow a simple dominant or recessive pattern (Aigbogun, 2019). So it cannot prove where your family comes from.</p>\n\n<h2>When should you see a doctor about a longer second toe?</h2>\n<p>See a doctor or podiatrist if pain under the second toe does not go away even with rest and ice (Henry Ford Health). The toe length alone needs no treatment.</p>\n<ul>\n<li><strong>Get urgent help</strong> if you cannot walk, the foot is hot and swollen, or you feel feverish (NHS).</li>\n<li><strong>Book a visit</strong> if the toe is drifting, lifting or bending, or if pain has not improved after 2 weeks of home care (NHS).</li>\n<li><strong>With diabetes or numb feet,</strong> have a clinician check your shoe fit. MedlinePlus says most people with diabetes should have calluses treated by a foot doctor.</li>\n</ul>\n<p>Surgery to shorten the second metatarsal exists, but Henry Ford Health calls it a last option.</p>\n<p><strong>How we built the checker:</strong> it compares your two lengths and adds the AOFAS toe room to the longer one. The 2 mm limit for equal toes is our own choice. The checker cannot see shoe width, toe shape or the cause of pain.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/second-toe-longer-than-big-toe-diagram.webp",
+   "alt": "Bar chart of six studies on how often the second toe is longer than the big toe: Nigeria 65.9%, Bulgaria 45%, Nigeria 35.3%, Spain 31.4%, Nigeria 28.3% and Bahrain 28%.",
+   "caption": "Figure 1: Share of people or feet with a longer second toe in six studies, compiled by our team. Sources: the five studies in the review by Habib and colleagues (2026), and Pita-Fernandez and colleagues (2014) for Spain.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/second-toe-longer-than-big-toe-infographic.webp",
+   "alt": "Infographic on shoe fit for a longer second toe. Leave 3/8 to 1/2 inch in front of the longest toe. Measure both toes from a wall. Look for a stiffer sole and room in front, and go easy on flip-flops, ballet flats, high heels and narrow fronts. A longest toe at 26.0 cm needs 27.0 to 27.3 cm inside the shoe. Claims about personality and Greek or royal blood are myths.",
+   "caption": "Infographic: how to measure, which shoes to look for, and the inside shoe length for five foot lengths. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3323
+  }
+ },
+ "rail": [],
+ "related": [
+  "toe-names",
+  "shoe-width-chart",
+  "ball-of-foot-pain-metatarsalgia",
+  "metatarsal-pads"
+ ],
+ "faqs": [
+  {
+   "q": "Is it normal to have a second toe longer than the big toe?",
+   "a": "Yes. It is a normal foot shape. A 2026 review of five studies put it at 40%, and the single studies ran from 28% to 66%. It needs no treatment unless it causes pain."
+  },
+  {
+   "q": "Is a longer second toe more common in women?",
+   "a": "No clear difference has been found. The 2026 review reported similar shares in women and men, and the 2019 Nigerian study found no link with sex."
+  },
+  {
+   "q": "Should I buy bigger shoes if I have Morton’s toe?",
+   "a": "Fit the shoe to the second toe, which may mean a longer shoe than you wear now. Leave 3/8 to 1/2 inch in front of it while you stand. Check that the heel does not slip. If it does, try another shape instead of a longer shoe."
+  },
+  {
+   "q": "Is Morton’s toe the same as Morton’s neuroma?",
+   "a": "No. Morton’s toe is a foot shape. Morton’s neuroma is a painful, thickened nerve in the ball of the foot, usually near the third and fourth toes. A person can have both."
+  },
+  {
+   "q": "Is a longer second toe inherited?",
+   "a": "It runs in families, but not in a simple way. A study of 101 Nigerian families found that the pattern did not fit one dominant or recessive gene."
+  },
+  {
+   "q": "Does a longer second toe cause plantar fasciitis?",
+   "a": "That is not settled. A 2026 review lists plantar fasciitis among the linked problems. In the single study it cites for this, the link was not statistically significant."
+  }
+ ],
+ "sources": [
+  {
+   "title": "AOFAS FootCareMD: 10 Points of Proper Shoe Fit",
+   "url": "https://www.footcaremd.org/resources/how-to-help/10-points-of-proper-shoe-fit"
+  },
+  {
+   "title": "Henry Ford Health: Have a Long Second Toe That’s Causing Pain?",
+   "url": "https://www.henryford.com/blog/2022/12/long-second-toe"
+  },
+  {
+   "title": "Habib et al., F1000Research (2026): Prevalence of Morton’s toe, a systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13270189/"
+  },
+  {
+   "title": "Paul et al., Scholars Bulletin (2024): Morton’s toe in the Kalabari tribe, Nigeria",
+   "url": "https://doi.org/10.36348/sb.2024.v10i03.005"
+  },
+  {
+   "title": "Paul et al., Sch J App Med Sci (2023): Morton’s toe in the Idoma tribe, Nigeria",
+   "url": "https://doi.org/10.36347/sjams.2023.v11i03.004"
+  },
+  {
+   "title": "Marinova et al., Acta Morphol Anthropol (2022): Morton’s toe in Bulgaria",
+   "url": "https://doi.org/10.7546/AMA.29.1-2.2022.15"
+  },
+  {
+   "title": "Potu et al., Eur J Anat (2023): Morton’s toe and risk factors in Bahrain",
+   "url": "https://eurjanat.com/?p=3105"
+  },
+  {
+   "title": "Pita-Fernandez et al., J Am Podiatr Med Assoc (2014): foot shape in adults aged 40 or older in Spain",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25514268/"
+  },
+  {
+   "title": "Aigbogun et al., Int J Appl Basic Med Res (2019): Morton’s toe among Nigerians",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31041171/"
+  },
+  {
+   "title": "Weber et al., Foot Ankle Int (2012): second metatarsal length and pressure",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22735203/"
+  },
+  {
+   "title": "Oztekin et al., J Am Podiatr Med Assoc (2007): second toe length in ballet and folk dancers",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17901343/"
+  },
+  {
+   "title": "Kizawa et al., Med Probl Perform Art (2020): Egyptian, Greek and square toe types",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32135003/"
+  },
+  {
+   "title": "Cleveland Clinic: Metatarsalgia",
+   "url": "https://my.clevelandclinic.org/health/diseases/15890-metatarsalgia"
+  },
+  {
+   "title": "Cleveland Clinic: Morton’s Neuroma",
+   "url": "https://my.clevelandclinic.org/health/diseases/15118-mortons-neuroma"
+  },
+  {
+   "title": "Healthline: Morton’s Toe",
+   "url": "https://www.healthline.com/health/mortons-toe"
+  },
+  {
+   "title": "NHS: Pain in the top of the foot",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/pain-in-the-top-of-the-foot/"
+  },
+  {
+   "title": "MedlinePlus: Diabetes, taking care of your feet",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000081.htm"
+  }
+ ],
+ "about": "This page summarizes the AOFAS shoe fit checklist, guidance from Henry Ford Health and Cleveland Clinic, and toe length studies listed on PubMed. The toe length checker was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "Shopping for a longer second toe? What to look for on Amazon",
+  "items": [
+   {
+    "name": "Foot measuring device",
+    "why": "A sliding gauge measures heel to toe length without a wall and paper. Read it once for each toe.",
+    "q": "foot measuring device adults"
+   },
+   {
+    "name": "Carbon fiber insole plate",
+    "why": "Look for a thin, full-length plate that fits under the insole and limits how far the shoe bends.",
+    "q": "carbon fiber insole plate full length"
+   },
+   {
+    "name": "Metatarsal pads",
+    "why": "A soft dome sits just behind the ball of the foot and takes load off the sore spot.",
+    "q": "metatarsal pads ball of foot cushion"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/foot-anatomy.webp"
+}

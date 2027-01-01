@@ -1,0 +1,418 @@
+{
+ "slug": "how-to-fix-an-ingrown-toenail",
+ "type": "info",
+ "status": "scheduled",
+ "title": "How to Fix an Ingrown Toenail: Home Care or Podiatrist?",
+ "card_title": "How to Fix an Ingrown Toenail: Home Care or Podiatrist?",
+ "meta_description": "How to repair an ingrown toenail: a 6-question checker sorts home care from a podiatrist or urgent visit, with the 3 stages and what each treatment does.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "nailcheck",
+ "date_published": "2027-01-10T20:02:53+00:00",
+ "date_modified": "2027-01-10T20:02:53+00:00",
+ "answer": "<p><strong>You can fix a mild ingrown toenail at home with warm soaks, a loose dry bandage and roomy shoes, if there is no pus. See a podiatrist if it is no better within a few days.</strong> A nail that keeps coming back needs a podiatrist too. With diabetes, numb feet or poor circulation, skip home care and call your provider right away. The same goes for fever, red streaks or spreading redness. Never cut a notch or dig out the corner yourself.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>AAFP sorts ingrown toenails into mild, moderate and severe. Home-type care fits toes without pus or major redness.</li><li>The nail usually needs 2 to 12 weeks to grow past the skin edge (AAFP).</li><li>Call your provider if there is no improvement within a few days (Cleveland Clinic).</li><li>A podiatrist numbs the toe and removes the ingrown strip, and may treat the nail root.</li><li>In one trial of 117 people, 14% had the nail grow in again after surgery with phenol, against 41% without it.</li></ul>",
+ "tools": {
+  "nailcheck": {
+   "type": "checker",
+   "heading": "Home care or podiatrist? Check your ingrown toenail",
+   "lead": "Answer six short questions about the toe. You get one of three next steps, and any warning sign shows at once.",
+   "made_from": "the mild, moderate and severe stages in American Family Physician and the \"when to call\" lists of MedlinePlus, Cleveland Clinic, WebMD, APMA and Seattle Children's",
+   "top": 1,
+   "min": 6,
+   "questions": [
+    {
+     "id": "pain",
+     "q": "How much does the toe hurt?",
+     "options": [
+      {
+       "id": "press",
+       "label": "Only when I press it or wear shoes",
+       "points": {
+        "home": 2
+       }
+      },
+      {
+       "id": "worse",
+       "label": "It throbs, or it is getting worse",
+       "points": {
+        "podiatrist": 20
+       }
+      },
+      {
+       "id": "severe",
+       "label": "Severe: I can hardly walk or sleep",
+       "points": {
+        "now": 200
+       },
+       "stop": "severe"
+      }
+     ]
+    },
+    {
+     "id": "skin",
+     "q": "What does the skin beside the nail look like?",
+     "help": "On brown or black skin, redness can look darker or purple. Compare with the same toe on the other foot.",
+     "options": [
+      {
+       "id": "mild",
+       "label": "A little red and puffy next to the nail",
+       "points": {
+        "home": 2
+       }
+      },
+      {
+       "id": "mod",
+       "label": "Very swollen, sore or weeping",
+       "points": {
+        "podiatrist": 20
+       }
+      },
+      {
+       "id": "gran",
+       "label": "Extra red, moist tissue is growing over the nail",
+       "points": {
+        "podiatrist": 20
+       }
+      },
+      {
+       "id": "spread",
+       "label": "Redness covers the whole toe or is spreading",
+       "points": {
+        "now": 200
+       },
+       "stop": "spread"
+      }
+     ]
+    },
+    {
+     "id": "pus",
+     "q": "Is there any fluid?",
+     "options": [
+      {
+       "id": "none",
+       "label": "No fluid",
+       "points": {
+        "home": 1
+       }
+      },
+      {
+       "id": "clear",
+       "label": "A little clear or bloody fluid",
+       "points": {
+        "podiatrist": 20
+       }
+      },
+      {
+       "id": "pus",
+       "label": "Yellow or green pus, or a bad smell",
+       "points": {
+        "podiatrist": 20
+       },
+       "stop": "pus"
+      }
+     ]
+    },
+    {
+     "id": "time",
+     "q": "How is home care going?",
+     "options": [
+      {
+       "id": "new",
+       "label": "It just started and I have not tried anything",
+       "points": {
+        "home": 1
+       }
+      },
+      {
+       "id": "better",
+       "label": "I have tried a few days and it is better",
+       "points": {
+        "home": 2
+       }
+      },
+      {
+       "id": "same",
+       "label": "I have tried a few days and it is no better",
+       "points": {
+        "podiatrist": 20
+       }
+      }
+     ]
+    },
+    {
+     "id": "back",
+     "q": "Has this nail grown in before?",
+     "options": [
+      {
+       "id": "first",
+       "label": "No, this is the first time",
+       "points": {
+        "home": 1
+       }
+      },
+      {
+       "id": "once",
+       "label": "Once, and it healed",
+       "points": {
+        "home": 1
+       }
+      },
+      {
+       "id": "often",
+       "label": "Yes, it keeps coming back",
+       "points": {
+        "podiatrist": 20
+       }
+      }
+     ]
+    },
+    {
+     "id": "health",
+     "q": "Does any of these apply to you?",
+     "multi": true,
+     "options": [
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {
+        "home": 1
+       }
+      },
+      {
+       "id": "dm",
+       "label": "Diabetes",
+       "points": {
+        "now": 200
+       },
+       "stop": "risk"
+      },
+      {
+       "id": "circ",
+       "label": "Poor circulation in the feet",
+       "points": {
+        "now": 200
+       },
+       "stop": "risk"
+      },
+      {
+       "id": "numb",
+       "label": "Numb feet or nerve damage",
+       "points": {
+        "now": 200
+       },
+       "stop": "risk"
+      },
+      {
+       "id": "fever",
+       "label": "Fever, chills or red streaks",
+       "points": {
+        "now": 200
+       },
+       "stop": "fever"
+      },
+      {
+       "id": "child",
+       "label": "It is a child's toe, or I am pregnant",
+       "points": {},
+       "stop": "child"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "home",
+     "title": "This sounds like a mild nail: try home care for a few days",
+     "level": "ok",
+     "html": "<p>Your answers match the mild stage in the AAFP review: some redness and swelling, and pain with pressure.</p><ul><li>Soak the toe in warm water for 15 to 20 minutes, two to three times a day (Cleveland Clinic). Our {{link:ingrown-toenail-epsom-salt-soak|ingrown toenail soak planner}} gives you the dates.</li><li>Dry it fully, then use petroleum jelly and a loose bandage.</li><li>Wear sandals or wide shoes. Do not cut or dig at the corner.</li><li>No better within a few days? Call your provider (Cleveland Clinic).</li></ul>"
+    },
+    {
+     "id": "podiatrist",
+     "title": "Book a podiatrist or your regular clinic",
+     "level": "caution",
+     "html": "<p>At least one answer points past home care: drainage, extra tissue, growing pain, no progress or a nail that keeps coming back.</p><ul><li>A podiatrist can lift the edge or remove the ingrown strip after numbing the toe.</li><li>Call this week. If you see pus, call today.</li><li>Until the visit, keep the toe clean, dry and loosely covered, and wear open or wide shoes.</li></ul>"
+    },
+    {
+     "id": "now",
+     "title": "Skip home care and contact a clinician today",
+     "level": "stop",
+     "html": "<p>One or more answers are warning signs, so they outweigh everything else here.</p><ul><li>Fever, red streaks or fast-spreading redness: go to urgent care or an emergency department if your clinic cannot see you today.</li><li>Diabetes, numb feet or poor circulation: call your provider right away, even if the toe looks mild (MedlinePlus).</li><li>Do not soak, lift or cut the nail first.</li></ul>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "fever",
+     "title": "Fever, chills or red streaks need care today",
+     "html": "<p>WebMD says to see your provider right away if you have a fever and red, streaky skin near the toe. Urgent care or an emergency department can see you if your clinic is closed.</p>"
+    },
+    {
+     "id": "spread",
+     "title": "Spreading redness can mean a skin infection",
+     "html": "<p>AAFP reserves antibiotics for cellulitis, a spreading skin infection. Only an exam can tell. Get the toe seen today.</p>"
+    },
+    {
+     "id": "severe",
+     "title": "Severe pain is not a home care sign",
+     "html": "<p>MedlinePlus lists severe pain, redness, swelling or fever as reasons to contact your provider.</p>"
+    },
+    {
+     "id": "pus",
+     "title": "Pus means a clinic visit, and soon",
+     "html": "<p>APMA says to see a podiatrist immediately if there is any drainage or excessive redness. Seattle Children's says a pus pocket needs a call within 24 hours, because it has to be drained. Do not squeeze it.</p>"
+    },
+    {
+     "id": "risk",
+     "title": "Do not treat this nail at home",
+     "html": "<p>With diabetes, nerve problems or poor blood flow in the foot, MedlinePlus says to contact your provider right away and not to try home treatment.</p>"
+    },
+    {
+     "id": "child",
+     "level": "caution",
+     "title": "Ask first",
+     "html": "<p>Call the pediatrician about a child's toe. If you are pregnant, tell the clinic: AAFP says phenol, a chemical used on the nail root, is not for use in pregnancy.</p>"
+    }
+   ],
+   "note": "<p>How it decides: any warning sign beats all other answers, and any \"see a podiatrist\" answer beats all home care answers. That order is our own safety rule. It is not a diagnosis, and it cannot rule out infection.</p>"
+  }
+ },
+ "body": "<h2>How do you fix an ingrown toenail at home?</h2>\n<p>You fix a mild ingrown toenail at home by calming the skin and giving the nail room to grow out, not by cutting it. Use these steps only if the toe has no pus or spreading redness and you do not have diabetes, numb feet or poor circulation. If you do, call your provider instead (MedlinePlus).</p>\n<ol>\n<li><strong>Soak.</strong> Use warm water with Epsom salt or mild soap for 15 to 20 minutes, two to three times a day (Cleveland Clinic).</li>\n<li><strong>Massage.</strong> Gently push the skin away from the nail edge (Harvard Health).</li>\n<li><strong>Dry it fully,</strong> then keep the foot dry until the next soak.</li>\n<li><strong>Cover it.</strong> Petroleum jelly and a loose bandage are enough. Cleveland Clinic says the jelly is less likely to irritate skin than antibiotic ointment.</li>\n<li><strong>Change your shoes.</strong> Sandals or a wide, roomy toe area take the pressure off.</li>\n<li><strong>Ease the pain.</strong> Cleveland Clinic lists ibuprofen or acetaminophen if needed. Follow the label.</li>\n<li><strong>Check the date.</strong> Write down the day you started. No improvement within a few days means a call.</li>\n</ol>\n<p>Ask a clinician before you put cotton or floss under the nail. MedlinePlus suggests it, while the surgeons' group behind Foot Health Facts advises against it. See what each label says about {{link:ingrown-toenail-antibiotic-cream|antibiotic cream for an ingrown toenail}} before you buy one.</p>\n{{shop}}\n\n<h2>What stage is your ingrown toenail?</h2>\n<p>An ingrown toenail is mild, moderate or severe, and the stage decides who should treat it. The signs below come from the 2009 AAFP review. The treatment column follows its 2019 update.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">Signs</th><th scope=\"col\">Usual treatment</th><th scope=\"col\">Your next step</th></tr></thead><tbody><tr><td>Stage 1, mild</td><td>Swollen, red nail fold. Pain with pressure.</td><td>Nonsurgical care</td><td>Home care, then check after a few days</td></tr><tr><td>Stage 2, moderate</td><td>More swelling, fluid that may hold pus, infection, an open sore on the fold</td><td>Nonsurgical or surgical, decided at the visit</td><td>Book a podiatrist. Call today if you see pus.</td></tr><tr><td>Stage 3, severe</td><td>Long-lasting inflammation, extra moist red tissue, a thick overgrown nail fold</td><td>Surgical approach preferred</td><td>See a podiatrist. Do not count on home care.</td></tr></tbody></table></div>\n<p>DermNet uses the same three steps and adds that a more severe infection with fever may follow stage 3. The stages do not count your health. Diabetes, nerve damage or poor circulation moves any stage to \"call now.\"</p>\n\n<h2>Will an ingrown toenail go away on its own?</h2>\n<p>Sometimes a mild one settles once the nail grows out, but you should not count on it. AAFP says ingrown toenails usually persist or get worse if nothing is done. It also notes that few studies have followed untreated nails.</p>\n<p>The better news: Cleveland Clinic says the condition usually heals without surgery, and that waiting a few days instead of digging can ease the nail pressure. With home-type care, the nail typically needs 2 to 12 weeks to grow past the edge of the skin (AAFP).</p>\n<p>If the same corner keeps growing in, look at how you trim. Our tap diagram shows {{link:how-to-cut-toenails|how to cut toenails}} so they do not grow in.</p>\n\n<h2>What does a podiatrist do for an ingrown toenail?</h2>\n<p>A podiatrist checks the stage, then either lifts the nail edge or removes the ingrown strip under local anesthetic. This is often done in the office, and you go home the same day.</p>\n<ul>\n<li><strong>Lifting the edge.</strong> The clinician may slide sterile cotton or a small tube between nail and skin, or tape the skin fold away (Merck Manual, AAFP).</li>\n<li><strong>Partial nail removal.</strong> After a numbing shot, a narrow strip of nail on the sore side comes out. This is the most common procedure for the problem (AAFP).</li>\n<li><strong>Treating the nail root.</strong> If the nail keeps growing in, the root under that strip can be treated so it does not grow back. Phenol is the usual chemical.</li>\n<li><strong>Full nail removal.</strong> This is rarely needed (Merck Manual).</li>\n</ul>\n<p>Does treating the root help? In the one trial that compared the same surgery with and without phenol, the nail grew in again in 14% of people with phenol and 41% without it. The trial had 117 people and was part of a 2012 Cochrane review.</p>\n<p>Antibiotics are not routine. AAFP advises against oral antibiotics unless there is cellulitis, a spreading skin infection. Once the strip is out, the local infection usually clears. Most people are back to normal activities within a day or two (Harvard Health). For a dated plan, see {{link:ingrown-toenail-removal-healing-time|ingrown toenail removal healing time}}.</p>\n\n<h2>Should you go to urgent care for an ingrown toenail?</h2>\n<p>Go to urgent care if the toe looks infected and your own clinic or podiatrist cannot see you today. A sore but mild nail can wait for a normal appointment.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">Where to go</th><th scope=\"col\">How soon</th></tr></thead><tbody><tr><td>Fever with red streaks or spreading redness</td><td>Your clinic, urgent care or an emergency department</td><td>Right away (WebMD, Seattle Children's)</td></tr><tr><td>Diabetes, nerve damage or poor circulation</td><td>Your provider or podiatrist</td><td>Right away, at any stage (MedlinePlus)</td></tr><tr><td>Pus or drainage</td><td>Podiatrist or clinic; urgent care if closed</td><td>Immediately (APMA); within 24 hours for a child's pus pocket (Seattle Children's)</td></tr><tr><td>Pain that is no better after a few days of care</td><td>Your provider</td><td>Call (Cleveland Clinic)</td></tr><tr><td>A nail that keeps growing in</td><td>Podiatrist</td><td>Next open appointment</td></tr></tbody></table></div>\n<p>Urgent care can examine the toe and start treatment for an infection. Call ahead and ask whether they remove part of a nail. If not, you will still need a podiatrist.</p>\n\n<h2>What should you never do to an ingrown toenail?</h2>\n<p>Never cut, dig or pull out the ingrown part yourself. MedlinePlus says it only makes the problem worse.</p>\n<ul>\n<li><strong>Do not cut a V or notch</strong> in the middle of the nail. Foot Health Facts says it does not stop the nail from curving down.</li>\n<li><strong>Do not keep trimming the edges.</strong> It does not change how the nail grows and can make things worse.</li>\n<li><strong>Do not use peroxide or rubbing alcohol.</strong> Cleveland Clinic says they irritate the skin, and peroxide can slow healing.</li>\n<li><strong>Do not rely on pain gels.</strong> They may mask the pain without fixing the cause (Foot Health Facts).</li>\n</ul>\n<p>Not sure the nail is the problem? Other causes are listed in our guide to {{link:toe-pain|toe pain}}. A thick, discolored nail may need a {{link:podiatrist-for-toenail-fungus|podiatrist for toenail fungus}} instead.</p>\n\n<h2>How did we build this checker?</h2>\n<p>Our team matched each answer to a published sign. The skin and fluid questions follow the AAFP stages. The time, pain and health questions follow the \"when to call\" lists of MedlinePlus, Cleveland Clinic, WebMD, APMA and Seattle Children's.</p>\n<p>The order is ours: a warning sign always wins, then any sign that calls for a podiatrist, then home care. The checker leans toward a visit on purpose. It cannot see the toe, tell redness from infection or replace an exam.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/how-to-fix-an-ingrown-toenail-diagram.webp",
+   "alt": "Table of ingrown toenail stages. Stage 1, mild: redness, swelling and pain with pressure, no pus, home-type care. Stage 2, moderate: more swelling, drainage, infection and an open sore on the fold, clinic visit. Stage 3, severe: long-lasting inflammation, extra red tissue and a thick skin fold, procedure preferred. Any stage needs care now with fever, red streaks, spreading redness, diabetes, numb feet or poor circulation.",
+   "caption": "Figure 1: The three stages of an ingrown toenail and who usually treats each one. Sources: American Family Physician 2009 and 2019, DermNet, MedlinePlus.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/how-to-fix-an-ingrown-toenail-infographic.webp",
+   "alt": "Infographic: how to fix an ingrown toenail. Home care for a mild toe: soak 15 to 20 minutes two to three times a day, dry and cover, roomy shoes, leave the nail alone for the 2 to 12 weeks it needs. When to call: right away for fever with red streaks, diabetes, numb feet or poor circulation; within 24 hours for a child's pus pocket; after a few days without progress. The nail grew in again in 41% after surgery without phenol and 14% with phenol. Do not cut a V in the nail.",
+   "caption": "Infographic: how to fix an ingrown toenail, from home care to the podiatrist. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3418
+  }
+ },
+ "rail": [],
+ "related": [
+  "ingrown-toenail-epsom-salt-soak",
+  "how-to-cut-toenails",
+  "ingrown-toenail-removal-healing-time",
+  "toe-pain"
+ ],
+ "faqs": [
+  {
+   "q": "How do you get rid of an ingrown toenail at home fast?",
+   "a": "There is no fast fix that is also safe. With diabetes, numb feet, poor circulation or pus, skip home care and call your provider. For a mild toe, warm soaks, a loose bandage and open shoes can ease the soreness within days, but the nail typically needs 2 to 12 weeks to grow past the skin edge (AAFP). Digging the corner out can cause infection."
+  },
+  {
+   "q": "Can a podiatrist remove an ingrown toenail the same day?",
+   "a": "Often, yes. Partial nail removal is an office procedure done after a numbing injection. Ask when you book whether the clinic does it at the first visit."
+  },
+  {
+   "q": "Does it hurt when a podiatrist fixes an ingrown toenail?",
+   "a": "The toe is numbed with an injection first. Foot Health Facts says most people have very little pain afterward. MedlinePlus says to expect some pain when the numbing wears off, and to take the pain reliever your provider recommends."
+  },
+  {
+   "q": "Can urgent care fix an ingrown toenail?",
+   "a": "Urgent care can check the toe and treat an infection. Not every site removes part of a nail, so call first. Fever, red streaks or spreading redness should not wait for a podiatrist appointment."
+  },
+  {
+   "q": "Should I let an ingrown toenail grow out?",
+   "a": "Yes, if it is mild and you do not have diabetes, numb feet or poor circulation. The NHS says not to cut it and to leave it to grow out. Keep it dry, wear roomy shoes and call your provider if it is no better within a few days."
+  },
+  {
+   "q": "What happens if you leave an ingrown toenail untreated?",
+   "a": "It usually persists or gets worse (AAFP). Bacteria can enter through the broken skin. In rare, long-running cases the infection can spread through the toe and into the bone (Cleveland Clinic)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Family Physician: Management of the Ingrown Toenail (2009)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2009/0215/p303.html"
+  },
+  {
+   "title": "American Family Physician: Ingrown Toenail Management (2019)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2019/0801/p158.html"
+  },
+  {
+   "title": "Cochrane Database of Systematic Reviews: Interventions for ingrowing toenails (2012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22513901/"
+  },
+  {
+   "title": "Cleveland Clinic: Ingrown Toenails",
+   "url": "https://my.clevelandclinic.org/health/diseases/17664-ingrown-toenails"
+  },
+  {
+   "title": "Cleveland Clinic: What Can I Do at Home for an Ingrown Toenail?",
+   "url": "https://health.clevelandclinic.org/how-to-get-rid-of-ingrown-toenails"
+  },
+  {
+   "title": "MedlinePlus: Ingrown toenail",
+   "url": "https://medlineplus.gov/ency/article/001237.htm"
+  },
+  {
+   "title": "MedlinePlus: Ingrown toenail removal, discharge",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000946.htm"
+  },
+  {
+   "title": "Harvard Health: Foot health, what to do about an ingrown toenail",
+   "url": "https://www.harvardhealth.org/newsletter_article/Foot-health-What-to-do-about-an-ingrown-toenail"
+  },
+  {
+   "title": "NHS: Ingrown toenail",
+   "url": "https://www.nhs.uk/conditions/ingrown-toenail/"
+  },
+  {
+   "title": "DermNet: Ingrown toenail",
+   "url": "https://dermnetnz.org/topics/ingrown-toenail"
+  },
+  {
+   "title": "Merck Manual Consumer Version: Ingrown Toenail",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/nail-disorders/ingrown-toenail"
+  },
+  {
+   "title": "Foot Health Facts (ACFAS): Ingrown Toenail",
+   "url": "https://www.foothealthfacts.org/conditions/ingrown-toenail"
+  },
+  {
+   "title": "American Podiatric Medical Association: Ingrown Toenails",
+   "url": "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/ingrown-toenails/"
+  },
+  {
+   "title": "Seattle Children's: Toenail, Ingrown",
+   "url": "https://www.seattlechildrens.org/conditions/a-z/toenail---ingrown/"
+  },
+  {
+   "title": "WebMD: How to Use Epsom Salts on an Ingrown Toenail",
+   "url": "https://www.webmd.com/skin-problems-and-treatments/how-to-use-epsom-salt-ingrown-toenail"
+  }
+ ],
+ "about": "This page summarizes published guidance from the American Academy of Family Physicians, Cochrane, Cleveland Clinic, MedlinePlus, the NHS, DermNet, the Merck Manual, ACFAS, APMA and Seattle Children's. Our team built the checker from those sources, and its order of results is our own safety rule. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Soft toe protector sleeves",
+    "why": "Cleveland Clinic describes sleeves that cushion a sore toe from the shoe. Pick one that does not squeeze.",
+    "q": "soft gel toe protector sleeve big toe"
+   },
+   {
+    "name": "Wide toe box sandals",
+    "why": "An open, wide front keeps pressure off the nail while it grows out.",
+    "q": "wide toe box sandals"
+   },
+   {
+    "name": "Petroleum jelly",
+    "why": "A plain ointment for the dried toe, under a loose bandage.",
+    "q": "white petrolatum jelly"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

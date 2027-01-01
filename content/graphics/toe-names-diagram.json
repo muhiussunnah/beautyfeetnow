@@ -1,0 +1,69 @@
+{
+ "slug": "toe-names",
+ "kicker": "Toe mix-ups",
+ "title": "We are bad at telling our middle toes apart",
+ "subtitle": "Percent named correctly when a toe or finger was touched with the eyes closed",
+ "source": "Cicmil et al., Perception (2016), 19 healthy adults; figures from the Oxford University release on ScienceDaily",
+ "axis": " ",
+ "max": 100,
+ "step": 20,
+ "series": [
+  {
+   "name": "Correct",
+   "color": "#00866A"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Fingers",
+   "sub": "Eyes closed",
+   "values": [
+    99
+   ],
+   "texts": [
+    "99%"
+   ]
+  },
+  {
+   "label": "Big and little toes",
+   "sub": "First and fifth",
+   "values": [
+    94
+   ],
+   "texts": [
+    "94%"
+   ]
+  },
+  {
+   "label": "Fourth toe",
+   "sub": "",
+   "values": [
+    79
+   ],
+   "texts": [
+    "79%"
+   ]
+  },
+  {
+   "label": "Third toe",
+   "sub": "Often called the fourth",
+   "values": [
+    60
+   ],
+   "texts": [
+    "60%"
+   ]
+  },
+  {
+   "label": "Second toe",
+   "sub": "Often called the third",
+   "values": [
+    57
+   ],
+   "texts": [
+    "57%"
+   ]
+  }
+ ],
+ "tag": "Published study"
+}

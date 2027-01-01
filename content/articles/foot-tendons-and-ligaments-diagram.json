@@ -1,0 +1,534 @@
+{
+ "slug": "foot-tendons-and-ligaments-diagram",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Foot Tendons and Ligaments Diagram: Tap to See What Each One Does",
+ "card_title": "Foot Tendons and Ligaments Diagram: Tap to See What Each One Does",
+ "meta_description": "Foot anatomy, tendon by tendon: a diagram you can tap to see where 20 foot tendons and ligaments run, what each one does and which problem it causes.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-anatomy",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "tendonmap",
+ "date_published": "2027-01-21T15:17:27+00:00",
+ "date_modified": "2027-01-21T15:17:27+00:00",
+ "answer": "<p><strong>Foot tendons join leg muscles to the foot bones and move the foot. Foot ligaments join bone to bone and keep the arch and joints steady.</strong> Tap one of 20 structures on the diagram to see where it runs, what it does and which problem is linked to it. The diagram shows names and places. It cannot tell you what is injured. See a doctor if you felt a pop or cannot put weight on the foot.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Ten long tendons cross the ankle and move the foot and toes.</li><li>The Achilles is the thickest and strongest tendon in the body.</li><li>The plantar fascia does the most to hold up the arch.</li><li>Tendon pain often builds slowly. A sprain usually starts with one twist.</li><li>A pop, or a movement you can no longer make, needs a medical check.</li></ul>",
+ "tools": {
+  "tendonmap": {
+   "type": "hotmap",
+   "heading": "Tap a tendon or ligament",
+   "lead": "Tap a number to see where it runs, what it does and what can go wrong there. Use the buttons to highlight the tendons or the ligaments. Then press Quiz me.",
+   "quiz": true,
+   "views": [
+    {
+     "view": "top",
+     "caption": "Top of the right foot"
+    },
+    {
+     "view": "sole",
+     "caption": "Sole of the right foot"
+    },
+    {
+     "view": "inner",
+     "caption": "Inner side of the left foot"
+    },
+    {
+     "view": "outer",
+     "caption": "Outer side of the right foot"
+    }
+   ],
+   "chips_label": "Highlight",
+   "chips": [
+    {
+     "tag": "tendon",
+     "label": "Tendons"
+    },
+    {
+     "tag": "ligament",
+     "label": "Ligaments and bands"
+    }
+   ],
+   "points": [
+    {
+     "id": "ta",
+     "view": "top",
+     "x": 95,
+     "y": 292,
+     "rx": 8,
+     "ry": 42,
+     "rot": -14,
+     "label": "Tibialis anterior",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> from the shin, across the front of the ankle, to the inner midfoot.</p><p><strong>What it does:</strong> pulls the foot up and turns the sole inward. TeachMeAnatomy calls it the strongest muscle for lifting the foot.</p><p><strong>Common problem:</strong> soreness on top of the foot. Tight shoes can irritate the tendons here. See {{link:top-of-foot-pain|causes of top of foot pain}}.</p>"
+    },
+    {
+     "id": "ehl",
+     "view": "top",
+     "x": 88,
+     "y": 162,
+     "rx": 7,
+     "ry": 88,
+     "rot": -5,
+     "label": "Extensor hallucis longus",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> over the top of the foot to the last bone of the big toe.</p><p><strong>What it does:</strong> lifts the big toe and helps pull the foot up.</p><p><strong>Common problem:</strong> irritation along the tendon, a form of extensor tendonitis.</p>"
+    },
+    {
+     "id": "edl",
+     "view": "top",
+     "x": 132,
+     "y": 176,
+     "rx": 18,
+     "ry": 86,
+     "rot": 9,
+     "label": "Extensor digitorum longus",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> over the top of the foot, where it splits into four tendons, one for each smaller toe.</p><p><strong>What it does:</strong> lifts the four smaller toes and helps pull the foot up.</p><p><strong>Common problem:</strong> {{link:extensor-tendonitis-foot|extensor tendonitis}}, pain along the top of the foot.</p>"
+    },
+    {
+     "id": "ft",
+     "view": "top",
+     "x": 158,
+     "y": 272,
+     "rx": 7,
+     "ry": 34,
+     "rot": 14,
+     "label": "Fibularis tertius",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> down the outer front of the ankle to the fifth metatarsal.</p><p><strong>What it does:</strong> pulls the foot up and turns the sole outward.</p><p><strong>Common problem:</strong> none of note. Some people do not have this muscle at all.</p>"
+    },
+    {
+     "id": "lis",
+     "view": "top",
+     "x": 106,
+     "y": 238,
+     "r": 9,
+     "label": "Lisfranc ligament",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> deep between the inner midfoot bone (medial cuneiform) and the second metatarsal.</p><p><strong>What it does:</strong> ties the midfoot to the forefoot.</p><p><strong>Common problem:</strong> a Lisfranc injury. Pain on top of the foot after a twist or fall needs a check-up. Compare {{link:broken-foot|signs of a broken foot}}.</p>"
+    },
+    {
+     "id": "pf",
+     "view": "sole",
+     "x": 118,
+     "y": 255,
+     "rx": 22,
+     "ry": 100,
+     "rot": -2,
+     "label": "Plantar fascia",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> along the sole from the heel to the ball of the foot and the toes.</p><p><strong>What it does:</strong> holds up the arch. It is a thick band, similar to a ligament.</p><p><strong>Common problem:</strong> {{link:plantar-fasciitis-symptoms|plantar fasciitis}}, the most common cause of heel pain.</p>"
+    },
+    {
+     "id": "lpl",
+     "view": "sole",
+     "x": 92,
+     "y": 300,
+     "rx": 9,
+     "ry": 46,
+     "rot": -14,
+     "label": "Long and short plantar ligaments",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> deep in the sole, from the heel bone to the cuboid. The long one continues to the middle metatarsals.</p><p><strong>What it does:</strong> support the arches from below.</p><p><strong>Common problem:</strong> they can stretch as the arch drops. See {{link:fallen-arches|fallen arches}}.</p>"
+    },
+    {
+     "id": "fhl",
+     "view": "sole",
+     "x": 152,
+     "y": 196,
+     "rx": 7,
+     "ry": 112,
+     "rot": 6,
+     "label": "Flexor hallucis longus",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> behind the inner ankle, under the foot, to the last bone of the big toe.</p><p><strong>What it does:</strong> bends the big toe down and helps point the foot.</p><p><strong>Common problem:</strong> irritation near the inner ankle or the arch, long linked with ballet dancers.</p>"
+    },
+    {
+     "id": "fdl",
+     "view": "sole",
+     "x": 95,
+     "y": 98,
+     "rx": 40,
+     "ry": 13,
+     "rot": -38,
+     "label": "Flexor digitorum longus",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> behind the inner ankle and under the foot to the four smaller toes.</p><p><strong>What it does:</strong> bends the four smaller toes down and helps hold the arch.</p><p><strong>Common problem:</strong> toe muscles and tendons tighten in {{link:hammer-toe|a hammer toe}}.</p>"
+    },
+    {
+     "id": "pp",
+     "view": "sole",
+     "x": 128,
+     "y": 142,
+     "rx": 10,
+     "ry": 9,
+     "label": "Plantar plates",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> under the base joint of each toe. The second toe is marked here.</p><p><strong>What it does:</strong> steady the base joint, so the toe does not lift or drift sideways.</p><p><strong>Common problem:</strong> {{link:plantar-plate-tear|a plantar plate tear}}, most often at the second toe.</p>"
+    },
+    {
+     "id": "tt",
+     "view": "sole",
+     "x": 160,
+     "y": 142,
+     "rx": 14,
+     "ry": 13,
+     "label": "Ligaments of the big toe joint",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> around and under the base joint of the big toe.</p><p><strong>What it does:</strong> keep the joint stable when you push off.</p><p><strong>Common problem:</strong> {{link:turf-toe|turf toe}}, a sprain from bending the toe up too far.</p>"
+    },
+    {
+     "id": "dtm",
+     "view": "sole",
+     "x": 92,
+     "y": 165,
+     "rx": 34,
+     "ry": 7,
+     "rot": -24,
+     "label": "Deep transverse metatarsal ligaments",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> four flat bands across the ball of the foot, linking the heads of the metatarsals.</p><p><strong>What it does:</strong> link the joints at the ball of the foot and support the arch that runs across it.</p><p><strong>Common problem:</strong> none of their own in most guides. The nerve in {{link:mortons-neuroma|Morton’s neuroma}} swells in this area.</p>"
+    },
+    {
+     "id": "ach",
+     "view": "inner",
+     "x": 117,
+     "y": 70,
+     "rx": 9,
+     "ry": 46,
+     "rot": -3,
+     "label": "Achilles tendon",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> down the back of the leg from the calf muscles to the heel bone.</p><p><strong>What it does:</strong> points the foot down and lifts the heel so you can push off.</p><p><strong>Common problem:</strong> {{link:achilles-tendonitis|Achilles tendonitis}}, pain at the back of the heel.</p>"
+    },
+    {
+     "id": "del",
+     "view": "inner",
+     "x": 150,
+     "y": 154,
+     "rx": 20,
+     "ry": 11,
+     "label": "Deltoid (medial) ligament",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> from the inner ankle bone, fanning out to the talus, heel bone and navicular.</p><p><strong>What it does:</strong> stops the foot from rolling outward too far.</p><p><strong>Common problem:</strong> a sprain of the inner ankle. Our map of the {{link:ankle-ligaments|ankle ligaments}} shows its parts.</p>"
+    },
+    {
+     "id": "tp",
+     "view": "inner",
+     "x": 196,
+     "y": 170,
+     "rx": 24,
+     "ry": 7,
+     "rot": 24,
+     "label": "Tibialis posterior",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> behind the inner ankle bone to the bones of the arch.</p><p><strong>What it does:</strong> holds up the arch, turns the sole inward and helps point the foot.</p><p><strong>Common problem:</strong> {{link:can-over-the-counter-insoles-cure-posterior-tibial-tendon-dysfunction|posterior tibial tendon dysfunction}}, a leading cause of a falling arch in adults.</p>"
+    },
+    {
+     "id": "fr",
+     "view": "inner",
+     "x": 112,
+     "y": 174,
+     "rx": 28,
+     "ry": 8,
+     "rot": -48,
+     "label": "Flexor retinaculum",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> a band from the inner ankle bone to the heel bone. It forms the roof of the tarsal tunnel.</p><p><strong>What it does:</strong> covers the tendons, blood vessels and tibial nerve that pass behind the ankle.</p><p><strong>Common problem:</strong> {{link:tarsal-tunnel-syndrome|tarsal tunnel syndrome}}, when the nerve is squeezed.</p>"
+    },
+    {
+     "id": "spr",
+     "view": "inner",
+     "x": 172,
+     "y": 200,
+     "rx": 26,
+     "ry": 7,
+     "rot": -4,
+     "label": "Spring ligament",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> from the heel bone to the navicular, under the arch.</p><p><strong>What it does:</strong> supports the arch and your body weight. Cleveland Clinic calls it the strongest ligament in the foot.</p><p><strong>Common problem:</strong> stretching as the arch drops.</p>"
+    },
+    {
+     "id": "fl",
+     "view": "outer",
+     "x": 122,
+     "y": 142,
+     "rx": 6,
+     "ry": 34,
+     "rot": -10,
+     "label": "Fibularis (peroneus) longus",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> behind the outer ankle bone, then under the foot to the inner midfoot.</p><p><strong>What it does:</strong> turns the sole outward, points the foot and supports the arches.</p><p><strong>Common problem:</strong> peroneal tendonitis, {{link:pain-on-outside-of-foot|pain on the outside of the foot}} or ankle.</p>"
+    },
+    {
+     "id": "lat",
+     "view": "outer",
+     "x": 163,
+     "y": 164,
+     "rx": 24,
+     "ry": 12,
+     "rot": 8,
+     "label": "Outer ankle ligaments",
+     "tags": [
+      "ligament"
+     ],
+     "html": "<p><strong>Where it runs:</strong> three bands from the outer ankle bone to the talus and heel bone.</p><p><strong>What it does:</strong> stop the foot from rolling inward too far.</p><p><strong>Common problem:</strong> a rolled ankle. Check {{link:ankle-sprain-grades|ankle sprain grades}}.</p>"
+    },
+    {
+     "id": "fb",
+     "view": "outer",
+     "x": 184,
+     "y": 202,
+     "rx": 36,
+     "ry": 6,
+     "rot": 33,
+     "label": "Fibularis (peroneus) brevis",
+     "tags": [
+      "tendon"
+     ],
+     "html": "<p><strong>Where it runs:</strong> behind the outer ankle bone to the base of the fifth metatarsal.</p><p><strong>What it does:</strong> turns the sole outward.</p><p><strong>Common problem:</strong> rolling the ankle can pull a small piece of bone off the fifth metatarsal (an avulsion fracture).</p>"
+    }
+   ],
+   "stops_label": "Does one of these fit you right now?",
+   "stops": [
+    {
+     "id": "injury",
+     "label": "I cannot put weight on it, or it looks out of shape",
+     "title": "Get this foot checked now",
+     "html": "<p>Do not work it out from a map. The NHS says to get urgent help if you cannot walk, if the foot has changed shape or points at an odd angle, if you heard a snap, grind or pop at the injury, or if the foot is hot and swollen or you feel feverish.</p>"
+    },
+    {
+     "id": "diabetes",
+     "label": "I have diabetes or numb feet and there is a sore",
+     "title": "Show any sore to your care team",
+     "html": "<p>Diabetes can damage the nerves and blood vessels of the feet, so an injury may not hurt and may heal slowly (MedlinePlus). Do not treat a sore, blister or hot spot by yourself. Call your doctor or podiatrist.</p>"
+    }
+   ],
+   "made_from": "TeachMeAnatomy, Kenhub, OpenStax, QUT Podiatry Anatomy and Cleveland Clinic",
+   "note": "<p>The colored shapes show the area, not the exact edge of each tendon or ligament. Many of them lie in layers on top of each other. Fibularis and peroneus are two names for the same muscles.</p>"
+  }
+ },
+ "body": "<h2>What are the main tendons of the foot?</h2>\n<p>The main tendons of the foot are ten long tendons that come down from the lower leg and attach to the foot bones. Cleveland Clinic describes tendons as strong bands that connect muscles to bones.</p>\n{{figure:labeled}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Tendon</th><th scope=\"col\">Where it attaches</th><th scope=\"col\">What it does</th></tr></thead><tbody><tr><td>Achilles</td><td>Heel bone</td><td>Points the foot, lifts the heel</td></tr><tr><td>Tibialis anterior</td><td>Inner midfoot and first metatarsal</td><td>Foot up, sole in</td></tr><tr><td>Extensor hallucis longus</td><td>Tip bone of the big toe, top side</td><td>Big toe up, foot up</td></tr><tr><td>Extensor digitorum longus</td><td>Four smaller toes, top side</td><td>Small toes up, foot up</td></tr><tr><td>Fibularis tertius</td><td>Fifth metatarsal</td><td>Foot up, sole out</td></tr><tr><td>Tibialis posterior</td><td>Underside of the inner midfoot</td><td>Sole in, foot down, holds the arch</td></tr><tr><td>Flexor hallucis longus</td><td>Big toe, underside</td><td>Big toe down</td></tr><tr><td>Flexor digitorum longus</td><td>Four smaller toes, underside</td><td>Small toes down</td></tr><tr><td>Fibularis longus</td><td>Inner midfoot, after crossing the sole</td><td>Sole out, foot down</td></tr><tr><td>Fibularis brevis</td><td>Base of the fifth metatarsal</td><td>Sole out</td></tr></tbody></table></div>\n<p>The attachments and actions come from TeachMeAnatomy. The muscles themselves sit in the lower leg, not in the foot. Cleveland Clinic lists tight leg muscles among the risks for foot tendonitis.</p>\n\n<h2>Which tendon controls which foot movement?</h2>\n<p>Tendons at the front lift the foot, tendons at the back point it, tendons on the inner side turn the sole in, and tendons on the outer side turn it out.</p>\n{{figure:diagram}}\n<p>Try it while you sit. Each movement uses at least two of these tendons. If you suddenly cannot move the foot in one direction, get it checked. Cleveland Clinic lists that as a warning sign of a tendon rupture.</p>\n\n<h2>What are the main ligaments of the foot?</h2>\n<p>The main ligaments of the foot are the plantar fascia, the spring ligament, the plantar ligaments, the Lisfranc ligament, the plantar plates and the ligaments on each side of the ankle. Ligaments join bone to bone.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Ligament or band</th><th scope=\"col\">Connects</th><th scope=\"col\">Main job</th></tr></thead><tbody><tr><td>Plantar fascia</td><td>Heel to ball of the foot and toes</td><td>Holds up the arch</td></tr><tr><td>Spring ligament</td><td>Heel bone to navicular</td><td>Supports the arch</td></tr><tr><td>Long and short plantar ligaments</td><td>Heel bone to cuboid (the long one reaches the metatarsals)</td><td>Support the arch</td></tr><tr><td>Lisfranc ligament</td><td>Medial cuneiform to second metatarsal</td><td>Locks the midfoot</td></tr><tr><td>Plantar plates</td><td>Under each toe’s base joint</td><td>Keep the toes from lifting or drifting</td></tr><tr><td>Outer and inner ankle ligaments</td><td>Ankle bones to talus and heel bone</td><td>Stop the ankle from rolling</td></tr></tbody></table></div>\n<p>The connections come from Kenhub and TeachMeAnatomy. The plantar fascia is not a true ligament. Cleveland Clinic calls it a strong, fibrous attachment similar to a ligament. We group it here because it does the same kind of work. For each band around the ankle, see {{link:ankle-ligaments|the ankle ligaments map}}.</p>\n\n<h2>What is the difference between a tendon and a ligament?</h2>\n<p>A tendon joins a muscle to a bone and moves the foot, while a ligament joins two bones and keeps the joint steady. They also get hurt in different ways.</p>\n<ul>\n<li><strong>Tendon trouble</strong> often builds slowly from overuse. Cleveland Clinic lists pain along the tendon, stiffness after rest, and swelling or warmth.</li>\n<li><strong>Ligament trouble</strong> often starts with one twist or fall. That is a sprain.</li>\n</ul>\n\n<h2>Which structures hold up the arch of the foot?</h2>\n<p>The plantar fascia does the most to hold up the arch, followed by the plantar ligaments and the spring ligament. That order comes from a 1993 lab study that loaded 12 donated feet and cut the structures one by one (Huang, 1993). Without the plantar fascia, the arch was 25% less stiff.</p>\n<p>Tendons help too. The tibialis posterior matters most when things go wrong. Cleveland Clinic calls its breakdown the leading cause of an arch that collapses in adults. In a survey of women over 40 in England, 3.3% had this problem, and none of them had been diagnosed (Kohls-Gatzoulis, 2009). If your arch is changing shape, read about {{link:fallen-arches|fallen arches in adults}}.</p>\n\n<h2>How can you find the tendons on your own foot?</h2>\n<p>You can find several tendons by making one movement and looking for the cord that stands out. Anatomy courses teach these same checks (QUT Podiatry Anatomy, TeachMeAnatomy).</p>\n<ol>\n<li><strong>Tibialis anterior:</strong> pull your foot up and turn the sole inward. Look for the thick cord at the front of the ankle.</li>\n<li><strong>Extensor hallucis longus:</strong> keep the foot up and lift the big toe. A second cord appears just to the outer side of the first.</li>\n<li><strong>Extensor digitorum longus:</strong> lift the smaller toes. Feel for four thin cords on top of the foot.</li>\n<li><strong>Achilles:</strong> rise gently onto your toes. Feel the strong cord above the heel.</li>\n</ol>\n<p>Stop if a movement hurts. This shows you where things are. It does not show whether a tendon is healthy.</p>\n\n<h2>What problems affect foot tendons and ligaments?</h2>\n<p>The most common problems are tendonitis, plantar fasciitis and sprains. Cleveland Clinic says Achilles tendonitis is the most common type of foot tendonitis.</p>\n<ul>\n<li><strong>Back of the heel:</strong> {{link:achilles-tendonitis|Achilles tendonitis}}.</li>\n<li><strong>Top of the foot:</strong> {{link:extensor-tendonitis-foot|extensor tendonitis}}.</li>\n<li><strong>Under the heel:</strong> {{link:plantar-fasciitis-symptoms|plantar fasciitis}}.</li>\n<li><strong>Big toe joint:</strong> {{link:turf-toe|turf toe}}.</li>\n<li><strong>Ball of the foot, second toe:</strong> {{link:plantar-plate-tear|a plantar plate tear}}.</li>\n</ul>\n{{shop}}\n\n<h2>When should you see a doctor about a tendon or ligament?</h2>\n<p>See a doctor if you cannot put weight on the foot, cannot move it in one direction, or felt a snap or pop when it got hurt. Cleveland Clinic lists these as signs of a possible tendon rupture.</p>\n<ul>\n<li><strong>Get urgent help</strong> if the foot has changed shape, points at an odd angle or is hot and swollen, or if you feel feverish (NHS).</li>\n<li><strong>Do not wait</strong> after a pop at the back of the ankle. Cleveland Clinic says to see a provider as soon as you notice it, because the Achilles tendon may be torn.</li>\n<li><strong>Book a visit</strong> if home care has not helped after 2 weeks (NHS), or if the arch is getting flatter.</li>\n<li><strong>With diabetes, numb feet or poor circulation,</strong> call your care team first about any new swelling, warmth or sore.</li>\n</ul>\n<p><strong>How we built this map:</strong> we matched each structure to its attachments in anatomy references, then placed it on simple drawings of a foot. It leaves out the small muscles inside the foot and many minor ligaments. It names parts and does not diagnose pain.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/foot-tendons-and-ligaments-diagram-diagram.webp",
+   "alt": "Table of six foot movements with the medical word and the tendons that make them: foot up is dorsiflexion, foot down is plantar flexion, sole in is inversion, sole out is eversion, toes up is toe extension and toes down is toe flexion.",
+   "caption": "Figure 1: The six basic foot movements and the tendons that make them. Source: TeachMeAnatomy, compartments of the leg.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/foot-tendons-and-ligaments-diagram-infographic.webp",
+   "alt": "Infographic of foot tendons and ligaments. Tendons join muscle to bone and move the foot, ligaments join bone to bone and keep joints stable. In a study of 12 donor feet the plantar fascia gave the most arch support, then the plantar ligaments, then the spring ligament, and cutting the fascia left the arch 25% less stiff. The Achilles tendon is 6 to 10 inches long and can support about four times body weight.",
+   "caption": "Infographic: what holds up the foot, the Achilles in numbers, and which structure is often involved by pain spot. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3086
+  },
+  "labeled": {
+   "src": "/assets/images/diagrams/foot-tendons-and-ligaments-diagram-labeled.webp",
+   "alt": "Foot Tendons and Ligaments, Labeled, labeled drawing: Tibialis anterior, Extensor hallucis longus, Extensor digitorum longus, Fibularis tertius, Lisfranc ligament, Plantar fascia, Long and short plantar ligaments, Flexor hallucis longus, Flexor digitorum longus, Plantar plates, Ligaments of the big toe joint, Deep transverse metatarsal ligaments, Achilles tendon, Deltoid (medial) ligament, Tibialis posterior, Flexor retinaculum, Spring ligament, Fibularis (peroneus) longus, Outer ankle ligaments, Fibularis (peroneus) brevis.",
+   "caption": "Labeled drawing with 20 names, made by our team from the same data as the tap map above.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 1301
+  }
+ },
+ "rail": [],
+ "related": [
+  "parts-of-the-foot",
+  "ankle-ligaments",
+  "extensor-tendonitis-foot",
+  "achilles-tendonitis"
+ ],
+ "faqs": [
+  {
+   "q": "How many tendons and ligaments are in the foot?",
+   "a": "The Hospital for Special Surgery counts more than 100 muscles, tendons and ligaments in one foot. This map shows 10 long tendons and 10 ligaments or bands, the ones that guides to foot pain mention most."
+  },
+  {
+   "q": "What is the strongest tendon in the foot and ankle?",
+   "a": "The Achilles tendon. Cleveland Clinic calls it the thickest and strongest tendon in the body and says it can support forces of around four times your body weight."
+  },
+  {
+   "q": "What is the tendon on top of the foot called?",
+   "a": "There are several. The main ones are the extensor hallucis longus, which lifts the big toe, and the extensor digitorum longus, which lifts the other four toes. The tibialis anterior crosses the front of the ankle."
+  },
+  {
+   "q": "What tendon runs along the outside of the foot?",
+   "a": "Two tendons run behind the outer ankle bone: the fibularis longus and the fibularis brevis. They are also called the peroneal tendons. They turn the sole outward and help keep the ankle steady."
+  },
+  {
+   "q": "Is the plantar fascia a tendon or a ligament?",
+   "a": "It is neither in the strict sense. It is a thick band of connective tissue under the sole. Cleveland Clinic describes it as similar to a ligament. It runs from the heel to the ball of the foot and the toes."
+  },
+  {
+   "q": "Can you have foot tendonitis and a sprain at the same time?",
+   "a": "Yes. Cleveland Clinic notes that a sudden injury such as an ankle sprain can also inflame the peroneal tendons. If pain on the outer side lasts after a sprain, ask a doctor to check the tendons too."
+  }
+ ],
+ "sources": [
+  {
+   "title": "TeachMeAnatomy: Anterior compartment of the leg",
+   "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/anterior-compartment/"
+  },
+  {
+   "title": "TeachMeAnatomy: Lateral compartment of the leg",
+   "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/"
+  },
+  {
+   "title": "TeachMeAnatomy: Posterior compartment of the leg",
+   "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/"
+  },
+  {
+   "title": "TeachMeAnatomy: Arches of the foot",
+   "url": "https://teachmeanatomy.info/lower-limb/misc/foot-arches/"
+  },
+  {
+   "title": "TeachMeAnatomy: The ankle joint",
+   "url": "https://teachmeanatomy.info/lower-limb/joints/ankle-joint/"
+  },
+  {
+   "title": "TeachMeAnatomy: The tarsal tunnel",
+   "url": "https://teachmeanatomy.info/lower-limb/areas/tarsal-tunnel/"
+  },
+  {
+   "title": "Kenhub: Joints and ligaments of the foot",
+   "url": "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  },
+  {
+   "title": "OpenStax, Anatomy and Physiology 2e: 11.6 Muscles of the lower limb",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+  },
+  {
+   "title": "QUT Podiatry Anatomy: Tibialis anterior",
+   "url": "https://podiatry-anatomy-app.qut.edu.au/content/muscles/tibialis-anterior.html"
+  },
+  {
+   "title": "QUT Podiatry Anatomy: Extensor hallucis longus",
+   "url": "https://podiatry-anatomy-app.qut.edu.au/content/muscles/extensor-hallucis-longus.html"
+  },
+  {
+   "title": "QUT Podiatry Anatomy: Flexor hallucis longus",
+   "url": "https://podiatry-anatomy-app.qut.edu.au/content/muscles/flexor-hallucis-longus.html"
+  },
+  {
+   "title": "Cleveland Clinic: Foot Ligaments",
+   "url": "https://my.clevelandclinic.org/health/body/21597-foot-ligaments"
+  },
+  {
+   "title": "Cleveland Clinic: Foot Tendonitis",
+   "url": "https://my.clevelandclinic.org/health/diseases/22378-foot-tendonitis"
+  },
+  {
+   "title": "Cleveland Clinic: Achilles Tendon",
+   "url": "https://my.clevelandclinic.org/health/body/achilles-tendon-calcaneal-tendon"
+  },
+  {
+   "title": "Cleveland Clinic: Achilles Tendon Rupture",
+   "url": "https://my.clevelandclinic.org/health/diseases/21703-achilles-tendon-rupture"
+  },
+  {
+   "title": "Cleveland Clinic: Peroneal Tendonitis",
+   "url": "https://my.clevelandclinic.org/health/diseases/22003-peroneal-tendonitis"
+  },
+  {
+   "title": "Cleveland Clinic: Posterior Tibial Tendonitis and Dysfunction",
+   "url": "https://my.clevelandclinic.org/health/diseases/posterior-tibial-tendonitis-posterior-tibial-tendon-dysfunction"
+  },
+  {
+   "title": "Cleveland Clinic: Fifth Metatarsal Fracture",
+   "url": "https://my.clevelandclinic.org/health/diseases/22247-fifth-metatarsal-fracture"
+  },
+  {
+   "title": "Cleveland Clinic: Plantar Fasciitis",
+   "url": "https://my.clevelandclinic.org/health/diseases/14709-plantar-fasciitis"
+  },
+  {
+   "title": "Cleveland Clinic: Turf Toe",
+   "url": "https://my.clevelandclinic.org/health/diseases/17590-turf-toe"
+  },
+  {
+   "title": "Huang et al., Foot & Ankle (1993): longitudinal arch stability",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8406252/"
+  },
+  {
+   "title": "Kohls-Gatzoulis et al., Foot Ankle Surg (2009): posterior tibial tendon dysfunction in women over 40",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19410173/"
+  },
+  {
+   "title": "Oloff and Schulhofer, J Foot Ankle Surg (1998): flexor hallucis longus dysfunction",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9571456/"
+  },
+  {
+   "title": "AOFAS FootCareMD: Plantar Plate Tear",
+   "url": "https://www.footcaremd.org/conditions-treatments/toes/plantar-plate-tear"
+  },
+  {
+   "title": "Hospital for Special Surgery: Foot Pain",
+   "url": "https://www.hss.edu/health-library/conditions-and-treatments/list/foot-pain-causes"
+  },
+  {
+   "title": "NHS: Pain in the top of the foot",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/pain-in-the-top-of-the-foot/"
+  }
+ ],
+ "about": "This page summarizes published anatomy references from TeachMeAnatomy, Kenhub, OpenStax and QUT, health guidance from Cleveland Clinic, HSS and the NHS, and studies listed on PubMed. The tendon and ligament map was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "Studying foot and ankle anatomy? What to look for on Amazon",
+  "items": [
+   {
+    "name": "Foot and ankle ligament model",
+    "why": "A model with ligaments shows how the bands cross the joints, which a flat drawing cannot.",
+    "q": "foot ankle joint model with ligaments"
+   },
+   {
+    "name": "Foot and ankle anatomy chart",
+    "why": "A wall chart shows the tendon and ligament names together while you study.",
+    "q": "foot and ankle anatomy chart laminated"
+   }
+  ]
+ },
+ "labeled": {
+  "title": "Foot Tendons and Ligaments, Labeled"
+ },
+ "thumb": "/assets/images/thumbs/foot-anatomy.webp"
+}

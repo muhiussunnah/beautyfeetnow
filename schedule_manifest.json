@@ -2254,5 +2254,115 @@
     "archetype": "tool",
     "scheduled_publish_utc": "2027-01-15T15:53:22Z",
     "status": "scheduled"
+  },
+  {
+    "id": 191,
+    "keyword": "parts of the foot",
+    "title": "Parts of the Foot: Tap the Map to Name Each Area",
+    "slug": "parts-of-the-foot",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Interactive map for the foot-anatomy cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-07T13:20:54Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 192,
+    "keyword": "bones in the foot",
+    "title": "Bones of the Foot: Interactive Map of All 26 Bones",
+    "slug": "bones-of-the-foot",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Interactive map for the foot-anatomy cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-08T20:50:53Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 193,
+    "keyword": "toe names",
+    "title": "Toe Names: What Each Toe Is Called, in Plain and Medical Words",
+    "slug": "toe-names",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Interactive map for the foot-anatomy cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-17T13:08:20Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 194,
+    "keyword": "foot anatomy tendon",
+    "title": "Foot Tendons and Ligaments Diagram: Tap to See What Each One Does",
+    "slug": "foot-tendons-and-ligaments-diagram",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Interactive map for the foot-anatomy cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-21T15:17:27Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 195,
+    "keyword": "second toe longer than big toe",
+    "title": "Second Toe Longer Than Big Toe: Toe Length Checker and Shoe Fit",
+    "slug": "second-toe-longer-than-big-toe",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Calculator for the foot-anatomy cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-22T15:33:05Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 196,
+    "keyword": "ingrown toenail epsom salt",
+    "title": "Ingrown Toenail Epsom Salt Soak: Dated Soak Planner",
+    "slug": "ingrown-toenail-epsom-salt-soak",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Date planner for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-09T19:34:27Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 197,
+    "keyword": "how to repair ingrown toenail",
+    "title": "How to Fix an Ingrown Toenail: Home Care or Podiatrist?",
+    "slug": "how-to-fix-an-ingrown-toenail",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Checker for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-10T20:02:53Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 198,
+    "keyword": "how to prevent an ingrown toenail",
+    "title": "How to Cut Toenails So They Do Not Grow In: Tap Diagram",
+    "slug": "how-to-cut-toenails",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Interactive map for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-16T22:50:21Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 199,
+    "keyword": "ingrown toenail antibiotic cream",
+    "title": "Ingrown Toenail Antibiotic Cream: What the Labels Cover",
+    "slug": "ingrown-toenail-antibiotic-cream",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Dataset for the toenails cluster (non-commodity page)",
+    "archetype": "data",
+    "scheduled_publish_utc": "2027-01-18T19:05:19Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 200,
+    "keyword": "nail surgery for ingrown toenail",
+    "title": "Ingrown Toenail Removal Healing Time: Date Planner",
+    "slug": "ingrown-toenail-removal-healing-time",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Date planner for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-02-02T11:21:43Z",
+    "status": "scheduled"
   }
 ]

@@ -1,0 +1,364 @@
+{
+ "slug": "toe-names",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Toe Names: What Each Toe Is Called, in Plain and Medical Words",
+ "card_title": "Toe Names: What Each Toe Is Called, in Plain and Medical Words",
+ "meta_description": "Toe names on a map you can tap: everyday and medical names for all five toes, from the hallux to the fifth toe, plus bones, joints and a quick quiz.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-anatomy",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "toemap",
+ "date_published": "2027-01-17T13:08:20+00:00",
+ "date_modified": "2027-01-17T13:08:20+00:00",
+ "answer": "<p><strong>The toes are the big toe (hallux), second toe, third toe, fourth toe and little toe (fifth toe). Doctors number them one to five, starting at the big toe.</strong> Tap a toe or a joint on the map to see its names, its bones and a common problem. The everyday names index, middle and ring toe are not medical terms. If a toe is badly hurt or points the wrong way, see a doctor.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>The big toe is the only toe with a Latin name in daily medical use: hallux.</li><li>The three middle toes go by number: second, third and fourth.</li><li>The big toe has 2 bones, and each other toe has 3 as a rule.</li><li>Every toe has a base joint, called the MTP joint.</li><li>With eyes closed, people named their second toe correctly only 57% of the time in an Oxford study.</li></ul>",
+ "tools": {
+  "toemap": {
+   "type": "hotmap",
+   "heading": "Tap a toe to get its name",
+   "lead": "Tap a toe, or a joint in the bone view, to see its everyday names, its medical name, its bones and a common problem. Then press Quiz me.",
+   "quiz": true,
+   "views": [
+    {
+     "view": "top",
+     "caption": "Toes of the right foot"
+    },
+    {
+     "view": "bones",
+     "caption": "Toe joints of the right foot"
+    }
+   ],
+   "chips_label": "Highlight",
+   "chips": [
+    {
+     "tag": "toes",
+     "label": "The 5 toes"
+    },
+    {
+     "tag": "joints",
+     "label": "The toe joints"
+    }
+   ],
+   "points": [
+    {
+     "id": "t1",
+     "view": "top",
+     "x": 78,
+     "y": 70,
+     "rx": 20,
+     "ry": 32,
+     "rot": -6,
+     "label": "Big toe",
+     "tags": [
+      "toes"
+     ],
+     "html": "<p><strong>Everyday names:</strong> great toe, first toe.</p><p><strong>Medical name:</strong> hallux, or digit 1.</p><p><strong>Inside:</strong> 2 bones (proximal and distal phalanx) and 1 joint inside the toe.</p><p><strong>Common problem:</strong> {{link:what-is-a-bunion|a bunion}} at the base joint, or {{link:hallux-rigidus|a stiff big toe}}.</p>"
+    },
+    {
+     "id": "t2",
+     "view": "top",
+     "x": 113,
+     "y": 74,
+     "rx": 12,
+     "ry": 21,
+     "rot": 4,
+     "label": "Second toe",
+     "tags": [
+      "toes"
+     ],
+     "html": "<p><strong>Everyday names:</strong> index toe, pointer toe.</p><p><strong>Medical name:</strong> second toe, or digit 2.</p><p><strong>Inside:</strong> 3 bones (proximal, middle and distal phalanx) and 2 joints inside the toe.</p><p><strong>Common problem:</strong> {{link:hammer-toe|a hammer toe}}.</p>"
+    },
+    {
+     "id": "t3",
+     "view": "top",
+     "x": 136,
+     "y": 86,
+     "rx": 11,
+     "ry": 19,
+     "rot": 10,
+     "label": "Third toe",
+     "tags": [
+      "toes"
+     ],
+     "html": "<p><strong>Everyday names:</strong> middle toe.</p><p><strong>Medical name:</strong> third toe, or digit 3.</p><p><strong>Inside:</strong> 3 bones (proximal, middle and distal phalanx) and 2 joints inside the toe.</p><p><strong>Common problem:</strong> numbness toward the fourth toe, as in {{link:mortons-neuroma|Morton’s neuroma}}.</p>"
+    },
+    {
+     "id": "t4",
+     "view": "top",
+     "x": 157,
+     "y": 102,
+     "rx": 10,
+     "ry": 17,
+     "rot": 18,
+     "label": "Fourth toe",
+     "tags": [
+      "toes"
+     ],
+     "html": "<p><strong>Everyday names:</strong> ring toe.</p><p><strong>Medical name:</strong> fourth toe, or digit 4.</p><p><strong>Inside:</strong> 3 bones (proximal, middle and distal phalanx) and 2 joints inside the toe.</p><p><strong>Common problem:</strong> {{link:broken-toe-symptoms|a broken toe}} after a stub.</p>"
+    },
+    {
+     "id": "t5",
+     "view": "top",
+     "x": 175,
+     "y": 122,
+     "rx": 9,
+     "ry": 14,
+     "rot": 28,
+     "label": "Little toe",
+     "tags": [
+      "toes"
+     ],
+     "html": "<p><strong>Everyday names:</strong> pinky toe, baby toe, small toe.</p><p><strong>Medical name:</strong> fifth toe, or digit 5.</p><p><strong>Inside:</strong> 3 bones in the textbook, but often only 2. X-ray studies put the two-bone version anywhere from 23% (Turkey) to 81% (Korea).</p><p><strong>Common problem:</strong> {{link:corn-on-pinky-toe|a corn on the pinky toe}}.</p>"
+    },
+    {
+     "id": "mtp1",
+     "view": "bones",
+     "bones": [
+      "metatarsal-1",
+      "proximal-phalanx-1"
+     ],
+     "x": 75,
+     "y": 137,
+     "label": "Base joint of the big toe",
+     "tags": [
+      "joints"
+     ],
+     "html": "<p><strong>Medical name:</strong> first metatarsophalangeal joint, or first MTP joint.</p><p><strong>Joins:</strong> the first metatarsal and the big toe.</p><p><strong>Common problem:</strong> {{link:turf-toe|turf toe}}, a sprain from bending the toe up too far.</p>"
+    },
+    {
+     "id": "ip1",
+     "view": "bones",
+     "bones": [
+      "distal-phalanx-1"
+     ],
+     "x": 76,
+     "y": 77,
+     "label": "Middle joint of the big toe",
+     "tags": [
+      "joints"
+     ],
+     "html": "<p><strong>Medical name:</strong> interphalangeal joint, or IP joint.</p><p><strong>Joins:</strong> the two bones of the big toe, at the base of the lit bone. The big toe has only one joint like this.</p>"
+    },
+    {
+     "id": "mtp2",
+     "view": "bones",
+     "bones": [
+      "metatarsal-2",
+      "proximal-phalanx-2"
+     ],
+     "x": 108,
+     "y": 134,
+     "label": "Base joint of a smaller toe",
+     "tags": [
+      "joints"
+     ],
+     "html": "<p><strong>Medical name:</strong> metatarsophalangeal joint, or MTP joint. Shown here on the second toe.</p><p><strong>Joins:</strong> the metatarsal and the toe.</p><p><strong>Common problem:</strong> {{link:plantar-plate-tear|a plantar plate tear}} under the joint.</p>"
+    },
+    {
+     "id": "pip",
+     "view": "bones",
+     "bones": [
+      "proximal-phalanx-3",
+      "middle-phalanx-3"
+     ],
+     "x": 137,
+     "y": 99,
+     "label": "Middle joint of a smaller toe",
+     "tags": [
+      "joints"
+     ],
+     "html": "<p><strong>Medical name:</strong> proximal interphalangeal joint, or PIP joint. Shown here on the third toe.</p><p><strong>Joins:</strong> the first and middle bones of the toe.</p><p><strong>Common problem:</strong> this is the joint that bends in a hammer toe (Cleveland Clinic).</p>"
+    },
+    {
+     "id": "dip",
+     "view": "bones",
+     "bones": [
+      "middle-phalanx-4",
+      "distal-phalanx-4"
+     ],
+     "x": 163,
+     "y": 101,
+     "label": "End joint of a smaller toe",
+     "tags": [
+      "joints"
+     ],
+     "html": "<p><strong>Medical name:</strong> distal interphalangeal joint, or DIP joint. Shown here on the fourth toe.</p><p><strong>Joins:</strong> the middle bone and the tip bone.</p><p><strong>Common problem:</strong> a bend here is called a mallet toe (Cleveland Clinic).</p>"
+    }
+   ],
+   "stops_label": "Does one of these fit your toe?",
+   "stops": [
+    {
+     "id": "injury",
+     "label": "I cannot put weight on it, or it looks out of shape",
+     "title": "Get this foot checked now",
+     "html": "<p>Do not work it out from a map. The NHS says to get urgent help if you cannot walk, if the foot has changed shape or points at an odd angle, if you heard a snap, grind or pop at the injury, or if the foot is hot and swollen or you feel feverish.</p>"
+    },
+    {
+     "id": "diabetes",
+     "label": "I have diabetes or numb feet and there is a sore",
+     "title": "Show any sore to your care team",
+     "html": "<p>Diabetes can damage the nerves and blood vessels of the feet, so an injury may not hurt and may heal slowly (MedlinePlus). Do not treat a sore, blister or hot spot by yourself. Call your doctor or podiatrist.</p>"
+    }
+   ],
+   "made_from": "the NIH Elements of Morphology terms, OpenStax, Kenhub and Cleveland Clinic",
+   "note": "<p>The drawings show a right foot from above. On a left foot, the order is mirrored, and the big toe is still number one. The joint names for the smaller toes apply to toes two to five.</p>"
+  }
+ },
+ "body": "<h2>What are the names of the toes?</h2>\n<p>The toes are named by number, from the big toe (first) to the little toe (fifth). Only the big toe has a Latin name that doctors use every day, the hallux.</p>\n{{figure:labeled}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Toe</th><th scope=\"col\">Everyday names</th><th scope=\"col\">Medical name</th><th scope=\"col\">Number</th></tr></thead><tbody><tr><td>Innermost</td><td>Big toe, great toe</td><td>Hallux</td><td>1</td></tr><tr><td>Next to the big toe</td><td>Index toe, pointer toe</td><td>Second toe</td><td>2</td></tr><tr><td>Center</td><td>Middle toe</td><td>Third toe</td><td>3</td></tr><tr><td>Next to the little toe</td><td>Ring toe</td><td>Fourth toe</td><td>4</td></tr><tr><td>Outermost</td><td>Little toe, pinky toe, baby toe</td><td>Fifth toe</td><td>5</td></tr></tbody></table></div>\n<p>The names index toe, middle toe and ring toe are borrowed from the fingers. People understand them, but they are not medical terms. The number is the safe choice, and it works the same way on both feet: one is always the big toe, on the inner side of the foot.</p>\n\n<h2>Do the three middle toes have real names?</h2>\n<p>No, the three middle toes have no widely used names of their own, in everyday English or in medicine. They are the second, third and fourth toes. The radio show A Way with Words reported that a Yale medical student once proposed Latin names for them in a medical journal, but they never caught on.</p>\n{{figure:diagram}}\n<p>Our brains seem to agree that these toes are hard to tell apart. In an Oxford University study, researchers touched one toe at a time while 19 healthy adults kept their eyes closed. They named the big and little toes correctly 94% of the time. For the middle toes, the score fell to 57%, 60% and 79%. The second toe was often taken for the third, and the third for the fourth. So look at your foot before you report which toe hurts.</p>\n\n<h2>What is the big toe called in medical terms?</h2>\n<p>The medical name for the big toe is the hallux. Doctors also write great toe, and a chart may simply say digit 1 or first toe.</p>\n<p>You will meet the word in the names of conditions. Hallux valgus is a bunion, where the big toe leans toward the others. Hallux rigidus means “stiff big toe”, a form of arthritis in the base joint (Cleveland Clinic). American Family Physician notes that the big toe has a larger role in weight bearing and balance than the other toes, so a broken big toe is treated with more care.</p>\n\n<h2>How many bones and joints are in each toe?</h2>\n<p>The big toe has 2 bones and 1 joint inside the toe. Each of the other toes has 3 bones and 2 joints inside the toe, and every toe has one more joint at its base.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Toe</th><th scope=\"col\">Bones</th><th scope=\"col\">Joints inside the toe</th><th scope=\"col\">Base joint</th></tr></thead><tbody><tr><td>Big toe</td><td>2</td><td>1 (IP joint)</td><td>First MTP joint</td></tr><tr><td>Second to fourth toes</td><td>3 each</td><td>2 each (PIP and DIP joints)</td><td>Second to fourth MTP joints</td></tr><tr><td>Little toe</td><td>3, or 2 in many people</td><td>2, or 1 when two bones are joined</td><td>Fifth MTP joint</td></tr></tbody></table></div>\n<ul>\n<li><strong>MTP joint</strong> (metatarsophalangeal): the base joint, where the toe meets the foot.</li>\n<li><strong>PIP joint</strong> (proximal interphalangeal): the first bend inside a smaller toe. It is the joint that stays bent in {{link:hammer-toe|a hammer toe}}.</li>\n<li><strong>DIP joint</strong> (distal interphalangeal): the last bend, just behind the nail.</li>\n<li><strong>IP joint</strong> (interphalangeal): the single bend in the big toe.</li>\n</ul>\n<p>The little toe often breaks the rule. In many people the middle and tip bones are one piece, so the toe has only two. X-ray studies put that share anywhere from 23.3% in Turkey (Cingoz, 2022) to 80.6% in Korea (Lee, 2020). Our map of the {{link:bones-of-the-foot|26 foot bones}} shows six studies side by side.</p>\n\n<h2>How do you tell a doctor which toe hurts?</h2>\n<p>You tell a doctor which toe hurts by giving the foot, the toe number and the exact spot on that toe.</p>\n<ol>\n<li><strong>Look at the toe.</strong> Do not go by feel alone.</li>\n<li><strong>Say left or right.</strong></li>\n<li><strong>Count from the big toe.</strong> The big toe is number one on both feet.</li>\n<li><strong>Add the word toe.</strong> “Left fourth toe” is clear. “The ring one” is not.</li>\n<li><strong>Name the spot:</strong> nail, tip, top, underside, base or the web next to it.</li>\n<li><strong>Say when it started</strong> and whether you hit it.</li>\n</ol>\n<p>If you hit the toe, compare it with the same toe on the other foot. A new bend, a twist or a bruise under the nail can be {{link:broken-toe-symptoms|signs of a broken toe}}. For pain without an injury, start with our guide to {{link:toe-pain|what causes toe pain}}.</p>\n\n<h2>Do toe shapes have names or meanings?</h2>\n<p>Toe shapes have names, but the shapes do not tell you anything about your character or family origin. Foot researchers sort feet by which toe is longest, as in this study of ballet dancers (Kizawa, 2020).</p>\n<ul>\n<li><strong>Egyptian foot:</strong> the big toe is the longest. It was the most common shape (57.1%) among 1,002 adults aged 40 or older in Spain.</li>\n<li><strong>Greek foot, or Morton’s toe:</strong> the second toe is the longest. It came second in the same study, at 31.4%.</li>\n<li><strong>Square foot:</strong> the big toe and the second toe are the same length.</li>\n</ul>\n<p>The country labels are nicknames. Stories that link toe length to personality are folklore, and we leave them there. Toe length does matter for shoe fit. If yours is the Greek type, use the checker on {{link:second-toe-longer-than-big-toe|a second toe longer than the big toe}}.</p>\n\n<h2>How did we put this toe map together?</h2>\n<p>We took the numbering and joint names from the NIH Elements of Morphology project, the bone counts from OpenStax and Kenhub, and the problem notes from clinical pages. The everyday names come from common usage as listed on Wikipedia, so they vary by family and region. The map names toes. It cannot tell you why one hurts.</p>\n\n<h2>When should you see a doctor about a toe?</h2>\n<p>See a doctor about a toe if you think it is broken, if pain stops your normal activities, or if it has not improved after 2 weeks of home care (NHS).</p>\n<ul>\n<li><strong>Get urgent help</strong> for a badly hurt big toe, severe pain, a toe that points at an odd angle, or a snap or grinding noise at the time of injury (NHS).</li>\n<li><strong>Also urgent:</strong> you cannot walk or move your toes well, you have tingling or lost feeling in the foot, or you have toe pain and feel hot, cold or shivery (NHS).</li>\n<li><strong>Sudden pain in a hot, swollen toe joint</strong> can be gout (NHS). Have it checked.</li>\n<li><strong>Diabetes, numbness or poor circulation:</strong> show any sore, blister or color change to your care team before you treat it yourself. MedlinePlus tells people with diabetes to contact their provider right away about foot changes such as redness, warmth or swelling.</li>\n</ul>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/toe-names-diagram.webp",
+   "alt": "Bar chart of how often 19 adults named a touched digit correctly with their eyes closed: fingers 99%, big and little toes 94%, fourth toe 79%, third toe 60%, second toe 57%.",
+   "caption": "Figure 1: How often people named the right finger or toe with their eyes closed. Sources: Cicmil and colleagues, Perception (2016), University of Oxford release on ScienceDaily.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/toe-names-infographic.webp",
+   "alt": "Infographic of toe names. Toe 1 is the big toe or hallux, toe 2 the index or second toe, toe 3 the middle or third toe, toe 4 the ring or fourth toe, toe 5 the little or fifth toe. The toes of one foot hold 14 bones. The big toe has 2 bones and 1 inner joint, the smaller toes 3 bones and 2 inner joints. Hammer toe bends the PIP joint, mallet toe the DIP joint and claw toe all three.",
+   "caption": "Infographic: what each toe is called, with its bones and joints. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3342
+  },
+  "labeled": {
+   "src": "/assets/images/diagrams/toe-names-labeled.webp",
+   "alt": "Toe Names, Labeled, labeled drawing: Big toe, Second toe, Third toe, Fourth toe, Little toe, Base joint of the big toe, Middle joint of the big toe, Base joint of a smaller toe, Middle joint of a smaller toe, End joint of a smaller toe.",
+   "caption": "Labeled drawing with 10 names, made by our team from the same data as the tap map above.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 1008
+  }
+ },
+ "rail": [],
+ "related": [
+  "bones-of-the-foot",
+  "second-toe-longer-than-big-toe",
+  "toe-pain",
+  "parts-of-the-foot"
+ ],
+ "faqs": [
+  {
+   "q": "What are the 5 toes called?",
+   "a": "They are the big toe, second toe, third toe, fourth toe and little toe. Doctors number them from one to five, starting at the big toe. The big toe is also called the hallux."
+  },
+  {
+   "q": "What is the toe next to the big toe called?",
+   "a": "It is the second toe. Some people call it the index toe or pointer toe. When it is longer than the big toe, the foot shape is called Morton’s toe or a Greek foot."
+  },
+  {
+   "q": "What is the pinky toe called in medical terms?",
+   "a": "The medical name is the fifth toe, or digit 5. A joint problem at its base, called a tailor’s bunion, affects the fifth metatarsophalangeal joint."
+  },
+  {
+   "q": "Is the big toe a digit?",
+   "a": "Yes. Digit is the general word for any finger or toe. The NIH terminology numbers the toes one to five from the big toe, and it uses hallux for the big toe itself."
+  },
+  {
+   "q": "Which toe is most important for balance?",
+   "a": "The big toe. American Family Physician says it has a larger role in weight bearing and balance than the smaller toes. That is why doctors often protect a broken big toe with a walking boot or cast."
+  },
+  {
+   "q": "Why do some people have only two bones in the little toe?",
+   "a": "In many people the middle and tip bones of the little toe form as one piece. It is a normal variation. Researchers who studied it in Poland wrote that it most likely does not affect how the foot works."
+  }
+ ],
+ "sources": [
+  {
+   "title": "NIH National Human Genome Research Institute, Elements of Morphology: Hands and Feet",
+   "url": "https://elementsofmorphology.nih.gov/anatomy-hands_feet.shtml"
+  },
+  {
+   "title": "OpenStax, Anatomy and Physiology 2e: 8.4 Bones of the Lower Limb",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  },
+  {
+   "title": "Kenhub: Phalanges of the foot",
+   "url": "https://www.kenhub.com/en/library/anatomy/phalanges-of-the-foot"
+  },
+  {
+   "title": "Cicmil et al., Perception (2016): Tactile Toe Agnosia and Percept of a Missing Toe in Healthy Humans",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26562866/"
+  },
+  {
+   "title": "University of Oxford release on ScienceDaily: telling toes apart",
+   "url": "https://www.sciencedaily.com/releases/2015/09/150922114946.htm"
+  },
+  {
+   "title": "Fox News: Study finds we do not know our toes very well (which toe got which score)",
+   "url": "https://www.foxnews.com/health/study-finds-we-dont-know-our-toes-very-well"
+  },
+  {
+   "title": "A Way with Words: Do the Toes Between the Hallux and Little Toe Have Medical Names?",
+   "url": "https://waywordradio.org/porcellus-domi/"
+  },
+  {
+   "title": "Wikipedia: Toe (everyday toe names)",
+   "url": "https://en.wikipedia.org/wiki/Toe"
+  },
+  {
+   "title": "American Family Physician (2016): Diagnosis and Management of Common Foot Fractures",
+   "url": "https://www.aafp.org/pubs/afp/issues/2016/0201/p183.html"
+  },
+  {
+   "title": "Cleveland Clinic: Hammertoes",
+   "url": "https://my.clevelandclinic.org/health/diseases/17038-hammertoes"
+  },
+  {
+   "title": "Cleveland Clinic: Bunions (Hallux Valgus)",
+   "url": "https://my.clevelandclinic.org/health/diseases/14386-bunions-hallux-valgus"
+  },
+  {
+   "title": "Cleveland Clinic: Hallux Rigidus",
+   "url": "https://my.clevelandclinic.org/health/diseases/14665-hallux-rigidus"
+  },
+  {
+   "title": "Cleveland Clinic: Turf Toe",
+   "url": "https://my.clevelandclinic.org/health/diseases/17590-turf-toe"
+  },
+  {
+   "title": "Cleveland Clinic: Tailor’s Bunion (Bunionette)",
+   "url": "https://my.clevelandclinic.org/health/diseases/tailors-bunion-bunionette"
+  },
+  {
+   "title": "Lee et al., Clin Orthop Surg (2020): accessory bones and joined toe bones in healthy Korean adults",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32489548/"
+  },
+  {
+   "title": "Cingoz et al., J Am Podiatr Med Assoc (2022): two-bone toes in the Turkish population",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36525331/"
+  },
+  {
+   "title": "Ceynowa et al., Surg Radiol Anat (2018): two-bone and three-bone lateral toes",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29667031/"
+  },
+  {
+   "title": "Pita-Fernandez et al., J Am Podiatr Med Assoc (2014): foot shape in adults aged 40 or older in Spain",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25514268/"
+  },
+  {
+   "title": "Kizawa et al., Med Probl Perform Art (2020): toe type and balance in ballet dancers",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32135003/"
+  },
+  {
+   "title": "NHS: Toe pain",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/toe-pain/"
+  },
+  {
+   "title": "NHS: Pain in the top of the foot",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/pain-in-the-top-of-the-foot/"
+  },
+  {
+   "title": "MedlinePlus: Diabetes, taking care of your feet",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000081.htm"
+  }
+ ],
+ "about": "This page summarizes published references from the NIH Elements of Morphology project, OpenStax, Kenhub and Cleveland Clinic, plus studies listed on PubMed. The toe map was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "labeled": {
+  "title": "Toe Names, Labeled"
+ },
+ "thumb": "/assets/images/thumbs/foot-anatomy.webp"
+}

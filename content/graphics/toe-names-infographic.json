@@ -1,0 +1,144 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/toe-names-infographic.webp",
+ "slug": "toe-names",
+ "kicker": "Toe names",
+ "title": "What each toe is called",
+ "subtitle": "Everyday names, medical numbers, and the bones and joints inside.",
+ "hero": {
+  "value": "14",
+  "label": "bones fill the five toes of one foot: 2 in the big toe and 3 in each of the others",
+  "note": "OpenStax. In many people the little toe has only 2."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Five toes, two sets of names",
+   "icon": "info",
+   "columns": [
+    "Number",
+    "Everyday name",
+    "Medical name"
+   ],
+   "rows": [
+    [
+     "1",
+     "Big toe, great toe",
+     "Hallux"
+    ],
+    [
+     "2",
+     "Index toe, pointer toe",
+     "Second toe"
+    ],
+    [
+     "3",
+     "Middle toe",
+     "Third toe"
+    ],
+    [
+     "4",
+     "Ring toe",
+     "Fourth toe"
+    ],
+    [
+     "5",
+     "Little, pinky or baby toe",
+     "Fifth toe"
+    ]
+   ],
+   "note": "Everyday names: Wikipedia. Numbers: NIH Elements of Morphology."
+  },
+  {
+   "type": "compare",
+   "title": "Big toe or smaller toe?",
+   "icon": "layers",
+   "left": {
+    "title": "Big toe",
+    "icon": "spark",
+    "tone": "blue",
+    "points": [
+     "2 bones",
+     "1 joint inside the toe (IP)",
+     "1 base joint (MTP)"
+    ]
+   },
+   "right": {
+    "title": "Each smaller toe",
+    "icon": "layers",
+    "tone": "green",
+    "points": [
+     "3 bones, as a rule",
+     "2 joints inside (PIP and DIP)",
+     "1 base joint (MTP)"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "When a toe joint bends the wrong way",
+   "icon": "alert",
+   "items": [
+    {
+     "value": "PIP",
+     "label": "middle joint bends: hammer toe",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "DIP",
+     "label": "end joint bends: mallet toe",
+     "icon": "info",
+     "tone": "cyan"
+    },
+    {
+     "value": "All 3",
+     "label": "every joint bends: claw toe",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "MTP 1",
+     "label": "base joint of the big toe drifts: bunion",
+     "icon": "alert",
+     "tone": "navy"
+    }
+   ],
+   "note": "Cleveland Clinic."
+  },
+  {
+   "type": "steps",
+   "title": "Name the right toe every time",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Say the foot",
+     "text": "Left or right.",
+     "icon": "info"
+    },
+    {
+     "title": "Count from the big toe",
+     "text": "The big toe is always number one.",
+     "icon": "layers"
+    },
+    {
+     "title": "Add the word toe",
+     "text": "Say “third toe”, not “middle one”.",
+     "icon": "check"
+    },
+    {
+     "title": "Look, do not feel",
+     "text": "People often mistake the second and third toes by touch.",
+     "icon": "eye"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "NIH Elements of Morphology: Hands and Feet",
+  "OpenStax: Anatomy and Physiology 2e",
+  "Kenhub: Phalanges of the foot",
+  "Cleveland Clinic: Hammertoes, Bunions",
+  "Perception (2016): Tactile Toe Agnosia"
+ ]
+}

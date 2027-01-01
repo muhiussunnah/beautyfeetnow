@@ -1,0 +1,534 @@
+{
+ "slug": "ingrown-toenail-antibiotic-cream",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Ingrown Toenail Antibiotic Cream: What the Labels Cover",
+ "card_title": "Ingrown Toenail Antibiotic Cream: What the Labels Cover",
+ "meta_description": "Ingrown toenail antibiotic cream: filter 12 drug labels by use, daily limit, days and allergy warnings, and see what AAFP says about using ointment.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Dataset",
+ "centerpiece": "labels",
+ "date_published": "2027-01-18T19:05:19+00:00",
+ "date_modified": "2027-01-18T19:05:19+00:00",
+ "answer": "<p><strong>None of the four antibiotic labels we read lists ingrown toenails as a use. They cover minor cuts, scrapes and burns, for up to 1 week.</strong> An ointment may protect broken skin, but it does not fix the nail. Only sodium sulfide 1% gel has an FDA rule for ingrown toenail pain. With pus, spreading redness, fever or diabetes, see a clinician instead.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>AAFP's 2019 review says oral and topical antibiotics, before or after treatment, do not improve outcomes for ingrown toenails.</li><li>Older AAFP advice (2009) and Seattle Children's still suggest an antibiotic ointment after soaks.</li><li>All four antibiotic labels give the same limits: 1 to 3 times a day, for no longer than 1 week.</li><li>Neomycin is a known skin allergen: 5 of 94 surgery patients who used it (5.3%) had an allergy proven by patch test (Gette 1992).</li><li>Cleveland Clinic says petroleum jelly may be a better choice, because it is less likely to irritate the skin.</li></ul>",
+ "tools": {
+  "labels": {
+   "type": "datatable",
+   "heading": "12 ingrown toenail creams and drops, label by label",
+   "lead": "Tap a filter to see which products name ingrown toenails, fight germs or relieve pain. Tap a health flag if one fits you. Each row shows the use, daily limit, number of days and warnings printed on the label.",
+   "checked": "2027-01-01",
+   "compiled_from": "the Drug Facts labels on DailyMed (US National Library of Medicine)",
+   "made_from": "12 drug labels on DailyMed, read on January 1, 2027",
+   "source_head": "Label",
+   "row_note": "Each row links to the label we read.",
+   "columns": [
+    {
+     "key": "p",
+     "label": "Product",
+     "sort": "text"
+    },
+    {
+     "key": "act",
+     "label": "Active ingredient",
+     "sort": "text"
+    },
+    {
+     "key": "use",
+     "label": "Use on the label"
+    },
+    {
+     "key": "often",
+     "label": "How often"
+    },
+    {
+     "key": "lim",
+     "label": "Time limit",
+     "sort": "num"
+    },
+    {
+     "key": "warn",
+     "label": "Warnings to know"
+    }
+   ],
+   "rows": [
+    {
+     "id": "scholl",
+     "cells": {
+      "p": "Scholl's Wellness Ingrown Toenail gel",
+      "act": "Sodium sulfide 1%",
+      "use": "Temporary relief of pain and discomfort from ingrown toenails",
+      "often": "Twice daily, in a retainer ring under a bandage",
+      "lim": {
+       "v": 7,
+       "t": "Up to 7 days"
+      },
+      "warn": "Not on open sores. Diabetes, poor circulation or gout: ask a doctor first. Age 12 and up."
+     },
+     "tags": [
+      "ingrown",
+      "pain",
+      "noabx"
+     ],
+     "source": {
+      "label": "Scholl's Wellness label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02acb55a-25cf-dbd2-e063-6394a90a249c"
+     },
+     "amazon": "sodium sulfide ingrown toenail gel"
+    },
+    {
+     "id": "walgreens",
+     "cells": {
+      "p": "Walgreens Ingrown Toenail Relief kit",
+      "act": "Sodium sulfide 1%",
+      "use": "Temporary relief of pain and discomfort from ingrown toenails",
+      "often": "Twice daily, in a retainer ring under a bandage",
+      "lim": {
+       "v": 7,
+       "t": "Up to 7 days"
+      },
+      "warn": "Not on open sores. Diabetes, poor circulation or gout: ask a doctor first. Age 12 and up."
+     },
+     "tags": [
+      "ingrown",
+      "pain",
+      "noabx"
+     ],
+     "source": {
+      "label": "Walgreens kit label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e081d6c-0619-4d6c-be50-588c488404eb"
+     },
+     "amazon": "ingrown toenail relief kit retainer ring"
+    },
+    {
+     "id": "outgro",
+     "cells": {
+      "p": "Outgro Pain Relieving liquid",
+      "act": "Benzocaine 20%",
+      "use": "Temporary relief of pain from minor skin irritations",
+      "often": "No more than 3 to 4 times daily",
+      "lim": {
+       "v": 7,
+       "t": "7 days"
+      },
+      "warn": "Extremely flammable until dry. No allergy line on the label. Age 2 and up."
+     },
+     "tags": [
+      "pain",
+      "noabx"
+     ],
+     "source": {
+      "label": "Outgro label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6be8a1d-aca7-42b1-86da-881d42ffe8d5"
+     },
+     "amazon": "benzocaine pain relieving liquid toenail"
+    },
+    {
+     "id": "chitosan",
+     "cells": {
+      "p": "Ingrown Toenail Drops (Guangzhou Haishi)",
+      "act": "Chitosan 5%, allantoin 0.5%",
+      "use": "Softens ingrown nails and relieves pain",
+      "often": "2 to 3 times daily in one place, 3 to 4 times a week in another",
+      "lim": {
+       "v": 14,
+       "t": "1 to 2 weeks, or until nails improve"
+      },
+      "warn": "Stop if a rash occurs. Ask a doctor if pregnant or breastfeeding. Also lists salicylic acid 2%."
+     },
+     "tags": [
+      "ingrown",
+      "pain",
+      "noabx"
+     ],
+     "source": {
+      "label": "Chitosan drops label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28ad325c-81e9-f9d3-e063-6394a90a3f83"
+     }
+    },
+    {
+     "id": "southmoon",
+     "cells": {
+      "p": "South Moon Ingrown Toenail Drops",
+      "act": "Myrrh resin, thyme oil",
+      "use": "Softens an ingrowing toenail",
+      "often": "Not stated",
+      "lim": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "warn": "Stop if irritation or a rash occurs."
+     },
+     "tags": [
+      "ingrown",
+      "noabx"
+     ],
+     "source": {
+      "label": "South Moon label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f10b998-49c7-f2b0-e063-6294a90ac7bf"
+     }
+    },
+    {
+     "id": "bacitracin",
+     "cells": {
+      "p": "Medpride bacitracin ointment",
+      "act": "Bacitracin zinc 500 units per g",
+      "use": "Helps prevent infection in minor cuts, scrapes and burns",
+      "often": "1 to 3 times daily",
+      "lim": {
+       "v": 7,
+       "t": "1 week"
+      },
+      "warn": "Do not use if allergic to any ingredient. Stop if a rash develops."
+     },
+     "tags": [
+      "abx"
+     ],
+     "source": {
+      "label": "Medpride bacitracin label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e6a6fb0f-5ab7-4647-84a0-7b9948eed303"
+     },
+     "amazon": "bacitracin zinc ointment"
+    },
+    {
+     "id": "polysporin",
+     "cells": {
+      "p": "Polysporin ointment",
+      "act": "Bacitracin zinc 500 units, polymyxin B 10,000 units per g",
+      "use": "Helps prevent infection in minor cuts, scrapes and burns",
+      "often": "1 to 3 times daily",
+      "lim": {
+       "v": 7,
+       "t": "1 week"
+      },
+      "warn": "Do not use if allergic to any ingredient. Stop if a rash develops."
+     },
+     "tags": [
+      "abx"
+     ],
+     "source": {
+      "label": "Polysporin label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e0fcf83e-a374-4fc0-a629-873033054392"
+     },
+     "amazon": "double antibiotic ointment bacitracin polymyxin"
+    },
+    {
+     "id": "neosporin",
+     "cells": {
+      "p": "Neosporin Original ointment",
+      "act": "Bacitracin zinc 400 units, neomycin 3.5 mg, polymyxin B 5,000 units per g",
+      "use": "Helps prevent infection in minor cuts, scrapes and burns",
+      "often": "1 to 3 times daily",
+      "lim": {
+       "v": 7,
+       "t": "1 week"
+      },
+      "warn": "Do not use if allergic to any ingredient. Stop if a rash develops."
+     },
+     "tags": [
+      "abx"
+     ],
+     "source": {
+      "label": "Neosporin Original label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3e6fe2e-1b74-4f22-9c7c-a00057439690"
+     },
+     "amazon": "triple antibiotic ointment"
+    },
+    {
+     "id": "neocream",
+     "cells": {
+      "p": "Neosporin + Pain Relief cream",
+      "act": "Neomycin 3.5 mg, polymyxin B 10,000 units, pramoxine 10 mg per g",
+      "use": "Helps prevent infection in minor cuts, scrapes and burns, plus pain relief",
+      "often": "1 to 3 times daily",
+      "lim": {
+       "v": 7,
+       "t": "1 week"
+      },
+      "warn": "Do not use if allergic to any ingredient. Stop if a rash develops. Age 2 and up."
+     },
+     "tags": [
+      "abx",
+      "pain"
+     ],
+     "source": {
+      "label": "Neosporin cream label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23222e54-d793-4d79-980e-550e32a95742"
+     },
+     "amazon": "antibiotic cream with pramoxine pain relief"
+    },
+    {
+     "id": "bactine",
+     "cells": {
+      "p": "Bactine Max cleansing spray",
+      "act": "Benzalkonium chloride 0.13%, lidocaine 4%",
+      "use": "Helps prevent infection and relieves pain in minor cuts, scrapes, burns and irritations",
+      "often": "1 to 3 times daily",
+      "lim": {
+       "v": 7,
+       "t": "7 days"
+      },
+      "warn": "Not on raw surfaces or blistered areas. Not in or near the eyes. Age 2 and up."
+     },
+     "tags": [
+      "antis",
+      "pain",
+      "noabx"
+     ],
+     "source": {
+      "label": "Bactine Max label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28e8a311-20a4-45a1-8d5d-ca42b101c275"
+     },
+     "amazon": "antiseptic spray with lidocaine"
+    },
+    {
+     "id": "betadine",
+     "cells": {
+      "p": "Betadine solution",
+      "act": "Povidone-iodine 10%",
+      "use": "Helps prevent infection in minor cuts, scrapes and burns",
+      "often": "1 to 3 times daily; let dry before bandaging",
+      "lim": {
+       "v": 7,
+       "t": "1 week"
+      },
+      "warn": "Do not use if allergic to povidone-iodine or any other ingredient."
+     },
+     "tags": [
+      "antis",
+      "noabx"
+     ],
+     "source": {
+      "label": "Betadine label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b1e224c-8c00-46ea-9bdd-020a9b45321d"
+     },
+     "amazon": "povidone iodine 10 solution"
+    },
+    {
+     "id": "hibiclens",
+     "cells": {
+      "p": "Hibiclens skin cleanser",
+      "act": "Chlorhexidine gluconate 4%",
+      "use": "Skin wound and general skin cleansing",
+      "often": "Not stated; wash gently and rinse",
+      "lim": {
+       "v": 999,
+       "t": "Not stated"
+      },
+      "warn": "Can cause a severe allergic reaction. Not for routine use on deeper wounds."
+     },
+     "tags": [
+      "antis",
+      "noabx"
+     ],
+     "source": {
+      "label": "Hibiclens label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29b547bf-c08e-14c2-e054-00144ff88e88"
+     },
+     "amazon": "chlorhexidine gluconate 4 skin cleanser"
+    }
+   ],
+   "filters": {
+    "label": "Show me",
+    "mode": "all",
+    "chips": [
+     {
+      "tag": "ingrown",
+      "label": "Names ingrown toenails"
+     },
+     {
+      "tag": "abx",
+      "label": "Antibiotics"
+     },
+     {
+      "tag": "antis",
+      "label": "Antiseptics"
+     },
+     {
+      "tag": "pain",
+      "label": "Pain relief"
+     },
+     {
+      "tag": "noabx",
+      "label": "No neomycin or bacitracin"
+     },
+     {
+      "tag": "s-pus",
+      "label": "Pus, spreading redness or fever",
+      "stop": "<p>Skip the cream and get medical care. The NHS says to see a doctor if the toe is swollen with pus, or if you feel hot, cold or shivery. Spreading redness with a fever needs care the same day.</p>"
+     },
+     {
+      "tag": "s-dm",
+      "label": "Diabetes, numb feet or poor circulation",
+      "stop": "<p>Do not treat the nail at home. MedlinePlus says to contact your provider right away. Both sodium sulfide labels also say to ask a doctor first if you have diabetes or poor circulation.</p>"
+     }
+    ]
+   },
+   "note": "<ul><li><strong>React to neomycin?</strong> DermNet says this allergy can go along with a reaction to bacitracin. Use the \"No neomycin or bacitracin\" filter and ask a pharmacist.</li><li><strong>Open, raw or bleeding skin?</strong> The sodium sulfide labels say not on open sores. The Bactine Max label says not on raw or blistered skin.</li><li><strong>For a child, or pregnant?</strong> Ask a pediatrician, midwife or doctor before you use any of these.</li></ul><p>We picked these 12 labels to cover each type sold without a prescription. It is not a ranking, and formulas change, so read the box you buy. Pick \"Names ingrown toenails\" and \"Antibiotics\" together and the table is empty: none of these labels does both.</p>"
+  }
+ },
+ "body": "<h2>Does antibiotic cream help an ingrown toenail?</h2>\n<p>Antibiotic cream probably does not speed up healing of an ingrown toenail, because the problem is the nail edge and not only germs. Medical sources disagree on whether to use it at all.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Source</th><th scope=\"col\">What it says</th></tr></thead><tbody><tr><td>AAFP review, 2019</td><td>Oral or topical antibiotics before or after treatment do not improve outcomes. Not advised unless there is cellulitis, a spreading skin infection.</td></tr><tr><td>AAFP review, 2009</td><td>Expert opinion: after each soak, apply an antibiotic ointment or a steroid cream several times daily for a few days.</td></tr><tr><td>Seattle Children's</td><td>Use an antibiotic ointment such as Polysporin after each soak.</td></tr><tr><td>Cleveland Clinic</td><td>Antibiotic or petrolatum ointment can help prevent infection. Petrolatum may be the better choice.</td></tr><tr><td>APMA</td><td>For a suspected infection, soak, apply an antiseptic and bandage. Then see a podiatrist.</td></tr><tr><td>MedlinePlus</td><td>OTC medicine on the nail may help with pain but does not treat the problem.</td></tr></tbody></table></div>\n<p>In a trial of 54 healthy people with infected ingrown toenails, all had the nail edge treated. Those who also took antibiotic pills healed in 1.9 weeks, and those without pills in 2.0 weeks (Reyzelman 2000). That points to the nail edge, more than the germs, as the thing to treat.</p>\n\n<h2>What do ingrown toenail cream labels cover?</h2>\n<p>Most labels cover something other than an ingrown toenail. Only 4 of the 12 we read name it: two sodium sulfide gels and two kinds of drops.</p>\n{{figure:diagram}}\n<p>FDA has a specific rule for \"ingrown toenail relief\" products. It names one active ingredient, sodium sulfide 1 percent in a gel, used with a retainer ring (21 CFR 358.310 and 358.350). The two drops in our table use other ingredients, such as chitosan or thyme oil. That does not prove they are harmful, but the rule does not list them.</p>\n\n<h2>Which antibiotic ointment is right for a sore toe?</h2>\n<p>If you choose one, a product without neomycin carries less allergy risk. Here is how the three common types differ.</p>\n<ul>\n<li><strong>Bacitracin:</strong> one antibiotic. In a 1992 study, no one who used bacitracin alone had a proven allergy.</li>\n<li><strong>Double antibiotic (bacitracin and polymyxin B):</strong> two antibiotics, no neomycin. Polysporin is an example.</li>\n<li><strong>Triple antibiotic:</strong> adds neomycin. The 1992 authors advised against neomycin products after skin surgery because of allergy.</li>\n</ul>\n<p>A 2025 review pooled patch tests from 456,372 adults with skin rashes and found a neomycin reaction in 3.2 percent. In the North American studies it was 6.4 percent. Those were people already being checked for rashes, so the rate in the general public may differ. A new itchy, red, blistering patch where you put the ointment is a reason to stop.</p>\n\n<h2>Is petroleum jelly as good as antibiotic ointment?</h2>\n<p>For clean skin surgery wounds, petroleum jelly did about as well as bacitracin in one large trial. Infections occurred in 2.0 percent of 440 people using petrolatum and 0.9 percent of 444 using bacitracin, a gap that could be chance (Smack 1996). Infections with staph bacteria were the exception: 8 with petrolatum and none with bacitracin.</p>\n<p>Allergic rashes went the other way, 0 against 4. These were not ingrown toenails, so treat the result as a hint. The AAD also says antibacterial ointment is not necessary on a minor wound you clean every day.</p>\n\n<h2>How do you use ointment on an ingrown toenail?</h2>\n<p>Use it after a soak, in a thin layer, for no more than a week. The amounts below come from the antibiotic labels.</p>\n<ol>\n<li>Tap the health flags above the label table first. With pus, spreading redness, diabetes, numb feet or poor circulation, stop here and call a clinician.</li>\n<li>Soak the foot in warm, soapy water for 10 to 20 minutes (AAFP). Our {{link:ingrown-toenail-epsom-salt-soak|Epsom salt soak planner}} gives you dates.</li>\n<li>Dry the toe fully.</li>\n<li>Apply an amount that covers a fingertip, 1 to 3 times a day.</li>\n<li>Cover it with a sterile bandage if a sock or shoe rubs.</li>\n<li>Stop at 1 week, or sooner if the toe gets worse or a rash appears.</li>\n</ol>\n<p>Skip peroxide and rubbing alcohol. Cleveland Clinic says both can irritate the skin, and our page on a {{link:hydrogen-peroxide-foot-soak|hydrogen peroxide foot soak}} explains why.</p>\n{{shop}}\n\n<h2>What relieves ingrown toenail pain?</h2>\n<p>Less pressure on the nail relieves the most pain, and a few products can take the edge off.</p>\n<ul>\n<li><strong>Roomy or open shoes</strong> keep the nail from being pushed into the skin.</li>\n<li><strong>Acetaminophen or ibuprofen</strong> is what the NHS suggests, if those are safe for you.</li>\n<li><strong>Sodium sulfide gel</strong> softens the nail. In FDA's file on a 157-person safety study, redness went down with the gel, with a plain gel and with the foam ring alone. So some of the relief may come from the cushion.</li>\n<li><strong>Benzocaine or lidocaine</strong> numbs the skin for a while. Foot Health Facts warns that topical medicine may mask the pain without fixing the cause.</li>\n</ul>\n<p>The sodium sulfide labels give the same routine. Wash and dry the toe, press the foam ring on with the slot over the spot where nail and skin meet, and fill the slot with gel. Cover it with the bandage. Repeat morning and night for up to 7 days, until the pain eases or the nail can be lifted out of the groove. Stop and ask a doctor if redness or swelling increases, or if there is any discharge around the nail.</p>\n<p>Not sure which stage you are at? Use the checker on {{link:how-to-fix-an-ingrown-toenail|how to fix an ingrown toenail}}. Once it settles, {{link:how-to-cut-toenails|how to cut toenails}} shows how to keep the corner out of the skin.</p>\n\n<h2>When should you see a doctor?</h2>\n<p>See a clinician if there is pus, the whole toe is red and swollen, or the toe is no better after a few days of home care. An infected toe may need the nail edge removed, and a provider decides whether you need prescription antibiotics.</p>\n<ul>\n<li><strong>Same day:</strong> pus or drainage, spreading redness or streaks, fever, severe pain, or any ingrown nail with diabetes, numb feet or poor circulation.</li>\n<li><strong>Soon:</strong> trouble walking, or a nail that keeps growing in. A podiatrist can remove the edge. See {{link:ingrown-toenail-removal-healing-time|healing time after nail removal}}.</li>\n</ul>\n\n<h2>How did we build this label table?</h2>\n<p>Our team read 12 over-the-counter labels on DailyMed, the US National Library of Medicine's label database, on January 1, 2027. We copied the active ingredient, use, daily limit, number of days and main warnings into the same six columns. We chose labels to show each type, not to rank brands. The table cannot tell you if your toe is infected or if a product will work for you.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/ingrown-toenail-antibiotic-cream-diagram.webp",
+   "alt": "Table of what 12 drug labels cover. Antibiotic ointment or cream: prevent infection in minor cuts, scrapes and burns; 0 of 4 labels name ingrown nails; limit 1 week. Antiseptic liquid: prevent infection or clean skin wounds; 0 of 3; 7 days on 2 of 3. Sodium sulfide 1% gel: relieve ingrown toenail pain; 2 of 2; 7 days. Benzocaine 20% liquid: relieve pain of minor skin irritation; 0 of 1; 7 days. Toenail drops: soften ingrown nails; 2 of 2; limit varies or is not stated.",
+   "caption": "Figure 1: What each type of cream, gel or liquid is labeled for, from 12 labels on DailyMed (read January 1, 2027).",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/ingrown-toenail-antibiotic-cream-infographic.webp",
+   "alt": "Infographic: antibiotic cream on an ingrown toenail. 0 of 4 antibiotic labels list ingrown toenails as a use. AAFP 2019 says topical antibiotics do not improve outcomes; AAFP 2009 and Seattle Children's suggest ointment after soaks; Cleveland Clinic says petroleum jelly may be better; APMA says antiseptic and bandage, then a podiatrist. In a 1996 trial of surgery wounds, petroleum jelly had 0 allergic rashes in 440 people and bacitracin 4 in 444. If you use an ointment: soak and dry, small amount 1 to 3 times a day, cover, stop at 1 week. Get care for pus, spreading redness, fever, diabetes, numb feet or poor circulation.",
+   "caption": "Infographic: what studies and guides say about antibiotic cream for an ingrown toenail. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3239
+  }
+ },
+ "rail": [],
+ "related": [
+  "how-to-fix-an-ingrown-toenail",
+  "ingrown-toenail-epsom-salt-soak",
+  "how-to-cut-toenails",
+  "toe-pain"
+ ],
+ "faqs": [
+  {
+   "q": "Can I put Neosporin on an ingrown toenail?",
+   "a": "The label does not list ingrown toenails. It covers minor cuts, scrapes and burns, 1 to 3 times daily for up to 1 week. AAFP's 2019 review found no better outcomes with topical antibiotics. Do not use it if you react to neomycin or any other ingredient."
+  },
+  {
+   "q": "What antibiotic is used for an infected ingrown toenail?",
+   "a": "A clinician decides that after looking at the toe. AAFP says oral antibiotics are not recommended unless there is cellulitis, and that the infection usually clears once the nail edge is removed. Do not take leftover pills."
+  },
+  {
+   "q": "Does the Dr. Scholl's ingrown toenail pain reliever work?",
+   "a": "The Scholl's Wellness label lists sodium sulfide 1% gel for temporary relief of pain and discomfort. FDA's rule accepts that ingredient for this use. You wear it in a foam ring twice daily for up to 7 days. It is not for open sores."
+  },
+  {
+   "q": "What antiseptic can I use on an ingrown toenail?",
+   "a": "Povidone-iodine 10% is labeled to help prevent infection in minor cuts, scrapes and burns, 1 to 3 times daily. APMA suggests an antiseptic and a bandage after a soak, then a podiatrist visit. Skip it if you are allergic to iodine products."
+  },
+  {
+   "q": "How long can you use antibiotic ointment on a toe?",
+   "a": "Up to 1 week, according to all four antibiotic labels we read. Stop sooner if the toe gets worse or a rash develops. A toe that still hurts after a week needs a closer look."
+  },
+  {
+   "q": "Can children use ingrown toenail gel?",
+   "a": "Sodium sulfide labels say to ask a doctor for children under 12. Seattle Children's suggests warm soaks and an antibiotic ointment for a minor ingrown nail, and a call to the doctor if it is not better in 7 days."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Family Physician: Ingrown Toenail Management (2019)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2019/0801/p158.html"
+  },
+  {
+   "title": "American Family Physician: Management of the Ingrown Toenail (2009)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2009/0215/p303.html"
+  },
+  {
+   "title": "FDA rule, 21 CFR 358.310: Ingrown toenail relief active ingredient",
+   "url": "https://www.law.cornell.edu/cfr/text/21/358.310"
+  },
+  {
+   "title": "FDA rule, 21 CFR 358.350: Labeling of ingrown toenail relief products",
+   "url": "https://www.law.cornell.edu/cfr/text/21/358.350"
+  },
+  {
+   "title": "FDA rule, 21 CFR 333.150: Labeling of first aid antibiotics",
+   "url": "https://www.law.cornell.edu/cfr/text/21/333.150"
+  },
+  {
+   "title": "Federal Register: FDA proposed rule on ingrown toenail relief products (2002)",
+   "url": "https://www.federalregister.gov/documents/2002/10/04/02-25251/ingrown-toenail-relief-drug-products-for-over-the-counter-human-use"
+  },
+  {
+   "title": "DailyMed: Scholl's Wellness Ingrown Toenail gel label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02acb55a-25cf-dbd2-e063-6394a90a249c"
+  },
+  {
+   "title": "DailyMed: Neosporin Original label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3e6fe2e-1b74-4f22-9c7c-a00057439690"
+  },
+  {
+   "title": "Reyzelman AM, et al. Are antibiotics necessary in the treatment of locally infected ingrown toenails? (2000)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11031403/"
+  },
+  {
+   "title": "Smack DP, et al. White petrolatum vs bacitracin ointment, randomized trial (1996)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8805732/"
+  },
+  {
+   "title": "Gette MT, et al. Frequency of postoperative allergic contact dermatitis to topical antibiotics (1992)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1532297/"
+  },
+  {
+   "title": "Contact allergy to neomycin: systematic review and meta-analysis (2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12134448/"
+  },
+  {
+   "title": "DermNet: Allergy to neomycin",
+   "url": "https://dermnetnz.org/topics/allergy-to-neomycin"
+  },
+  {
+   "title": "Cleveland Clinic: What Can I Do at Home for an Ingrown Toenail?",
+   "url": "https://health.clevelandclinic.org/how-to-get-rid-of-ingrown-toenails"
+  },
+  {
+   "title": "American Academy of Dermatology: Proper wound care",
+   "url": "https://www.aad.org/public/everyday-care/injured-skin/burns/wound-care-minimize-scars"
+  },
+  {
+   "title": "MedlinePlus: Ingrown toenail",
+   "url": "https://medlineplus.gov/ency/article/001237.htm"
+  },
+  {
+   "title": "NHS: Ingrown toenail",
+   "url": "https://www.nhs.uk/conditions/ingrown-toenail/"
+  },
+  {
+   "title": "American Podiatric Medical Association: Ingrown Toenails",
+   "url": "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/ingrown-toenails/"
+  },
+  {
+   "title": "Foot Health Facts (ACFAS): Ingrown Toenail",
+   "url": "https://www.foothealthfacts.org/conditions/ingrown-toenail"
+  },
+  {
+   "title": "Seattle Children's: Ingrown toenail",
+   "url": "https://www.seattlechildrens.org/conditions/a-z/toenail---ingrown/"
+  }
+ ],
+ "about": "This page compiles 12 over-the-counter drug labels from DailyMed and compares them with FDA rules, AAFP reviews and patient pages from Cleveland Clinic, MedlinePlus, the NHS, APMA, ACFAS and Seattle Children's. We did not use or test the products. It is general information, not a diagnosis or a prescription. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Petroleum jelly",
+    "why": "Cleveland Clinic's gentler choice for covering a sore nail fold.",
+    "q": "petroleum jelly skin protectant"
+   },
+   {
+    "name": "Sodium sulfide ingrown toenail gel",
+    "why": "The one active ingredient in FDA's rule. Look for 1% gel with retainer rings.",
+    "q": "ingrown toenail relief gel sodium sulfide retainer rings"
+   },
+   {
+    "name": "Bacitracin ointment",
+    "why": "An antibiotic ointment without neomycin, if a clinician suggests one.",
+    "q": "bacitracin zinc ointment first aid"
+   },
+   {
+    "name": "Toe bandages",
+    "why": "A small sterile bandage keeps ointment in place and a sock from rubbing.",
+    "q": "sterile toe bandages non stick"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

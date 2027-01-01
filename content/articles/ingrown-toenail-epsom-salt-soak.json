@@ -1,0 +1,267 @@
+{
+ "slug": "ingrown-toenail-epsom-salt-soak",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Ingrown Toenail Epsom Salt Soak: Dated Soak Planner",
+ "card_title": "Ingrown Toenail Epsom Salt Soak: Dated Soak Planner",
+ "meta_description": "Ingrown toenail Epsom salt soak planner: pick your start date for soak steps, minutes, times a day and the date to stop and see a podiatrist. With sources.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Date planner",
+ "centerpiece": "soakplan",
+ "date_published": "2027-01-09T19:34:27+00:00",
+ "date_modified": "2027-01-09T19:34:27+00:00",
+ "answer": "<p><strong>To soak an ingrown toenail, use warm water with Epsom salt or mild soap for 15 to 20 minutes, two to three times a day (Cleveland Clinic). Then dry the toe fully.</strong> The salt is optional: Harvard Health says there is no scientific evidence that it improves pain relief or healing. Do not soak at home if you see pus or spreading redness, or if you have diabetes, numb feet or poor circulation. Get care instead.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Cleveland Clinic suggests 15 to 20 minutes, two to three times a day. AAFP gives 10 to 20 minutes.</li><li>No trial we found shows that Epsom salt beats plain or soapy warm water for an ingrown toenail.</li><li>We read 81 US Epsom salt labels on DailyMed. None mentions an ingrown toenail.</li><li>No progress after a few days means a call to your doctor's office (Harvard Health).</li><li>With diabetes, nerve damage or poor circulation, do not treat an ingrown nail at home (MedlinePlus).</li></ul>",
+ "tools": {
+  "soakplan": {
+   "type": "planner",
+   "heading": "Ingrown toenail soak planner",
+   "lead": "Pick your case and the day you start. You get the soak steps, the date to check progress and the date to stop soaking and see someone.",
+   "date_label": "First day of soaking (or the day of your nail procedure)",
+   "variant_label": "Which one fits you?",
+   "made_from": "the soak advice of Cleveland Clinic, Harvard Health, MedlinePlus, WebMD and the American Academy of Family Physicians (AAFP)",
+   "stops_label": "Tap anything that applies before you soak",
+   "stops": [
+    {
+     "id": "pus",
+     "label": "Pus, a bad smell or bleeding skin",
+     "title": "Skip the soak and get the toe checked",
+     "html": "<p>Pus, a bad smell or broken skin can mean infection. Cleveland Clinic advises against Epsom salt baths with a skin infection or an open wound. APMA says to see a podiatrist immediately if there is any drainage or excessive redness around the nail.</p>"
+    },
+    {
+     "id": "spread",
+     "label": "Redness is spreading, red streaks, or fever or chills",
+     "title": "Get medical care today",
+     "html": "<p>Do not wait for the next date in this plan. WebMD says to see your provider right away if you have a fever and red, streaky skin near the toe. MedlinePlus warns that in severe cases the infection can spread through the toe and into the bone.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, numb feet or poor circulation",
+     "title": "Do not treat this at home",
+     "html": "<p>MedlinePlus says to contact your provider right away and not to treat an ingrown nail at home if you have diabetes, nerve problems or poor blood flow in the foot. Epsom salt labels also say that people with diabetes should not use hot or warm soaks unless a doctor advises it.</p>"
+    },
+    {
+     "id": "kid",
+     "label": "It is for a child, or I am pregnant",
+     "level": "caution",
+     "title": "Ask first",
+     "html": "<p>Ask the pediatrician about a child's toe before you start home soaks. If you are pregnant, ask your midwife or doctor.</p>"
+    }
+   ],
+   "variants": [
+    {
+     "id": "mild",
+     "label": "Sore and a little red, no pus",
+     "html": "<p>For a mild ingrown nail in someone without diabetes, numb feet or poor circulation.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 2,
+       "title": "Start the soaks",
+       "html": "<p>Soak the toe in warm, not hot, water for 15 to 20 minutes, two to three times a day (Cleveland Clinic).</p><p>Add Epsom salt or mild soap if you like. The salt is optional.</p><p>Dry the toe fully after every soak. Then use a thin layer of petroleum jelly and a loose bandage.</p><p>Wear sandals or wide shoes.</p>"
+      },
+      {
+       "from": 3,
+       "to": 6,
+       "span": "Days 3 to 6",
+       "title": "First check: is it better?",
+       "html": "<p>Better means less pain and less redness. If so, keep going and gently massage the skin beside the nail.</p><p>No progress after a few days? Call your doctor's office (Harvard Health). \"A few days\" is their wording. We put the check on day 3.</p>"
+      },
+      {
+       "from": 7,
+       "to": 7,
+       "span": "About 1 week",
+       "title": "Stop point for home soaks",
+       "html": "<p>If the toe has not healed after a week or so of home care, see a podiatrist (WebMD). Do not add more weeks of soaking on your own.</p>"
+      },
+      {
+       "from": 14,
+       "to": 84,
+       "title": "Nail grows past the skin edge",
+       "html": "<p>AAFP says home-type care goes on until the nail grows past the edge of the skin fold, typically 2 to 12 weeks. Once the toe is calm you no longer need daily soaks. Keep shoes roomy and leave the corner long. Then trim straight across.</p>"
+      }
+     ]
+    },
+    {
+     "id": "proc",
+     "label": "I had nail removal at a clinic",
+     "html": "<p>Your clinic's aftercare sheet wins over this list. Not every clinic wants the toe soaked.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 1,
+       "title": "Leave the first dressing on",
+       "html": "<p>MedlinePlus says to change the first dressing about 12 to 24 hours after nail removal. Your clinic may tell you to soak the foot in warm water first so the bandage does not stick.</p>"
+      },
+      {
+       "from": 1,
+       "to": 6,
+       "span": "Days 1 to 6",
+       "title": "Soak only if your clinic said so",
+       "html": "<p>MedlinePlus: 2 to 3 times a day if recommended, and the bath may hold Epsom salts.</p><p>AAFP (2009): start 24 to 48 hours after the procedure, in warm, soapy water, three to four times a day.</p><p>Dry the foot, then put on a clean dressing. Keep the toe covered day and night in the first week (MedlinePlus).</p>"
+      },
+      {
+       "from": 2,
+       "to": 3,
+       "title": "Follow-up visit",
+       "html": "<p>MedlinePlus says to see your provider again in 2 to 3 days, or when they tell you to.</p>"
+      },
+      {
+       "from": 7,
+       "to": 13,
+       "span": "Week 2",
+       "title": "Uncover the toe at night",
+       "html": "<p>In the second week the toe can usually stay uncovered at night (MedlinePlus). Most people can return to normal activities within a week or two.</p>"
+      },
+      {
+       "from": 14,
+       "to": 21,
+       "title": "Soaks usually end",
+       "html": "<p>AAFP gives 1 to 2 weeks of soaks in its 2009 review and 1 to 3 weeks in its 2019 review. If the toe is still wet, red or sore, call the clinic.</p>"
+      }
+     ]
+    }
+   ],
+   "note": "<p>These are typical ranges from published guidance, not a prediction for your toe. If you get worse on any day, stop the plan and call a clinician.</p>"
+  }
+ },
+ "body": "<h2>How do you soak an ingrown toenail in Epsom salt?</h2>\n<p>You soak an ingrown toenail by putting the foot in warm water with a little Epsom salt for 15 to 20 minutes, then drying the toe and protecting it. These steps follow Cleveland Clinic unless another source is named.</p>\n<ol>\n<li><strong>Look at the toe first.</strong> Soak only if it is sore and a little red. Pus, a bad smell, spreading redness, diabetes, numb feet or poor circulation means a clinic visit, not a soak.</li>\n<li><strong>Fill a clean basin with warm water.</strong> It should never feel hot.</li>\n<li><strong>Add Epsom salt or mild soap.</strong> Either one is fine, and plain water is an option too.</li>\n<li><strong>Soak for 15 to 20 minutes.</strong> Do this two to three times a day.</li>\n<li><strong>Massage the skin beside the nail.</strong> Push it gently away from the nail edge (Harvard Health).</li>\n<li><strong>Dry the toe completely</strong> with a clean towel.</li>\n<li><strong>Cover it.</strong> Use petroleum jelly and a loose bandage.</li>\n<li><strong>Put on roomy shoes or sandals,</strong> and keep the foot dry until the next soak.</li>\n</ol>\n<p>The planner at the top turns this into dates: a first check, a stop point and the weeks the nail needs to grow out.</p>\n\n<h2>How long and how often should you soak an ingrown toenail?</h2>\n<p>Most sources that give a time land between 10 and 20 minutes per soak, two to four times a day. They do not fully agree, so here is each one side by side.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Source</th><th scope=\"col\">Minutes per soak</th><th scope=\"col\">Times a day</th><th scope=\"col\">Water</th><th scope=\"col\">Limit it sets</th></tr></thead><tbody><tr><td>Cleveland Clinic</td><td>15 to 20</td><td>2 to 3</td><td>Warm, with Epsom salt or mild soap</td><td>Mild cases</td></tr><tr><td>Harvard Health</td><td>15</td><td>2 to 3</td><td>Lukewarm; Epsom salt optional</td><td>Call if no progress after a few days</td></tr><tr><td>AAFP review, 2019</td><td>10 to 20</td><td>Not stated</td><td>Warm and soapy</td><td>Mild to moderate, no pus</td></tr><tr><td>WebMD</td><td>20</td><td>\"A few times\"</td><td>Warm, with Epsom salt</td><td>Only without pus or discharge; about a week</td></tr><tr><td>MedlinePlus</td><td>Not stated</td><td>3 to 4</td><td>Warm</td><td>Not with diabetes, nerve or blood flow problems</td></tr><tr><td>NHS</td><td>Not stated</td><td>Not stated</td><td>Warm and salty</td><td>See a GP if home care is not helping</td></tr><tr><td>Foot Health Facts (ACFAS)</td><td>Not stated</td><td>Not stated</td><td>Room temperature; Epsom salt if your doctor says so</td><td>Not with suspected infection</td></tr></tbody></table></div>\n<p>A longer soak is not better. The AAFP reviews stop at 20 minutes, and several sources stress keeping the toe dry between soaks.</p>\n\n<h2>Does Epsom salt work better than plain warm water?</h2>\n<p>Nobody has shown that it does. Harvard Health calls Epsom salt optional and says there is no scientific evidence that it improves pain relief or healing of an ingrown toenail.</p>\n<p>The evidence for soaking itself is thin too:</p>\n<ul>\n<li>The AAFP review from 2009 says clinical trials proving the value of home-type care do not exist. It still calls that care reasonable for mild to moderate cases.</li>\n<li>A StatPearls review of paronychia, an infection beside the nail, found no clear evidence to recommend warm water soaks routinely. That review is about fingers.</li>\n<li>Cleveland Clinic's own Epsom salt page says no clinical trials have confirmed the benefits of Epsom salt.</li>\n</ul>\n<p>So why do clinics suggest a soak? The NHS says warm, salty water softens the skin around the toe and lowers the chance of infection. It names no study. AAFP calls home-type care a cost-effective first step for mild cases. Treat Epsom salt as a comfort choice. If you have none, warm water with mild soap follows the same published advice.</p>\n<p>Skip peroxide. Cleveland Clinic warns that it can irritate healthy skin and get in the way of healing. Our page on a {{link:hydrogen-peroxide-foot-soak|hydrogen peroxide foot soak}} explains why.</p>\n\n<h2>How much Epsom salt do you need?</h2>\n<p>No source we opened gives an amount for an ingrown toenail. The only amounts come from product labels, and those are for tired feet.</p>\n<p>We opened all 81 Epsom salt listings that DailyMed, the US National Library of Medicine's label database, showed on January 1, 2027. This is what we counted:</p>\n<ul>\n<li><strong>0 of 81</strong> mention an ingrown toenail, or any nail.</li>\n<li><strong>64</strong> mention sprains, usually \"minor sprains and bruises.\"</li>\n<li><strong>45</strong> say hot or warm soaks are not for people with diabetes unless a doctor advises it.</li>\n<li><strong>40</strong> say to stop and see a doctor if there is evidence of infection.</li>\n<li><strong>15</strong> give a sore-feet recipe of 1 cup per gallon of warm water for at least 5 minutes.</li>\n<li><strong>6</strong> say to soak feet for 15 to 20 minutes in a small basin, without naming an amount.</li>\n</ul>\n<p>The Dr Teal's foot soak label uses at least 1/2 cup per gallon. Follow your own package. Our guide to an {{link:epsom-salt-foot-soak|Epsom salt foot soak}} has a calculator that scales the salt to your basin.</p>\n{{shop}}\n\n<h2>What should you do after each soak?</h2>\n<p>Dry the toe, protect it and take pressure off it. The NHS says to keep the foot dry for the rest of the day and to wear wide, comfortable shoes or sandals.</p>\n<ul>\n<li><strong>Ointment.</strong> Cleveland Clinic says petroleum jelly may be a better choice than antibiotic ointment, because it is less likely to irritate the skin. See what the labels say about {{link:ingrown-toenail-antibiotic-cream|antibiotic cream for an ingrown toenail}}.</li>\n<li><strong>Lifting the nail edge.</strong> Sources disagree here. MedlinePlus suggests a small piece of cotton or dental floss under the nail. Foot Health Facts, from the foot and ankle surgeons' college, says not to, because cotton can hold bacteria. AAFP (2009) says no evidence supports that infection worry. Cleveland Clinic's middle path is to ask a clinician before you try it.</li>\n<li><strong>No cutting.</strong> Do not cut, dig or pull the ingrown edge. Waiting a few days can ease the nail pressure by itself (Cleveland Clinic).</li>\n<li><strong>Next trim.</strong> Once the edge has grown out, read {{link:how-to-cut-toenails|how to cut toenails}} so the corner does not dig in again.</li>\n</ul>\n\n<h2>When should you stop soaking and see someone?</h2>\n<p>Stop soaking and call a clinic if the toe is no better after a few days, has not healed after about a week, or gets worse at any point. Harvard Health uses the first limit and WebMD the second.</p>\n<p>See a clinician straight away, without a soak, if you notice:</p>\n<ul>\n<li>pus, drainage or a bad smell</li>\n<li>redness that grows, or red streaks</li>\n<li>fever, chills or feeling shivery</li>\n<li>severe or rising pain</li>\n<li>diabetes, nerve damage or poor blood flow in the feet, even if the toe looks mild</li>\n</ul>\n<p>Poor blood flow can make a small nail wound serious. See the signs of {{link:poor-circulation-in-feet|poor circulation in feet}}. If you are not sure how bad the toe is, our checker on {{link:how-to-fix-an-ingrown-toenail|how to fix an ingrown toenail}} sorts home care from a podiatrist visit.</p>\n<p>After a nail procedure, soaks follow different rules. Choose the second option in the planner, or see the full {{link:ingrown-toenail-removal-healing-time|ingrown toenail removal healing time}} plan.</p>\n\n<h2>How did we build this soak planner?</h2>\n<p>Our team built the planner from published patient guidance and two AAFP reviews. Each step names its source. Where sources gave different numbers, we used Cleveland Clinic's soak time and frequency, because it names the minutes, the times per day and Epsom salt.</p>\n<p>The label counts are our own. We read the text of each DailyMed listing and searched it for toenails, diabetes, infection and foot soak directions. Some listings are old, and brands outside DailyMed are not included. The planner cannot see your toe, rule out infection or replace an exam.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/ingrown-toenail-epsom-salt-soak-diagram.webp",
+   "alt": "Table of ingrown toenail soak advice by source. Cleveland Clinic: 15 to 20 minutes, 2 to 3 times a day, Epsom salt or mild soap. Harvard Health: 15 minutes, 2 to 3 times, Epsom salt optional. AAFP 2019: 10 to 20 minutes, soapy water. WebMD: 20 minutes, a few times, only if no pus. MedlinePlus: 3 to 4 times a day. NHS: warm salty water, no time given.",
+   "caption": "Figure 1: Minutes per soak, times a day and what goes in the water, by source. Sources: Cleveland Clinic, Harvard Health, AAFP 2019, WebMD, MedlinePlus, NHS.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/ingrown-toenail-epsom-salt-soak-infographic.webp",
+   "alt": "Infographic: Epsom salt soak for an ingrown toenail. 0 of 81 US Epsom salt labels mention an ingrown toenail; 64 mention sprains, 45 warn people with diabetes about warm soaks, 40 say stop at signs of infection, 6 give a 15 to 20 minute foot soak. Steps: check the toe, soak 15 to 20 minutes, dry fully, wear roomy shoes. Stop: get care for pus or spreading redness any day, call after a few days without progress, see a podiatrist after about 1 week.",
+   "caption": "Infographic: Epsom salt soaks for an ingrown toenail, from label facts to stop dates. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3458
+  }
+ },
+ "rail": [],
+ "related": [
+  "epsom-salt-foot-soak",
+  "how-to-fix-an-ingrown-toenail",
+  "how-to-cut-toenails",
+  "hydrogen-peroxide-foot-soak"
+ ],
+ "faqs": [
+  {
+   "q": "Does Epsom salt draw out an ingrown toenail?",
+   "a": "No. A soak softens the skin and can ease soreness, but it does not pull the nail out. AAFP says the nail has to grow past the edge of the skin fold, which typically takes 2 to 12 weeks. Harvard Health found no scientific evidence that Epsom salt improves pain or healing."
+  },
+  {
+   "q": "How many times a day should I soak an ingrown toenail?",
+   "a": "Two to three times a day, for 15 to 20 minutes, is Cleveland Clinic's advice. MedlinePlus says three to four times a day if possible. Dry the toe fully after each soak."
+  },
+  {
+   "q": "Can I use table salt or soap instead of Epsom salt?",
+   "a": "Yes. The NHS suggests warm, salty water, and AAFP and Cleveland Clinic mention warm water with soap. No source we read shows that one works better than another."
+  },
+  {
+   "q": "Can I soak an infected ingrown toenail in Epsom salt?",
+   "a": "See a clinician first. Cleveland Clinic advises against Epsom salt baths with a skin infection, and WebMD limits the soak to toes without pus or discharge. Older advice from APMA mentions a warm salt water soak for a suspected infection, but it also says to see a podiatrist immediately if there is drainage."
+  },
+  {
+   "q": "Can I soak an ingrown toenail if I have diabetes?",
+   "a": "Not without your clinician's advice. MedlinePlus says people with diabetes should contact their provider right away and not treat an ingrown nail at home. In our count, 45 of 81 Epsom salt labels also warn people with diabetes about hot or warm soaks."
+  },
+  {
+   "q": "Should I soak my toe overnight or leave it wet?",
+   "a": "No. The longest soak in the sources we read is 20 minutes. MedlinePlus and the NHS both say to keep the foot dry between soaks."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cleveland Clinic: What Can I Do at Home for an Ingrown Toenail?",
+   "url": "https://health.clevelandclinic.org/how-to-get-rid-of-ingrown-toenails"
+  },
+  {
+   "title": "Harvard Health: Foot health, what to do about an ingrown toenail",
+   "url": "https://www.harvardhealth.org/newsletter_article/Foot-health-What-to-do-about-an-ingrown-toenail"
+  },
+  {
+   "title": "MedlinePlus: Ingrown toenail",
+   "url": "https://medlineplus.gov/ency/article/001237.htm"
+  },
+  {
+   "title": "MedlinePlus: Ingrown toenail removal, discharge",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000946.htm"
+  },
+  {
+   "title": "American Family Physician: Ingrown Toenail Management (2019)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2019/0801/p158.html"
+  },
+  {
+   "title": "American Family Physician: Management of the Ingrown Toenail (2009)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2009/0215/p303.html"
+  },
+  {
+   "title": "NHS: Ingrown toenail",
+   "url": "https://www.nhs.uk/conditions/ingrown-toenail/"
+  },
+  {
+   "title": "Foot Health Facts (ACFAS): Ingrown Toenail",
+   "url": "https://www.foothealthfacts.org/conditions/ingrown-toenail"
+  },
+  {
+   "title": "American Podiatric Medical Association: Ingrown Toenails",
+   "url": "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/ingrown-toenails/"
+  },
+  {
+   "title": "WebMD: How to Use Epsom Salts on an Ingrown Toenail",
+   "url": "https://www.webmd.com/skin-problems-and-treatments/how-to-use-epsom-salt-ingrown-toenail"
+  },
+  {
+   "title": "StatPearls: Paronychia Drainage (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32644572/"
+  },
+  {
+   "title": "Cleveland Clinic: Should You Take an Epsom Salt Bath?",
+   "url": "https://health.clevelandclinic.org/7-things-you-probably-didnt-know-about-epsom-salt"
+  },
+  {
+   "title": "DailyMed: Epsom salt label with foot soak directions (Target)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87f98e6c-a3a1-4ca5-bd56-977e38f48914"
+  },
+  {
+   "title": "DailyMed: Epsom salt label with a 1 cup per gallon foot recipe (Universal Distribution Center)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b2682e51-ffa4-4556-b2a6-b0dbd543fd4f"
+  },
+  {
+   "title": "Dr Teal's: Pure Epsom Salt Refreshing Foot Soak, label directions (Wegmans listing)",
+   "url": "https://www.wegmans.com/shop/product/830089-Epsom-Salt-Pure-Refreshing-Foot-Soak"
+  }
+ ],
+ "about": "This page summarizes published guidance from Cleveland Clinic, Harvard Health, MedlinePlus, the NHS, WebMD, ACFAS, APMA and the American Academy of Family Physicians. Our team built the planner from those sources and counted the Epsom salt labels on DailyMed on January 1, 2027. We did not test any product. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Plain Epsom salt",
+    "why": "Magnesium sulfate without added scent or dye keeps the soak simple.",
+    "q": "epsom salt magnesium sulfate unscented"
+   },
+   {
+    "name": "Foot soaking basin",
+    "why": "A tub deep enough to cover the toes, easy to rinse and dry between soaks.",
+    "q": "foot soaking basin"
+   },
+   {
+    "name": "Petroleum jelly",
+    "why": "Cleveland Clinic lists it as an option after the toe is fully dry.",
+    "q": "white petrolatum jelly"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

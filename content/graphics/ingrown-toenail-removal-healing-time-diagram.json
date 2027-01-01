@@ -1,0 +1,77 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/ingrown-toenail-removal-healing-time-diagram.webp",
+ "slug": "ingrown-toenail-removal-healing-time",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Healing after nail surgery",
+ "title": "Part of the nail heals faster than the whole nail",
+ "subtitle": "Weeks until healed after removal with phenol, from four NHS podiatry leaflets",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " wk",
+   "min": 0,
+   "max": 14,
+   "items": [
+    {
+     "label": "Part: Kent",
+     "lo": 4,
+     "hi": 6,
+     "tone": "teal",
+     "text": "4 to 6 weeks"
+    },
+    {
+     "label": "Part: Grampian",
+     "lo": 5.8,
+     "hi": 6.2,
+     "tone": "teal",
+     "text": "about 6 weeks"
+    },
+    {
+     "label": "Part: Lothian",
+     "lo": 5.8,
+     "hi": 6.2,
+     "tone": "teal",
+     "text": "around 6 weeks"
+    },
+    {
+     "label": "Part: Oxford",
+     "lo": 6,
+     "hi": 8,
+     "tone": "teal",
+     "text": "6 to 8 weeks"
+    },
+    {
+     "label": "Whole: Lothian",
+     "lo": 7.8,
+     "hi": 8.2,
+     "tone": "warn",
+     "text": "around 8 weeks"
+    },
+    {
+     "label": "Whole: Kent",
+     "lo": 10,
+     "hi": 12,
+     "tone": "warn",
+     "text": "10 to 12 weeks"
+    },
+    {
+     "label": "Whole: Oxford",
+     "lo": 10,
+     "hi": 12,
+     "tone": "warn",
+     "text": "10 to 12 weeks"
+    },
+    {
+     "label": "Whole: Grampian",
+     "lo": 12,
+     "hi": 14,
+     "tone": "warn",
+     "text": "12 weeks or longer"
+    }
+   ]
+  }
+ ],
+ "source": "NHS patient leaflets: Kent Community Health, Grampian, Lothian, Oxford Health"
+}
