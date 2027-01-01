@@ -1,0 +1,33 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/pressure-points-in-feet-infographic.webp",
+ "slug": "pressure-points-in-feet",
+ "kicker": "Foot pressure points",
+ "title": "Foot pressure points at a glance",
+ "subtitle": "Ten named points from acupuncture, what people press them for, and how to do it gently.",
+ "hero": {"value": "84%", "label": "of 43 acupressure studies reported a benefit, but the reviewers judged the trials not rigorous enough to prove it", "note": "Systematic review, 2011 (PMC3154967)"},
+ "sections": [
+  {"type": "table", "title": "Points by traditional goal", "icon": "layers",
+   "columns": ["Goal", "Points"],
+   "rows": [
+    ["Headache", "KI1, LR3, GB41, BL60, BL67"],
+    ["Sleep", "KI1, LR3, SP4, KI3, KI6, SP6"],
+    ["Period pain", "SP6, LR3, SP4, KI6"],
+    ["Back pain", "BL60, KI3, KI6, LR3"],
+    ["Foot pain", "SP4, KI6, GB41"],
+    ["Tooth and jaw pain", "ST44"]
+   ], "note": "Traditional use is not proof. Me & Qi; TCM Wiki (GB41)."},
+  {"type": "steps", "title": "How to press a point", "icon": "check",
+   "items": [
+    {"title": "Check the skin", "text": "No wound, rash, blister or swelling.", "icon": "eye"},
+    {"title": "Find the hollow", "text": "Most points sit between bones or tendons.", "icon": "info"},
+    {"title": "Press and circle", "text": "2 to 3 minutes with your thumb, firm but not painful.", "icon": "clock"},
+    {"title": "Switch feet", "text": "Repeat a few times a day if it feels good.", "icon": "check"}
+   ], "note": "Times from Memorial Sloan Kettering's guide for a hand point."},
+  {"type": "compare", "title": "Pressure points or reflexology?", "icon": "info",
+   "left": {"title": "Acupressure", "icon": "check", "tone": "blue", "points": ["Single named points", "On the sole, top, ankle and leg", "Locations listed by the WHO"]},
+   "right": {"title": "Reflexology", "icon": "layers", "tone": "amber", "points": ["Zones, mostly on the sole", "Each zone stands for a body part", "Charts differ from each other"]}},
+  {"type": "fact", "icon": "alert", "tone": "red", "title": "Points to avoid in pregnancy", "text": "Traditional sources say to avoid SP6, BL60 and BL67. Ask your midwife or doctor before you press any foot point."}
+ ],
+ "sources": ["WHO Standard Acupuncture Point Locations", "Me & Qi and TCM Wiki point pages", "PMC3154967: acupressure review, 2011", "Memorial Sloan Kettering: Acupressure", "PMC4680134: forbidden points revisited"]
+}

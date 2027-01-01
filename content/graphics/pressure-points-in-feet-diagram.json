@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/pressure-points-in-feet-diagram.webp",
+  "slug": "pressure-points-in-feet", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "What studies say",
+  "title": "Do foot pressure points work? Goal by goal",
+  "subtitle": "Studies of finger pressure on foot and ankle points, alone or with other points",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Goal", "Point", "What was found", "How strong"],
+     "rows": [
+       ["Period pain", "SP6", "Less pain: 9 pressure and 10 needle studies", "Low to moderate"],
+       ["Labor pain", "SP6, BL67, others", "May help, relief may not be large", "Limited"],
+       ["Starting labor", "Several", "No help with any outcome examined", "No benefit seen"],
+       ["Blood pressure", "LR3", "Lower for 30 minutes, 80 people", "One small trial"],
+       ["Sleep", "KI1 with others", "Better in some trials", "Small trials"],
+       ["Headache", "LR3, GB41, BL60", "No trial of these points found", "Unknown"]
+     ]},
+    {"type": "callout", "tone": "bad", "label": "Pregnant?", "text": "Ask your midwife or doctor before pressing SP6, BL60, BL67 or any other point."}
+  ],
+  "source": "PMC11411281, PMC3154967, PMC5075632, Cochrane (labor pain, induction), PubMed"
+}

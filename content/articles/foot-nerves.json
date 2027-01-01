@@ -1,0 +1,375 @@
+{
+ "slug": "foot-nerves",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Foot Nerves Map: Where Nerve Pain in the Foot Comes From",
+ "card_title": "Foot Nerves Map: Where Nerve Pain in the Foot Comes From",
+ "meta_description": "Foot nerves map: tap the spot that burns, tingles or feels numb to see which nerve serves it, where it gets pinched, and when foot nerve pain needs a doctor.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-pain-areas",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "nervemap",
+ "date_published": "2027-01-23T15:50:08+00:00",
+ "date_modified": "2027-01-23T15:50:08+00:00",
+ "answer": "<p><strong>Five nerves serve the foot: the tibial nerve for the sole, the superficial and deep peroneal nerves for the top, the sural nerve for the outer edge, and the saphenous nerve for the inner edge.</strong> The patch that burns, tingles or goes numb hints at which one is irritated. Tap the map to match yours. Sudden numbness or weakness, or a wound on a numb foot, needs care the same day.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>The medial plantar nerve serves about the inner two thirds of the sole, and the lateral plantar nerve the outer third.</li><li>Burning or shooting pain between toes 3 and 4 is the classic spot for Morton's neuroma.</li><li>Tarsal tunnel syndrome is pressure on the tibial nerve behind the inner ankle bone.</li><li>Symptoms in both feet point more to body-wide nerve damage, such as from diabetes, than to one pinched nerve.</li><li>The NHS says to see a doctor for any symptoms of nerve damage, and quickly if they came on suddenly.</li></ul>",
+ "tools": {
+  "nervemap": {
+   "type": "hotmap",
+   "heading": "Foot nerves map: tap where you feel it",
+   "quiz": true,
+   "lead": "Tap the spot that burns, tingles or feels numb. You see which nerve serves that skin, where it tends to get pinched, and what to read next.",
+   "views": [
+    {
+     "view": "sole"
+    },
+    {
+     "view": "top"
+    },
+    {
+     "view": "inner"
+    },
+    {
+     "view": "outer"
+    }
+   ],
+   "chips_label": "Show the nerves linked to this feeling",
+   "chips": [
+    {
+     "tag": "burn",
+     "label": "Burning"
+    },
+    {
+     "tag": "tingle",
+     "label": "Tingling"
+    },
+    {
+     "tag": "numb",
+     "label": "Numbness"
+    },
+    {
+     "tag": "shoot",
+     "label": "Shooting pain"
+    }
+   ],
+   "points": [
+    {
+     "id": "medial-plantar",
+     "view": "sole",
+     "x": 146,
+     "y": 190,
+     "label": "Medial plantar nerve",
+     "html": "<p><strong>Skin it serves:</strong> The inner two thirds of the sole, and the underside of the big toe, toes 2 and 3, and half of toe 4 (TeachMeAnatomy).</p><p><strong>Where it gets into trouble:</strong> Under the arch, near the bony bump on the inner midfoot. It is common in runners, so it is called jogger's foot (2023 imaging review, PMC).</p><p><strong>What that feels like:</strong> Heel and arch pain (PMC review). AAFP lists burning, tingling or numbness as signs that heel pain comes from a nerve.</p><p>Plain arch pain is more often something else. See {{link:arch-pain|arch pain}}.</p>",
+     "tags": [
+      "burn",
+      "tingle",
+      "numb"
+     ],
+     "rx": 30,
+     "ry": 72
+    },
+    {
+     "id": "lateral-plantar",
+     "view": "sole",
+     "x": 82,
+     "y": 210,
+     "label": "Lateral plantar nerve",
+     "html": "<p><strong>Skin it serves:</strong> The outer third of the sole, the little toe, and half of toe 4.</p><p><strong>Where it gets into trouble:</strong> In or just past the tarsal tunnel, from a lump, swollen tendons or old scar tissue (PMC review).</p><p><strong>What that feels like:</strong> Tingling and numbness along the outer third of the sole.</p>",
+     "tags": [
+      "tingle",
+      "numb"
+     ],
+     "rx": 16,
+     "ry": 72
+    },
+    {
+     "id": "calcaneal",
+     "view": "sole",
+     "x": 125,
+     "y": 388,
+     "label": "Medial calcaneal nerve (heel)",
+     "html": "<p><strong>Skin it serves:</strong> The skin over the heel, mainly its inner side.</p><p><strong>Where it gets into trouble:</strong> It branches off the tibial nerve in the tarsal tunnel, behind the inner ankle bone.</p><p><strong>What that feels like:</strong> AAFP says heel pain with burning, tingling or numbness may come from a nerve, not the plantar fascia.</p><p>Compare it with {{link:plantar-fasciitis-symptoms|plantar fasciitis symptoms}}.</p>",
+     "tags": [
+      "burn",
+      "tingle",
+      "numb"
+     ],
+     "rx": 32,
+     "ry": 32
+    },
+    {
+     "id": "baxter",
+     "view": "sole",
+     "x": 150,
+     "y": 325,
+     "label": "Baxter's nerve (inferior calcaneal nerve)",
+     "html": "<p><strong>Skin it serves:</strong> Mostly deep tissue and a small muscle on the outer foot, not a clear patch of skin (2025 sports nerve review, PMC).</p><p><strong>Where it gets into trouble:</strong> Most often at the inner front edge of the heel bone, near a heel spur or an irritated plantar fascia (PMC review).</p><p><strong>What that feels like:</strong> Chronic heel pain. It is often mistaken for plantar fasciitis.</p>",
+     "tags": [],
+     "r": 15
+    },
+    {
+     "id": "interdigital",
+     "view": "sole",
+     "x": 95,
+     "y": 128,
+     "label": "Interdigital nerves (between the toes)",
+     "html": "<p><strong>Skin it serves:</strong> The facing sides of neighboring toes.</p><p><strong>Where it gets into trouble:</strong> Between the heads of the long foot bones, most often in the 3rd space, between toes 3 and 4 (Merck Manual).</p><p><strong>What that feels like:</strong> Burning or shooting pain, tingling, and a feeling of a pebble in the shoe.</p><p>A thickened nerve here is called {{link:mortons-neuroma|Morton's neuroma}}.</p>",
+     "tags": [
+      "burn",
+      "tingle",
+      "numb",
+      "shoot"
+     ],
+     "r": 14
+    },
+    {
+     "id": "sup-peroneal",
+     "view": "top",
+     "x": 122,
+     "y": 215,
+     "label": "Superficial peroneal (fibular) nerve",
+     "html": "<p><strong>Skin it serves:</strong> Most of the top of the foot and toes. It skips the gap between toes 1 and 2.</p><p><strong>Where it gets into trouble:</strong> In the lower outer leg, where it comes through tough tissue. Ankle sprains can overstretch it (PMC review).</p><p><strong>What that feels like:</strong> Tingling down the outer lower leg and the top of the foot.</p>",
+     "tags": [
+      "tingle"
+     ],
+     "rx": 40,
+     "ry": 72
+    },
+    {
+     "id": "deep-peroneal",
+     "view": "top",
+     "x": 97,
+     "y": 104,
+     "label": "Deep peroneal (fibular) nerve",
+     "html": "<p><strong>Skin it serves:</strong> The small patch between the big toe and the 2nd toe.</p><p><strong>Where it gets into trouble:</strong> At the front of the ankle, under tight shoes, high heels or a bone spur (PMC review).</p><p><strong>What that feels like:</strong> Tingling or odd, unpleasant sensations on the top of the foot.</p><p>Tight laces can also irritate tendons here. See {{link:top-of-foot-pain|top of foot pain}}.</p>",
+     "tags": [
+      "tingle"
+     ],
+     "rx": 12,
+     "ry": 20
+    },
+    {
+     "id": "tibial",
+     "view": "inner",
+     "x": 116,
+     "y": 165,
+     "label": "Tibial nerve (tarsal tunnel)",
+     "html": "<p><strong>Skin it serves:</strong> The whole sole, through its heel and plantar branches.</p><p><strong>Where it gets into trouble:</strong> In the tarsal tunnel, behind and below the inner ankle bone.</p><p><strong>What that feels like:</strong> Burning, tingling, shooting pain or numbness at the inner ankle and heel, sometimes into the toes (AAFP).</p><p>See {{link:tarsal-tunnel-syndrome|tarsal tunnel syndrome}}.</p>",
+     "tags": [
+      "burn",
+      "tingle",
+      "numb",
+      "shoot"
+     ],
+     "r": 18
+    },
+    {
+     "id": "saphenous",
+     "view": "inner",
+     "x": 222,
+     "y": 188,
+     "label": "Saphenous nerve",
+     "html": "<p><strong>Skin it serves:</strong> The inner edge of the hindfoot and midfoot. It is a branch of the femoral nerve in the thigh.</p><p><strong>Where it gets into trouble:</strong> Higher up, such as around the knee (PMC review).</p><p><strong>What that feels like:</strong> Tingling along the inner thigh, leg and foot (PMC review).</p>",
+     "tags": [
+      "tingle"
+     ],
+     "rx": 50,
+     "ry": 15,
+     "rot": 12
+    },
+    {
+     "id": "sural",
+     "view": "outer",
+     "x": 190,
+     "y": 212,
+     "label": "Sural nerve",
+     "html": "<p><strong>Skin it serves:</strong> The outer edge of the foot, up to the base of the little toe.</p><p><strong>Where it gets into trouble:</strong> Behind the outer ankle bone: after a fracture, ankle or Achilles surgery, or with sore tendons (PMC review).</p><p><strong>What that feels like:</strong> Tingling or pain along the outer ankle and foot. Turning the foot down and in makes it worse.</p><p>Most outer foot pain is not nerve pain. See {{link:pain-on-outside-of-foot|pain on the outside of the foot}}.</p>",
+     "tags": [
+      "tingle"
+     ],
+     "rx": 82,
+     "ry": 17,
+     "rot": 7
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "stops": [
+    {
+     "id": "sudden",
+     "label": "Sudden numbness or weakness",
+     "title": "Get help today",
+     "html": "<p>The NHS says to get urgent help when nerve symptoms appear suddenly. Go to the emergency department if both legs are very weak or numb, or getting worse.</p><p>Call 911 if your face droops, an arm is weak or your speech is slurred, because that can be a stroke (NHS). Call 911 too if the foot is suddenly cold, painful and pale or bluish, because an artery may be blocked (Merck Manual).</p>"
+    },
+    {
+     "id": "cauda",
+     "label": "Leg numbness with bladder or bowel trouble",
+     "title": "Go to the emergency department",
+     "html": "<p>Numbness around the genitals or bottom, trouble peeing, or loss of bowel control with leg symptoms can mean pressed nerves in the lower back (NHS). This needs emergency care.</p>"
+    },
+    {
+     "id": "wound",
+     "label": "A wound or sore on a numb foot",
+     "title": "Show it to a clinician today",
+     "html": "<p>A wound that is not healing, has pus, or has hot, swollen skin around it needs urgent care (NHS). Do not treat it at home.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes",
+     "level": "caution",
+     "title": "Diabetes and foot nerves",
+     "html": "<p>Call your doctor about any new burning, tingling or numbness. NIDDK says to check your feet every day, because a numb foot can hide blisters and sores.</p>"
+    }
+   ],
+   "made_from": "the skin areas in TeachMeAnatomy and NYSORA, and the symptoms in the Merck Manual, AAFP and two PMC nerve reviews",
+   "note": "<p><strong>Limits:</strong> the zones are simplified. Nerve areas overlap, and they differ from person to person. The feeling chips only mark nerves where a source we read names that feeling.</p>"
+  }
+ },
+ "body": "<h2>What are the nerves in the foot?</h2>\n<p>Five nerves cross the ankle to serve the foot: the tibial, superficial peroneal, deep peroneal, sural and saphenous nerves (NYSORA). The tibial nerve then splits into branches for the sole and heel. Peroneal and fibular are two names for the same nerves.</p>\n{{figure:labeled}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Nerve</th><th scope=\"col\">Comes from</th><th scope=\"col\">Skin it serves</th><th scope=\"col\">Common pinch point</th></tr></thead><tbody>\n<tr><td>Medial plantar</td><td>Tibial</td><td>Inner two thirds of the sole</td><td>Under the arch</td></tr>\n<tr><td>Lateral plantar</td><td>Tibial</td><td>Outer third of the sole</td><td>Tarsal tunnel or just past it</td></tr>\n<tr><td>Medial calcaneal</td><td>Tibial</td><td>Heel</td><td>Tarsal tunnel</td></tr>\n<tr><td>Superficial peroneal</td><td>Common peroneal</td><td>Top of the foot</td><td>Lower outer leg</td></tr>\n<tr><td>Deep peroneal</td><td>Common peroneal</td><td>Gap between toes 1 and 2</td><td>Front of the ankle</td></tr>\n<tr><td>Sural</td><td>Tibial and common peroneal</td><td>Outer edge of the foot</td><td>Behind the outer ankle bone</td></tr>\n<tr><td>Saphenous</td><td>Femoral</td><td>Inner edge of the foot</td><td>Above the foot</td></tr>\n</tbody></table></div>\n<p>Skin areas are from TeachMeAnatomy. Pinch points are from a 2023 review of leg nerve entrapment on PMC.</p>\n\n<h2>What does nerve pain in the foot feel like?</h2>\n<p>Nerve pain in the foot tends to burn, tingle or shoot, and the skin may go numb. The NHS describes it as shooting, stabbing or burning pain in the area the nerve serves.</p>\n{{figure:diagram}}\n<p>Timing helps too. Plantar fasciitis hurts most with the first steps after rest (AAFP). Tarsal tunnel pain is worse with standing and walking, and later it can hurt at rest as well (Merck Manual).</p>\n<p>Look at both feet. A pinched nerve usually affects one foot and one patch of skin. Nerve damage from diabetes causes symptoms on both sides most of the time, and they are often worse at night (NIDDK). If that sounds like you, read {{link:why-do-feet-burn-at-night-causes-and-relief|why feet burn at night}}.</p>\n\n<h2>Which nerve causes pain on the bottom of the foot?</h2>\n<p>The tibial nerve and its branches serve the whole bottom of the foot. The patch that hurts points to the branch:</p>\n<ul>\n<li><strong>Whole sole, with pain behind the inner ankle:</strong> the tibial nerve, from {{link:tarsal-tunnel-syndrome|pressure in the tarsal tunnel}}.</li>\n<li><strong>Inner sole and arch:</strong> the medial plantar nerve.</li>\n<li><strong>Outer third of the sole:</strong> the lateral plantar nerve.</li>\n<li><strong>Ball of the foot and two neighboring toes:</strong> an interdigital nerve, most often between toes 3 and 4. Check the {{link:mortons-neuroma|signs of a neuroma}}.</li>\n<li><strong>Heel:</strong> the medial calcaneal nerve or Baxter's nerve.</li>\n</ul>\n<p>Heel pain is rarely simple to sort out. A PMC review notes that Baxter's nerve trouble is often diagnosed as plantar fasciitis, because both hurt on the inner side of the heel.</p>\n\n<h2>Which nerves run along the top and sides of the foot?</h2>\n<p>The superficial peroneal nerve serves most of the top of the foot. The deep peroneal nerve serves only the gap between the big toe and the 2nd toe. The sural nerve runs along the outer edge, and the saphenous nerve along the inner edge.</p>\n<p>That small gap is a useful clue. If the top of your foot tingles but the gap feels normal, the superficial nerve fits better. If the gap is the odd spot, think of the deep nerve at the front of the ankle. Loosen your laces and see if it settles.</p>\n\n<h2>Can a leg or back nerve cause foot pain?</h2>\n<p>Yes. Every foot nerve starts higher up, so trouble in the leg or lower back can be felt in the foot. Four of the five come from the sciatic nerve, and the saphenous comes from the femoral nerve (NYSORA). AAFP tells doctors to consider a pressed nerve root at L4 to S2 when heel pain seems to come from a nerve.</p>\n<p>A nerve root follows a different skin pattern, called a dermatome. Our {{link:foot-dermatome-map|foot dermatome map}} shows the L4, L5 and S1 strips, and how to tell them from the zones on this page.</p>\n\n<h2>What causes nerve pain in the foot?</h2>\n<p>Nerve foot pain has two main groups of causes: pressure on one nerve, and body-wide nerve damage. The reviews and guides we read list these:</p>\n<ul>\n<li><strong>Shoes:</strong> narrow toes, tight laces and high heels.</li>\n<li><strong>Something taking up space:</strong> a cyst, a bone spur, swollen veins or swollen tendons.</li>\n<li><strong>Injury or surgery:</strong> a sprain, a fracture or scar tissue.</li>\n<li><strong>Foot shape:</strong> flat feet can strain the tibial nerve.</li>\n<li><strong>Diabetes:</strong> the most common cause of nerve damage overall (Cleveland Clinic). Up to one-half of people with diabetes have it (NIDDK).</li>\n</ul>\n<p>Sometimes no cause turns up. In tarsal tunnel syndrome, that is true for up to 40% of patients (PMC review).</p>\n\n<h2>What can you do about nerve pain in the foot?</h2>\n<p>Take pressure off the nerve, write down the pattern, and get a diagnosis early. Finding nerve damage early can make it easier to treat (NHS).</p>\n<ol>\n<li><strong>Map it.</strong> Mark the exact patch on the drawing above, on both feet.</li>\n<li><strong>Note the feeling and the timing.</strong> Burning, numb or shooting? At night, walking or resting?</li>\n<li><strong>Change the shoes.</strong> Pick a wide toe box, a low heel and a soft sole, and loosen the laces.</li>\n<li><strong>Cut back on running and jumping</strong> until you know the cause.</li>\n<li><strong>Book a visit.</strong> The NHS says to see a doctor for any symptoms of nerve damage. Our {{link:podiatrist-for-foot-pain|who to see for foot pain}} checker helps you pick one.</li>\n</ol>\n<p>Doctors may tap along the nerve to see if it sets off tingling, and order nerve tests or a scan. The NHS notes that common painkillers such as ibuprofen usually do not help pain from nerve damage. Your doctor decides if a prescription fits.</p>\n{{shop}}\n\n<h2>When should you see a doctor for foot nerve pain?</h2>\n<p>See a doctor for any numbness, tingling or burning that lasts, and get help the same day if it came on suddenly. Go sooner if you have:</p>\n<ul>\n<li>Diabetes, or a foot that cannot feel heat, cold or touch.</li>\n<li>A sore that is not healing, has pus, or is hot and swollen.</li>\n<li>New weakness, such as a foot that drags or trips you.</li>\n<li>Numbness around the genitals, or bladder or bowel trouble. That is an emergency.</li><li>Sudden numbness with a drooping face, a weak arm or slurred speech, or with a cold, pale foot. Call 911.</li>\n</ul>\n<p>We built the map by taking each nerve's skin area from two anatomy references, then adding pinch points and symptoms from clinical sources. It can show which nerve serves a spot. It cannot tell you why the spot hurts.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Metatarsal pads",
+    "why": "The Merck Manual says a pad placed just behind the ball of the foot may ease pain from an interdigital nerve.",
+    "q": "metatarsal pads ball of foot"
+   },
+   {
+    "name": "Wide toe box walking shoes",
+    "why": "The NHS suggests wide, comfortable shoes with a low heel and soft sole for Morton's neuroma.",
+    "q": "wide toe box walking shoes"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/foot-nerves-diagram.webp",
+   "alt": "Table matching the spot on the foot to the nerve that serves it. Arch and inner sole: medial plantar. Outer third of the sole: lateral plantar. Between toes 3 and 4: interdigital. Top of the foot: superficial peroneal. Gap between toes 1 and 2: deep peroneal. Outer edge: sural. Inner edge: saphenous.",
+   "caption": "Figure 1: Where you feel it and the nerve that serves that skin. Sources: TeachMeAnatomy, NYSORA, Merck Manual, AAFP, PMC10545616.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/foot-nerves-infographic.webp",
+   "alt": "Infographic: nerve pain in the foot. Five nerves serve the foot. Compares a pinched nerve, usually one foot and one patch, with body-wide nerve damage, most often both feet. Shows that up to half of people with diabetes have nerve damage, and that up to 40% of tarsal tunnel cases have no cause found. Adds four steps to describe the pain to a doctor, and warning signs.",
+   "caption": "Infographic: pinched nerve or body-wide nerve damage in the foot. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2937
+  },
+  "labeled": {
+   "src": "/assets/images/diagrams/foot-nerves-labeled.webp",
+   "alt": "Nerves of the Foot, Labeled, labeled drawing: Medial plantar nerve, Lateral plantar nerve, Medial calcaneal nerve (heel), Baxter's nerve (inferior calcaneal nerve), Interdigital nerves (between the toes), Superficial peroneal (fibular) nerve, Deep peroneal (fibular) nerve, Tibial nerve (tarsal tunnel), Saphenous nerve, Sural nerve.",
+   "caption": "Labeled drawing with 10 names, made by our team from the same data as the tap map above.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 1261
+  }
+ },
+ "rail": [],
+ "related": [
+  "mortons-neuroma",
+  "tarsal-tunnel-syndrome",
+  "foot-dermatome-map",
+  "why-do-feet-burn-at-night-causes-and-relief"
+ ],
+ "faqs": [
+  {
+   "q": "How many nerves are in the foot?",
+   "a": "Five nerves cross the ankle and serve the foot: the tibial, superficial peroneal, deep peroneal, sural and saphenous nerves. They split into smaller branches in the foot. The tibial nerve alone gives branches to the heel, both parts of the sole and the toes."
+  },
+  {
+   "q": "What does a pinched nerve in the foot feel like?",
+   "a": "It usually feels like burning, tingling, shooting pain or numbness in one patch of skin. In the ball of the foot, it can feel like a pebble in the shoe. It tends to affect one foot, and it often gets worse with tight shoes or long standing."
+  },
+  {
+   "q": "Which nerve causes pain on the top of the foot?",
+   "a": "The superficial peroneal nerve serves most of the top of the foot. The deep peroneal nerve serves the gap between the big toe and the 2nd toe. Tendons and joints cause pain there too, so see a clinician if it does not settle."
+  },
+  {
+   "q": "What nerve runs along the outside of the foot?",
+   "a": "The sural nerve. It passes behind the outer ankle bone and serves the outer edge of the foot up to the base of the little toe. Ankle fractures, ankle surgery and sore tendons can irritate it."
+  },
+  {
+   "q": "Can nerve pain in the foot go away?",
+   "a": "It can, depending on the cause. Nerve pain from tight shoes may ease once the pressure is gone. Cleveland Clinic says some types of nerve damage can be stopped or reversed if they are found and treated quickly. Longer-lasting damage is less likely to reverse."
+  },
+  {
+   "q": "When is nerve pain in the foot serious?",
+   "a": "It is serious when it starts suddenly, comes with weakness, or when a numb foot has a wound. Numbness around the genitals with bladder or bowel trouble is an emergency. People with diabetes should call their doctor about any new numbness or burning."
+  }
+ ],
+ "sources": [
+  {
+   "title": "TeachMeAnatomy: Cutaneous Innervation of the Lower Limb",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/cutaneous-innervation/"
+  },
+  {
+   "title": "TeachMeAnatomy: The Tibial Nerve",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/tibial-nerve/"
+  },
+  {
+   "title": "NYSORA: Ankle Block",
+   "url": "https://nysora.com/regional-anesthesia/techniques/ankle-block/"
+  },
+  {
+   "title": "PMC: Nerve entrapment syndromes of the lower limb, a pictorial review (2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+  },
+  {
+   "title": "PMC: Common sports-related nerve injuries",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11998972/"
+  },
+  {
+   "title": "PMC: Rare entrapment neuropathies of the lower extremity",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11365641/"
+  },
+  {
+   "title": "Merck Manual: Interdigital Neuroma",
+   "url": "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/interdigital-neuroma"
+  },
+  {
+   "title": "Merck Manual: Tarsal Tunnel Syndrome",
+   "url": "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/tarsal-tunnel-syndrome"
+  },
+  {
+   "title": "AAFP: Heel Pain, Diagnosis and Management",
+   "url": "https://www.aafp.org/pubs/afp/issues/2018/0115/p86.html"
+  },
+  {
+   "title": "NHS: Peripheral neuropathy",
+   "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/"
+  },
+  {
+   "title": "NHS: Morton's neuroma",
+   "url": "https://www.nhs.uk/conditions/mortons-neuroma/"
+  },
+  {
+   "title": "NIDDK: Peripheral Neuropathy",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy"
+  },
+  {
+   "title": "Cleveland Clinic: Peripheral Neuropathy",
+   "url": "https://my.clevelandclinic.org/health/diseases/14737-peripheral-neuropathy"
+  },
+  {
+   "title": "NHS: Sciatica",
+   "url": "https://www.nhs.uk/conditions/sciatica/"
+  },
+  {
+   "title": "NHS: Stroke symptoms",
+   "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+  },
+  {
+   "title": "Merck Manual: Peripheral Artery Disease",
+   "url": "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/peripheral-artery-disease"
+  }
+ ],
+ "about": "This page summarizes anatomy from TeachMeAnatomy and NYSORA, and clinical guidance from the Merck Manual, AAFP, the NHS, NIDDK, Cleveland Clinic and nerve reviews on PubMed Central. The map was built by our team from those sources, and the zones are simplified. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "labeled": {
+  "title": "Nerves of the Foot, Labeled"
+ },
+ "thumb": "/assets/images/thumbs/foot-pain-areas.webp",
+ "rail_default": "tools"
+}

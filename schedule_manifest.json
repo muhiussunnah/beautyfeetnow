@@ -2584,5 +2584,115 @@
     "archetype": "tool",
     "scheduled_publish_utc": "2027-02-02T22:56:52Z",
     "status": "scheduled"
+  },
+  {
+    "id": 221,
+    "keyword": "podiatrist for foot pain",
+    "title": "Podiatrist for Foot Pain: Who to See and How Soon",
+    "slug": "podiatrist-for-foot-pain",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the foot-pain-areas cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-20T12:07:23Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 222,
+    "keyword": "foot nerves",
+    "title": "Foot Nerves Map: Where Nerve Pain in the Foot Comes From",
+    "slug": "foot-nerves",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Interactive map for the foot-pain-areas cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-23T15:50:08Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 223,
+    "keyword": "pressure points foot",
+    "title": "Pressure Points in Feet: Tap Map With What Studies Say",
+    "slug": "pressure-points-in-feet",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Interactive map for the foot-massagers cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-24T14:24:38Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 224,
+    "keyword": "sudden foot pain no injury",
+    "title": "Sudden Foot Pain With No Injury: Find the Likely Cause",
+    "slug": "sudden-foot-pain-no-injury",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the foot-pain-areas cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-25T14:24:37Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 225,
+    "keyword": "dermatome foot",
+    "title": "Foot Dermatome Map: L4, L5 and S1 on the Foot",
+    "slug": "foot-dermatome-map",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Interactive map for the foot-pain-areas cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-02-03T18:34:26Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 226,
+    "keyword": "broken foot",
+    "title": "Broken Foot: Signs, Types and the Ottawa Rule Checker",
+    "slug": "broken-foot",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the foot-injuries cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-06T13:42:39Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 227,
+    "keyword": "broken foot recovery time",
+    "title": "Broken Foot Recovery Time: Planner by Bone",
+    "slug": "broken-foot-recovery-time",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Date planner for the foot-injuries cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-19T12:49:40Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 228,
+    "keyword": "after bunion surgery recovery",
+    "title": "Bunion Surgery Recovery: Week-by-Week Date Planner",
+    "slug": "bunion-surgery-recovery-timeline",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Date planner for the toe-problems cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-26T20:52:24Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 229,
+    "keyword": "signs of a stress fracture foot",
+    "title": "Signs of a Stress Fracture in the Foot: Symptom Checker",
+    "slug": "stress-fracture-foot-signs",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the foot-injuries cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-28T16:08:04Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 230,
+    "keyword": "flat foot exercises",
+    "title": "Flat Foot Exercises: Build Your Own Arch Plan",
+    "slug": "flat-foot-exercises",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Plan builder for the arch-pain cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-02-04T16:47:56Z",
+    "status": "scheduled"
   }
 ]

@@ -1,0 +1,33 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/sudden-foot-pain-no-injury-infographic.webp",
+ "slug": "sudden-foot-pain-no-injury",
+ "kicker": "Sudden foot pain",
+ "title": "Foot pain out of nowhere: how fast to act",
+ "subtitle": "No fall, no twist, and it still hurts. Sort the danger signs first, then the cause.",
+ "hero": {"value": "10%", "label": "of stress fractures may be all that an early X-ray picks up, so one clear X-ray does not rule out a crack", "note": "American Family Physician, 2011 review"},
+ "sections": [
+  {"type": "table", "title": "How fast should you act?", "icon": "clock",
+   "columns": ["What you notice", "What to do"],
+   "rows": [
+    ["Foot turns cold, pale or blue", "Call 911"],
+    ["Swollen leg with chest pain or short breath", "Call 911"],
+    ["Hot joint with fever or chills", "Get seen today"],
+    ["One calf swollen and sore", "Get seen today"],
+    ["Cannot stand on it, or a snap or pop", "Get seen today"],
+    ["Mild pain, no danger signs", "Home care, up to 2 weeks"]
+   ], "note": "NHS, MedlinePlus, Merck Manual."},
+  {"type": "compare", "title": "Gout or an infected joint?", "icon": "info",
+   "left": {"title": "More like gout", "icon": "thermo", "tone": "amber", "points": ["Usually the big toe", "Often starts at night", "You may have had it before", "A first attack needs a doctor"]},
+   "right": {"title": "Could be infection", "icon": "alert", "tone": "red", "points": ["Severe pain in one joint", "Fever, chills, feeling unwell", "Recent joint surgery", "Needs care the same day"]}},
+  {"type": "steps", "title": "Day one, if the pain is mild", "icon": "check",
+   "items": [
+    {"title": "Compare both feet", "text": "Check color, heat and swelling.", "icon": "eye"},
+    {"title": "Take the load off", "text": "Stop what hurts and raise the foot.", "icon": "shield"},
+    {"title": "Ice through a towel", "text": "Up to 20 minutes every 2 to 3 hours. Not on numb feet.", "icon": "thermo"},
+    {"title": "Note the details", "text": "When it began, the exact spot, what makes it worse.", "icon": "info"}
+   ], "note": "Ice timing from the NHS."},
+  {"type": "fact", "icon": "alert", "tone": "red", "title": "Diabetes changes the rules", "text": "A warm, red or swollen foot can be Charcot foot or an infection, even if it barely hurts. Stay off it and get seen today."}
+ ],
+ "sources": ["American Family Physician: Stress Fractures", "NHS: Gout; Septic arthritis; DVT; Foot pain", "MedlinePlus: Gout; Foot pain", "Cleveland Clinic: Charcot Foot", "Merck Manual: Peripheral artery disease"]
+}

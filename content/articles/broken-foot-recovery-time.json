@@ -1,0 +1,515 @@
+{
+ "slug": "broken-foot-recovery-time",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Broken Foot Recovery Time: Planner by Bone",
+ "card_title": "Broken Foot Recovery Time: Planner by Bone",
+ "meta_description": "Broken foot recovery time by bone, with a date planner: enter the injury date to see typical dates for the boot, walking, normal shoes and sport.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-injuries",
+ "role": "support",
+ "kicker": "Date planner",
+ "centerpiece": "planner",
+ "date_published": "2027-01-19T12:49:40+00:00",
+ "date_modified": "2027-01-19T12:49:40+00:00",
+ "answer": "<p><strong>Broken foot recovery time is usually 4 to 6 weeks for a toe or a simple break, and up to 10 to 12 weeks for slower bones.</strong> Sport and the last swelling often take 3 to 6 months. The planner below turns these ranges into dates for your bone. Your own clinician's dates always win, and a numb, cold or blue foot needs care right away.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Smaller toes usually heal in 4 to 6 weeks.</li><li>A metatarsal shaft break usually means about 6 weeks in a boot or cast.</li><li>A Jones fracture can take 12 weeks, often with 6 to 8 weeks of no weight on the foot.</li><li>A serious heel fracture usually means 8 to 12 weeks with no weight on the foot.</li><li>Pain and swelling can go on for 3 to 6 months, even after the bone has healed.</li></ul>",
+ "tools": {
+  "planner": {
+   "type": "planner",
+   "heading": "Broken foot recovery planner",
+   "lead": "Pick the bone that broke and the date of the injury. You get the usual stages with real dates: boot or cast, weight on the foot, normal shoes and sport.",
+   "date_label": "Date of the injury",
+   "variant_label": "Which bone did your doctor say is broken?",
+   "variants": [
+    {
+     "id": "toe",
+     "label": "Smaller toe",
+     "html": "<p>For toes 2 to 5 with the bones in line. Timings: American Family Physician (AFP) and the NHS.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 3,
+       "title": "Rest, raise and ice",
+       "html": "<p>Ice in a towel for up to 20 minutes every few hours. Avoid long periods of standing or walking (NHS).</p>"
+      },
+      {
+       "from": 0,
+       "to": 42,
+       "title": "Tape and a stiff-soled shoe",
+       "html": "<p>AFP: buddy taping and a rigid-sole shoe for 4 to 6 weeks, walking as pain allows. The NHS suggests taping for 2 to 3 weeks.</p>"
+      },
+      {
+       "from": 7,
+       "to": 14,
+       "title": "First check-up",
+       "html": "<p>AFP sets the first visit 1 to 2 weeks after the injury.</p>"
+      },
+      {
+       "from": 28,
+       "to": 42,
+       "title": "Bone usually healed",
+       "html": "<p>Typical healing time is 4 to 6 weeks (AFP, NHS).</p>"
+      },
+      {
+       "from": 42,
+       "title": "Sport, if walking no longer hurts",
+       "html": "<p>The NHS says no soccer, rugby or hockey for 6 weeks or until the pain eases. See a doctor if it still hurts to walk now.</p>"
+      }
+     ]
+    },
+    {
+     "id": "bigtoe",
+     "label": "Big toe",
+     "html": "<p>For a big toe break that a doctor has checked. Timings: American Family Physician (AFP).</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 21,
+       "title": "Walking boot or cast",
+       "html": "<p>A boot or a cast with a toe plate for 2 to 3 weeks, walking as tolerated. First check at about 7 days.</p>"
+      },
+      {
+       "from": 14,
+       "to": 49,
+       "title": "Stiff-soled shoe",
+       "html": "<p>Once symptoms settle, a rigid-sole shoe and buddy taping for 3 to 4 more weeks.</p>"
+      },
+      {
+       "from": 28,
+       "to": 42,
+       "title": "Bone usually healed",
+       "html": "<p>Typical healing time is 4 to 6 weeks. Toe movement exercises can generally start at 4 weeks.</p>"
+      },
+      {
+       "from": 42,
+       "to": 56,
+       "title": "Back to work and sport",
+       "html": "<p>Return generally takes 6 to 8 weeks. Some high-level athletes need more time.</p>"
+      }
+     ]
+    },
+    {
+     "id": "shaft",
+     "label": "Metatarsal shaft (long bone in the middle of the foot)",
+     "html": "<p>For one break with the bones in line. Timings: American Family Physician (AFP), East Sussex NHS and AOFAS.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 5,
+       "title": "Splint, no weight on the foot",
+       "html": "<p>Crutches, ice and the foot raised above heart level. Follow-up 3 to 5 days after the injury (AFP). Some clinics do it differently: East Sussex NHS lets people walk in a boot as comfort allows. Follow the weight limit you were given.</p>"
+      },
+      {
+       "from": 5,
+       "to": 42,
+       "title": "Walking boot or cast",
+       "html": "<p>Usually worn until about week 6 (AFP). Some people move to a rigid-sole shoe from week 4.</p>"
+      },
+      {
+       "from": 42,
+       "to": 56,
+       "title": "Check, then ease out of the boot",
+       "html": "<p>AFP gives a healing time of 6 weeks, and AOFAS gives 6 to 8 weeks. Leave crutches behind only when you can walk without a limp (East Sussex NHS).</p>"
+      },
+      {
+       "from": 56,
+       "to": 84,
+       "title": "Normal shoes and daily activities",
+       "html": "<p>Day-to-day tasks should be possible. Long walks and hard work may still ache (East Sussex NHS).</p>"
+      },
+      {
+       "from": 90,
+       "to": 180,
+       "title": "Last swelling fades",
+       "html": "<p>Pain and swelling can go on for 3 to 6 months (East Sussex NHS). For the fifth metatarsal, Cleveland Clinic puts the return to sport at 3 to 4 months.</p>",
+       "span": "Months 3 to 6"
+      }
+     ]
+    },
+    {
+     "id": "tip",
+     "label": "Fifth metatarsal tip (avulsion, outer edge)",
+     "html": "<p>For a small break at the very base, with the bones in line. Timings: East Sussex NHS, Hull NHS, AFP and Cleveland Clinic.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 21,
+       "title": "Boot for walking, crutches if needed",
+       "html": "<p>Walk as comfort allows. The boot can come off at night and at rest (East Sussex NHS). AFP says a boot is typically needed for only 2 weeks.</p>"
+      },
+      {
+       "from": 21,
+       "to": 42,
+       "title": "Ease out of the boot",
+       "html": "<p>Start around the house, and keep the boot for long walks (East Sussex NHS).</p>"
+      },
+      {
+       "from": 42,
+       "to": 84,
+       "title": "Bone usually healed, normal shoes",
+       "html": "<p>East Sussex NHS counts the bone as healed from week 6. AFP gives 4 to 8 weeks, and one NHS hospital trust (Princess Alexandra) gives 8 to 12.</p>"
+      },
+      {
+       "from": 90,
+       "to": 120,
+       "title": "Running, jumping and sport",
+       "html": "<p>Hull NHS says to avoid impact and contact sport for 3 months in total. Cleveland Clinic gives 3 to 4 months for sport.</p>",
+       "span": "Months 3 to 4"
+      }
+     ]
+    },
+    {
+     "id": "jones",
+     "label": "Jones fracture, treated without surgery",
+     "html": "<p>A break a little farther forward on the same bone, where blood supply is poor. If you had a screw put in, use your surgeon's dates instead. Timings: AFP, AOFAS and Cleveland Clinic.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 5,
+       "title": "Splint, no weight on the foot",
+       "html": "<p>Follow-up 3 to 5 days after the injury (AFP).</p>"
+      },
+      {
+       "from": 5,
+       "to": 56,
+       "title": "Cast, still no weight",
+       "html": "<p>A cast with no weight on the foot for 6 to 8 weeks (AFP). AOFAS says the first 6 weeks may be without weight.</p>"
+      },
+      {
+       "from": 42,
+       "to": 56,
+       "title": "The X-ray that decides",
+       "html": "<p>If the X-ray shows healing, weight goes on little by little. If not, AFP says to stay off the foot for 4 more weeks, and the later dates here move too.</p>"
+      },
+      {
+       "from": 56,
+       "to": 84,
+       "title": "Standard shoes",
+       "html": "<p>AOFAS says 8 to 12 weeks for standard shoes. Healing typically takes up to 12 weeks (AFP).</p>"
+      },
+      {
+       "from": 90,
+       "to": 180,
+       "title": "Sport",
+       "html": "<p>Cleveland Clinic says 3 to 4 months. AOFAS says 4 to 6 months. This break can come back if you return too soon.</p>",
+       "span": "Months 3 to 6"
+      }
+     ]
+    },
+    {
+     "id": "heelwalk",
+     "label": "Heel bone, allowed to walk in a boot",
+     "html": "<p>For a heel fracture in line, when your team has said that you may walk on it. Timings: St Helens and Knowsley NHS.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 42,
+       "title": "Boot for every walk",
+       "html": "<p>Use crutches to take some weight off. The boot can come off in bed and at rest.</p>"
+      },
+      {
+       "from": 42,
+       "to": 56,
+       "title": "Ease off the boot and crutches",
+       "html": "<p>Start without them at home. Keep the boot for longer walks outdoors.</p>"
+      },
+      {
+       "from": 56,
+       "to": 84,
+       "title": "Normal activities, step by step",
+       "html": "<p>The bone should be largely healed. Long walks and heavy jobs may still hurt.</p>"
+      },
+      {
+       "from": 84,
+       "title": "Still a lot of pain or stiffness?",
+       "html": "<p>Call your clinic. Pain and swelling can last up to 6 months.</p>"
+      }
+     ]
+    },
+    {
+     "id": "heeloff",
+     "label": "Heel bone, told to keep weight off",
+     "html": "<p>For a more serious heel fracture, with or without surgery. Timings: AOFAS.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 84,
+       "title": "No weight on the foot",
+       "html": "<p>This usually lasts 8 to 12 weeks. Your surgeon sets the exact date.</p>"
+      },
+      {
+       "from": 56,
+       "to": 84,
+       "title": "Earliest date for some weight",
+       "html": "<p>Only after your surgeon agrees. Physical therapy helps with motion and strength.</p>"
+      },
+      {
+       "from": 90,
+       "title": "Low-impact exercise",
+       "html": "<p>Most people can swim, bike or use an elliptical a few months after the injury. Running and jumping take longer, with no set date, and after a severe break they may not be possible. Pain and stiffness can last for months or stay.</p>",
+       "span": "From about month 3"
+      }
+     ]
+    },
+    {
+     "id": "nav",
+     "label": "Navicular stress fracture",
+     "html": "<p>For a stress fracture with the bone in line, treated without surgery. Count from the day the cast goes on. Timings: American Family Physician (2003) and AOFAS.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 42,
+       "title": "Cast, no weight on the foot",
+       "html": "<p>6 weeks (AFP). AOFAS says 6 to 8 weeks.</p>"
+      },
+      {
+       "from": 42,
+       "to": 56,
+       "title": "Exam: is the bone still tender?",
+       "html": "<p>If it is, AFP says 2 more weeks in the cast, and every later date here moves by 2 weeks. If not, normal daily life, swimming and water running can start.</p>"
+      },
+      {
+       "from": 56,
+       "to": 70,
+       "title": "First short jogs",
+       "html": "<p>On grass, 5 minutes every other day, then 10 minutes, if the spot stays pain-free (AFP).</p>"
+      },
+      {
+       "from": 70,
+       "to": 84,
+       "title": "Half-speed running",
+       "html": "<p>Every other day, with walking breaks (AFP).</p>"
+      },
+      {
+       "from": 84,
+       "title": "Gradual return to full training",
+       "html": "<p>Typically 6 weeks after the cast comes off (AFP). In one comparison, athletes treated without surgery took 5.6 months on average to return to play.</p>"
+      }
+     ]
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "stops": [
+    {
+     "id": "clot",
+     "label": "Calf pain or swelling on one side, chest pain or short breath",
+     "title": "Possible blood clot: get emergency help now",
+     "html": "<p>A leg that is kept still can form a clot. Chest pain or trouble breathing: call 911. One swollen, painful calf: get seen today.</p>"
+    },
+    {
+     "id": "cold",
+     "label": "Toes numb, cold, blue, or the cast feels too tight",
+     "title": "Get medical help right away",
+     "html": "<p>These can mean pressure on nerves or blood vessels. Call your clinic now, or go to the emergency department if they cannot see you.</p>"
+    },
+    {
+     "id": "infect",
+     "label": "Fever, bad smell, drainage or a wound",
+     "title": "Possible infection: call today",
+     "html": "<p>Alberta Health lists a new fever, drainage or a bad smell from the cast, and growing pain, as reasons to get care right away.</p>"
+    },
+    {
+     "id": "worse",
+     "label": "Pain is getting worse, not better",
+     "level": "caution",
+     "title": "Call your clinic before the next stage",
+     "html": "<p>Do not move on to the next date in the planner. Pain that grows when you add weight can mean that the bone is not ready.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, numb feet or poor circulation",
+     "level": "caution",
+     "title": "Your dates will be different",
+     "html": "<p>Bones can take longer to heal with diabetes (Royal United Hospitals Bath). A boot or cast can also rub a sore that you do not feel. Ask for a skin check schedule, and do not ice numb skin.</p>"
+    },
+    {
+     "id": "kid",
+     "label": "The injured person is a child",
+     "level": "caution",
+     "title": "Ask the pediatrician for dates",
+     "html": "<p>These stages come from adult guidance.</p>"
+    },
+    {
+     "id": "nodx",
+     "label": "No X-ray yet",
+     "level": "caution",
+     "title": "Get a diagnosis first",
+     "html": "<p>The plan depends on the bone. Start with the {{link:broken-foot|broken foot sign checker}}.</p>"
+    }
+   ],
+   "note": "<p>These are typical ranges for breaks with the bones in line. Your own clinician's dates always win. The planner cannot see your X-ray, and it cannot tell you when it is safe to put weight on the foot.</p>",
+   "made_from": "American Family Physician, AOFAS, Cleveland Clinic and NHS hospital leaflets"
+  }
+ },
+ "body": "<h2>How long does it take a broken foot to heal?</h2>\n<p>A broken foot takes about 4 to 6 weeks to heal in many cases, and up to 10 to 12 weeks in some (Cleveland Clinic). The bone that broke matters most. So do the severity of the break, your age and your health.</p>\n<p>A healed bone is not the same as a normal foot. Pain, stiffness, weakness and swelling may take 3 to 6 months to settle fully (Royal United Hospitals Bath). Swelling is often worse at the end of the day.</p>\n<p>Smoking slows healing and can even stop it (East Sussex NHS). Diabetes can slow it too.</p>\n\n<h2>How long does each broken bone in the foot take?</h2>\n<p>Smaller toes heal fastest, and a Jones fracture or a heel fracture takes longest. The chart and the table show what each source says for breaks with the bones in line.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Broken bone</th><th scope=\"col\">Boot, cast or taping</th><th scope=\"col\">Healing time</th><th scope=\"col\">Sport</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><td>Smaller toe</td><td>Taping and a stiff shoe, 4 to 6 weeks</td><td>4 to 6 weeks</td><td>After 6 weeks, or when pain eases</td><td>AFP; NHS</td></tr><tr><td>Big toe</td><td>Boot or cast 2 to 3 weeks, then a stiff shoe 3 to 4 weeks</td><td>4 to 6 weeks</td><td>6 to 8 weeks</td><td>AFP</td></tr><tr><td>Metatarsal shaft</td><td>Boot or cast, about 6 weeks</td><td>6 weeks (AFP); 6 to 8 weeks (AOFAS)</td><td>3 to 4 months for the fifth metatarsal</td><td>AFP; AOFAS; Cleveland Clinic</td></tr><tr><td>Fifth metatarsal tip</td><td>Boot, 2 to 6 weeks</td><td>4 to 8 weeks (AFP); 8 to 12 weeks (Princess Alexandra NHS)</td><td>3 to 4 months</td><td>AFP; East Sussex NHS; Cleveland Clinic</td></tr><tr><td>Jones fracture, no surgery</td><td>Cast with no weight, 6 to 8 weeks</td><td>6 to 12 weeks</td><td>3 to 4 months (Cleveland Clinic); 4 to 6 months (AOFAS)</td><td>AFP; AOFAS; Cleveland Clinic</td></tr><tr><td>Lisfranc joint, no surgery</td><td>Cast or boot, 6 to 8 weeks</td><td>Set by your surgeon</td><td>Up to 1 year after surgery</td><td>Cleveland Clinic; AOFAS</td></tr><tr><td>Navicular stress fracture</td><td>Cast with no weight, 6 to 8 weeks</td><td>About 6 weeks in the cast if all goes well</td><td>About 6 weeks after the cast comes off</td><td>AFP 2003; AOFAS</td></tr><tr><td>Heel bone</td><td>No weight for 8 to 12 weeks (AOFAS); boot for 6 weeks if you may walk (St Helens NHS)</td><td>About 6 weeks for a simple break; longer if severe</td><td>Low impact after a few months</td><td>AOFAS; St Helens NHS</td></tr></tbody></table></div>\n<p>AFP is American Family Physician, and AOFAS is the American Orthopaedic Foot & Ankle Society. For one toe, our {{link:broken-toe-healing-time|broken toe healing time}} guide goes deeper.</p>\n\n<h2>What does broken foot recovery look like week by week?</h2>\n<p>Recovery runs from protection, to adding weight, to normal shoes, to sport. This outline is for a metatarsal break with the bones in line, the kind of forefoot break that usually needs no surgery.</p>\n<ol>\n<li><strong>Days 0 to 5.</strong> Splint, crutches, ice and the foot up. The first follow-up is 3 to 5 days after the injury (AFP).</li>\n<li><strong>Weeks 1 to 6.</strong> Walking boot or cast, with more weight as pain allows. Gentle ankle movement helps lower the risk of a blood clot, if your clinic allows it (East Sussex NHS).</li>\n<li><strong>Weeks 6 to 8.</strong> A check, and often an X-ray. If the spot is no longer tender and the X-ray shows healing, the boot can go (AFP).</li>\n<li><strong>Weeks 8 to 12.</strong> Normal shoes and daily tasks. Long walks may still ache (East Sussex NHS).</li>\n<li><strong>Months 3 to 6.</strong> Sport for many people, and the last of the swelling.</li>\n</ol>\n\n<h2>How long is Jones fracture recovery?</h2>\n<p>A Jones fracture usually takes 6 to 12 weeks to heal without surgery (AFP), and it takes 3 to 6 months to get back to sport. It sits in a part of the fifth metatarsal with poor blood supply, so it heals slowly.</p>\n<p>AFP describes 6 to 8 weeks in a cast with no weight on the foot, then an X-ray. If there is no sign of healing, you stay off the foot for 4 more weeks. AOFAS says that as many as 15% to 20% of breaks in this zone may fail to heal without surgery.</p>\n<p>Surgery with a screw is common for athletes. AOFAS says to expect a return to full activity 3 to 4 months after a typical fracture treated that way. Cleveland Clinic says you may not be able to put weight on the foot for up to 8 weeks after surgery.</p>\n\n<h2>What happens if you walk on a broken foot too soon?</h2>\n<p>Walking on a broken foot too soon can delay healing, or stop the bone from healing properly (Cleveland Clinic). A Jones fracture also has a higher risk of breaking again if you go back to sport early.</p>\n<p>That does not mean that every broken foot must stay off the ground. For a fifth metatarsal tip fracture, NHS leaflets tell people to walk as comfort allows from the start. The bone decides, so ask one clear question at your visit: \"How much weight, and from which date?\"</p>\n<p>Signs that you are moving too fast are pain at the break that grows as you walk, new swelling, and a limp that comes back. Go back one stage and call your clinic.</p>\n\n<h2>When can you wear normal shoes, drive and go back to work?</h2>\n<p>Many people are back in normal shoes at 6 to 12 weeks, depending on the bone (East Sussex NHS, AOFAS). Use a supportive shoe with a stiff sole first, and expect it to feel tight late in the day.</p>\n<ul>\n<li><strong>Driving.</strong> Hull NHS says it should be safe once you no longer use the boot or cast, can walk comfortably and can do an emergency stop. Check with your insurer.</li>\n<li><strong>Work.</strong> You can go back when you can do your normal duties (Royal United Hospitals Bath). A desk job comes sooner than a job on your feet.</li>\n<li><strong>Uneven legs.</strong> A boot has a thick sole. James Paget NHS advises a supportive shoe on the other foot, to ease stress on your other joints.</li>\n</ul>\n{{shop}}\n<p>If the boot leaves the ball of your foot sore, see {{link:ball-of-foot-pain-metatarsalgia|ball of foot pain}}. Support for later on is covered in our <a href=\"/orthotics-and-insoles/\">orthotics and insoles</a> hub.</p>\n\n<h2>When should you call the doctor during recovery?</h2>\n<p>Call right away if your toes turn cold, numb or a different color, the cast feels too tight, or you have a fever, drainage or severe pain (Alberta Health). Chest pain, short breath or a swollen calf on one side needs emergency help.</p>\n<p>Call within days if:</p>\n<ul>\n<li>the pain does not get better day by day (Alberta Health)</li>\n<li>you still have a lot of pain and swelling 6 weeks after a simple break (East Sussex NHS)</li>\n<li>pain returns with activity after a navicular cast comes off, which is a sign that the bone did not heal (AOFAS)</li>\n<li>both feet are swelling, or the swelling does not fit the injury; see {{link:swollen-feet-and-ankles|swollen feet and ankles}}</li>\n</ul>\n<p>Ask your doctor about painkillers too. Cleveland Clinic lists ibuprofen or naproxen for the first 24 hours after treatment of a fifth metatarsal fracture. University College London Hospitals advises against regular use, because it can delay healing. If a slow ache started the trouble, read about {{link:stress-fracture-foot-signs|stress fracture signs}}.</p>\n\n<h2>How we built this planner</h2>\n<p>Our team took the day and week ranges from two American Family Physician articles, six AOFAS pages, four Cleveland Clinic pages and NHS hospital leaflets. Where sources disagree, the planner shows both. We left out Lisfranc injuries and most breaks that need surgery, because the sources leave those dates to the surgeon.</p>\n<p>The planner does not know how your bone is healing. Only an exam and an X-ray can show that.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/broken-foot-recovery-time-diagram.webp",
+   "alt": "Range chart of broken foot healing in weeks: smaller toe 4 to 6, big toe 4 to 6, metatarsal shaft 6 to 8, fifth metatarsal tip 4 to 8, Jones fracture 6 to 12, and weeks without weight for navicular 6 to 8 and heel 8 to 12.",
+   "caption": "Figure 1: Weeks to heal by bone, and weeks with no weight on the foot for two slow bones. Sources: American Family Physician, AOFAS.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/broken-foot-recovery-time-infographic.webp",
+   "alt": "Broken foot recovery infographic: stages of a metatarsal break, return to sport by bone, checks before you stop using the boot, and signs to call the clinic.",
+   "caption": "Infographic: broken foot recovery by stage, sport dates by bone and when to call. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3144
+  }
+ },
+ "rail": [],
+ "related": [
+  "broken-toe-healing-time",
+  "broken-foot",
+  "stress-fracture-foot-signs",
+  "swollen-feet-and-ankles"
+ ],
+ "faqs": [
+  {
+   "q": "How long does a broken foot take to heal?",
+   "a": "Many broken feet heal in 4 to 6 weeks, and some take up to 10 to 12 weeks (Cleveland Clinic). Swelling and stiffness can last 3 to 6 months."
+  },
+  {
+   "q": "Can a broken foot heal in 3 weeks?",
+   "a": "That is unlikely. The shortest healing time in our sources is 4 weeks, for toes and for the tip of the fifth metatarsal. Some people leave the boot at about 3 weeks, but the bone is still healing then."
+  },
+  {
+   "q": "Is a broken foot still swollen after 3 months?",
+   "a": "It can be. NHS leaflets say that pain and swelling can go on for 3 to 6 months, often worse at the end of the day. Swelling that is growing, or that comes with more pain, needs a check."
+  },
+  {
+   "q": "How long is a Jones fracture recovery without surgery?",
+   "a": "Expect 6 to 8 weeks in a cast without weight, and 6 to 12 weeks for the bone to heal (American Family Physician). Cleveland Clinic gives 3 to 4 months for sport, and AOFAS gives 4 to 6 months."
+  },
+  {
+   "q": "Should I sleep in my walking boot?",
+   "a": "For a simple fifth metatarsal tip fracture, NHS leaflets say the boot can come off at night. A cast or splint for another break may have to stay on. Ask your own clinic before you take anything off."
+  },
+  {
+   "q": "What helps a broken foot heal faster?",
+   "a": "The main thing is not to slow it down. Do not smoke, follow the weight limits you were given, keep the foot raised when it swells, and go to your X-ray visits."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Family Physician: Diagnosis and Management of Common Foot Fractures (2016)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2016/0201/p183.html"
+  },
+  {
+   "title": "American Family Physician: Tarsal Navicular Stress Fractures (2003)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2003/0101/p85.html"
+  },
+  {
+   "title": "Cleveland Clinic: Broken Foot (Fractured Foot)",
+   "url": "https://my.clevelandclinic.org/health/diseases/broken-foot-fractured-foot"
+  },
+  {
+   "title": "Cleveland Clinic: Jones Fracture",
+   "url": "https://my.clevelandclinic.org/health/diseases/22239-jones-fracture"
+  },
+  {
+   "title": "Cleveland Clinic: 5th Metatarsal Fracture",
+   "url": "https://my.clevelandclinic.org/health/diseases/22247-fifth-metatarsal-fracture"
+  },
+  {
+   "title": "Cleveland Clinic: Lisfranc (Midfoot) Injury",
+   "url": "https://my.clevelandclinic.org/health/diseases/lisfranc-injury"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Jones Fracture",
+   "url": "https://www.footcaremd.org/conditions-treatments/midfoot/jones-fracture"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Fifth Metatarsal Fracture Surgery",
+   "url": "https://www.footcaremd.org/conditions-treatments/midfoot/fifth-metatarsal-fracture-surgery"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Broken Heel (Calcaneus Fracture)",
+   "url": "https://www.footcaremd.org/conditions-treatments/heel/calcaneus-fracture"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Navicular Stress Fractures",
+   "url": "https://www.footcaremd.org/conditions-treatments/midfoot/navicular-stress-fractures"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Broken Foot or Toes",
+   "url": "https://www.footcaremd.org/foot-and-ankle-conditions/toes/broken-foot-toes"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Lisfranc Injury",
+   "url": "https://www.footcaremd.org/conditions-treatments/midfoot/lisfranc-injury"
+  },
+  {
+   "title": "East Sussex Healthcare NHS: Mid-shaft fracture of the 5th metatarsal (PDF)",
+   "url": "https://www.esht.nhs.uk/wp-content/uploads/2026/01/2035.pdf"
+  },
+  {
+   "title": "East Sussex Healthcare NHS: Fracture of the base of the 5th metatarsal, avulsion (PDF)",
+   "url": "https://www.esht.nhs.uk/wp-content/uploads/2026/01/2032.pdf"
+  },
+  {
+   "title": "Hull University Teaching Hospitals NHS: 5th Metatarsal Base Fracture (Zone 1)",
+   "url": "https://www.hey.nhs.uk/patient-leaflet/5th-metatarsal-base-fracture-zone-1-advice-regarding-healing-and-recovery/"
+  },
+  {
+   "title": "Princess Alexandra Hospital NHS: Foot (5th Metatarsal base) Fracture (PDF)",
+   "url": "https://www.pah.nhs.uk/wp-content/uploads/2025/09/Foot_5th_Metatarsal_base_Fracture_PIL_v2.pdf"
+  },
+  {
+   "title": "St Helens and Knowsley NHS: Calcaneus (Heel) Fracture (PDF)",
+   "url": "https://sthk.merseywestlancs.nhs.uk/media/.leaflets/606ed18e771d66.12987823.pdf"
+  },
+  {
+   "title": "Royal United Hospitals Bath NHS: Advice after a foot fracture (PDF)",
+   "url": "https://www.ruh.nhs.uk/patients/patient_information/ORT050_Advice_after_a_foot_fracture.pdf"
+  },
+  {
+   "title": "James Paget University Hospitals NHS: Foot fracture (PDF)",
+   "url": "https://www.jpaget.nhs.uk/media/30akg4e5/vfc-9-foot-fracture.pdf"
+  },
+  {
+   "title": "University College London Hospitals NHS: Caring for your broken base of 5th metatarsal bone",
+   "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/caring-your-broken-base-5th-metatarsal-bone"
+  },
+  {
+   "title": "MyHealth Alberta: Metatarsal Fracture, Care Instructions",
+   "url": "https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=bo1034"
+  },
+  {
+   "title": "NHS: Broken toe",
+   "url": "https://www.nhs.uk/conditions/broken-toe/"
+  }
+ ],
+ "about": "<p>This page summarizes published guidance from American Family Physician, AOFAS, Cleveland Clinic, Alberta Health and several NHS hospitals. The planner was built by our team from the day and week ranges in those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.</p>",
+ "shop": {
+  "heading": "Small things that make the boot weeks easier",
+  "items": [
+   {
+    "name": "Waterproof cast and boot cover for the leg",
+    "why": "Alberta Health says to keep a cast or splint dry. A reusable cover seals above the cast for showers.",
+    "q": "waterproof cast cover leg adult shower"
+   },
+   {
+    "name": "Shoe leveler for the other foot",
+    "why": "A boot has a thick sole. A leveler strapped under your other shoe evens out your height.",
+    "q": "shoe leveler for walking boot"
+   },
+   {
+    "name": "Knee scooter",
+    "why": "For people told to keep all weight off the foot who cannot manage crutches. Ask your clinic if it suits your injury.",
+    "q": "knee scooter for broken foot"
+   },
+   {
+    "name": "Crutch pads and grips",
+    "why": "Extra padding for hands and underarms when you use crutches for weeks.",
+    "q": "crutch pads and hand grips"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/foot-injuries.webp",
+ "rail_default": "tools"
+}

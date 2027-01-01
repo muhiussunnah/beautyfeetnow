@@ -1,0 +1,440 @@
+{
+ "slug": "broken-foot",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Broken Foot: Signs, Types and the Ottawa Rule Checker",
+ "card_title": "Broken Foot: Signs, Types and the Ottawa Rule Checker",
+ "meta_description": "Broken foot signs, types and treatment, with a free checker built on the Ottawa foot rule. Answer 5 questions to see if your foot needs an X-ray.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-injuries",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "checker",
+ "date_published": "2027-01-06T13:42:39+00:00",
+ "date_modified": "2027-01-06T13:42:39+00:00",
+ "answer": "<p><strong>A broken foot usually causes throbbing pain, swelling, bruising and trouble putting weight on the foot, and it usually takes an X-ray to confirm the break.</strong> The checker below uses the Ottawa foot rule, which doctors use to decide who needs that X-ray. It cannot tell you that a foot is not broken. Get emergency care for an odd shape, an open wound, or numb, cold or blue toes.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Pain, swelling and bruising happen with both sprains and breaks, so looks alone do not settle it.</li><li>The Ottawa foot rule calls for an X-ray when midfoot pain comes with a tender outer bump, a tender inner bump, or no way to take 4 steps.</li><li>Being able to walk does not rule out a broken foot.</li><li>A bruise on the sole can point to a Lisfranc injury, which is often overlooked.</li><li>A broken foot often heals in 4 to 6 weeks, but some breaks take 10 to 12 weeks (Cleveland Clinic).</li></ul>",
+ "tools": {
+  "checker": {
+   "type": "checker",
+   "heading": "Ottawa foot rule checker: does your foot need an X-ray?",
+   "lead": "Answer 5 questions about your injury. You get back what the Ottawa foot rule says about an X-ray, and what to do next. Check the red flags first: they come before the questions and they override any result.",
+   "top": 1,
+   "min": 5,
+   "questions": [
+    {
+     "id": "where",
+     "q": "Where does it hurt most?",
+     "help": "The Ottawa foot rule only covers the midfoot: the part between the ankle and the long bones that lead to the toes.",
+     "options": [
+      {
+       "id": "mid",
+       "label": "Middle of the foot: top, arch, inner edge or outer edge",
+       "points": {
+        "notmet": 1
+       }
+      },
+      {
+       "id": "toes",
+       "label": "Toes",
+       "points": {
+        "outside": 5
+       }
+      },
+      {
+       "id": "ball",
+       "label": "Ball of the foot",
+       "points": {
+        "outside": 5
+       }
+      },
+      {
+       "id": "heel",
+       "label": "Heel",
+       "points": {
+        "outside": 5
+       }
+      },
+      {
+       "id": "ankle",
+       "label": "Ankle bones",
+       "points": {
+        "outside": 5
+       }
+      },
+      {
+       "id": "all",
+       "label": "All over, or I cannot tell",
+       "points": {
+        "outside": 5
+       }
+      }
+     ]
+    },
+    {
+     "id": "outer",
+     "q": "Press the bony bump about halfway along the outer edge of the foot. Is the bone tender?",
+     "help": "This is the base of the fifth metatarsal. Press on bone, gently, with one fingertip.",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes, the outer bump is tender",
+       "points": {
+        "xray": 30
+       }
+      },
+      {
+       "id": "no",
+       "label": "No, the outer bump is not tender",
+       "points": {
+        "notmet": 1
+       }
+      },
+      {
+       "id": "unsure",
+       "label": "I cannot find the outer bump, it is too swollen, or I am not sure",
+       "points": {
+        "outside": 5
+       }
+      }
+     ]
+    },
+    {
+     "id": "inner",
+     "q": "Press the bony bump on the inner side of the foot, just in front of and below the ankle bone. Is the bone tender?",
+     "help": "This is the navicular bone.",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes, the inner bump is tender",
+       "points": {
+        "xray": 30
+       }
+      },
+      {
+       "id": "no",
+       "label": "No, the inner bump is not tender",
+       "points": {
+        "notmet": 1
+       }
+      },
+      {
+       "id": "unsure",
+       "label": "I cannot find the inner bump, it is too swollen, or I am not sure",
+       "points": {
+        "outside": 5
+       }
+      }
+     ]
+    },
+    {
+     "id": "steps",
+     "q": "Could you take 4 steps without help, even with a limp?",
+     "help": "Do not force it. If you already know that it hurts too much, pick that answer.",
+     "options": [
+      {
+       "id": "both",
+       "label": "Yes, right after the injury and now",
+       "points": {
+        "notmet": 1
+       }
+      },
+      {
+       "id": "never",
+       "label": "No, not right after the injury and not now",
+       "points": {
+        "xray": 30
+       }
+      },
+      {
+       "id": "better",
+       "label": "Not right after the injury, but I can now",
+       "points": {
+        "notmet": 1
+       }
+      },
+      {
+       "id": "worse",
+       "label": "Right after the injury yes, but not now",
+       "points": {
+        "outside": 5
+       }
+      }
+     ]
+    },
+    {
+     "id": "start",
+     "q": "How did it start?",
+     "options": [
+      {
+       "id": "recent",
+       "label": "A twist, fall or blow in the last 10 days",
+       "points": {
+        "notmet": 1
+       }
+      },
+      {
+       "id": "old",
+       "label": "A twist, fall or blow more than 10 days ago",
+       "points": {
+        "outside": 5
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slowly, with no injury I can remember",
+       "points": {
+        "stress": 100
+       }
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "xray",
+     "title": "Get a foot X-ray",
+     "level": "stop",
+     "html": "<p>You picked at least one Ottawa sign: a tender bump, or not being able to take 4 steps then and now. With midfoot pain after an injury, one sign is enough for a foot X-ray. If it hurts most at the ankle, heel or toes, the foot rule does not fit exactly, but you still need an exam today.</p><p>This does not prove a break. The rule is built to miss very few fractures, so many people who meet it turn out not to have one.</p><p><strong>Next:</strong> go to urgent care or an emergency department today. Keep weight off the foot, raise it, and have someone else drive.</p>"
+    },
+    {
+     "id": "notmet",
+     "title": "The Ottawa rule is not met, but a break is not ruled out",
+     "level": "caution",
+     "html": "<p><strong>If you tapped a red flag, follow that and not this result.</strong> On these answers the rule does not call for an X-ray. The rule was studied with trained clinicians doing the exam. Pressing on your own foot is less exact, so treat this as a guide to timing and not as an all-clear.</p><p><strong>See a clinician if</strong> pain, swelling and discoloration last more than 2 to 3 days, if pain gets in the way of walking, or if a bruise shows on the sole.</p>"
+    },
+    {
+     "id": "outside",
+     "title": "The Ottawa foot rule cannot answer this: have it examined",
+     "level": "caution",
+     "html": "<p><strong>If you tapped a red flag, follow that first.</strong> At least one answer falls outside what the rule was made for.</p><ul><li><strong>You could walk before but cannot take 4 steps now:</strong> get seen today and keep weight off the foot.</li><li><strong>Heel, and you cannot put weight on it:</strong> get seen today. Heel bone fractures usually follow a fall from a height.</li><li><strong>Ball of the foot, pain all over, or you are not sure where the bone is sore:</strong> have it examined in the next day or so.</li><li><strong>Toes:</strong> compare the signs in {{link:broken-toe-symptoms|broken toe symptoms}}.</li><li><strong>Ankle bones:</strong> a separate Ottawa ankle rule applies. See {{link:sprained-or-broken-ankle|sprained or broken ankle}}.</li><li><strong>The injury is over 10 days old:</strong> book a visit and ask about an X-ray.</li></ul>"
+    },
+    {
+     "id": "stress",
+     "title": "Slow-onset pain: ask about a stress fracture",
+     "level": "caution",
+     "html": "<p>The Ottawa rule is for sudden injuries. Bone pain that builds up over days or weeks can be a stress fracture, and that calls for an exam.</p><p>Stop running and jumping for now. If one bone is tender to press, or you cannot walk 4 steps, get seen in the next day or so and keep weight off it. Try the {{link:stress-fracture-foot-signs|stress fracture symptom checker}}.</p>"
+    }
+   ],
+   "stops_label": "Red flags: tap any that apply",
+   "stops": [
+    {
+     "id": "shape",
+     "label": "Foot or toe looks bent or out of place",
+     "title": "Go to the emergency department now",
+     "html": "<p>An odd angle or a new shape can mean a displaced break or a dislocation. Do not try to straighten it. Keep the foot still and do not drive yourself.</p>"
+    },
+    {
+     "id": "wound",
+     "label": "Open cut, or bone showing",
+     "title": "Open wound over the injury: emergency care now",
+     "html": "<p>A break that has gone through the skin can get infected. Cover it with a clean dressing and go to the emergency department.</p>"
+    },
+    {
+     "id": "cold",
+     "label": "Toes numb, cold, pale or blue",
+     "title": "Possible loss of blood flow or nerve injury: emergency care now",
+     "html": "<p>Call 911 or go to the emergency department. Do not wait for the swelling to go down.</p>"
+    },
+    {
+     "id": "force",
+     "label": "Fell from a height, or a car crash",
+     "title": "High-force injury: emergency care now",
+     "html": "<p>Heel fractures from a fall often come with other injuries. The Merck Manual says 10% of people with a heel bone fracture also have a spine fracture. Tell the team about any back pain.</p>"
+    },
+    {
+     "id": "severe",
+     "label": "Severe pain that keeps getting worse",
+     "title": "Severe or rising pain: emergency care now",
+     "html": "<p>Rising pain in a tight, very swollen foot can mean dangerous pressure inside the foot. This needs urgent treatment.</p>"
+    },
+    {
+     "id": "sole",
+     "label": "Bruise on the sole",
+     "level": "caution",
+     "title": "A bruise on the sole needs an X-ray soon",
+     "html": "<p>Bruising on the bottom of the foot is a clue to a Lisfranc injury of the midfoot joints. It can look like a simple sprain and is often overlooked. See a foot and ankle specialist, even if you can walk.</p>"
+    },
+    {
+     "id": "other",
+     "label": "Head injury, another painful injury, or not fully alert",
+     "title": "Do not use the rule here: get examined today",
+     "html": "<p>The rule leaves out people with a head injury, with several painful injuries, or who are intoxicated. Other pain can hide a sore bone in the foot. After a hard blow to the head, get emergency care now.</p>"
+    },
+    {
+     "id": "numb",
+     "label": "Diabetes, or little feeling in my feet",
+     "level": "caution",
+     "title": "Do not rely on this checker",
+     "html": "<p>The rule depends on feeling pain when a bone is pressed. People with reduced feeling in the feet were left out of it. See a clinician about any foot injury, even one that hurts little.</p>"
+    },
+    {
+     "id": "young",
+     "label": "Under 18, or pregnant",
+     "level": "caution",
+     "title": "Ask a clinician instead of using the rule at home",
+     "html": "<p>The original rule left out people under 18 and pregnant people. Later studies did check it in children, with clinicians doing the exam. Call the pediatrician, or your midwife or doctor.</p>"
+    }
+   ],
+   "note": "<p>The X-ray answer follows the published Ottawa foot rule. The other answers sort cases the rule does not cover, and that sorting is our own. No answer here means that your foot is not broken.</p>",
+   "made_from": "the Ottawa foot rule as printed by American Family Physician, the NSW Agency for Clinical Innovation and NHS Scotland, plus Cleveland Clinic and AOFAS guidance"
+  }
+ },
+ "body": "<h2>What are the signs of a broken foot?</h2>\n<p>The main signs of a broken foot are throbbing pain, swelling, bruising, tenderness and trouble walking or putting weight on the foot (Cleveland Clinic). The pain may start suddenly or build up, and it often gets worse with activity and better with rest.</p>\n<p>Other symptoms of broken bones in the foot include:</p>\n<ul>\n<li><strong>A changed shape.</strong> The foot may look different from the other one (Cleveland Clinic). In breaks of the long middle bones, though, a visible bend is often subtle or absent (American Family Physician).</li>\n<li><strong>One sore spot on bone.</strong> Doctors look for point tenderness over the break, along with swelling and bruising (American Family Physician).</li>\n<li><strong>A different walk.</strong> You may limp, feel unsteady, or find it hard to move the foot (Cleveland Clinic).</li>\n</ul>\n<p>Any of the 26 bones in the foot can break (Cleveland Clinic). Toe breaks are the most common foot fractures, and breaks of the metatarsals, the long bones behind the toes, make up 35% of all foot fractures (American Family Physician, 2016).</p>\n\n<h2>How do you know if you have a broken foot?</h2>\n<p>You cannot know for sure at home, but the Ottawa foot rule tells you whether an injured midfoot needs an X-ray. The checker above asks its questions in order.</p>\n{{figure:diagram}}\n<p>Emergency doctors in Ottawa, Canada, introduced the rules in 1992 to cut needless X-rays. The foot rule says that a foot X-ray is needed when there is pain in the midfoot <strong>and any one</strong> of these:</p>\n<ol>\n<li>The bone is tender at the base of the fifth metatarsal, on the outer edge of the foot.</li>\n<li>The bone is tender at the navicular, on the inner side of the foot.</li>\n<li>The person could not take 4 steps, both right after the injury and at the exam. Steps with a limp count as steps (Merck Manual).</li>\n</ol>\n<p>The rule does not cover everyone. The published limits leave out people under 18, people who are pregnant, and injuries more than 10 days old. They also leave out people with a head injury, several painful injuries, reduced feeling in the foot, or intoxication (NHS Scotland). If one of these fits you, have the foot examined instead.</p>\n<p>The rule misses few breaks. A BMJ review pooled 27 studies with 15,581 patients. It found a sensitivity of 97.6%, as summarized in American Family Physician. In most groups, fewer than 1.4% of people who did not meet the rule had a fracture, assuming that 15% of all those examined had one.</p>\n<p>The rule is much weaker the other way. Pooled specificity was 31.5%, so many people who meet it have no break. A 2016 American Family Physician article gives higher figures when the rule is used properly: 99% and 58%.</p>\n\n<h2>Is it a broken foot or a sprain?</h2>\n<p>A break and a sprain can feel the same, because both cause pain, swelling, bruising and trouble walking. The table shows what each source lists, and why the last row matters most.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Clue</th><th scope=\"col\">Foot sprain</th><th scope=\"col\">Broken foot</th></tr></thead><tbody><tr><td>Where it hurts</td><td>Near the arch, on the bottom, top or sides of the foot</td><td>Often over one bone, with a point that is tender to press</td></tr><tr><td>Swelling and bruising</td><td>Yes</td><td>Yes. A bruise on the sole suggests a midfoot joint injury</td></tr><tr><td>Walking</td><td>Painful; no weight at all in more severe sprains</td><td>Trouble walking or bearing weight, but some people can still walk</td></tr><tr><td>Shape</td><td>Not listed as a sign</td><td>May look different from the other foot</td></tr><tr><td>Usual healing time</td><td>2 to 4 weeks if minor to moderate; up to 6 to 8 weeks if it needs a cast or boot</td><td>4 to 6 weeks; in some cases up to 10 to 12 weeks</td></tr><tr><td>What settles it</td><td>An exam, sometimes an X-ray</td><td>An X-ray; sometimes a CT or MRI scan</td></tr></tbody></table></div>\n<p>Sources: MedlinePlus for sprains; Cleveland Clinic, American Family Physician and the American Orthopaedic Foot & Ankle Society (AOFAS) for breaks. If the sore area is higher up, around the ankle bones, a different rule applies: see {{link:sprained-or-broken-ankle|sprained or broken ankle}}. A break at the base of the fifth metatarsal is often taken for a twisted ankle (American Family Physician).</p>\n\n<h2>Which bone in the foot is broken?</h2>\n<p>The place that hurts is the main clue to which bone is broken, and the bone decides the treatment. This table sorts the main types by location.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Bone</th><th scope=\"col\">Typical clues</th><th scope=\"col\">Usual first treatment</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><td>Smaller toes</td><td>Swollen, bruised toe after a stub or a dropped object</td><td>Buddy taping and a rigid-sole shoe</td><td>American Family Physician</td></tr><tr><td>Metatarsal shafts (middle of the forefoot)</td><td>Focal pain, swelling, hard to bear weight</td><td>Splint, then a boot or cast, if the bones are in line</td><td>American Family Physician</td></tr><tr><td>Fifth metatarsal tip (avulsion)</td><td>Tender outer bump after the foot rolls inward</td><td>Compression wrap or a walking boot, often for about 2 weeks</td><td>American Family Physician</td></tr><tr><td>Fifth metatarsal, a little farther forward (Jones fracture)</td><td>Pain and bruising on the outer edge; slow to heal because of poor blood supply</td><td>Cast with no weight for 6 to 8 weeks, or surgery</td><td>American Family Physician, AOFAS</td></tr><tr><td>Navicular</td><td>Aching across the top or middle of the foot, often from overuse</td><td>Cast or boot with no weight for 6 to 8 weeks (stress fracture)</td><td>AOFAS</td></tr><tr><td>Lisfranc (midfoot) joints</td><td>Pain on top near the instep; bruise on the sole</td><td>Cast or boot for at least 6 weeks; surgery if the bones have shifted</td><td>AOFAS</td></tr><tr><td>Heel bone</td><td>Very swollen heel after a fall; usually cannot walk</td><td>Specialist care: splint, boot or cast, sometimes surgery</td><td>Merck Manual, AOFAS</td></tr></tbody></table></div>\n<p>For one sore toe, start with our {{link:broken-toe-symptoms|broken toe guide}}. If the outer edge hurts and there was no injury, other causes are more likely. See {{link:pain-on-outside-of-foot|pain on the outside of the foot}}.</p>\n\n<h2>Can you walk on a broken foot?</h2>\n<p>Sometimes you can, so being able to walk does not mean the foot is fine. AOFAS says you may be able to walk on a mild Lisfranc injury with only mild pain, and that a broken toe may still let you walk.</p>\n<p>You should not keep walking on it, though. Standing or walking on a broken foot can delay healing or stop the bone from healing properly (Cleveland Clinic). Most breaks need time off the foot, in some cases for 8 weeks or more. Your clinician tells you when to put weight on it again.</p>\n\n<h2>What is the treatment of a broken foot?</h2>\n<p>Treatment depends on which bone broke, how it broke and whether the pieces moved. Most people need a cast, splint, boot or stiff-soled shoe, and sometimes crutches (Cleveland Clinic). Surgery with screws, pins or plates is for severe breaks or breaks that do not heal.</p>\n<p>Until you are seen, do this:</p>\n<ol>\n<li><strong>Stop and get off the foot.</strong> Limit weight on it (Cleveland Clinic).</li>\n<li><strong>Ice it</strong> for up to 20 minutes at a time, with a towel between the ice and your skin (AOFAS).</li>\n<li><strong>Raise it</strong> slightly above the level of your heart (Cleveland Clinic).</li>\n<li><strong>Protect it.</strong> A wider shoe with a stiff sole takes stress off the injured spot (AOFAS).</li>\n<li><strong>Pain relief.</strong> Cleveland Clinic lists acetaminophen or an anti-inflammatory such as ibuprofen. Follow the label, and ask a pharmacist first if you have kidney, heart or stomach problems.</li>\n<li><strong>Get a ride.</strong> Do not drive with a broken foot (Cleveland Clinic).</li>\n</ol>\n{{shop}}\n<p>For dates and stages after the diagnosis, use the {{link:broken-foot-recovery-time|broken foot recovery planner}}. It covers each bone separately.</p>\n\n<h2>When should you see a doctor for a foot injury?</h2>\n<p>See a doctor right away if you think a bone in your foot may be broken (Cleveland Clinic). Go to an emergency department if the foot is at an odd angle, bone is showing, you have a bad cut, the pain is severe, or the toes are blue, white or numb. Those are the NHS emergency signs for a broken ankle, and they make sense for the foot too.</p>\n<p>See a clinician within days if:</p>\n<ul>\n<li>pain, swelling and discoloration last more than 2 to 3 days, or pain gets in the way of walking (AOFAS)</li>\n<li>the sole is bruised, which can point to a Lisfranc injury (AOFAS); these are often overlooked (American Family Physician, 2024)</li>\n<li>foot pain has lasted a few weeks with no injury, which can be a stress fracture (Cleveland Clinic); our {{link:stress-fracture-foot-signs|stress fracture checker}} covers the signs</li>\n<li>you have diabetes, numb feet or poor circulation, even if the injury hurts little</li>\n</ul>\n\n<h2>How we built this checker</h2>\n<p>Our team compared how three public sources print the Ottawa foot rule: American Family Physician, the New South Wales Agency for Clinical Innovation and an NHS Scotland emergency guideline. All three list the same three signs. The 10-day limit comes from a 2010 review on PubMed Central. The other limits, such as age, pregnancy, head injury and reduced feeling, come from the Scottish guideline.</p>\n<p>The checker cannot feel your foot, and it cannot see an X-ray. It sorts your answers by the rule and by published warning signs. Nobody can rule out a broken bone from a web page.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/broken-foot-diagram.webp",
+   "alt": "Ottawa foot rule diagram: with midfoot pain after an injury, press the outer bump, press the inner bump and try 4 steps; any one positive sign means a foot X-ray is needed.",
+   "caption": "Figure 1: The Ottawa foot rule, step by step. Sources: American Family Physician (2016), NSW Agency for Clinical Innovation, Merck Manual.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/broken-foot-infographic.webp",
+   "alt": "Broken foot infographic: sprain and break signs side by side, clues by bone, what to do before the X-ray, and the signs that need emergency care.",
+   "caption": "Infographic: signs of a broken foot, clues by bone and first steps. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3216
+  }
+ },
+ "rail": [],
+ "related": [
+  "broken-toe-symptoms",
+  "broken-foot-recovery-time",
+  "stress-fracture-foot-signs",
+  "pain-on-outside-of-foot"
+ ],
+ "faqs": [
+  {
+   "q": "How can I tell if my foot is broken or just bruised?",
+   "a": "You often cannot tell by feel. Both hurt, swell and turn purple. Pain over one bone, trouble taking 4 steps, or pain and swelling that last more than 2 to 3 days are reasons to get an X-ray."
+  },
+  {
+   "q": "Can you move your toes if your foot is broken?",
+   "a": "Often you can, because many breaks do not shift the bones. Moving your toes does not rule out a fracture. Trouble moving the foot is one of the signs that Cleveland Clinic lists, but not everyone has it."
+  },
+  {
+   "q": "What happens if you leave a broken foot untreated?",
+   "a": "The bone may heal out of line, which can lead to trouble moving and a lasting change in shape (Cleveland Clinic). AOFAS adds that a delay in treatment can lead to lasting foot pain and arthritis."
+  },
+  {
+   "q": "Should I go to urgent care or the ER for a broken foot?",
+   "a": "Urgent care with an X-ray machine can handle many foot injuries. Go to the ER for an odd shape, an open wound, severe pain, a fall from a height, or toes that are numb, cold, pale or blue."
+  },
+  {
+   "q": "Does a broken foot hurt all the time?",
+   "a": "Not always. Cleveland Clinic says the pain may get worse with activity and ease with rest. A stress fracture in particular can start as pain that shows up only during exercise."
+  },
+  {
+   "q": "Can an X-ray miss a broken foot?",
+   "a": "Yes. Some stress fractures do not show for up to 6 weeks (MedlinePlus), and a Jones fracture sometimes does not show on an X-ray (Cleveland Clinic). If the pain goes on after a normal X-ray, ask about a repeat X-ray, a CT or an MRI."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cleveland Clinic: Broken Foot (Fractured Foot)",
+   "url": "https://my.clevelandclinic.org/health/diseases/broken-foot-fractured-foot"
+  },
+  {
+   "title": "American Family Physician: Diagnosis and Management of Common Foot Fractures (2016)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2016/0201/p183.html"
+  },
+  {
+   "title": "American Family Physician: Ottawa Rules Simplify the Management of Ankle Injuries (2003)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2003/0815/p745a.html"
+  },
+  {
+   "title": "American Family Physician: Common Foot Fractures (2024, abstract)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2024/0200/common-foot-fractures.html"
+  },
+  {
+   "title": "BMJ: Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot, systematic review (2003)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC149439/"
+  },
+  {
+   "title": "NSW Agency for Clinical Innovation: Ottawa ankle rules (adult)",
+   "url": "https://aci.health.nsw.gov.au/ecat/appendices/ottawa-ankle-adult"
+  },
+  {
+   "title": "NHS Scotland emergency medicine guidelines (CEM): Ottawa Ankle Rules (PDF)",
+   "url": "https://www.cem.scot.nhs.uk/adult/ottawa.pdf"
+  },
+  {
+   "title": "PubMed Central: Clinical Usefulness of the Ottawa Ankle Rules for Detecting Fractures (2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2938320"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Broken Foot or Toes",
+   "url": "https://www.footcaremd.org/foot-and-ankle-conditions/toes/broken-foot-toes"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Lisfranc Injury",
+   "url": "https://www.footcaremd.org/conditions-treatments/midfoot/lisfranc-injury"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Jones Fracture",
+   "url": "https://www.footcaremd.org/conditions-treatments/midfoot/jones-fracture"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Navicular Stress Fractures",
+   "url": "https://www.footcaremd.org/conditions-treatments/midfoot/navicular-stress-fractures"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Broken Heel (Calcaneus Fracture)",
+   "url": "https://www.footcaremd.org/conditions-treatments/heel/calcaneus-fracture"
+  },
+  {
+   "title": "Merck Manual Professional: Calcaneal Fractures",
+   "url": "https://www.merckmanuals.com/professional/injuries-poisoning/fractures/calcaneal-fractures"
+  },
+  {
+   "title": "Merck Manual Professional: Ankle Fractures",
+   "url": "https://www.merckmanuals.com/professional/injuries-poisoning/fractures/ankle-fractures"
+  },
+  {
+   "title": "American Family Physician: Differentiating Foot Fractures from Ankle Sprains (2003)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2003/0401/p1438.html"
+  },
+  {
+   "title": "MedlinePlus: Foot sprain, aftercare",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000652.htm"
+  },
+  {
+   "title": "MedlinePlus: Metatarsal stress fractures, aftercare",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000553.htm"
+  },
+  {
+   "title": "Cleveland Clinic: 5th Metatarsal Fracture",
+   "url": "https://my.clevelandclinic.org/health/diseases/22247-fifth-metatarsal-fracture"
+  },
+  {
+   "title": "NHS: Broken ankle",
+   "url": "https://www.nhs.uk/conditions/broken-ankle/"
+  }
+ ],
+ "about": "<p>This page summarizes published guidance from Cleveland Clinic, American Family Physician, AOFAS, the Merck Manual, MedlinePlus and the NHS. The checker was built by our team from the published Ottawa foot rule. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.</p>",
+ "shop": {
+  "heading": "Useful while you rest the foot",
+  "items": [
+   {
+    "name": "Soft gel ice pack with a cloth cover",
+    "why": "For the 20-minute icing that AOFAS and Cleveland Clinic describe. Keep cloth between the pack and your skin.",
+    "q": "reusable gel ice pack foot with cover"
+   },
+   {
+    "name": "Leg elevation pillow",
+    "why": "Holds the foot slightly above heart level, so you do not have to balance it on cushions.",
+    "q": "leg elevation pillow"
+   },
+   {
+    "name": "Forearm or underarm crutches",
+    "why": "Only if your clinician tells you to keep weight off the foot. Have them set the height.",
+    "q": "adjustable crutches adult"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/foot-injuries.webp",
+ "rail_default": "tools"
+}

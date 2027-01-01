@@ -1,0 +1,469 @@
+{
+ "slug": "flat-foot-exercises",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Flat Foot Exercises: Build Your Own Arch Plan",
+ "card_title": "Flat Foot Exercises: Build Your Own Arch Plan",
+ "meta_description": "Flat foot exercises sorted by goal, place and gear. Use the plan builder to pick from 15 moves with doses from trials and clinic handouts, then print it.",
+ "category": "orthotics-and-insoles",
+ "cluster": "arch-pain",
+ "role": "support",
+ "kicker": "Plan builder",
+ "centerpiece": "builder",
+ "date_published": "2027-02-04T16:47:56+00:00",
+ "date_modified": "2027-02-04T16:47:56+00:00",
+ "answer": "<p><strong>Good flat foot exercises to start with are the short foot, heel raises, single-leg balance and a calf stretch, done for at least 6 to 8 weeks.</strong> They can ease pain and make the foot stronger, but they do not change its shape. Use the builder below to make a plan. If your flat foot is new, on one side only or painful inside the ankle, see a clinician first.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Exercises do not change the shape of a flat foot, but can ease pain and stiffness (NHS).</li><li>The short foot exercise has the most trial data in flat feet.</li><li>A common trial dose is 3 sets of 10 a day, with a 5-second hold.</li><li>In a 2023 trial, insoles plus exercise eased pain more than insoles alone.</li><li>A new flat foot on one side needs an exam before any exercise plan.</li></ul>",
+ "tools": {
+  "builder": {
+   "type": "builder",
+   "heading": "Flat foot exercise plan builder",
+   "lead": "Pick your goal, your place and your gear. The list shrinks to the moves that fit, each with a dose from a trial or a clinic handout. Tick them off, or print the plan.",
+   "groups": [
+    {
+     "id": "goal",
+     "label": "Your goal",
+     "options": [
+      {
+       "id": "arch",
+       "label": "Stronger arch"
+      },
+      {
+       "id": "ache",
+       "label": "Less ache"
+      },
+      {
+       "id": "calf",
+       "label": "Looser calves"
+      }
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Where you will do them",
+     "options": [
+      {
+       "id": "sit",
+       "label": "Sitting"
+      },
+      {
+       "id": "stand",
+       "label": "Standing at home"
+      },
+      {
+       "id": "out",
+       "label": "Outdoors"
+      }
+     ]
+    },
+    {
+     "id": "gear",
+     "label": "What you have",
+     "multi": true,
+     "options": [
+      {
+       "id": "none",
+       "label": "Nothing"
+      },
+      {
+       "id": "towel",
+       "label": "Towel"
+      },
+      {
+       "id": "band",
+       "label": "Resistance band"
+      },
+      {
+       "id": "ball",
+       "label": "Ball or marbles"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "short-sit",
+     "title": "Short foot, sitting",
+     "dose": "3 sets of 10, hold 5 seconds, once a day",
+     "minutes": 6,
+     "tags": [
+      "goal:arch",
+      "goal:ache",
+      "where:sit",
+      "gear:*"
+     ],
+     "html": "<p>Foot flat. Pull the ball of the foot toward the heel so the arch lifts. Keep the toes long and relaxed. After about 2 weeks, move on to standing. <em>Dose: 2023 randomized trial in painful flexible flat feet.</em></p>"
+    },
+    {
+     "id": "short-stand",
+     "title": "Short foot, standing",
+     "dose": "20 times, hold 5 seconds, 3 days a week",
+     "minutes": 5,
+     "tags": [
+      "goal:arch",
+      "where:stand",
+      "gear:*"
+     ],
+     "html": "<p>Same move with your weight on the foot. Start it once the sitting version feels easy. <em>Dose: 2021 randomized trial in people with flat feet.</em></p>"
+    },
+    {
+     "id": "toe-yoga",
+     "title": "Toe yoga",
+     "dose": "10 times over the day",
+     "minutes": 2,
+     "tags": [
+      "goal:arch",
+      "where:sit",
+      "gear:*"
+     ],
+     "html": "<p>Lift only the big toe. Lower it, then lift only the other four toes. It feels clumsy at first. <em>Dose: UW Medicine.</em></p>"
+    },
+    {
+     "id": "towel-curl",
+     "title": "Towel curls",
+     "dose": "5 times with each foot",
+     "minutes": 2,
+     "tags": [
+      "goal:arch",
+      "where:sit",
+      "gear:towel"
+     ],
+     "html": "<p>Put a small towel on a hard floor and pull it toward you with your toes only. Add a weight on the far end when it gets easy. <em>Dose: AOFAS.</em></p>"
+    },
+    {
+     "id": "marble",
+     "title": "Marble pickups",
+     "dose": "20 marbles with each foot",
+     "minutes": 3,
+     "tags": [
+      "goal:arch",
+      "where:sit",
+      "gear:ball"
+     ],
+     "html": "<p>Pick up one marble at a time with your toes and drop it into a bowl. Keep marbles away from small children and pets. <em>Dose: AOFAS.</em></p>"
+    },
+    {
+     "id": "band-in",
+     "title": "Band pull inward",
+     "dose": "3 sets of 15, every other day",
+     "minutes": 5,
+     "tags": [
+      "goal:arch",
+      "goal:ache",
+      "where:sit",
+      "gear:band"
+     ],
+     "html": "<p>Loop a band around the inside of the foot and tie it beside you. Point the foot down, then turn it inward against the band. Return slowly. Keep the knee still. <em>Dose: Calderdale and Huddersfield NHS.</em></p>"
+    },
+    {
+     "id": "ball-raise",
+     "title": "Heel raises with a ball squeeze",
+     "dose": "3 sets of 12, hold 2 seconds",
+     "minutes": 4,
+     "tags": [
+      "goal:arch",
+      "where:stand",
+      "gear:ball"
+     ],
+     "html": "<p>Hold a small soft ball between your heels. Rise onto your toes without letting it slip, then lower slowly. Stay near a counter. <em>Dose: University Hospitals Coventry and Warwickshire NHS.</em></p>"
+    },
+    {
+     "id": "heel-raise",
+     "title": "Heel raises",
+     "dose": "10 times, 3 times a day",
+     "minutes": 3,
+     "tags": [
+      "goal:arch",
+      "goal:ache",
+      "where:stand",
+      "where:out",
+      "gear:*"
+     ],
+     "html": "<p>Lift the arch first, as in the short foot. Then raise both heels and lower them slowly. Hold on to something steady. <em>Dose: UW Medicine.</em></p>"
+    },
+    {
+     "id": "balance",
+     "title": "Single-leg balance",
+     "dose": "5 times, up to 20 seconds each",
+     "minutes": 4,
+     "tags": [
+      "goal:arch",
+      "where:stand",
+      "where:out",
+      "gear:*"
+     ],
+     "html": "<p>Stand tall on one foot next to a wall or rail. Press the big toe down and feel the arch work. <em>Dose: UW Medicine.</em></p>"
+    },
+    {
+     "id": "ball-roll",
+     "title": "Ball roll under the foot",
+     "dose": "30 seconds on each foot",
+     "minutes": 1,
+     "tags": [
+      "goal:ache",
+      "where:sit",
+      "gear:ball"
+     ],
+     "html": "<p>Roll a tennis ball slowly from heel to toes with light pressure. Skip sore spots. <em>Dose: Colorado State University.</em></p>"
+    },
+    {
+     "id": "calf-straight",
+     "title": "Calf stretch, knee straight",
+     "dose": "5 times, 15 to 30 seconds, twice a day",
+     "minutes": 3,
+     "tags": [
+      "goal:calf",
+      "goal:ache",
+      "where:stand",
+      "where:out",
+      "gear:*"
+     ],
+     "html": "<p>Hands on a wall or tree. Keep the back leg straight and that heel down. Lean in until you feel the calf. <em>Dose: Bexley NHS.</em></p>"
+    },
+    {
+     "id": "calf-bent",
+     "title": "Calf stretch, knee bent",
+     "dose": "5 times, 15 to 30 seconds, twice a day",
+     "minutes": 3,
+     "tags": [
+      "goal:calf",
+      "where:stand",
+      "where:out",
+      "gear:*"
+     ],
+     "html": "<p>Same position, but bend the back knee a little. You feel it lower down, near the Achilles tendon. <em>Dose: Bexley NHS.</em></p>"
+    },
+    {
+     "id": "calf-towel",
+     "title": "Seated towel stretch",
+     "dose": "2 to 4 times, 15 to 30 seconds",
+     "minutes": 2,
+     "tags": [
+      "goal:calf",
+      "goal:ache",
+      "where:sit",
+      "gear:towel"
+     ],
+     "html": "<p>Sit on the floor with one leg straight. Loop a towel around the foot and pull gently toward you. <em>Dose: Alberta Health.</em></p>"
+    },
+    {
+     "id": "pump",
+     "title": "Ankle bends",
+     "dose": "Up to 10 times, hold 5 seconds",
+     "minutes": 2,
+     "tags": [
+      "goal:calf",
+      "goal:ache",
+      "where:sit",
+      "gear:*"
+     ],
+     "html": "<p>Bend the foot up, then point it down. Keep the knee straight to stretch the calf. Good before the first steps of the day. <em>Dose: Leicester's Hospitals NHS.</em></p>"
+    },
+    {
+     "id": "chair-slide",
+     "title": "Foot slide under the chair",
+     "dose": "10 times, 3 times a day",
+     "minutes": 3,
+     "tags": [
+      "goal:calf",
+      "where:sit",
+      "gear:*"
+     ],
+     "html": "<p>Sit on a chair with both feet flat. Slide one foot back under the chair and keep that heel on the floor. The ankle bends while the knee stays bent, which works on the lower calf. Stop before the heel lifts. <em>Dose: University Hospital Southampton NHS.</em></p>"
+    }
+   ],
+   "stops_label": "Tap anything that is true for you first",
+   "stops": [
+    {
+     "id": "new",
+     "label": "My arch dropped recently, or only one foot is flat",
+     "title": "See a clinician before you start",
+     "html": "<p>A new or one-sided flat foot can mean that the tendon that holds up the arch is failing. The NHS says to have it checked. Some types keep getting worse without care (Cleveland Clinic).</p>"
+    },
+    {
+     "id": "toes",
+     "label": "Pain inside the ankle, or I cannot rise onto my toes",
+     "title": "This points to the posterior tibial tendon",
+     "html": "<p>Book a visit first. That tendon needs a guided program, and sometimes a boot or brace.</p>"
+    },
+    {
+     "id": "hot",
+     "label": "Foot is red, hot or very swollen, or I have a fever",
+     "title": "Get care today",
+     "html": "<p>Do not exercise it. This can be an infection, a fracture or, with diabetes, Charcot foot.</p>"
+    },
+    {
+     "id": "load",
+     "label": "I cannot put weight on the foot after an injury",
+     "title": "Get it examined today",
+     "html": "<p>Rule out a break before any exercise.</p>"
+    },
+    {
+     "id": "clot",
+     "label": "One calf is swollen and painful, or I have chest pain",
+     "title": "Possible blood clot",
+     "html": "<p>Call 911 for chest pain or trouble breathing. Get the calf checked today, and do not stretch it.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, numb feet or poor circulation",
+     "level": "caution",
+     "title": "Ask first, and keep shoes on",
+     "html": "<p>Skip barefoot work, marbles and hard balls. You may not feel a cut or a sore. Ask your clinician which moves are right for you.</p>"
+    },
+    {
+     "id": "fall",
+     "label": "I lose my balance easily",
+     "level": "caution",
+     "title": "Start with the sitting moves",
+     "html": "<p>Choose Sitting above. Do any standing move only with a counter or rail in front of you.</p>"
+    },
+    {
+     "id": "preg",
+     "label": "Pregnant, or planning this for a child",
+     "level": "caution",
+     "title": "Check first",
+     "html": "<p>In pregnancy, ask your midwife or doctor. For a child, ask the pediatrician. Most children have flat feet when they are young and need no treatment if there is no pain (NHS).</p>"
+    }
+   ],
+   "none": "Nothing fits every choice. Turn one choice off.",
+   "note": "<p>Minutes are our own rough count for both feet, including short rests. A mild ache that settles is fine. If the pain is worse later that day or the next morning, do less next time (Calderdale and Huddersfield NHS).</p>",
+   "made_from": "two randomized trials and handouts from UW Medicine, AOFAS, Alberta Health, Colorado State University and five NHS services"
+  }
+ },
+ "body": "<h2>Which flat foot exercises should you start with?</h2>\n<p>Start with the short foot, heel raises and a calf stretch. The short foot trains the small muscles under the arch, and heel raises and stretches look after the calf, which is often tight in flat feet (Coventry and Warwickshire NHS).</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Exercise</th><th scope=\"col\">What it works</th><th scope=\"col\">Dose</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><td>Short foot, sitting</td><td>Small arch muscles</td><td>3 sets of 10, hold 5 seconds, daily</td><td>2023 trial</td></tr><tr><td>Heel raises</td><td>Calf and arch</td><td>10 times, 3 times a day</td><td>UW Medicine</td></tr><tr><td>Single-leg balance</td><td>Ankle and arch control</td><td>5 times, up to 20 seconds</td><td>UW Medicine</td></tr><tr><td>Band pull inward</td><td>Posterior tibial muscle</td><td>3 sets of 15, every other day</td><td>Calderdale and Huddersfield NHS</td></tr><tr><td>Calf stretch, knee straight</td><td>Calf and Achilles tendon</td><td>5 times, 15 to 30 seconds, twice a day</td><td>Bexley NHS</td></tr><tr><td>Towel curls</td><td>Toe muscles</td><td>5 times with each foot</td><td>AOFAS</td></tr></tbody></table></div>\n<p>Use the plan builder above to swap moves by place and gear. Three to five moves are plenty for one session.</p>\n\n<h2>Do flat foot exercises work?</h2>\n<p>Flat foot exercises can ease pain and improve how the foot works, but they will not build a new arch. The NHS says that stretches and exercises do not change the shape of your feet, yet can help with pain or stiffness.</p>\n{{figure:diagram}}\n<p>Trials back this up. They found less pain and a small change in foot position. Most were short, with few people, so nobody knows how long the gain lasts.</p>\n<ul>\n<li><strong>Pain.</strong> In the 2023 trial, 40 people with painful flexible flat feet wore insoles for 6 weeks. Those who added the short foot had a 3.9-point drop in pain on a 0 to 10 scale. Insoles alone gave a 2.8-point drop. The arch itself improved equally in both groups. People with a BMI of 25 or more were left out, so the result may not fit everyone.</li>\n<li><strong>Arch position.</strong> A 2022 review pooled 6 trials with 201 people. Compared mostly with other treatments, the short foot cut the drop of the navicular bone by only 0.23 mm more.</li>\n<li><strong>Against a control group.</strong> A 2024 review of 11 trials with 335 adults put that gain at 1.23 mm. That is larger, but still only about a millimeter.</li>\n<li><strong>Muscle size.</strong> The 2022 review found no clear difference.</li>\n</ul>\n<p>Flat feet that do not hurt need no treatment (NHS). If yours ache, exercise is a low-cost first step. Not sure that they are flat? Try the home tests in {{link:how-to-tell-if-you-have-flat-feet-or-high-arches|how to tell if you have flat feet}}.</p>\n\n<h2>How do you do the short foot exercise?</h2>\n<p>You shorten the foot by pulling the ball of the big toe toward the heel, without curling your toes. In a 2023 trial, people did 3 sets of 10 a day, with a 5-second hold. They began sitting, then moved on to standing after 2 weeks and to one leg after 4 weeks.</p>\n<ol>\n<li>Sit with your hips, knees and ankles at right angles and your bare foot flat.</li>\n<li>Keep the heel and the ball of the foot on the floor.</li>\n<li>Pull the ball of the foot toward the heel. The arch lifts a little.</li>\n<li>Check your toes. They stay long, not bent or gripping.</li>\n<li>Hold for 5 seconds, then relax.</li>\n<li>Do 10, rest 1 minute, and repeat until you have 3 sets.</li>\n</ol>\n<p>When it feels easy, do it standing. Then keep the same lifted arch during heel raises and single-leg balance, as UW Medicine suggests for heel raises.</p>\n\n<h2>How often should you exercise, and when will you notice a change?</h2>\n<p>Do the short foot daily and the band pulls every other day, and give it 6 to 8 weeks. A review of short foot research reports clear effects within 4 to 8 weeks of training.</p>\n<p>Calderdale and Huddersfield NHS asks people with arch tendon pain to keep going for 12 weeks, even if the pain has gone. Belfast Health and Social Care Trust suggests a podiatry visit if painful flat feet do not start to improve after 3 months.</p>\n\n<h2>Do foot exercises help overpronation or high arches?</h2>\n<p>Yes, they can be part of the plan for both, but the aim is different. For overpronation, where the foot rolls in too far, Cleveland Clinic lists physical therapy that strengthens the legs and feet and adds stretches. Arch, heel raise and band moves fit here. See {{link:overpronation-vs-supination|overpronation vs supination}} if you are not sure which way you roll.</p>\n<p>For high arches, Cleveland Clinic says that physical therapy can improve strength and flexibility. Put the calf stretches and balance work first. Our page on {{link:high-arches|high arches}} covers shoes and cushioning.</p>\n\n<h2>Should you wear insoles as well?</h2>\n<p>It is worth a try if your feet hurt. In the 2023 trial, the group that used insoles and exercise did better than the group with insoles alone. That trial used a ready-made arch insole for 8 hours a day.</p>\n{{product:powerstep-pinnacle|A full-length insole with a semi-rigid arch shell and dual-layer foam (maker specs). It suits people who want support and cushioning in one. The arch can feel prominent at first on very flat feet, so wear it for short periods and build up.}}\n{{product:superfeet-green-insole|A firm, high-volume insole with a rigid stabilizer cap and a deep heel cup (maker specs). The maker sells it for high arches, so it can feel like too much on a very flat or stiff foot. You may need to take out the liner of the shoe.}}\n<p>These are not the insoles from the trial. Compare more shapes in {{link:best-orthotic-insoles-for-flat-feet|insoles for flat feet}}, or browse the <a href=\"/orthotics-and-insoles/\">orthotics and insoles</a> hub.</p>\n\n<h2>When should you see a doctor about flat feet?</h2>\n<p>See a clinician if your feet are painful, stiff, weak or numb, if the flat foot is new, or if it affects only one foot (NHS). These signs can point to a problem with the posterior tibial tendon, which holds up the arch.</p>\n<p>Trouble rising onto your toes and swelling on the inside of the ankle are two more signs (Belfast Health and Social Care Trust). Read more in our guide to {{link:fallen-arches|fallen arches}}. Get care today for a red, hot, swollen foot, for fever, or if you cannot put weight on it. With diabetes or numb feet, ask before you start any barefoot exercise.</p>\n\n<h2>How we built this plan builder</h2>\n<p>Our team read two trials, three reviews and the exercise sheets of hospitals and a foot society. Each of the 15 moves keeps the dose from its source, named next to it. We sorted the moves by goal, place and gear, and that sorting is our own.</p>\n<p>Some doses come from sheets for tendon pain or ankle sprains, because few flat foot sheets print exact numbers. A physical therapist can adjust them to you.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/flat-foot-exercises-diagram.webp",
+   "alt": "Bar chart of pain relief after 6 weeks in a 2023 flat foot trial: insoles alone 2.8 points, insoles plus the short foot exercise 3.9 points on a 0 to 10 scale.",
+   "caption": "Figure 1: Drop in pain after 6 weeks with insoles alone, and with insoles plus the short foot exercise. Source: European Journal of Physical and Rehabilitation Medicine, 2023.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/flat-foot-exercises-infographic.webp",
+   "alt": "Flat foot exercise infographic: the short foot step by step, a starter routine with doses, normal soreness versus signs to stop, and when a flat foot needs an exam first.",
+   "caption": "Infographic: the short foot step by step and a starter routine for flat feet. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3050
+  }
+ },
+ "rail": [
+  "powerstep-pinnacle",
+  "superfeet-green-insole"
+ ],
+ "related": [
+  "fallen-arches",
+  "best-orthotic-insoles-for-flat-feet",
+  "plantar-fasciitis-stretches",
+  "foot-type"
+ ],
+ "faqs": [
+  {
+   "q": "Can exercises fix flat feet?",
+   "a": "They cannot change the shape of your feet, according to the NHS. They can ease pain and make the foot stronger and steadier. If flat feet do not hurt, you do not need to fix them."
+  },
+  {
+   "q": "How long do flat foot exercises take to work?",
+   "a": "Trials of the short foot exercise ran for about 4 to 8 weeks. Plan on 6 to 8 weeks before you judge it. If pain has not started to ease after 3 months, see a clinician."
+  },
+  {
+   "q": "Is walking barefoot good for flat feet?",
+   "a": "Short, pain-free spells on a safe surface are fine for many people. AOFAS lists sand walking as a way to strengthen the toes. Skip it if you have diabetes, numb feet or pain inside the ankle."
+  },
+  {
+   "q": "Are towel curls or short foot exercises better for flat feet?",
+   "a": "The short foot has more trial data in flat feet. Towel curls bend the toes, so they also use muscles higher up in the leg. You can do both, but learn the short foot first."
+  },
+  {
+   "q": "Should flat foot exercises hurt?",
+   "a": "A mild ache is fine. If pain is worse later that day or the next morning, do fewer repetitions next time. Stop and get checked if the pain is strong."
+  },
+  {
+   "q": "Which exercises should you avoid with flat feet?",
+   "a": "No exercise is off limits just because your feet are flat. The NHS says flat feet should not stop you from doing sports. Cut back on what causes pain, often long spells of walking or standing."
+  }
+ ],
+ "sources": [
+  {
+   "title": "European Journal of Physical and Rehabilitation Medicine: Short foot exercises and orthosis in symptomatic flexible flatfoot, randomized trial (2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272929/"
+  },
+  {
+   "title": "Effect of Incorporating Short-Foot Exercises in the Balance Rehabilitation of Flat Foot, randomized trial (2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8544541/"
+  },
+  {
+   "title": "Effects of the Short-Foot Exercise on Foot Alignment and Muscle Hypertrophy in Flatfoot, meta-analysis (2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9564534/"
+  },
+  {
+   "title": "Exercise therapy on adult flexible flatfoot, network meta-analysis (2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390964/"
+  },
+  {
+   "title": "Short foot exercises for flatfoot therapy: Status and prospects, review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775274/"
+  },
+  {
+   "title": "NHS: Flat feet",
+   "url": "https://www.nhs.uk/conditions/flat-feet/"
+  },
+  {
+   "title": "UW Medicine: Foot Core Exercises (PDF)",
+   "url": "https://healthonline.washington.edu/sites/default/files/record_pdfs/Foot-Core-Exercises.pdf"
+  },
+  {
+   "title": "FootCareMD (AOFAS): How to Keep Feet Flexible",
+   "url": "https://footcaremd.org/resources/how-to-help/how-to-keep-feet-flexible/"
+  },
+  {
+   "title": "Calderdale and Huddersfield NHS: Posterior Tibial Tendon Dysfunction (PDF)",
+   "url": "https://plr.cht.nhs.uk/download/1121/Posterior%20Tibial%20Tendon%20Dysfunction%20(PTTD)%20A4"
+  },
+  {
+   "title": "University Hospitals Coventry and Warwickshire NHS: Flat foot (PDF)",
+   "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Patient%20Information%20Leaflets/Trauma%20and%20Neuro%20services/Trauma%20and%20Orthopaedics/Flat%20foot.pdf"
+  },
+  {
+   "title": "Belfast Health and Social Care Trust: Painful Flat Foot",
+   "url": "https://belfasttrust.hscni.net/service/podiatry/your-feet-your-health/msk-advice-and-support/painful-flat-foot/painful-flat-foot-patient-information/"
+  },
+  {
+   "title": "Bexley MSK, NHS: Calf stretches (Extensor Tendinopathy page)",
+   "url": "https://msk-bexley.nhs.uk/conditions/foot-and-ankle-pain/extensor-tendinopathy-foot"
+  },
+  {
+   "title": "Leicester's Hospitals NHS: Exercises for the tibialis posterior (PDF)",
+   "url": "https://yourhealth.leicestershospitals.nhs.uk/library/csi/therapies/physiotherapy/1146-exercises-for-pain-in-the-tibialis-posterior-muscle-and-tendon-in-your-leg/file"
+  },
+  {
+   "title": "University Hospital Southampton NHS: Ankle mobilising exercises (PDF)",
+   "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Medicinestherapiesandanaesthetics/Ankle-mobilising-exercises-3889-PIL.pdf"
+  },
+  {
+   "title": "MyHealth Alberta: Ankle Sprain Rehab Exercises (towel stretch)",
+   "url": "https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=ad1464"
+  },
+  {
+   "title": "Colorado State University: Foot health, practice before pain",
+   "url": "https://chhs.source.colostate.edu/foot-health-practice-before-pain/"
+  },
+  {
+   "title": "Cleveland Clinic: Flat Feet (Pes Planus)",
+   "url": "https://my.clevelandclinic.org/health/diseases/flat-feet-pes-planus"
+  },
+  {
+   "title": "Cleveland Clinic: Overpronation",
+   "url": "https://my.clevelandclinic.org/health/diseases/22474-overpronation"
+  },
+  {
+   "title": "Cleveland Clinic: High Arch Feet (Pes Cavus)",
+   "url": "https://my.clevelandclinic.org/health/diseases/high-arch-feet-pes-cavus"
+  }
+ ],
+ "about": "<p>This page summarizes published trials and exercise handouts from UW Medicine, AOFAS, the NHS and others. The plan builder was put together by our team from the doses in those sources. It is general information, not a treatment plan for you. See <a href=\"/how-we-test/\">how we research</a>.</p>",
+ "thumb": "/assets/images/thumbs/arch-pain.webp"
+}

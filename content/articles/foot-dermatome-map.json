@@ -1,0 +1,455 @@
+{
+ "slug": "foot-dermatome-map",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Foot Dermatome Map: L4, L5 and S1 on the Foot",
+ "card_title": "Foot Dermatome Map: L4, L5 and S1 on the Foot",
+ "meta_description": "Dermatome foot map you can tap: see where L4, L5 and S1 sit on the top, sole and sides of the foot, how each root is tested, and why charts disagree.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-pain-areas",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "dermmap",
+ "date_published": "2027-02-03T18:34:26+00:00",
+ "date_modified": "2027-02-03T18:34:26+00:00",
+ "answer": "<p><strong>On the foot, the L4 dermatome covers the inner ankle and inner border, L5 covers the top of the foot and the middle toes, and S1 covers the outer border, little toe and heel.</strong> Published maps differ, and zones overlap. Numbness around the genitals, new bladder or bowel trouble, or weakness in both legs is an emergency. Call 911.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>L4 is the inner side, L5 is the top, and S1 is the outer side and heel.</li><li>The ASIA test points are the inner ankle bone (L4), the base of toe 3 (L5) and the outer heel (S1).</li><li>This map follows Keegan and Garrett. The Foerster map draws the lower leg and foot differently.</li><li>In a 2009 study, about 64% of painful lower back roots did not follow the map.</li><li>A dermatome belongs to a spinal root. A nerve territory belongs to one nerve in the foot.</li></ul>",
+ "tools": {
+  "dermmap": {
+   "type": "hotmap",
+   "heading": "Foot dermatome map: L4, L5 and S1",
+   "quiz": true,
+   "lead": "Tap a zone to see which spinal nerve root it belongs to, how that root is tested, and which nerve in the foot serves the same skin. Use the quiz to practice.",
+   "views": [
+    {
+     "view": "top"
+    },
+    {
+     "view": "sole"
+    },
+    {
+     "view": "inner"
+    },
+    {
+     "view": "outer"
+    }
+   ],
+   "chips_label": "Show one root",
+   "chips": [
+    {
+     "tag": "l4",
+     "label": "L4"
+    },
+    {
+     "tag": "l5",
+     "label": "L5"
+    },
+    {
+     "tag": "s1",
+     "label": "S1"
+    },
+    {
+     "tag": "key",
+     "label": "ASIA test points"
+    }
+   ],
+   "points": [
+    {
+     "id": "l5-top",
+     "view": "top",
+     "x": 115,
+     "y": 238,
+     "label": "L5: top of the foot",
+     "html": "<p><strong>Skin area:</strong> Most of the top of the foot (Keegan and Garrett map).</p><p><strong>L5 tests:</strong> lifting the big toe against resistance. The Merck and AAFP tables list no reflex for L5.</p><p><strong>Same skin, by nerve name:</strong> the superficial peroneal nerve.</p>",
+     "tags": [
+      "l5"
+     ],
+     "rx": 34,
+     "ry": 58
+    },
+    {
+     "id": "l5-toes",
+     "view": "top",
+     "x": 138,
+     "y": 92,
+     "label": "L5: toes 2, 3 and 4",
+     "html": "<p><strong>Skin area:</strong> Toes 2, 3 and 4, and the side of the big toe that faces them.</p><p><strong>L5 tests:</strong> lifting the big toe against resistance. The Merck and AAFP tables list no reflex for L5.</p><p><strong>Same skin, by nerve name:</strong> the superficial peroneal nerve. The gap between toes 1 and 2 belongs to the deep peroneal nerve.</p>",
+     "tags": [
+      "l5"
+     ],
+     "rx": 32,
+     "ry": 15,
+     "rot": 22
+    },
+    {
+     "id": "l5-key",
+     "view": "top",
+     "x": 131,
+     "y": 148,
+     "label": "L5: ASIA test point",
+     "html": "<p><strong>Skin area:</strong> The top of the foot at the base joint of the third toe. This is the spot the ASIA standard uses to test L5.</p><p><strong>L5 tests:</strong> lifting the big toe against resistance. The Merck and AAFP tables list no reflex for L5.</p><p><strong>Same skin, by nerve name:</strong> the superficial peroneal nerve.</p>",
+     "tags": [
+      "l5",
+      "key"
+     ],
+     "r": 12
+    },
+    {
+     "id": "l4-toe",
+     "view": "top",
+     "x": 66,
+     "y": 74,
+     "label": "L4: inner side of the big toe",
+     "html": "<p><strong>Skin area:</strong> The inner surface of the big toe (Keegan and Garrett map).</p><p><strong>L4 tests:</strong> pulling the foot up toward the shin, and the knee jerk.</p><p><strong>Same skin, by nerve name:</strong> the superficial peroneal nerve.</p>",
+     "tags": [
+      "l4"
+     ],
+     "rx": 9,
+     "ry": 18
+    },
+    {
+     "id": "s1-toe",
+     "view": "top",
+     "x": 176,
+     "y": 124,
+     "label": "S1: little toe",
+     "html": "<p><strong>Skin area:</strong> The little toe and the outer border of the foot.</p><p><strong>S1 tests:</strong> pushing the foot down, as in rising on the toes, and the ankle jerk.</p><p><strong>Same skin, by nerve name:</strong> the sural nerve along the outer edge, and the superficial peroneal nerve on top.</p>",
+     "tags": [
+      "s1"
+     ],
+     "r": 12
+    },
+    {
+     "id": "l5-sole",
+     "view": "sole",
+     "x": 118,
+     "y": 205,
+     "label": "L5: middle of the sole",
+     "html": "<p><strong>Skin area:</strong> The Keegan and Garrett map gives much of the sole to L5. This is where maps differ most.</p><p><strong>L5 tests:</strong> lifting the big toe against resistance. The Merck and AAFP tables list no reflex for L5.</p><p><strong>Same skin, by nerve name:</strong> the medial and lateral plantar nerves.</p>",
+     "tags": [
+      "l5"
+     ],
+     "rx": 32,
+     "ry": 70
+    },
+    {
+     "id": "s1-heel",
+     "view": "sole",
+     "x": 125,
+     "y": 388,
+     "label": "S1: heel",
+     "html": "<p><strong>Skin area:</strong> The heel.</p><p><strong>S1 tests:</strong> pushing the foot down, as in rising on the toes, and the ankle jerk.</p><p><strong>Same skin, by nerve name:</strong> the medial calcaneal nerve, a branch of the tibial nerve.</p>",
+     "tags": [
+      "s1"
+     ],
+     "r": 30
+    },
+    {
+     "id": "s1-sole",
+     "view": "sole",
+     "x": 72,
+     "y": 222,
+     "label": "S1: outer border of the sole",
+     "html": "<p><strong>Skin area:</strong> The outer border of the foot, from the heel to the little toe.</p><p><strong>S1 tests:</strong> pushing the foot down, as in rising on the toes, and the ankle jerk.</p><p><strong>Same skin, by nerve name:</strong> the lateral plantar nerve, next to the sural nerve.</p>",
+     "tags": [
+      "s1"
+     ],
+     "rx": 10,
+     "ry": 62
+    },
+    {
+     "id": "l4-leg",
+     "view": "inner",
+     "x": 160,
+     "y": 40,
+     "label": "L4: inner lower leg",
+     "html": "<p><strong>Skin area:</strong> The inner side of the lower leg. The Keegan and Garrett map shares it between L3 and L4.</p><p><strong>L4 tests:</strong> pulling the foot up toward the shin, and the knee jerk.</p><p><strong>Same skin, by nerve name:</strong> the saphenous nerve.</p>",
+     "tags": [
+      "l4"
+     ],
+     "rx": 20,
+     "ry": 24
+    },
+    {
+     "id": "l4-key",
+     "view": "inner",
+     "x": 150,
+     "y": 128,
+     "label": "L4: ASIA test point",
+     "html": "<p><strong>Skin area:</strong> The inner ankle bone. This is the spot the ASIA standard uses to test L4.</p><p><strong>L4 tests:</strong> pulling the foot up toward the shin, and the knee jerk.</p><p><strong>Same skin, by nerve name:</strong> the saphenous nerve.</p>",
+     "tags": [
+      "l4",
+      "key"
+     ],
+     "r": 15
+    },
+    {
+     "id": "l4-edge",
+     "view": "inner",
+     "x": 228,
+     "y": 190,
+     "label": "L4: inner border of the foot",
+     "html": "<p><strong>Skin area:</strong> The inner side of the foot toward the big toe.</p><p><strong>L4 tests:</strong> pulling the foot up toward the shin, and the knee jerk.</p><p><strong>Same skin, by nerve name:</strong> the saphenous nerve at the back and middle of the foot.</p>",
+     "tags": [
+      "l4"
+     ],
+     "rx": 52,
+     "ry": 15,
+     "rot": 12
+    },
+    {
+     "id": "l5-leg",
+     "view": "outer",
+     "x": 165,
+     "y": 42,
+     "label": "L5: outer front of the lower leg",
+     "html": "<p><strong>Skin area:</strong> The front and outer side of the lower leg, running down to the top of the foot.</p><p><strong>L5 tests:</strong> lifting the big toe against resistance. The Merck and AAFP tables list no reflex for L5.</p><p><strong>Same skin, by nerve name:</strong> the superficial peroneal nerve.</p>",
+     "tags": [
+      "l5"
+     ],
+     "rx": 20,
+     "ry": 24
+    },
+    {
+     "id": "s1-ankle",
+     "view": "outer",
+     "x": 146,
+     "y": 138,
+     "label": "S1: outer ankle bone",
+     "html": "<p><strong>Skin area:</strong> The skin over the outer ankle bone.</p><p><strong>S1 tests:</strong> pushing the foot down, as in rising on the toes, and the ankle jerk.</p><p><strong>Same skin, by nerve name:</strong> the sural nerve.</p>",
+     "tags": [
+      "s1"
+     ],
+     "r": 15
+    },
+    {
+     "id": "s1-key",
+     "view": "outer",
+     "x": 82,
+     "y": 212,
+     "label": "S1: ASIA test point",
+     "html": "<p><strong>Skin area:</strong> The outer side of the heel. This is the spot the ASIA standard uses to test S1.</p><p><strong>S1 tests:</strong> pushing the foot down, as in rising on the toes, and the ankle jerk.</p><p><strong>Same skin, by nerve name:</strong> the sural nerve, along the outer hindfoot.</p>",
+     "tags": [
+      "s1",
+      "key"
+     ],
+     "r": 17
+    },
+    {
+     "id": "s1-edge",
+     "view": "outer",
+     "x": 215,
+     "y": 213,
+     "label": "S1: outer border of the foot",
+     "html": "<p><strong>Skin area:</strong> The outer edge of the foot, up to the little toe.</p><p><strong>S1 tests:</strong> pushing the foot down, as in rising on the toes, and the ankle jerk.</p><p><strong>Same skin, by nerve name:</strong> the sural nerve.</p>",
+     "tags": [
+      "s1"
+     ],
+     "rx": 68,
+     "ry": 15,
+     "rot": 7
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "stops": [
+    {
+     "id": "saddle",
+     "label": "Numb around the genitals or buttocks, or new trouble with urine or stool",
+     "title": "Call 911 or go to the emergency department now",
+     "html": "<p>This can be cauda equina syndrome, pressure on the nerves at the base of the spine. Cleveland Clinic calls it a medical emergency, and delay can cause permanent damage.</p>"
+    },
+    {
+     "id": "both",
+     "label": "Pain, weakness or numbness in both legs",
+     "title": "Go to the emergency department",
+     "html": "<p>The NHS lists sciatica on both sides, and weakness or numbness in both legs that is severe or getting worse, as reasons for emergency care.</p>"
+    },
+    {
+     "id": "acc",
+     "label": "Back pain after a serious accident, or I lost feeling in a leg",
+     "title": "Call 911",
+     "html": "<p>The NHS lists both as emergencies. Keep still until help arrives.</p>"
+    },
+    {
+     "id": "drop",
+     "label": "New weakness: my foot drags, or I cannot lift my toes",
+     "title": "Call your doctor today",
+     "html": "<p>Trouble lifting the foot or big toe can come from the L4 or L5 root (Merck Manual), or from a nerve lower in the leg. New weakness needs an exam soon, not a wait at home.</p><p>Call 911 if it came on suddenly with a drooping face, a weak arm or slurred speech (NHS), or if the foot turned cold and pale (Merck Manual).</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Both feet are numb, or I have diabetes",
+     "level": "caution",
+     "title": "Think about nerve damage in the feet",
+     "html": "<p>Numbness that starts in the toes of both feet often comes from peripheral neuropathy, not from one spinal root. Ask your clinician for a foot exam, and check your feet every day.</p>"
+    }
+   ],
+   "made_from": "the Keegan and Garrett dermatome map as described by Kenhub, the ASIA standard for testing sensation, root tests from the Merck Manual and AAFP, and nerve areas from TeachMeAnatomy",
+   "note": "<p><strong>Limits:</strong> real dermatomes overlap and vary from person to person, so the zone edges here are approximate. A map can suggest a root. It cannot confirm one.</p>"
+  }
+ },
+ "body": "<h2>What are the dermatomes of the foot?</h2>\n<p>The foot has three main dermatomes: L4 on the inner side, L5 over the top and the middle toes, and S1 along the outer side and heel. A dermatome is an area of skin that sends feeling to one spinal nerve root. L4 and L5 are in the lower back, and S1 is just below them.</p>\n{{figure:labeled}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Root</th><th scope=\"col\">Skin on the foot</th><th scope=\"col\">ASIA test point</th><th scope=\"col\">Muscle test</th><th scope=\"col\">Reflex</th></tr></thead><tbody>\n<tr><td><strong>L4</strong></td><td>Inner ankle, inner border, inner side of the big toe</td><td>Inner ankle bone</td><td>Pull the foot up</td><td>Knee jerk</td></tr>\n<tr><td><strong>L5</strong></td><td>Top of the foot, toes 2 to 4, much of the sole</td><td>Top of the foot at the base of toe 3</td><td>Lift the big toe</td><td>None listed</td></tr>\n<tr><td><strong>S1</strong></td><td>Outer ankle, outer border, heel, little toe</td><td>Outer side of the heel</td><td>Push the foot down</td><td>Ankle jerk</td></tr>\n</tbody></table></div>\n<p>Skin areas follow the Keegan and Garrett map (Kenhub). Test points and muscles follow the ASIA standard. Reflexes follow the Merck Manual.</p>\n\n<h2>Why do foot dermatome maps differ?</h2>\n<p>Foot dermatome maps differ because researchers drew them with different methods, and because real dermatomes overlap. Two old maps still shape most charts: Foerster from 1933, and Keegan and Garrett from 1948 (TeachMeAnatomy).</p>\n{{figure:diagram}}\n<p>The two maps disagree most below the knee. Keegan and Garrett draw long spiral bands down the leg. Foerster draws separate segments (Kenhub).</p>\n<p>That is why we name our source. This page follows Keegan and Garrett for the zones. It also marks the three ASIA points, because they are one agreed set of spots that clinicians use. If your textbook shows something else, use your textbook for the exam.</p>\n\n<h2>Where is the L5 dermatome on the foot?</h2>\n<p>The L5 dermatome covers the top of the foot, toes 2, 3 and 4, and the side of the big toe that faces them. On the Keegan and Garrett map it also takes in much of the sole.</p>\n<p>To test it, a clinician touches the top of the foot at the base joint of the third toe. They also ask you to lift your big toe against their hand. A weak big toe with numbness on top of the foot points toward L5.</p>\n<p>Kenhub gives a shorter memory aid with one landmark per root: the ankle for L4, the big toe for L5 and the little toe for S1. It is handy for study, but note that the big toe is shared with L4 on the full map.</p>\n<p>L4 sits right beside it. If the numb patch is on the inner ankle bone or the inner leg, think L4 first.</p>\n\n<h2>Where is the S1 dermatome on the foot?</h2>\n<p>The S1 dermatome covers the heel, the outer ankle, the outer border of the foot and the little toe. The ASIA test point is the outer side of the heel.</p>\n<p>The S1 root also powers the calf. With S1 trouble, it can be hard to rise on your toes, and the ankle jerk may be weak or missing (Merck Manual). Heel pain alone more often has a local cause. Plantar fasciitis is the most common one (AAFP). Check the usual causes of {{link:bottom-of-foot-pain|pain in the bottom of the foot}} first.</p>\n\n<h2>What is the difference between a dermatome and a nerve territory?</h2>\n<p>A dermatome belongs to one root at the spine, while a nerve territory belongs to one nerve in the leg or foot. Each foot nerve carries fibers from several roots, so the two maps cut the same skin in different ways.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Where it is numb</th><th scope=\"col\">If it is a root</th><th scope=\"col\">If it is a nerve</th></tr></thead><tbody>\n<tr><td>Top of the foot</td><td>L5</td><td>Superficial peroneal</td></tr>\n<tr><td>Outer edge</td><td>S1</td><td>Sural</td></tr>\n<tr><td>Inner ankle</td><td>L4</td><td>Saphenous</td></tr>\n<tr><td>Heel</td><td>S1</td><td>Medial calcaneal</td></tr>\n</tbody></table></div>\n<p>Back pain, or pain that runs down the whole leg, leans toward a root. A small patch below one tight spot leans toward a nerve. Our {{link:foot-nerves|foot nerves map}} shows the nerve side, and {{link:tarsal-tunnel-syndrome|tarsal tunnel syndrome}} is a common example.</p>\n\n<h2>How do clinicians test L4, L5 and S1?</h2>\n<p>They check feeling, strength and reflexes on both sides, then compare. This is the usual order:</p>\n<ol>\n<li><strong>Light touch.</strong> A wisp of cotton on each test point.</li>\n<li><strong>Pin prick.</strong> Sharp or dull, compared with the feeling on your face (AAPM&amp;R).</li>\n<li><strong>Strength.</strong> Foot up for L4, big toe up for L5, foot down for S1.</li>\n<li><strong>Reflexes.</strong> Knee jerk for L4, ankle jerk for S1.</li>\n<li><strong>Straight leg raise.</strong> Lifting the leg can bring on root pain.</li>\n<li><strong>A scan, if needed.</strong> It shows whether something presses on the root.</li>\n</ol>\n<p>Do not test yourself with a pin, above all if your feet are numb. In a study of 116 people with long-lasting root pain, no single bedside test was accurate enough on its own (2013, PMC).</p>\n\n<h2>Does nerve root pain follow the dermatome map?</h2>\n<p>Often it does not. In a 2009 study of 169 people, about 64% of painful lower back roots did not follow the map. S1 was the exception. About 65% of people with S1 pain felt it along the S1 path.</p>\n<p>A 2019 study of 93 people found wide overlap between L5 and S1 pain. Clinicians could not tell the two apart from a pain drawing any better than by chance. So treat the map as a clue. Note where the skin is numb, which movement is weak and where the pain runs, and bring all three to your visit.</p>\n{{shop}}\n\n<h2>When should you see a doctor about numbness or pain in the foot?</h2>\n<p>Go to the emergency department for numbness around the genitals or buttocks, new bladder or bowel trouble, or weakness in both legs (NHS). Call 911 for sudden numbness or weakness with a drooping face, a weak arm or slurred speech, or for a foot that suddenly turns cold and pale. Call your doctor the same day if one foot starts to drag or you cannot lift your toes.</p>\n<p>Book a visit if leg or foot pain from the back has not improved after a few weeks (NHS). Most people do improve. In one study of 208 people with L5 or S1 pain, 70% had much less leg pain within 4 weeks (AAFP). If both feet are numb, read about {{link:foot-massager-for-neuropathy|neuropathy and foot massagers}} before you use one, and see a clinician first.</p>\n<p>We built this map by placing each published zone and test point on our own drawing. It cannot tell you why an area is numb. For that, see our {{link:podiatrist-for-foot-pain|guide to who to see}}.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "Study tools for students on Amazon",
+  "items": [
+   {
+    "name": "Dermatome chart of the leg and foot",
+    "why": "Check which map the chart follows. Keegan and Garrett and Foerster differ below the knee.",
+    "q": "dermatome chart poster lower limb"
+   },
+   {
+    "name": "Reflex hammer set",
+    "why": "For practicing the knee jerk (L4) and ankle jerk (S1) with a teacher or study partner.",
+    "q": "reflex hammer set neurological exam"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/foot-dermatome-map-diagram.webp",
+   "alt": "Table comparing two dermatome maps below the knee. Inner leg: Keegan and Garrett L3 and L4, Foerster L4. Outer leg: L5 and S1, Foerster L5. Back of the leg: S1 and S2, Foerster S2. Inner ankle and foot: L4 and S2, Foerster L4 and S1. Sole: L4, L5, S1 and S2, Foerster L5 and S1.",
+   "caption": "Figure 1: Where the two classic dermatome maps disagree below the knee. Source: Kenhub.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/foot-dermatome-map-infographic.webp",
+   "alt": "Infographic: L4, L5 and S1 on the foot. About 65% of people with S1 root pain feel it along the S1 path. Shows each root with its test point, movement and reflex, compares a root problem with a nerve problem in the foot, lists four steps of the exam, and warns about emergency signs.",
+   "caption": "Infographic: how to remember and test the three foot dermatomes. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2910
+  },
+  "labeled": {
+   "src": "/assets/images/diagrams/foot-dermatome-map-labeled.webp",
+   "alt": "Foot Dermatome Map, Labeled, labeled drawing: L5: top of the foot, L5: toes 2, 3 and 4, L5: ASIA test point, L4: inner side of the big toe, S1: little toe, L5: middle of the sole, S1: heel, S1: outer border of the sole, L4: inner lower leg, L4: ASIA test point, L4: inner border of the foot, L5: outer front of the lower leg, S1: outer ankle bone, S1: ASIA test point, S1: outer border of the foot.",
+   "caption": "Labeled drawing with 15 names, made by our team from the same data as the tap map above.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 1301
+  }
+ },
+ "rail": [],
+ "related": [
+  "foot-nerves",
+  "podiatrist-for-foot-pain",
+  "tarsal-tunnel-syndrome",
+  "bottom-of-foot-pain"
+ ],
+ "faqs": [
+  {
+   "q": "What dermatome is the big toe?",
+   "a": "It is split. On the Keegan and Garrett map, the inner side of the big toe is L4 and the side facing toe 2 is L5. Lifting the big toe is a strength test for L5, so many people link the whole toe with L5."
+  },
+  {
+   "q": "What dermatome is the heel?",
+   "a": "The heel is S1 on the Keegan and Garrett map. The ASIA test point for S1 is the outer side of the heel. Plantar fasciitis, not the S1 root, is the most common cause of pain under the heel (AAFP)."
+  },
+  {
+   "q": "What dermatome is the bottom of the foot?",
+   "a": "The sole is shared. Kenhub lists L4, L5, S1 and S2 for the Keegan and Garrett map, and L5 and S1 for the Foerster map. L5 takes much of the middle, and S1 takes the heel and outer border."
+  },
+  {
+   "q": "Is numbness on top of the foot L5?",
+   "a": "It can be. L5 covers most of the top of the foot, but the superficial peroneal nerve serves the same skin. Back pain or a weak big toe makes L5 more likely. A clinician can sort the two with an exam."
+  },
+  {
+   "q": "What is the difference between a dermatome and a myotome?",
+   "a": "A dermatome is the skin served by one spinal root. A myotome is the group of muscles served by one root. For L5, the dermatome is the top of the foot, and the key muscle lifts the big toe."
+  },
+  {
+   "q": "When is numbness in the foot an emergency?",
+   "a": "Call 911 if it comes with numbness around the genitals or buttocks, loss of bladder or bowel control, or weakness in both legs. Also get emergency care if you lose feeling in a leg with back pain, or if numbness starts suddenly with a drooping face or slurred speech. These can mean pressure on the nerves of the lower spine."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kenhub: Dermatomes",
+   "url": "https://www.kenhub.com/en/library/anatomy/dermatomes"
+  },
+  {
+   "title": "ASIA and ISCOS: Official worksheet for the International Standards (ISNCSCI)",
+   "url": "https://asia-spinalinjury.org/wp-content/uploads/2026/07/ASIA-ISCOS-Worksheet-Both-Sides_11_2026.pdf"
+  },
+  {
+   "title": "AAPM&R: Neurological Examination and Classification of SCI",
+   "url": "https://now.aapmr.org/neurological-examination-and-classification-of-sci/"
+  },
+  {
+   "title": "TeachMeAnatomy: Dermatomes",
+   "url": "https://teachmeanatomy.info/the-basics/embryology/dermatomes/"
+  },
+  {
+   "title": "TeachMeAnatomy: Cutaneous innervation of the lower limb",
+   "url": "https://teachmeanatomy.info/lower-limb/nerves/cutaneous-innervation/"
+  },
+  {
+   "title": "Merck Manual: Symptoms of Common Radiculopathies by Dermatomal Level",
+   "url": "https://www.merckmanuals.com/professional/multimedia/table/symptoms-of-common-radiculopathies-by-dermatomal-level"
+  },
+  {
+   "title": "Merck Manual: Lumbosacral Radiculopathy",
+   "url": "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbosacral-radiculopathy"
+  },
+  {
+   "title": "AAFP: Herniated Lumbar Disc",
+   "url": "https://www.aafp.org/pubs/afp/issues/1999/0201/p575.html"
+  },
+  {
+   "title": "Chiropractic & Osteopathy: Pain patterns in patients with radicular pain (2009)",
+   "url": "https://link.springer.com/article/10.1186/1746-1340-17-9"
+  },
+  {
+   "title": "PMC: L5 and S1 radicular pain patterns (2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6778979/"
+  },
+  {
+   "title": "PMC: Accuracy of physical examination for chronic lumbar radiculopathy (2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3716914/"
+  },
+  {
+   "title": "AAFP: Heel Pain, Diagnosis and Management",
+   "url": "https://www.aafp.org/pubs/afp/issues/2018/0115/p86.html"
+  },
+  {
+   "title": "Cleveland Clinic: Dermatomes",
+   "url": "https://my.clevelandclinic.org/health/body/24379-dermatomes"
+  },
+  {
+   "title": "Cleveland Clinic: Cauda Equina Syndrome",
+   "url": "https://my.clevelandclinic.org/health/diseases/22132-cauda-equina-syndrome"
+  },
+  {
+   "title": "NHS: Sciatica",
+   "url": "https://www.nhs.uk/conditions/sciatica/"
+  },
+  {
+   "title": "NHS: Slipped disc",
+   "url": "https://www.nhs.uk/conditions/slipped-disc/"
+  },
+  {
+   "title": "NHS: Peripheral neuropathy",
+   "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/"
+  },
+  {
+   "title": "NHS: Symptoms of a stroke",
+   "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+  },
+  {
+   "title": "Merck Manual: Occlusive Peripheral Artery Disease",
+   "url": "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/peripheral-artery-disease"
+  }
+ ],
+ "about": "This page uses the Keegan and Garrett dermatome map as described by Kenhub, the ASIA standard for testing sensation, root tests from the Merck Manual and AAFP, and two studies of nerve root pain. The map was built by our team from those sources. It is general information and a study aid, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "labeled": {
+  "title": "Foot Dermatome Map, Labeled",
+  "color_by": [
+   "l4",
+   "l5",
+   "s1"
+  ]
+ },
+ "thumb": "/assets/images/thumbs/foot-pain-areas.webp",
+ "rail_default": "tools"
+}

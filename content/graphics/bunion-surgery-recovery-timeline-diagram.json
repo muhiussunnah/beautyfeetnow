@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/bunion-surgery-recovery-timeline-diagram.webp",
+ "slug": "bunion-surgery-recovery-timeline",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Bunion surgery recovery",
+ "title": "Recovery after an open bunion osteotomy",
+ "subtitle": "Weeks after surgery. Your surgeon's own dates always come first.",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " wk",
+   "min": 0,
+   "max": 30,
+   "items": [
+    {
+     "label": "Foot raised most of the time",
+     "lo": 0,
+     "hi": 2,
+     "tone": "teal"
+    },
+    {
+     "label": "Surgical shoe for walking",
+     "lo": 0,
+     "hi": 6,
+     "tone": "teal"
+    },
+    {
+     "label": "No driving",
+     "lo": 0,
+     "hi": 8,
+     "tone": "bad"
+    },
+    {
+     "label": "Bones heal",
+     "lo": 6,
+     "hi": 12,
+     "tone": "warn"
+    },
+    {
+     "label": "Sport may return",
+     "lo": 12,
+     "hi": 26,
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Swelling:",
+   "text": "may last 6 to 9 months after bunion surgery (Cleveland Clinic).",
+   "tone": "teal"
+  }
+ ],
+ "source": "NHS; West Suffolk NHS; Kent Community Health NHS; Cleveland Clinic"
+}

@@ -1,0 +1,30 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-dermatome-map-infographic.webp",
+ "slug": "foot-dermatome-map",
+ "kicker": "Foot dermatomes",
+ "title": "L4, L5 and S1 on the foot",
+ "subtitle": "Three spinal roots, three test points, and how to tell a root from a nerve.",
+ "hero": {"value": "65%", "label": "of people with S1 root pain felt it along the S1 path. Most other lower back roots did not follow the map", "note": "Study of 169 people, 2009"},
+ "sections": [
+  {"type": "table", "title": "One root, three checks", "icon": "layers",
+   "columns": ["Root", "Touch here", "Move", "Reflex"],
+   "rows": [
+    ["L4", "Inner ankle bone", "Foot up", "Knee jerk"],
+    ["L5", "Top of foot, base of toe 3", "Big toe up", "None listed"],
+    ["S1", "Outer side of the heel", "Foot down", "Ankle jerk"]
+   ], "note": "ASIA standard (touch, move); Merck Manual (reflex)."},
+  {"type": "compare", "title": "Root in the back or nerve in the foot?", "icon": "info",
+   "left": {"title": "Leans toward a root", "icon": "layers", "tone": "blue", "points": ["Back or buttock pain too", "Pain runs down the leg", "Weak big toe or calf", "Ankle or knee jerk changes"]},
+   "right": {"title": "Leans toward a nerve", "icon": "info", "tone": "amber", "points": ["One small patch of skin", "No back pain", "Starts below a tight spot", "Shoes or ankle position matter"]}},
+  {"type": "steps", "title": "What happens at the exam", "icon": "check",
+   "items": [
+    {"title": "Light touch", "text": "Cotton on each test point, both sides.", "icon": "eye"},
+    {"title": "Pin prick", "text": "Sharp or dull, compared with your face.", "icon": "info"},
+    {"title": "Strength", "text": "Foot up, big toe up, foot down.", "icon": "shield"},
+    {"title": "Reflexes", "text": "Knee jerk and ankle jerk, both sides.", "icon": "check"}
+   ], "note": "Do not test numb feet with a pin at home."},
+  {"type": "fact", "icon": "alert", "tone": "red", "title": "Emergency signs", "text": "Numbness around the genitals or buttocks, new bladder or bowel trouble, or weakness in both legs. Call 911."}
+ ],
+ "sources": ["ASIA and ISCOS: ISNCSCI worksheet", "Merck Manual: Common Radiculopathies", "Chiropractic & Osteopathy 2009;17:9", "NHS: Sciatica; Slipped disc", "Kenhub: Dermatomes"]
+}

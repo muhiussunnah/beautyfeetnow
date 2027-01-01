@@ -1,0 +1,633 @@
+{
+ "slug": "podiatrist-for-foot-pain",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Podiatrist for Foot Pain: Who to See and How Soon",
+ "card_title": "Podiatrist for Foot Pain: Who to See and How Soon",
+ "meta_description": "Podiatrist for foot pain, or someone else? Our 6-question checker shows how soon to be seen and who fits first: podiatrist, orthopedist, primary care or PT.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-pain-areas",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "whotosee",
+ "date_published": "2027-01-20T12:07:23+00:00",
+ "date_modified": "2027-01-20T12:07:23+00:00",
+ "answer": "<p><strong>A podiatrist is the right first call for most foot pain, and you should book if it has not improved after about 2 weeks of home care.</strong> Go the same day if you cannot walk, heard a snap, or the foot is hot and swollen. A sudden cold, pale or blue foot is an emergency. With diabetes, call for any foot pain.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Podiatrists train for 4 years in podiatric medical school and 3 years in residency (APMA).</li><li>The NHS and Cleveland Clinic say to get foot pain checked if it has not improved after 2 weeks.</li><li>Orthopedic surgeons treat the whole musculoskeletal system, and some add a 1-year foot and ankle fellowship.</li><li>Patients in all 50 states can contact a physical therapist directly, though some states limit treatment without a referral (APTA).</li><li>Medicare Part B covers medically necessary podiatrist care, but not usually nail trimming or callus removal.</li></ul>",
+ "tools": {
+  "whotosee": {
+   "type": "checker",
+   "heading": "Foot pain: who to see and how soon",
+   "top": 2,
+   "min": 6,
+   "lead": "Answer six questions. You get two cards: how soon to be seen, and which clinician fits your answers first.",
+   "result_label": "How soon, and who fits first",
+   "questions": [
+    {
+     "id": "now",
+     "q": "Is any of this true right now?",
+     "multi": true,
+     "options": [
+      {
+       "id": "cold",
+       "label": "The foot or leg suddenly turned cold, pale or blue, with bad pain or numbness",
+       "points": {
+        "today": -5000,
+        "week": -5000,
+        "home": -5000,
+        "pod": -5000,
+        "ortho": -5000,
+        "pcp": -5000,
+        "pt": -5000,
+        "er": 5000
+       },
+       "stop": "artery"
+      },
+      {
+       "id": "clot",
+       "label": "One calf or leg is swollen and painful, and I have chest pain or short breath",
+       "points": {
+        "today": -5000,
+        "week": -5000,
+        "home": -5000,
+        "pod": -5000,
+        "ortho": -5000,
+        "pcp": -5000,
+        "pt": -5000,
+        "er": 5000
+       },
+       "stop": "clot"
+      },
+      {
+       "id": "odd",
+       "label": "After an injury: bone showing, a deep wound, an odd angle, or blue, white or numb toes",
+       "points": {
+        "today": -5000,
+        "week": -5000,
+        "home": -5000,
+        "pod": -5000,
+        "ortho": -5000,
+        "pcp": -5000,
+        "pt": -5000,
+        "er": 5000
+       },
+       "stop": "broken"
+      },
+      {
+       "id": "septic",
+       "label": "Hot, swollen skin, and I also feel faint, confused, shivery or my heart is racing",
+       "points": {
+        "today": -5000,
+        "week": -5000,
+        "home": -5000,
+        "pod": -5000,
+        "ortho": -5000,
+        "pcp": -5000,
+        "pt": -5000,
+        "er": 5000
+       },
+       "stop": "sepsis"
+      },
+      {
+       "id": "calf",
+       "label": "One calf or leg is swollen and painful, with no chest pain or short breath",
+       "points": {
+        "today": 300,
+        "week": -2000,
+        "home": -2000,
+        "pcp": 4,
+        "pt": -2000
+       },
+       "stop": "dvt"
+      },
+      {
+       "id": "hot",
+       "label": "The foot or a joint is hot, red and swollen, or I have a fever with the foot pain",
+       "points": {
+        "today": 300,
+        "week": -2000,
+        "home": -2000,
+        "pcp": 3,
+        "pt": -2000
+       },
+       "stop": "infect"
+      },
+      {
+       "id": "walk",
+       "label": "I cannot walk on it",
+       "points": {
+        "today": 300,
+        "week": -2000,
+        "home": -2000,
+        "ortho": 1,
+        "pt": -2000
+       },
+       "stop": "noweight"
+      },
+      {
+       "id": "sore",
+       "label": "There is an open sore or a wound that is not healing",
+       "points": {
+        "today": 300,
+        "week": -2000,
+        "home": -2000,
+        "pod": 4,
+        "pt": -2000
+       },
+       "stop": "wound"
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {}
+      }
+     ]
+    },
+    {
+     "id": "start",
+     "q": "How did the pain start?",
+     "options": [
+      {
+       "id": "snap",
+       "label": "With an injury, and I heard or felt a snap, pop or grinding",
+       "points": {
+        "today": 300,
+        "week": -2000,
+        "home": -2000,
+        "ortho": 4,
+        "pod": 2,
+        "pt": -2000
+       },
+       "stop": "noweight"
+      },
+      {
+       "id": "injury",
+       "label": "With a fall, twist or knock",
+       "points": {
+        "week": 100,
+        "home": -1000,
+        "ortho": 3,
+        "pod": 2
+       }
+      },
+      {
+       "id": "load",
+       "label": "After more walking, sport or standing than usual",
+       "points": {
+        "pod": 2,
+        "pt": 2
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slowly, over weeks or months",
+       "points": {
+        "pod": 2,
+        "pt": 1
+       }
+      },
+      {
+       "id": "sudden",
+       "label": "Suddenly, with no injury",
+       "points": {
+        "week": 100,
+        "home": -1000,
+        "pcp": 2,
+        "pod": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "where",
+     "q": "Where is the main problem?",
+     "options": [
+      {
+       "id": "sole",
+       "label": "Heel, arch or ball of the foot",
+       "points": {
+        "pod": 3,
+        "pt": 2
+       }
+      },
+      {
+       "id": "skin",
+       "label": "A toenail, corn, callus, wart or the skin",
+       "points": {
+        "pod": 6
+       }
+      },
+      {
+       "id": "ankle",
+       "label": "Ankle, or the back of the heel",
+       "points": {
+        "ortho": 3,
+        "pod": 2,
+        "pt": 2
+       }
+      },
+      {
+       "id": "joint",
+       "label": "A bump, or a toe or joint that changed shape",
+       "points": {
+        "pod": 4,
+        "ortho": 3
+       }
+      },
+      {
+       "id": "many",
+       "label": "Both feet, several joints, or other parts of my body too",
+       "points": {
+        "pcp": 6
+       }
+      }
+     ]
+    },
+    {
+     "id": "health",
+     "q": "Does any of this apply?",
+     "multi": true,
+     "options": [
+      {
+       "id": "dm",
+       "label": "I have diabetes or poor circulation",
+       "points": {
+        "week": 100,
+        "home": -1000,
+        "pod": 3,
+        "pcp": 2
+       },
+       "stop": "dm"
+      },
+      {
+       "id": "numb",
+       "label": "Numbness, tingling or burning",
+       "points": {
+        "week": 100,
+        "home": -1000,
+        "pcp": 3,
+        "pod": 1
+       }
+      },
+      {
+       "id": "preg",
+       "label": "I am pregnant",
+       "points": {
+        "pcp": 4
+       },
+       "stop": "preg"
+      },
+      {
+       "id": "child",
+       "label": "The pain is in my child's foot",
+       "points": {
+        "pcp": 5
+       },
+       "stop": "child"
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {}
+      }
+     ]
+    },
+    {
+     "id": "time",
+     "q": "How long has it hurt, and how bad is it?",
+     "options": [
+      {
+       "id": "new",
+       "label": "Under 2 weeks, and I can still do most things",
+       "points": {
+        "home": 50
+       }
+      },
+      {
+       "id": "stops",
+       "label": "Under 2 weeks, but it stops me doing normal activities or is getting worse",
+       "points": {
+        "week": 100,
+        "home": -1000
+       }
+      },
+      {
+       "id": "severe",
+       "label": "Severe pain, for any length of time",
+       "points": {
+        "today": 300,
+        "week": -2000,
+        "home": -2000,
+        "pt": -2000
+       },
+       "stop": "severe"
+      },
+      {
+       "id": "long",
+       "label": "2 weeks or more, no better with home care, or it keeps coming back",
+       "points": {
+        "week": 100,
+        "home": -1000,
+        "pod": 1
+       }
+      },
+      {
+       "id": "treated",
+       "label": "A clinician already treated it, and it still hurts",
+       "points": {
+        "week": 100,
+        "home": -1000,
+        "ortho": 3,
+        "pod": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "want",
+     "q": "What do you want most from the visit?",
+     "options": [
+      {
+       "id": "why",
+       "label": "To find out what is wrong",
+       "points": {
+        "pod": 2,
+        "pcp": 2
+       }
+      },
+      {
+       "id": "move",
+       "label": "Exercises and a plan to get moving again",
+       "points": {
+        "pt": 5
+       }
+      },
+      {
+       "id": "op",
+       "label": "An opinion about surgery",
+       "points": {
+        "ortho": 4,
+        "pod": 3
+       }
+      },
+      {
+       "id": "skin",
+       "label": "Treatment for a nail, corn, callus or wart",
+       "points": {
+        "pod": 4
+       }
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "er",
+     "level": "stop",
+     "title": "How soon: now. Call 911 or go to the emergency department",
+     "html": "<p>At least one of your answers is an emergency sign in the guidance we used. Do not wait for an office visit, and do not drive yourself.</p><p>Once you are safe, ask the hospital team which foot specialist should follow up.</p>"
+    },
+    {
+     "id": "today",
+     "level": "stop",
+     "title": "How soon: today. Urgent care or a same-day visit",
+     "html": "<p>At least one of your answers is a sign that needs a check today. Choose an urgent care center with X-ray if an injury is involved. If you cannot be seen today, go to the emergency department.</p><p>Keep weight off the foot until someone has looked at it.</p>"
+    },
+    {
+     "id": "week",
+     "level": "caution",
+     "title": "How soon: call this week and book a visit",
+     "html": "<p>Your answers match reasons to book a visit in the NHS, MedlinePlus or Cleveland Clinic guidance. Call now, because a first visit can take time to get.</p><p>Move up to same-day care if you cannot walk, the foot turns hot and swollen, or you get a fever.</p>"
+    },
+    {
+     "id": "home",
+     "level": "ok",
+     "title": "How soon: home care first, for up to 2 weeks",
+     "html": "<p>Rest the foot, raise it, ice it through a towel for up to 20 minutes every 2 to 3 hours, and wear roomy shoes with a low heel and soft sole (NHS).</p><p>Book a visit if it is no better after 1 to 2 weeks (MedlinePlus), or sooner if it gets worse. For a corn, callus or wart, a pharmacist can say what is safe to use (NHS).</p>"
+    },
+    {
+     "id": "pod",
+     "level": "caution",
+     "title": "Who fits: a podiatrist (DPM)",
+     "html": "<p>A podiatrist works only on the foot, ankle and lower leg. They can examine you, order X-rays, prescribe medicine and orthotics, treat nails and skin, and operate (Cleveland Clinic).</p><p>Ask your insurance plan first if you need a referral (APMA).</p>"
+    },
+    {
+     "id": "ortho",
+     "level": "caution",
+     "title": "Who fits: an orthopedic surgeon, ideally foot and ankle",
+     "html": "<p>Orthopedists treat bones, joints, tendons and ligaments in the whole body, with and without surgery (Cleveland Clinic). Ask for one with a foot and ankle fellowship.</p><p>A podiatrist who treats fractures and sprains is a sound second choice if they can see you sooner.</p>"
+    },
+    {
+     "id": "pcp",
+     "level": "caution",
+     "title": "Who fits: your primary care clinician",
+     "html": "<p>Start here when the cause may not be in the foot itself. Your primary care clinician can look for whole-body causes, such as diabetes, and refer you to the right specialist (MedlinePlus).</p><p>For a child, call the pediatrician. In pregnancy, call your midwife or doctor.</p>"
+    },
+    {
+     "id": "pt",
+     "level": "ok",
+     "title": "Who fits: a physical therapist (PT)",
+     "html": "<p>A physical therapist tests how you move and builds an exercise plan. You can contact one directly for an evaluation (APTA).</p><p>State rules limit some treatment without a referral. If you have no diagnosis yet and the pain is not settling, see a podiatrist or doctor as well.</p>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "artery",
+     "title": "Call 911: a cold, pale or blue foot",
+     "html": "<p>Sudden severe pain, coldness and numbness with a pale or bluish leg can mean a blocked artery. The Merck Manual calls this a medical emergency.</p>"
+    },
+    {
+     "id": "clot",
+     "title": "Call 911: leg swelling with chest pain or short breath",
+     "html": "<p>A clot in the leg can travel to the lungs. The NHS says this can be life-threatening and needs treatment straight away.</p>"
+    },
+    {
+     "id": "broken",
+     "title": "Go to the emergency department: a serious injury",
+     "html": "<p>An odd angle, bone showing, a bad wound, severe pain, or toes that look blue or white or feel numb need emergency care (NHS). Do not try to straighten the foot.</p>"
+    },
+    {
+     "id": "sepsis",
+     "title": "Call 911: a skin infection that is spreading through the body",
+     "html": "<p>Hot, swollen skin with a very high temperature, shivering, a fast heartbeat, dizziness or confusion can be life-threatening (NHS).</p>"
+    },
+    {
+     "id": "dvt",
+     "title": "Get checked today: this could be a blood clot",
+     "html": "<p>Throbbing pain and swelling in one leg can be a deep vein thrombosis (NHS). Ask for a same-day visit. Call 911 if you get chest pain or feel short of breath.</p>"
+    },
+    {
+     "id": "infect",
+     "title": "Get checked today: a hot, swollen foot or a fever",
+     "html": "<p>This can be an infection, a gout attack or a broken bone. The NHS treats painful, hot, swollen skin as urgent, because early antibiotics can stop cellulitis getting worse.</p>"
+    },
+    {
+     "id": "noweight",
+     "title": "Get checked today: it may be broken",
+     "html": "<p>Not being able to walk, or a snap, grinding or popping noise at the time of injury, can mean a broken bone (NHS).</p>"
+    },
+    {
+     "id": "wound",
+     "title": "Get checked today: an open sore",
+     "html": "<p>Do not treat an open foot sore at home. Cover it with a clean, dry dressing and have it looked at, above all if you have diabetes or poor circulation.</p>"
+    },
+    {
+     "id": "severe",
+     "title": "Severe foot pain needs a check today",
+     "html": "<p>The NHS lists severe pain in the top of the foot, toe or ankle as a reason to get urgent advice. MedlinePlus says to contact your provider for sudden, severe foot pain. If you are in severe pain after an ankle injury, go to the emergency department (NHS).</p>"
+    },
+    {
+     "id": "dm",
+     "level": "caution",
+     "title": "With diabetes or poor circulation, skip home treatment",
+     "html": "<p>Any foot pain is a reason to call, even if it is mild. The CDC says to see your doctor right away for pain, tingling, loss of feeling, or a change in skin color or temperature.</p>"
+    },
+    {
+     "id": "preg",
+     "level": "caution",
+     "title": "In pregnancy",
+     "html": "<p>Call your midwife or doctor first. Get same-day care if one leg is swollen and painful, because clots are more likely in pregnancy (NHS).</p>"
+    },
+    {
+     "id": "child",
+     "level": "caution",
+     "title": "For a child",
+     "html": "<p>Start with the pediatrician. Podiatrists also treat children (Cleveland Clinic).</p>"
+    }
+   ],
+   "made_from": "urgent-care advice from the NHS, MedlinePlus, the CDC and the Merck Manual, and clinician descriptions from Cleveland Clinic, APMA, APTA and AAFP",
+   "note": "<p><strong>Limits:</strong> the matching weights are our own, not a published score. The checker sorts who to call and how fast. It does not name your condition. If you feel you need help sooner than it says, trust that.</p>"
+  }
+ },
+ "body": "<h2>Who should you see for foot pain: a podiatrist, an orthopedist or primary care?</h2>\n<p>See a podiatrist for most foot pain, an orthopedic surgeon for a serious injury or a surgery opinion, and primary care when both feet or other body parts are involved. A physical therapist fits when you mainly need exercises. The table compares their training and work.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Clinician</th><th scope=\"col\">Training after college</th><th scope=\"col\">What they do for feet</th><th scope=\"col\">Good first call for</th></tr></thead><tbody>\n<tr><td><strong>Podiatrist (DPM)</strong></td><td>4 years of podiatric medical school and 3 years of residency (APMA)</td><td>Diagnose, image, prescribe, fit orthotics, treat nails and skin, operate on the foot and ankle (Cleveland Clinic)</td><td>Heel, arch, ball, toe, nail and skin problems</td></tr>\n<tr><td><strong>Orthopedic surgeon (MD or DO)</strong></td><td>4 years of medical school and 5 years of residency, plus an optional 1-year foot and ankle fellowship (2022 survey paper, PMC)</td><td>Treat bones, muscles and joints, with and without surgery (Cleveland Clinic)</td><td>Broken bones, ankle injuries, a surgery opinion</td></tr>\n<tr><td><strong>Family physician (MD or DO)</strong></td><td>Medical school and a 3-year residency (AAFP)</td><td>First contact for any health worry, long-term illness care, referrals (AAFP)</td><td>Both feet, several joints, numbness, no clear cause</td></tr>\n<tr><td><strong>Physical therapist (DPT)</strong></td><td>A doctoral program, typically 3 years (APTA)</td><td>Examine how you move, then plan treatment to reduce pain and restore function (APTA)</td><td>Stiffness, weakness, return to sport</td></tr>\n</tbody></table></div>\n<p>The last column is our reading of those descriptions. The jobs overlap. Cleveland Clinic notes that podiatrists and orthopedists often treat similar problems, and that you might see both.</p>\n\n<h2>How soon should you see someone for foot pain?</h2>\n<p>Book a visit if foot pain has not improved after about 2 weeks of home care. MedlinePlus says 1 to 2 weeks, while the NHS and Cleveland Clinic say 2 weeks. Some signs mean you should not wait at all.</p>\n{{figure:diagram}}\n<p>Book a visit this week, without trying 2 weeks of home care first, if any of these fit:</p>\n<ul>\n<li>The pain stops your normal activities, is getting worse, or keeps coming back (NHS).</li>\n<li>You have tingling or have lost feeling in the foot (NHS).</li>\n<li>The pain began with an injury, even if you can walk (Cleveland Clinic).</li>\n<li>You have diabetes or a disease that affects blood flow (MedlinePlus).</li>\n</ul>\n<p>For heel pain alone, our guide on {{link:when-to-see-a-podiatrist-for-heel-pain|when to see a podiatrist for heel pain}} goes deeper. If pain hit out of nowhere, the {{link:sudden-foot-pain-no-injury|sudden foot pain checker}} sorts the likely causes.</p>\n\n<h2>When is foot pain an emergency?</h2>\n<p>Foot pain is an emergency when blood flow, a serious injury or a spreading infection may be involved. Call 911 or go to the emergency department for:</p>\n<ul>\n<li>A foot or leg that is suddenly cold, numb, and pale or bluish (Merck Manual).</li>\n<li>One painful, swollen leg with chest pain or short breath (NHS).</li>\n<li>An injury with an odd angle, bone showing, a bad wound, severe pain, or blue, white or numb toes (NHS).</li>\n<li>Hot, painful skin with a very high temperature, a fast heartbeat or confusion (NHS).</li>\n</ul>\n<p>Go to urgent care the same day if the pain is severe, you cannot walk, you heard a snap, or the foot is hot and swollen. Our {{link:sprained-or-broken-ankle|sprained or broken ankle}} page covers the X-ray rules. For swelling on one side, see {{link:one-swollen-foot|why only one foot is swollen}}.</p>\n\n<h2>Is a podiatrist a real doctor?</h2>\n<p>Yes. A podiatrist holds a Doctor of Podiatric Medicine (DPM) degree, and can diagnose, prescribe and operate on the foot and ankle (Cleveland Clinic). The degree is not an MD or DO. It comes from a separate podiatric medical school.</p>\n<p>Many people mix these up. In a 2022 survey of 186 patients, 80.8% thought podiatrists and orthopedic surgeons have the same training. Both can be trained in foot surgery, so ask about your own case: how often they treat your problem, and which board certified them.</p>\n\n<h2>Do you need a referral to see a podiatrist for foot pain?</h2>\n<p>It depends on your insurance plan, so call the plan before you book. APMA lists that call as part of getting ready for a first visit. Physical therapy is similar. APTA says patients in all 50 states can go to a physical therapist directly, but many states still limit some treatment without a referral.</p>\n<p>On Medicare, Part B covers podiatrist exams or treatment that is medically necessary for foot injuries or diseases, such as hammer toe, bunions and heel spurs. It does not usually cover routine care, such as trimming nails or removing corns and calluses (Medicare.gov).</p>\n\n<h2>What happens at a podiatrist visit for foot pain?</h2>\n<p>A podiatrist asks about your symptoms, health and medicines, then examines your feet and may watch you stand and walk (Cleveland Clinic). They can order X-rays, other scans or lab tests. Cleveland Clinic lists these common questions about foot pain:</p>\n<ul>\n<li>Can you point to where it hurts?</li>\n<li>How long have you had it, and have you had it before?</li>\n<li>Is it worse with certain activities or at certain times of day?</li>\n<li>What have you done for it so far?</li>\n</ul>\n<p>Tap the sore spot on our {{link:foot-pain-diagram|foot pain diagram}} before you go. It gives you the name of the area, which makes the first answer easier. For burning or tingling, the {{link:foot-nerves|foot nerves map}} does the same job.</p>\n\n<h2>How do you prepare for a foot pain appointment?</h2>\n<p>Write things down and bring your shoes. These steps come from the APMA patient checklist, with the questions from Cleveland Clinic added:</p>\n<ol>\n<li><strong>List your symptoms.</strong> Note the spot, the start date, and what makes it better or worse.</li>\n<li><strong>List your medicines</strong> and any past surgeries.</li>\n<li><strong>Collect records.</strong> Take X-rays, MRIs and lab results from other offices.</li>\n<li><strong>Call your insurance plan.</strong> Ask if you need a referral.</li>\n<li><strong>Pack the shoes you walk or exercise in</strong> if the pain is linked to activity. Take any inserts you use.</li>\n<li><strong>Write your questions.</strong> Ask what the cause is, what you should stop doing, and when to come back.</li>\n</ol>\n\n<h2>What can you do for foot pain while you wait?</h2>\n<p>Rest the foot, raise it and use ice while you wait, as long as you have no warning signs. The NHS suggests ice wrapped in a towel for up to 20 minutes every 2 to 3 hours. It also suggests wide shoes with a low heel, soft insoles or heel pads, and gentle stretching.</p>\n<p>Do not do this on your own if you have diabetes, poor circulation or numb feet. Call your clinician first. Skip it too if you think a bone is broken.</p>\n{{product:powerstep-pinnacle|For mild heel or arch pain with no warning signs, a cushioned insole is one way to follow the NHS tip on insoles. This one is full length with a semi-rigid arch shell and foam. It does not replace a visit if the pain lasts 2 weeks.}}\n<p>We built the checker by listing each source's urgent and routine signs, then matching problems to the clinician descriptions above. It cannot examine you, and it does not know which offices near you have openings.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/podiatrist-for-foot-pain-diagram.webp",
+   "alt": "Table of how soon to get foot pain checked. Now: a foot that is suddenly cold, pale or blue, leg swelling with chest pain, or bone showing. Today: cannot walk, heard a snap, or a hot, swollen foot. This week: pain that stops normal activities, numbness or diabetes. Home care first: mild pain under 2 weeks.",
+   "caption": "Figure 1: How soon to get foot pain checked, by sign, and where to go. Sources: NHS, Merck Manual, MedlinePlus, Cleveland Clinic.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/podiatrist-for-foot-pain-infographic.webp",
+   "alt": "Infographic: who treats foot pain. Bars compare training after college: orthopedic surgeon 9 to 10 years, podiatrist 7 to 8 years, family physician 7 years, physical therapist about 3 years. Includes a table matching problems to clinicians, a four-step visit checklist from APMA, and emergency signs.",
+   "caption": "Infographic: who to see for foot pain and how to prepare. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3032
+  }
+ },
+ "rail": [
+  "powerstep-pinnacle"
+ ],
+ "related": [
+  "when-to-see-a-podiatrist-for-heel-pain",
+  "foot-pain-diagram",
+  "sudden-foot-pain-no-injury",
+  "podiatrist-for-toenail-fungus"
+ ],
+ "faqs": [
+  {
+   "q": "Should I see a podiatrist or my regular doctor for foot pain?",
+   "a": "See a podiatrist if the problem is clearly in the foot, such as heel pain, a bunion or an ingrown nail. Start with your regular doctor if both feet, several joints or other symptoms are involved. Either one can start the work-up, and your plan may ask for a referral."
+  },
+  {
+   "q": "What is the difference between a podiatrist and an orthopedist?",
+   "a": "A podiatrist (DPM) works on the foot, ankle and lower leg only. An orthopedist (MD or DO) treats bones, joints and muscles in the whole body. Both can treat foot injuries and operate. Cleveland Clinic says you might see both."
+  },
+  {
+   "q": "How long should foot pain last before seeing a doctor?",
+   "a": "About 2 weeks at most if home care is not helping. MedlinePlus says 1 to 2 weeks, and the NHS says 2 weeks. Do not wait if you have diabetes, numbness, a fever, an open sore, or you cannot walk."
+  },
+  {
+   "q": "Should I go to urgent care or a podiatrist for foot pain?",
+   "a": "Go to urgent care the same day if you cannot walk, heard a snap, or the foot is hot and swollen. Book a podiatrist for pain that has built up over days or weeks. If you already have a podiatrist, call and ask about a same-day visit."
+  },
+  {
+   "q": "Can a podiatrist treat nerve pain in the foot?",
+   "a": "Yes, a podiatrist can diagnose and treat nerve problems in the foot and ankle. If both feet are numb or burning, see your primary care clinician too, because diabetes and other body-wide causes are possible. Get help right away if numbness comes on suddenly."
+  },
+  {
+   "q": "What should I bring to a podiatrist appointment?",
+   "a": "The APMA checklist says to bring a list of symptoms, questions and medicines, plus records such as X-rays and lab results. Bring your walking or exercise shoes if the problem involves activity. Take your insurance card and any shoe inserts too."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cleveland Clinic: Podiatrist",
+   "url": "https://my.clevelandclinic.org/health/articles/podiatrist"
+  },
+  {
+   "title": "APMA: What is a Podiatrist?",
+   "url": "https://www.apma.org/patients-and-the-public/what-is-a-podiatrist/"
+  },
+  {
+   "title": "APMA: Prepare for Your Appointment",
+   "url": "https://www.apma.org/patients-and-the-public/prepare-for-your-appointment/"
+  },
+  {
+   "title": "Cleveland Clinic: Foot Pain",
+   "url": "https://my.clevelandclinic.org/health/symptoms/foot-pain"
+  },
+  {
+   "title": "MedlinePlus: Foot pain",
+   "url": "https://medlineplus.gov/ency/article/003183.htm"
+  },
+  {
+   "title": "MedlinePlus: Types of health care providers",
+   "url": "https://medlineplus.gov/ency/article/001933.htm"
+  },
+  {
+   "title": "NHS: Pain in the top of the foot",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/pain-in-the-top-of-the-foot/"
+  },
+  {
+   "title": "NHS: Heel pain",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/heel-pain/"
+  },
+  {
+   "title": "NHS: Broken ankle",
+   "url": "https://www.nhs.uk/conditions/broken-ankle/"
+  },
+  {
+   "title": "NHS: Deep vein thrombosis (DVT)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  },
+  {
+   "title": "NHS: Cellulitis",
+   "url": "https://www.nhs.uk/conditions/cellulitis/"
+  },
+  {
+   "title": "Merck Manual: Peripheral Artery Disease",
+   "url": "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/peripheral-artery-disease"
+  },
+  {
+   "title": "CDC: Diabetes and Your Feet",
+   "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+  },
+  {
+   "title": "PMC (Clinical Medicine & Research, 2022): Understanding Patient Preference of Providers to Treat Foot and Ankle Disorders",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9390852/"
+  },
+  {
+   "title": "AAFP: Family medicine",
+   "url": "https://www.aafp.org/about/family-medicine"
+  },
+  {
+   "title": "APTA: State of Direct Access to Physical Therapist Services",
+   "url": "https://www.apta.org/apta-and-you/news-publications/reports/2025/state-of-direct-access-to-physical-therapist-services"
+  },
+  {
+   "title": "APTA: Becoming a PT",
+   "url": "https://www.apta.org/your-career/careers-in-physical-therapy/becoming-a-pt"
+  },
+  {
+   "title": "Medicare.gov: Foot care (other)",
+   "url": "https://www.medicare.gov/coverage/foot-care-other"
+  }
+ ],
+ "about": "This page summarizes published guidance from the NHS, MedlinePlus, Cleveland Clinic, the CDC, the Merck Manual and Medicare.gov, and training facts from APMA, AAFP, APTA and a 2022 survey paper. The checker was built by our team from those sources, with our own matching weights. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/foot-pain-areas.webp",
+ "rail_default": "tools"
+}

@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/sudden-foot-pain-no-injury-diagram.webp",
+  "slug": "sudden-foot-pain-no-injury", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Compare the causes",
+  "title": "Sudden foot pain: how long does each cause last?",
+  "subtitle": "The time course is a strong clue when there was no injury",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Cause", "Strongest clue", "How long it tends to last"],
+     "rows": [
+       ["Muscle cramp", "A hard, knotted muscle", "Seconds to minutes, sore for hours"],
+       ["Gout", "One hot, red joint, often the big toe", "1 to 2 weeks if untreated"],
+       ["Irritated tendon", "Hurts when you move the joint", "2 to 3 weeks if mild"],
+       ["Stress fracture", "One sore spot on a bone", "4 to 12 weeks to heal"],
+       ["Plantar fasciitis", "Heel pain on the first steps", "Get checked if no better in 2 weeks"],
+       ["Irritated nerve", "Burning, tingling, a pebble feeling", "Comes and goes"]
+     ]},
+    {"type": "callout", "tone": "bad", "label": "Get checked today", "text": "A hot joint with fever, or a warm, swollen foot if you have diabetes."}
+  ],
+  "source": "Cleveland Clinic (cramps), NHS (gout, tendonitis, Morton's neuroma), MedlinePlus (stress fracture aftercare)"
+}

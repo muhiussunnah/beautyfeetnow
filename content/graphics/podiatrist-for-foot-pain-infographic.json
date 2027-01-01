@@ -1,0 +1,39 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/podiatrist-for-foot-pain-infographic.webp",
+ "slug": "podiatrist-for-foot-pain",
+ "kicker": "Podiatrist for foot pain",
+ "title": "Who treats foot pain?",
+ "subtitle": "Four kinds of clinicians can help a sore foot. Here is how their training differs, who fits which problem, and how to get ready for the visit.",
+ "hero": {"value": "80.8%", "label": "of 186 patients surveyed thought podiatrists and orthopedic surgeons have the same training. They do not.", "note": "Clinical Medicine & Research, 2022"},
+ "sections": [
+  {"type": "bars", "title": "Years of training after college", "icon": "clock", "unit": " years", "max": 10,
+   "items": [
+    {"label": "Orthopedic surgeon", "value": 10, "text": "9 to 10", "tone": "blue"},
+    {"label": "Podiatrist (DPM)", "value": 8, "text": "7 to 8", "tone": "green"},
+    {"label": "Family physician", "value": 7, "text": "7", "tone": "cyan"},
+    {"label": "Physical therapist", "value": 3, "text": "3", "tone": "amber"}
+   ],
+   "note": "Bars show the longer end. Survey paper 2022 (surgeon, podiatrist); AAFP 3-year residency plus 4 years of medical school (our sum); APTA (typical length)."},
+  {"type": "table", "title": "Who fits your problem first", "icon": "layers",
+   "columns": ["Your problem", "First call"],
+   "rows": [
+    ["Heel, arch, ball, toe, nail or skin", "Podiatrist"],
+    ["Broken bone, ankle injury, surgery opinion", "Orthopedic surgeon"],
+    ["Both feet, several joints, numbness", "Primary care"],
+    ["Stiffness, weakness, return to sport", "Physical therapist"]
+   ],
+   "note": "Our reading of Cleveland Clinic, AAFP and APTA descriptions. The jobs overlap."},
+  {"type": "steps", "title": "Get ready for the visit", "icon": "check",
+   "items": [
+    {"title": "List", "text": "Symptoms, questions, medicines and past surgeries.", "icon": "check"},
+    {"title": "Collect", "text": "X-rays, MRIs and lab results from other offices.", "icon": "layers"},
+    {"title": "Call", "text": "Ask your insurance plan if you need a referral.", "icon": "info"},
+    {"title": "Pack", "text": "The shoes you walk or exercise in.", "icon": "tool"}
+   ],
+   "note": "APMA patient checklist."},
+  {"type": "fact", "icon": "alert", "tone": "red", "title": "Skip the office visit: call 911",
+   "text": "A foot that suddenly turns cold, pale or blue is an emergency. So is one swollen, painful leg with chest pain or short breath."}
+ ],
+ "sources": ["Clinical Medicine & Research 2022 (PMC9390852)", "APMA: What is a Podiatrist? and Prepare for Your Appointment", "AAFP: Family medicine", "APTA: Becoming a PT", "Cleveland Clinic: Podiatrist", "Merck Manual and NHS: emergency signs"]
+}

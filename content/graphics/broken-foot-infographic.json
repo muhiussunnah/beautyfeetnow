@@ -1,0 +1,133 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/broken-foot-infographic.webp",
+ "slug": "broken-foot",
+ "kicker": "Broken foot",
+ "title": "Broken foot or sprain? Read the clues",
+ "subtitle": "What each sign can and cannot tell you, and what to do until you get an X-ray.",
+ "hero": {
+  "value": "26",
+  "label": "bones in each foot, and any of them can break",
+  "note": "Cleveland Clinic"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Sprain and break, side by side",
+   "icon": "eye",
+   "columns": [
+    "Clue",
+    "Sprain",
+    "Break"
+   ],
+   "rows": [
+    [
+     "Swelling, bruising",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Pain",
+     "Arch, top, bottom or sides",
+     "Often one tender bone"
+    ],
+    [
+     "Walking",
+     "Hard if severe",
+     "Hard, but some still can"
+    ],
+    [
+     "Shape",
+     "Not a listed sign",
+     "May look different"
+    ],
+    [
+     "Healing",
+     "2 to 4 weeks if mild to moderate",
+     "4 to 6 weeks, some 10 to 12"
+    ]
+   ],
+   "note": "MedlinePlus; Cleveland Clinic; American Family Physician; AOFAS."
+  },
+  {
+   "type": "table",
+   "title": "Where it hurts, which bone to think of",
+   "icon": "layers",
+   "columns": [
+    "Where",
+    "Bone or joint",
+    "Extra clue"
+   ],
+   "rows": [
+    [
+     "Outer edge",
+     "Fifth metatarsal",
+     "Foot rolled inward"
+    ],
+    [
+     "Top, near the instep",
+     "Lisfranc joints",
+     "Bruise on the sole"
+    ],
+    [
+     "Top or middle, slow ache",
+     "Navicular",
+     "Running or jumping"
+    ],
+    [
+     "Heel",
+     "Heel bone",
+     "Fall from a height"
+    ]
+   ],
+   "note": "AOFAS; Merck Manual; American Family Physician."
+  },
+  {
+   "type": "steps",
+   "title": "Until you get the X-ray",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Get off it",
+     "text": "Limit the weight you put on the foot.",
+     "icon": "alert"
+    },
+    {
+     "title": "Ice",
+     "text": "Up to 20 minutes at a time, over a towel.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Raise",
+     "text": "Slightly above the level of your heart.",
+     "icon": "layers"
+    },
+    {
+     "title": "Protect",
+     "text": "A wider shoe with a stiff sole eases the load.",
+     "icon": "shield"
+    },
+    {
+     "title": "Get a ride",
+     "text": "Do not drive with a broken foot.",
+     "icon": "check"
+    }
+   ],
+   "note": "Cleveland Clinic; AOFAS."
+  },
+  {
+   "type": "fact",
+   "title": "Emergency care now",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Bent shape, bone showing or an open wound, severe pain, a fall from a height, or toes that are numb, cold, pale or blue."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Broken foot",
+  "MedlinePlus: Foot sprain aftercare",
+  "American Family Physician: Common foot fractures, 2016",
+  "FootCareMD (AOFAS): Broken foot, Lisfranc, navicular",
+  "Merck Manual: Calcaneal fractures; NHS: Broken ankle"
+ ]
+}

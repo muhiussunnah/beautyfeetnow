@@ -1,0 +1,441 @@
+{
+ "slug": "bunion-surgery-recovery-timeline",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Bunion Surgery Recovery: Week-by-Week Date Planner",
+ "card_title": "Bunion Surgery Recovery: Week-by-Week Date Planner",
+ "meta_description": "Bunion surgery recovery week by week, with a date planner: pick your operation and date to see stitches, walking, driving, shoes, sport and swelling.",
+ "category": "orthotics-and-insoles",
+ "cluster": "toe-problems",
+ "role": "support",
+ "kicker": "Date planner",
+ "centerpiece": "planner",
+ "date_published": "2027-01-26T20:52:24+00:00",
+ "date_modified": "2027-01-26T20:52:24+00:00",
+ "answer": "<p><strong>After bunion surgery, recovery usually means 2 weeks of rest, about 6 weeks in a surgical shoe, 3 to 6 months before sport, and 6 to 12 months until the last swelling is gone.</strong> A Lapidus fusion takes longer, often with 6 to 8 weeks of no weight on the foot. The planner below turns these ranges into dates. Your surgeon's instructions always come first.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Stitches usually come out about 2 weeks after bunion surgery.</li><li>The bones take about 6 to 12 weeks to heal (Cleveland Clinic).</li><li>The NHS says to avoid driving for 6 to 8 weeks and sport for 3 to 6 months.</li><li>A Lapidus fusion can mean 6 to 8 weeks with no weight on the foot.</li><li>Some swelling for 6 to 12 months is common, and it is often worse in the evening.</li></ul>",
+ "tools": {
+  "planner": {
+   "type": "planner",
+   "heading": "Bunion surgery recovery planner",
+   "lead": "Pick your type of surgery and the date of the operation. You get a dated list of the usual stages, from the first bandage to the last swelling.",
+   "date_label": "Date of the surgery",
+   "variant_label": "Which operation did you have, or are you planning?",
+   "variants": [
+    {
+     "id": "open",
+     "label": "Open osteotomy (bone cut and shifted, such as chevron or Akin)",
+     "html": "<p>The most common type (NHS). Timings: Kent Community Health NHS, West Suffolk NHS, AOFAS, the NHS and Cleveland Clinic.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 3,
+       "title": "Foot up, bathroom trips only",
+       "html": "<p>Pain is usually worst in the first 2 days. Call the clinic if it is not under control after 3 to 4 days (Kent).</p>"
+      },
+      {
+       "from": 0,
+       "to": 14,
+       "title": "Bandage on and dry",
+       "html": "<p>Keep the foot raised as much as possible for at least 2 weeks (NHS). How much weight you may put on it, or on the heel only, is up to your surgeon (AOFAS).</p>"
+      },
+      {
+       "from": 14,
+       "to": 14,
+       "title": "Stitches out, dressing off",
+       "html": "<p>Stitches usually come out about 2 weeks after surgery (AOFAS, Cleveland Clinic).</p>"
+      },
+      {
+       "from": 14,
+       "to": 42,
+       "title": "Surgical shoe for walking",
+       "html": "<p>Expect about 6 weeks in the shoe on average (West Suffolk). Some clinics allow a roomy sneaker from week 2 (Kent).</p>"
+      },
+      {
+       "from": 42,
+       "to": 56,
+       "title": "X-ray, then driving and desk work",
+       "html": "<p>Kent says that driving is generally possible at 6 weeks, if you can do an emergency stop. The NHS says to avoid driving for 6 to 8 weeks.</p>"
+      },
+      {
+       "from": 56,
+       "to": 84,
+       "title": "Roomy shoes, normal days",
+       "html": "<p>Swelling still grows toward the evening. Bones take about 6 to 12 weeks to heal (Cleveland Clinic).</p>"
+      },
+      {
+       "from": 84,
+       "to": 180,
+       "title": "Back to sport",
+       "html": "<p>Kent allows sport and gym work at 12 weeks. The NHS says to avoid sport for 3 to 6 months.</p>",
+       "span": "Months 3 to 6"
+      },
+      {
+       "from": 180,
+       "to": 365,
+       "title": "Last swelling fades",
+       "html": "<p>Swelling may last 6 to 9 months (Cleveland Clinic). Kent counts healing as complete at 12 months.</p>",
+       "span": "Months 6 to 12"
+      }
+     ]
+    },
+    {
+     "id": "mis",
+     "label": "Minimally invasive osteotomy (MICA, PECA)",
+     "html": "<p>Bone cuts through very small openings. Timings: Hospital for Special Surgery (HSS) and AOFAS. Other surgeons can be slower.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 7,
+       "title": "Foot raised about 80% of the time",
+       "html": "<p>HSS lets people put weight on the foot in a postoperative boot after about 24 hours, once the nerve block wears off.</p>"
+      },
+      {
+       "from": 7,
+       "to": 14,
+       "title": "Foot raised about 50% of the time",
+       "html": "<p>Still a rest week. Most people take at least 2 weeks off work (HSS).</p>"
+      },
+      {
+       "from": 14,
+       "to": 42,
+       "title": "Surgical shoe or boot for every walk",
+       "html": "<p>AOFAS says it is typically worn from the first steps until about week 6, to protect the bones.</p>"
+      },
+      {
+       "from": 42,
+       "to": 74,
+       "title": "First regular sneakers",
+       "html": "<p>Most people can walk in sneakers after about 6 weeks (HSS).</p>",
+       "span": "Weeks 6 to 10"
+      },
+      {
+       "from": 75,
+       "to": 104,
+       "title": "Flat shoes and boots",
+       "html": "<p>By about 2 1/2 months for most people (HSS).</p>",
+       "span": "From about 2 1/2 months"
+      },
+      {
+       "from": 84,
+       "to": 180,
+       "title": "Running and jumping may return",
+       "html": "<p>They are off-limits for the first 12 weeks (HSS). Build up slowly.</p>",
+       "span": "From week 12"
+      },
+      {
+       "from": 105,
+       "to": 120,
+       "title": "Heels may feel comfortable",
+       "html": "<p>Not usually before 3 1/2 to 4 months (HSS).</p>",
+       "span": "About 3 1/2 to 4 months"
+      },
+      {
+       "from": 180,
+       "to": 365,
+       "title": "Last swelling fades",
+       "html": "<p>Some swelling can last 6 to 12 months (HSS). Full recovery takes up to 6 months to a year (AOFAS).</p>",
+       "span": "Months 6 to 12"
+      }
+     ]
+    },
+    {
+     "id": "lapidus",
+     "label": "Lapidus (joint fused in the middle of the foot)",
+     "html": "<p>For larger or unstable bunions. Timings: Kent Community Health NHS and AOFAS. A minimally invasive Lapidus at HSS is faster, with weight after 2 to 3 weeks and sneakers at about 8 weeks.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 14,
+       "title": "Cast or splint, no walking on the foot",
+       "html": "<p>Rest with the foot up, and use crutches for bathroom trips (Kent).</p>"
+      },
+      {
+       "from": 14,
+       "to": 14,
+       "title": "Cast change",
+       "html": "<p>A lighter cast goes on, and the wound is checked (Kent).</p>"
+      },
+      {
+       "from": 14,
+       "to": 42,
+       "title": "Still no weight on the foot",
+       "html": "<p>The cut bones must fuse. Too much movement can stop them from joining (AOFAS).</p>"
+      },
+      {
+       "from": 42,
+       "to": 56,
+       "title": "X-ray, then the first weight",
+       "html": "<p>Kent takes the cast off at 6 to 8 weeks if the bone has healed enough. AOFAS says full weight in a boot or surgical shoe starts around 6 weeks.</p>"
+      },
+      {
+       "from": 56,
+       "to": 70,
+       "title": "Part of your weight, in a boot",
+       "html": "<p>Two weeks with crutches and a boot (Kent).</p>"
+      },
+      {
+       "from": 70,
+       "to": 84,
+       "title": "Sneakers, driving and lighter work",
+       "html": "<p>From about week 10, if you can do an emergency stop without pain (Kent). No high-impact activity yet.</p>"
+      },
+      {
+       "from": 84,
+       "to": 120,
+       "title": "More comfortable, still swollen by evening",
+       "html": "<p>Noticeable swelling at the end of the day is normal at 12 weeks (Kent).</p>",
+       "span": "Weeks 12 to 17"
+      },
+      {
+       "from": 120,
+       "to": 180,
+       "title": "Normal activities",
+       "html": "<p>Most people are back to them by 4 to 6 months (AOFAS).</p>",
+       "span": "Months 4 to 6"
+      },
+      {
+       "from": 180,
+       "to": 540,
+       "title": "Last swelling fades",
+       "html": "<p>Swelling should be slight by 9 months and gone by 18 months (Kent). AOFAS says that some swelling is normal for up to a year.</p>",
+       "span": "Months 6 to 18"
+      }
+     ]
+    },
+    {
+     "id": "fusion",
+     "label": "Big toe joint fusion",
+     "html": "<p>Sometimes used for a severe bunion with arthritis. Timings: Kent Community Health NHS and the Royal Orthopaedic Hospital.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 14,
+       "title": "Foot up, short trips only",
+       "html": "<p>The Royal Orthopaedic Hospital says weight goes through the heel only. Kent allows full weight in a sandal or boot.</p>"
+      },
+      {
+       "from": 14,
+       "to": 21,
+       "title": "Dressing and stitches",
+       "html": "<p>Kent does this at 2 weeks, the Royal Orthopaedic Hospital at 2 to 3 weeks.</p>"
+      },
+      {
+       "from": 14,
+       "to": 42,
+       "title": "Stiff sandal or boot",
+       "html": "<p>Keep wearing it until the X-ray.</p>"
+      },
+      {
+       "from": 42,
+       "to": 56,
+       "title": "X-ray to see if the bone has joined",
+       "html": "<p>If it has, driving can start (Kent). If not, expect 3 to 4 more weeks of protection (Royal Orthopaedic Hospital).</p>"
+      },
+      {
+       "from": 56,
+       "to": 84,
+       "title": "Low-impact activity",
+       "html": "<p>As your surgeon advises (Kent). Swelling by evening is still normal.</p>"
+      },
+      {
+       "from": 84,
+       "to": 180,
+       "title": "High-impact activity, step by step",
+       "html": "<p>From 12 weeks (Kent). The toe no longer bends, so heels have to stay low: about 2 cm (Kent) to 1 inch (Royal Orthopaedic Hospital).</p>",
+       "span": "From week 12"
+      },
+      {
+       "from": 180,
+       "to": 365,
+       "title": "Last swelling fades",
+       "html": "<p>Slight by 6 to 9 months. Healing goes on for 12 months (Kent).</p>",
+       "span": "Months 6 to 12"
+      }
+     ]
+    }
+   ],
+   "stops_label": "Tap anything that is happening now",
+   "stops": [
+    {
+     "id": "clot",
+     "label": "Chest pain, short breath, or one swollen, painful calf",
+     "title": "Possible blood clot: emergency",
+     "html": "<p>Call 911 for chest pain, trouble breathing or coughing up blood. Get a swollen, painful calf checked today. Blood clots are a known risk after foot surgery.</p>"
+    },
+    {
+     "id": "infect",
+     "label": "Fever, pus, red streaks, or a wound that opens",
+     "title": "Possible infection: call your surgeon now",
+     "html": "<p>Cleveland Clinic says to call right away for a fever above 101 F, leaking, a bad smell, or growing swelling and warmth at the wound.</p>"
+    },
+    {
+     "id": "cold",
+     "label": "Foot or toe is cool, pale, blue or numb",
+     "title": "Get medical help right away",
+     "html": "<p>The bandage may be too tight, or blood flow or a nerve may be affected. Some numbness in the first day can come from the nerve block. Call if it does not wear off, or if the color changes.</p>"
+    },
+    {
+     "id": "wet",
+     "label": "Dressing is wet, loose or soaked with blood",
+     "level": "caution",
+     "title": "Call the clinic right away",
+     "html": "<p>Bright red blood that soaks through needs medical care now (Alberta Health). The dressing holds the toe in its new position. Do not redo it yourself unless you were told how.</p>"
+    },
+    {
+     "id": "pain",
+     "label": "New or growing pain after it had eased",
+     "level": "caution",
+     "title": "Stop, rest the foot and call today",
+     "html": "<p>Do not start the next stage. Too much weight too early can undo some bunion operations (Cleveland Clinic).</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, poor circulation or smoking",
+     "level": "caution",
+     "title": "Plan for slower healing",
+     "html": "<p>AOFAS says that people who smoke or have diabetes have a higher risk that the bones do not join. Ask your surgeon for your own dates and for earlier wound checks.</p>"
+    }
+   ],
+   "note": "<p>These are typical ranges, and your surgeon's instructions always win. If you had other toes fixed at the same time, recovery can take longer (HSS). The planner cannot tell you when it is safe to put weight on the foot.</p>",
+   "made_from": "patient guidance from the NHS, Kent Community Health NHS, West Suffolk NHS, the Royal Orthopaedic Hospital, HSS, AOFAS and Cleveland Clinic"
+  }
+ },
+ "body": "<h2>How long is bunion surgery recovery?</h2>\n<p>Bunion surgery recovery usually takes about 6 weeks in a protective shoe, about 3 months to get back to most activity, and 6 to 12 months for the last swelling to go. The type of operation changes the early weeks the most.</p>\n<p>Cleveland Clinic says that the bones take about 6 to 12 weeks to heal, and that usual physical activity is possible after about 3 months. West Suffolk NHS gives an overall recovery time of 6 to 12 months before you feel the full benefit.</p>\n\n<h2>What does bunion surgery recovery look like week by week?</h2>\n<p>The first 2 weeks are for rest, weeks 2 to 6 are for short walks in a surgical shoe, and normal shoes come back after that. This is the usual order after an open osteotomy, the most common operation.</p>\n{{figure:diagram}}\n<ol>\n<li><strong>Weeks 0 to 2.</strong> Foot up, bandage dry, short trips only. West Suffolk NHS warns that the foot throbs and swells when you lower it.</li>\n<li><strong>Week 2.</strong> The dressing and any stitches come off. Ask when you can bathe the foot. Kent says usually 1 to 2 days after the stitches come out.</li>\n<li><strong>Weeks 2 to 6.</strong> Surgical shoe for walking. From week 2 to 3, you can keep the foot down most of the time (West Suffolk NHS).</li>\n<li><strong>Weeks 6 to 8.</strong> An X-ray, toe exercises and roomy shoes. Kent reports that 60% of its patients are back in roomy shoes at 6 weeks.</li>\n<li><strong>Weeks 8 to 12.</strong> Normal days, with some swelling in the evening.</li>\n<li><strong>Months 3 to 6.</strong> Sport returns. <strong>Months 6 to 12:</strong> the last swelling fades.</li>\n</ol>\n\n<h2>Does recovery time depend on the type of bunion surgery?</h2>\n<p>Yes. A Lapidus fusion needs the longest time without weight, and a minimally invasive osteotomy usually allows weight the soonest. Compare the four types here, and find yours on your consent form.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Operation</th><th scope=\"col\">First weight on the foot</th><th scope=\"col\">Stitches or cast change</th><th scope=\"col\">Sneakers</th><th scope=\"col\">Sport</th></tr></thead><tbody><tr><td>Open osteotomy</td><td>Set by your surgeon; sometimes heel only (AOFAS)</td><td>Week 2</td><td>Roomy pair from week 2 to week 6 (Kent, West Suffolk)</td><td>Week 12 (Kent); 3 to 6 months (NHS)</td></tr><tr><td>Minimally invasive osteotomy</td><td>After about 24 hours, in a boot (HSS)</td><td>Ask your surgeon</td><td>About week 6 (HSS)</td><td>Running and jumping after week 12 (HSS)</td></tr><tr><td>Lapidus fusion</td><td>Week 6 to 8 (Kent, AOFAS); 2 to 3 weeks if minimally invasive (HSS)</td><td>Week 2</td><td>About week 10 (Kent); week 8 if minimally invasive (HSS)</td><td>Normal activity by 4 to 6 months (AOFAS)</td></tr><tr><td>Big toe joint fusion</td><td>From the start, heel only or full weight, by clinic</td><td>Week 2 to 3</td><td>After the X-ray, if the bone has joined</td><td>High impact from week 12 (Kent)</td></tr></tbody></table></div>\n<p>These are different hospitals with different rules, so the rows are not a race. Your bunion, your bones and your surgeon decide which one you get. If you have not had surgery yet, start with our guide on {{link:what-is-a-bunion|what a bunion is}}.</p>\n\n<h2>What is minimally invasive bunion surgery recovery like week by week?</h2>\n<p>Minimally invasive bunion surgery recovery still takes about 6 weeks in a surgical shoe, but walking starts sooner and the pain is usually milder (AOFAS). At HSS, people with this type put weight on the foot after about a day.</p>\n<ul>\n<li><strong>Week 1:</strong> foot raised about 80% of the time.</li>\n<li><strong>Week 2:</strong> raised about 50% of the time.</li>\n<li><strong>Week 6:</strong> regular sneakers for most people.</li>\n<li><strong>Week 10 to 11:</strong> flat shoes and boots.</li>\n<li><strong>After week 12:</strong> running and jumping.</li>\n</ul>\n<p>That list is one New York surgeon's practice at HSS. The University of Rochester Medical Center is more careful: many of its patients start to put weight on the foot at about 2 weeks. HSS adds that open and minimally invasive surgery work equally well in the long term.</p>\n\n<h2>When can you drive and go back to work after bunion surgery?</h2>\n<p>Plan on no driving for 6 to 8 weeks (NHS). You must be able to do an emergency stop without pain. York Hospitals NHS makes one exception: after the 2-week check, you may be allowed to drive an automatic car if only the left foot was operated on.</p>\n<p>The NHS says to stay off work for 2 to 12 weeks. A desk job is at the short end, and standing or manual work is at the long end. After a Lapidus, Kent says that less than 12 weeks can be unrealistic for some jobs. Get clearance from your surgeon, and check with your insurer, before you drive.</p>\n\n<h2>When can you wear normal shoes after bunion surgery?</h2>\n<p>Most people move to a roomy sneaker at about 6 weeks, and to other shoes over the next months as the swelling goes down. AOFAS says it may be several months before regular shoes fit comfortably.</p>\n<p>Look for a wide toe box, a soft upper, laces or straps that open wide, and a low heel. Buy them late in the day, when the foot is at its largest. For the signs that a shoe is too narrow, see {{link:big-toe-joint-pain|big toe joint pain}}.</p>\n{{shop}}\n<p>Splints and spacers will not replace surgery or redo its result. Our page on whether {{link:do-bunion-correctors-work|bunion correctors work}} explains what they can do. Ask your surgeon before you put any spacer on a healing toe. Later on, if the ball of the foot aches, {{link:metatarsal-pads|metatarsal pads}} are one thing to ask about.</p>\n\n<h2>When should you call your surgeon after bunion surgery?</h2>\n<p>Call right away for a fever above 101 F, bleeding, pus, a bad smell, growing warmth or swelling, or new or worse pain (Cleveland Clinic). Do the same if the foot or toe turns cool, pale or numb, or the wound opens (Alberta Health).</p>\n<p>Call 911 for chest pain, trouble breathing or coughing up blood. Some swelling and a mild ache at the end of the day are normal for months. Swelling in one calf is not, so have it checked the same day. Our guide to {{link:swollen-feet-and-ankles|swollen feet and ankles}} covers other causes.</p>\n<p>Do not soak the foot until your doctor says so (Alberta Health). Keep the bandage dry in the shower.</p>\n\n<h2>How we built this planner</h2>\n<p>Our team read patient guidance for each operation from five NHS sources, three US medical centers, AOFAS and Alberta Health, and turned the weeks into day ranges. Where two clinics differ, the planner names both. Only operations with a published timeline are in it.</p>\n<p>The planner does not know your X-ray, your bone quality or what else was done in the same operation. Put your surgeon's dates in your calendar first, and use these to fill the gaps.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/bunion-surgery-recovery-timeline-diagram.webp",
+   "alt": "Timeline chart of recovery after an open bunion osteotomy in weeks: foot raised 0 to 2, surgical shoe 0 to 6, no driving 0 to 8, bones healing 6 to 12, sport returning 12 to 26.",
+   "caption": "Figure 1: Typical timeline after an open bunion osteotomy. Sources: NHS, West Suffolk NHS, Kent Community Health NHS, Cleveland Clinic.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/bunion-surgery-recovery-timeline-infographic.webp",
+   "alt": "Bunion surgery recovery infographic: first weight and first sneakers by operation, what to do in the first two weeks, normal signs versus reasons to call, and emergency signs.",
+   "caption": "Infographic: bunion surgery recovery by operation, first two weeks and when to call. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3084
+  }
+ },
+ "rail": [],
+ "related": [
+  "what-is-a-bunion",
+  "do-bunion-correctors-work",
+  "big-toe-joint-pain",
+  "swollen-feet-and-ankles"
+ ],
+ "faqs": [
+  {
+   "q": "How painful is recovery after bunion surgery?",
+   "a": "Pain is usually worst in the first 2 days (Kent Community Health NHS). It should ease with the medicine you were given and with the foot raised. Call the clinic if it is still not under control after 3 to 4 days."
+  },
+  {
+   "q": "How long do you have to stay off your feet after bunion surgery?",
+   "a": "Plan on resting for the first 2 weeks after any type. HSS suggests keeping the foot raised about 80% of the time in week 1 and 50% in week 2. After a Lapidus fusion, you may put no weight on the foot for 6 to 8 weeks."
+  },
+  {
+   "q": "Can I walk 2 weeks after bunion surgery?",
+   "a": "Often yes, for short distances in a surgical shoe, if you had an osteotomy and your surgeon agrees. After a Lapidus fusion, you are usually still on crutches with no weight on the foot."
+  },
+  {
+   "q": "How long does swelling last after bunion surgery?",
+   "a": "Expect some for months. Cleveland Clinic says 6 to 9 months, and HSS says 6 to 12 months. Sudden new swelling, or swelling in one calf, needs a call."
+  },
+  {
+   "q": "When can I shower after bunion surgery?",
+   "a": "Alberta Health says you may shower unless your doctor says not to, as long as the bandage stays dry. A sealed cover and a shower stool help. Do not soak the foot until your surgeon allows it."
+  },
+  {
+   "q": "Can a bunion come back after surgery?",
+   "a": "Yes. The NHS and HSS both say that bunions sometimes come back. Following the weight and shoe rules protects the result while the bones heal."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cleveland Clinic: Bunion and Bunionette Surgery",
+   "url": "https://my.clevelandclinic.org/health/treatments/bunion-surgery-bunionectomy"
+  },
+  {
+   "title": "HSS: Minimally Invasive Bunion Surgery",
+   "url": "https://www.hss.edu/health-library/conditions-and-treatments/minimally-invasive-bunion-surgery"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Chevron Osteotomy for Bunion",
+   "url": "https://www.footcaremd.org/conditions-treatments/toes/chevron-osteotomy"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Lapidus Procedure",
+   "url": "https://www.footcaremd.org/conditions-treatments/toes/lapidus-procedure"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Minimally Invasive Bunion Surgery",
+   "url": "https://www.footcaremd.org/conditions-treatments/toes/minimally-invasive-bunion-surgery"
+  },
+  {
+   "title": "NHS: Bunions",
+   "url": "https://www.nhs.uk/conditions/bunions/"
+  },
+  {
+   "title": "Kent Community Health NHS: Bunion (distal and Akin osteotomy) operation",
+   "url": "https://www.kentcht.nhs.uk/leaflet/bunion-distal-and-akin-osteotomy-operation/"
+  },
+  {
+   "title": "Kent Community Health NHS: Bunion (Lapidus and Akin) operation",
+   "url": "https://www.kentcht.nhs.uk/leaflet/bunion-lapidus-and-akin-operation/"
+  },
+  {
+   "title": "Kent Community Health NHS: Big toe joint fusion operation",
+   "url": "https://www.kentcht.nhs.uk/leaflet/big-toe-joint-fusion-operation/"
+  },
+  {
+   "title": "Royal Orthopaedic Hospital: Fusion of the big toe",
+   "url": "https://roh.nhs.uk/services-information/foot-and-ankle/fusion-of-the-big-toe"
+  },
+  {
+   "title": "West Suffolk NHS: Bunion surgery (PDF)",
+   "url": "https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/TraumaandOrthopaedics/5419-2-Bunion-Surgery.pdf"
+  },
+  {
+   "title": "York and Scarborough Teaching Hospitals NHS: Bunion Correction Surgery (PDF)",
+   "url": "https://www.yorkhospitals.nhs.uk/seecmsfile/?id=8145"
+  },
+  {
+   "title": "University of Rochester Medical Center: Minimally Invasive Bunion Surgery",
+   "url": "https://www.urmc.rochester.edu/conditions-and-treatments/minimally-invasive-bunion-surgery"
+  },
+  {
+   "title": "MyHealth Alberta: Bunion Removal, What to Expect at Home",
+   "url": "https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=zu2044"
+  }
+ ],
+ "about": "<p>This page summarizes published guidance from Cleveland Clinic, HSS, AOFAS, the NHS and several NHS hospitals. The planner was built by our team from the timelines in those sources. It is general information, not a diagnosis and not a replacement for your surgeon's plan. See <a href=\"/how-we-test/\">how we research</a>.</p>",
+ "shop": {
+  "heading": "Helpful to have before surgery day",
+  "items": [
+   {
+    "name": "Waterproof cover for a foot bandage or surgical shoe",
+    "why": "The bandage must stay dry in the shower. A reusable cover seals around the calf.",
+    "q": "waterproof foot cast cover shower adult"
+   },
+   {
+    "name": "Leg elevation pillow",
+    "why": "The foot should be raised most of the time for 2 weeks. A wedge holds it there without a pile of cushions.",
+    "q": "leg elevation pillow after surgery"
+   },
+   {
+    "name": "Wide toe box sneakers",
+    "why": "Kent Community Health NHS suggests having a roomy sneaker ready for when the surgical shoe comes off.",
+    "q": "wide toe box sneakers extra wide"
+   },
+   {
+    "name": "Knee scooter",
+    "why": "Cleveland Clinic lists a knee scooter or crutches for operations that allow no weight on the foot at first.",
+    "q": "knee scooter foot surgery"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/toe-problems.webp"
+}

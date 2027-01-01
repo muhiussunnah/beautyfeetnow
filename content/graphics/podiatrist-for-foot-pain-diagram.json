@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/podiatrist-for-foot-pain-diagram.webp",
+  "slug": "podiatrist-for-foot-pain", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "How soon to be seen",
+  "title": "Foot pain: now, today, this week or wait?",
+  "subtitle": "Match the worst sign you have. The top row that fits is the one to follow.",
+  "blocks": [
+    {"type": "table",
+     "columns": ["How soon", "Signs", "Where to go"],
+     "rows": [
+       ["Now", "Sudden cold, pale or blue foot; leg swelling with chest pain; bone showing", "911 or emergency room"],
+       ["Today", "Cannot walk; severe pain; heard a snap; hot, swollen foot; open sore", "Urgent care, same-day visit"],
+       ["This week", "Stops normal activities; getting worse; tingling; diabetes", "Podiatrist or your doctor"],
+       ["Up to 2 weeks", "Mild pain, still able to do most things", "Home care, then book if no better"]
+     ]},
+    {"type": "callout", "tone": "bad", "label": "Diabetes:", "text": "call your clinician for any foot pain, even mild pain. Do not wait 2 weeks."}
+  ],
+  "source": "NHS, Merck Manual, MedlinePlus, Cleveland Clinic, CDC"
+}

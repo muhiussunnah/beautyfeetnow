@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/foot-dermatome-map-diagram.webp",
+  "slug": "foot-dermatome-map", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Two maps compared",
+  "title": "Where the two classic dermatome maps disagree",
+  "subtitle": "Roots listed for the same skin below the knee",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Skin area", "Keegan and Garrett (1948)", "Foerster (1933)"],
+     "rows": [
+       ["Inner side of the leg", "L3, L4", "L4"],
+       ["Outer side of the leg", "L5, S1", "L5"],
+       ["Back of the leg", "S1, S2", "S2"],
+       ["Inner ankle and foot", "L4, S2", "L4, S1"],
+       ["Sole of the foot", "L4, L5, S1, S2", "L5, S1"]
+     ]},
+    {"type": "callout", "tone": "teal", "label": "ASIA test points", "text": "Inner ankle bone for L4, top of the foot at the base of toe 3 for L5, outer heel for S1."}
+  ],
+  "source": "Kenhub (map comparison), TeachMeAnatomy (map years), ASIA worksheet (test points)"
+}

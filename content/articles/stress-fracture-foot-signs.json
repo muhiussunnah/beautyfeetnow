@@ -1,0 +1,470 @@
+{
+ "slug": "stress-fracture-foot-signs",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Signs of a Stress Fracture in the Foot: Symptom Checker",
+ "card_title": "Signs of a Stress Fracture in the Foot: Symptom Checker",
+ "meta_description": "Learn the signs of a stress fracture in the foot, then answer 7 questions in our symptom checker to see if it fits bone or tendon pain and what to do.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-injuries",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "checker",
+ "date_published": "2027-01-28T16:08:04+00:00",
+ "date_modified": "2027-01-28T16:08:04+00:00",
+ "answer": "<p><strong>The main sign of a stress fracture in the foot is pain on one spot of bone that gets worse the longer you walk or run.</strong> It often starts after a sudden jump in activity and eases with rest at first. Use the checker below to compare your signs with tendon pain. An early X-ray can look normal, so get examined if the pain stays on one spot. If you cannot put weight on the foot, get seen today.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Pain on one spot of bone is the main sign of a stress fracture.</li><li>Early X-rays find only about 10% of stress fractures (American Family Physician).</li><li>Most stress fractures take 6 to 8 weeks to heal (Cleveland Clinic).</li><li>Pain on the inner midfoot or the outer edge needs a visit within a day or two.</li><li>Going back to sport too soon can bring the break back.</li></ul>",
+ "tools": {
+  "checker": {
+   "type": "checker",
+   "heading": "Stress fracture symptom checker for the foot",
+   "lead": "Answer 7 short questions about your pain. You get the pattern it comes closest to and what to do next. It cannot see bone, so it cannot confirm or rule out a stress fracture.",
+   "top": 1,
+   "min": 6,
+   "questions": [
+    {
+     "id": "start",
+     "q": "How did the pain start?",
+     "options": [
+      {
+       "id": "jump",
+       "label": "Slowly, after I did more: running, walking, dancing, standing at work, or new shoes",
+       "points": {
+        "stress": 3,
+        "high": 3
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slowly, and I cannot name any change",
+       "points": {
+        "stress": 1,
+        "high": 1,
+        "soft": 1
+       }
+      },
+      {
+       "id": "hit",
+       "label": "Suddenly, with a twist, fall or blow",
+       "points": {
+        "injury": 100
+       }
+      }
+     ]
+    },
+    {
+     "id": "press",
+     "q": "Press along the sore area with one fingertip. What do you feel?",
+     "help": "Press gently on the bone. Do not test by hopping.",
+     "options": [
+      {
+       "id": "spot",
+       "label": "One spot on a bone is clearly the most tender",
+       "points": {
+        "stress": 4,
+        "high": 4,
+        "soft": -2
+       }
+      },
+      {
+       "id": "strip",
+       "label": "A sore strip or a wide sore area",
+       "points": {
+        "soft": 3
+       }
+      },
+      {
+       "id": "nerve",
+       "label": "Burning, tingling or numbness toward the toes",
+       "points": {
+        "soft": 3
+       }
+      },
+      {
+       "id": "none",
+       "label": "I cannot find a tender spot",
+       "points": {
+        "soft": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "load",
+     "q": "What happens when you keep walking or running?",
+     "options": [
+      {
+       "id": "worse",
+       "label": "It gets worse the longer I go",
+       "points": {
+        "stress": 3,
+        "high": 3
+       }
+      },
+      {
+       "id": "warm",
+       "label": "It eases as I warm up, then may ache later",
+       "points": {
+        "soft": 3
+       }
+      },
+      {
+       "id": "shoe",
+       "label": "It depends on the shoe or how tight the laces are",
+       "points": {
+        "soft": 3
+       }
+      },
+      {
+       "id": "same",
+       "label": "It stays about the same",
+       "points": {
+        "soft": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "rest",
+     "q": "What about rest?",
+     "options": [
+      {
+       "id": "gone",
+       "label": "It goes away soon after I stop",
+       "points": {
+        "stress": 1,
+        "high": 1,
+        "soft": 1
+       }
+      },
+      {
+       "id": "night",
+       "label": "It also aches at rest or at night",
+       "points": {
+        "stress": 4,
+        "high": 4
+       }
+      },
+      {
+       "id": "first",
+       "label": "It is worst with the first steps in the morning",
+       "points": {
+        "soft": 3
+       }
+      }
+     ]
+    },
+    {
+     "id": "where",
+     "q": "Where is the worst point?",
+     "options": [
+      {
+       "id": "met",
+       "label": "Long bones behind the smaller toes",
+       "points": {
+        "stress": 2
+       }
+      },
+      {
+       "id": "nav",
+       "label": "Top or inner side of the midfoot, just in front of the ankle",
+       "points": {
+        "high": 3
+       }
+      },
+      {
+       "id": "outer",
+       "label": "Outer edge, about halfway along the foot",
+       "points": {
+        "high": 3
+       }
+      },
+      {
+       "id": "ses",
+       "label": "Under the big toe joint",
+       "points": {
+        "high": 3
+       }
+      },
+      {
+       "id": "heel",
+       "label": "Heel",
+       "points": {
+        "stress": 1,
+        "soft": 1
+       }
+      },
+      {
+       "id": "wide",
+       "label": "All over, or it moves",
+       "points": {
+        "stress": 1,
+        "soft": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "swell",
+     "q": "Is there swelling over the sore spot?",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes",
+       "points": {
+        "stress": 1,
+        "high": 1
+       }
+      },
+      {
+       "id": "no",
+       "label": "No, or I am not sure",
+       "points": {
+        "soft": 0
+       }
+      }
+     ]
+    },
+    {
+     "id": "risk",
+     "q": "Do any of these fit you?",
+     "multi": true,
+     "options": [
+      {
+       "id": "before",
+       "label": "I had a stress fracture before",
+       "points": {
+        "stress": 1,
+        "high": 1
+       }
+      },
+      {
+       "id": "bone",
+       "label": "Osteoporosis, weak bones or low vitamin D",
+       "points": {
+        "stress": 1,
+        "high": 1
+       }
+      },
+      {
+       "id": "energy",
+       "label": "I eat little for how much I train, or my periods have stopped",
+       "points": {
+        "stress": 1,
+        "high": 1
+       }
+      },
+      {
+       "id": "nofit",
+       "label": "None of these",
+       "points": {
+        "soft": 0
+       }
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "high",
+     "title": "Possible stress fracture in a slow-healing spot: get seen in the next day or two",
+     "level": "stop",
+     "html": "<p>Your answers fit a stress fracture, and the sore spot is near a bone that heals poorly: the navicular, the fifth metatarsal or the small bones under the big toe. These can need a cast, no weight on the foot, or surgery.</p><p><strong>Now:</strong> stop running and jumping, and stay off the foot as much as you can. Ask whether you need an MRI if the X-ray is normal.</p>"
+    },
+    {
+     "id": "stress",
+     "title": "A stress fracture is possible: book a visit this week",
+     "level": "caution",
+     "html": "<p>Pain on one spot of bone that grows with load is the main sign. Most stress fractures in the long bones of the forefoot heal well with rest from the activity that caused them (American Family Physician). If the sore spot is far back on those bones, close to the midfoot, treat it as a slow-healing spot and get seen in the next day or two.</p><p><strong>Now:</strong> stop the sport or long walks that bring it on. Wear a supportive, stiff-soled shoe. If walking hurts, use crutches until you are seen.</p>"
+    },
+    {
+     "id": "soft",
+     "title": "Tendon or other soft tissue pain fits better",
+     "level": "ok",
+     "html": "<p>A sore strip, pain that eases as you warm up, pain from tight laces, or first-step heel pain points away from bone. Compare {{link:extensor-tendonitis-foot|extensor tendonitis}}, {{link:top-of-foot-pain|top of foot pain}} and {{link:ball-of-foot-pain-metatarsalgia|ball of foot pain}}.</p><p>A stress fracture can start as a wide ache too. If the pain settles on one spot, grows, or lasts more than 1 to 2 weeks, have it checked. Be quicker, within a day or two, if it sits on the inner midfoot, the outer edge or under the big toe joint. Pain at rest or at night needs a check too.</p>"
+    },
+    {
+     "id": "injury",
+     "title": "This sounds like an injury, not a slow stress fracture",
+     "level": "caution",
+     "html": "<p>A sudden twist, fall or blow can break a bone in one go. Use the {{link:broken-foot|broken foot checker}}, which is based on the Ottawa foot rule.</p><p>If you felt a sudden crack after weeks of ache, a stress fracture may have gone all the way through. Keep weight off the foot and get seen today.</p>"
+    }
+   ],
+   "stops_label": "Red flags: tap any that apply",
+   "stops": [
+    {
+     "id": "walk",
+     "label": "I cannot put weight on the foot",
+     "title": "Get seen today",
+     "html": "<p>Keep weight off it and have someone else drive. Not being able to walk can mean a full break.</p>"
+    },
+    {
+     "id": "shape",
+     "label": "Foot looks bent, or there is an open wound",
+     "title": "Emergency department now",
+     "html": "<p>Do not try to straighten it. Cover a wound with a clean dressing.</p>"
+    },
+    {
+     "id": "cold",
+     "label": "Foot is cold, pale, blue or newly numb",
+     "title": "Emergency care now",
+     "html": "<p>Blood flow or a nerve may be affected. Call 911 or go to the emergency department.</p>"
+    },
+    {
+     "id": "infect",
+     "label": "Fever, pus or spreading redness",
+     "title": "Possible infection: get care today",
+     "html": "<p>A stress fracture does not cause fever. Infection in the skin or bone needs treatment the same day.</p>"
+    },
+    {
+     "id": "clot",
+     "label": "One swollen calf, chest pain or short breath",
+     "title": "Possible blood clot",
+     "html": "<p>Call 911 for chest pain or trouble breathing. Get a swollen, painful calf checked today.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, or little feeling in my feet",
+     "level": "caution",
+     "title": "Do not wait for pain to guide you",
+     "html": "<p>You may walk on a broken bone without feeling it. A foot that is red, warm or swollen needs a same-day call, even if it does not hurt.</p>"
+    },
+    {
+     "id": "preg",
+     "label": "Pregnant, or the sore foot is a child's",
+     "level": "caution",
+     "title": "Call before you treat it at home",
+     "html": "<p>In pregnancy, ask your midwife or doctor first. For a child, call the pediatrician.</p>"
+    }
+   ],
+   "note": "<p>The points behind each answer are our own way to sort published signs. They are not a validated diagnosis tool. An exam, and often a scan, is what settles it.</p>",
+   "made_from": "American Family Physician, MedlinePlus, Cleveland Clinic, AOFAS and two open-access medical reviews"
+  }
+ },
+ "body": "<h2>What are the signs of a stress fracture in the foot?</h2>\n<p>The signs of a stress fracture in the foot are pain on one spot of bone, pain that grows the longer you load it, and tenderness when you press there. It usually starts after a jump in activity, not after one injury.</p>\n<p>Swelling can show up, but bruising is rare (AOFAS). A 2011 review in American Family Physician (AFP) looked at stress fractures in any bone. Exams found a tender spot in 65.9% to 100% of people with one, but swelling in only 18% to 44%. Pain when walking was there in 81%.</p>\n<p>In that review, the navicular made up 17.6% of stress fractures and the metatarsals 16.2%. So the foot is one of the most common places.</p>\n\n<h2>What does a stress fracture in the foot feel like?</h2>\n<p>At first, it feels like a dull ache over a wide area that comes on with activity and goes away with rest. Later, the pain is stronger, sits on one spot and may stay all the time (MedlinePlus).</p>\n{{figure:diagram}}\n<p>One useful clue is the warm-up. Bone pain does not fade as you keep going, according to a 2022 review in Nature Reviews Disease Primers. Pain at rest or at night can mean that the injury is more advanced, the same review says.</p>\n<p>Do not test yourself by hopping. The 2011 AFP review found no recent study that proved the hop test is accurate, and the hop loads a bone that may already be cracked.</p>\n\n<h2>Is it a stress fracture or tendonitis?</h2>\n<p>A stress fracture hurts most on one spot of bone. Tendon pain tends to run along a strip, and laces or certain shoes can set it off. The two can overlap, so use this table to sort your signs and not to rule out a break.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Problem</th><th scope=\"col\">Where it hurts</th><th scope=\"col\">What sets it off</th><th scope=\"col\">Main clue</th></tr></thead><tbody><tr><td>Stress fracture</td><td>One spot on a bone</td><td>Each step; grows with load</td><td>Press on the bone: one point is clearly worst (Cleveland Clinic)</td></tr><tr><td>Extensor tendonitis</td><td>Middle of the top of the foot</td><td>Long or uphill walks, tight shoes (Bexley NHS)</td><td>Soreness follows the tendon; weak push-off</td></tr><tr><td>Plantar fasciitis</td><td>Heel and sole</td><td>Pressure along the fascia (AFP)</td><td>First steps in the morning are the worst</td></tr><tr><td>Metatarsalgia</td><td>Ball of the foot</td><td>Standing and thin soles</td><td>Tender under the metatarsal heads (AFP)</td></tr><tr><td>Morton's neuroma</td><td>Between the third and fourth toes' long bones</td><td>Squeezing the forefoot (AFP)</td><td>Burning or tingling into the toes</td></tr></tbody></table></div>\n<p>Pain on the outer side has its own list of causes. See {{link:pain-on-outside-of-foot|pain on the outside of the foot}}. Pain under the big toe joint can also be {{link:sesamoiditis|sesamoiditis}}.</p>\n\n<h2>Which foot stress fractures are high risk?</h2>\n<p>The navicular, the base of the fifth metatarsal and the sesamoids under the big toe are high-risk spots, because they heal poorly. A 2023 review in Foot &amp; Ankle Orthopaedics adds the bases of the second, third and fourth metatarsals.</p>\n<ul>\n<li><strong>Navicular.</strong> A vague ache across the top or middle of the foot. An older AFP article put the average delay before diagnosis at 4 months. AOFAS describes 6 to 8 weeks in a cast or boot with no weight on the foot.</li>\n<li><strong>Fifth metatarsal base.</strong> Pain on the outer edge that may come only during exercise at first (AOFAS). Blood supply there is poor.</li>\n<li><strong>Shafts of the first four metatarsals.</strong> This is the low-risk group, and AFP says that they typically heal well with rest alone. The far end of the second metatarsal shaft is the most common place (Foot &amp; Ankle Orthopaedics, 2023).</li>\n</ul>\n\n<h2>Why can an X-ray miss a stress fracture?</h2>\n<p>An early X-ray often looks normal because the crack is very fine and the new bone around it has not formed yet. AFP gives an early sensitivity of 10%, which rises to 30% to 70% after three weeks.</p>\n<p>MedlinePlus says that the break may not show for up to 6 weeks. So a normal X-ray on day 3 does not clear you. AFP suggests a repeat film after 2 to 3 weeks if there is no rush. If a fast answer matters, such as with navicular pain, an MRI is the usual next step.</p>\n\n<h2>What should you do, and how long does healing take?</h2>\n<p>Stop the activity that causes the pain, and book an exam. Most stress fractures take 6 to 8 weeks to heal (Cleveland Clinic). MedlinePlus and AFP give a wider range of 4 to 12 weeks.</p>\n<ol>\n<li><strong>Stop the load.</strong> No running, jumping or long walks. AOFAS allows low-impact exercise such as biking if it does not bring the pain back.</li>\n<li><strong>Support the foot.</strong> Wear a stiff-soled, supportive shoe. Your clinician may add a boot, a cast or crutches.</li>\n<li><strong>Cool it.</strong> Use a cold pack with a cloth under it for short periods (Cleveland Clinic).</li>\n<li><strong>Get it examined.</strong> Cleveland Clinic says that a provider needs to diagnose and treat all stress fractures, even when rest is the main treatment.</li>\n<li><strong>Go back slowly.</strong> Wait until daily life is free of pain. AOFAS advises runners not to add more than 10% distance a week.</li>\n</ol>\n<p>Too much too soon can bring the break back (Cleveland Clinic). For dates by bone, use the {{link:broken-foot-recovery-time|broken foot recovery planner}}.</p>\n{{shop}}\n<p>For later, AFP reports that shock-absorbing shoe inserts reduced stress injuries of the leg and foot in military recruits. AOFAS suggests replacing running shoes after 300 to 500 miles. Our guide to {{link:carbon-fiber-insoles|carbon fiber insoles}} explains stiff inserts. Browse more in <a href=\"/orthotics-and-insoles/\">orthotics and insoles</a>.</p>\n\n<h2>When should you see a doctor?</h2>\n<p>See a clinician this week for bone pain on one spot, and within a day or two if it is on the inner midfoot, the outer edge or under the big toe joint. AOFAS says to call if foot pain lasts more than 1 to 2 weeks.</p>\n<p>Get care the same day if you cannot put weight on the foot, or if you have fever, pus or spreading redness. Go to the emergency department for a bent foot, an open wound, or a foot that is cold, pale, blue or newly numb. Call 911 for chest pain or trouble breathing, and get one swollen calf checked that day.</p>\n<p>Do not wait if you have diabetes, poor circulation or little feeling in your feet. MedlinePlus lists nerve disorders with loss of feeling as a risk for these breaks. Ask about bone health too if this is your second stress fracture, or if your periods have stopped.</p>\n\n<h2>How we built this checker</h2>\n<p>Our team listed the signs that medical reviews and hospital pages give for stress fractures and for the problems that look like them. Each answer adds points to one pattern or more. A tender spot on bone counts the most, because the sources agree on it. It also takes points away from the tendon result.</p>\n<p>The sore spot then decides between the two stress fracture results, using the high-risk list above. The points are our own, not a validated medical score.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/stress-fracture-foot-signs-diagram.webp",
+   "alt": "Signs of a stress fracture chart: a tender spot found in 66 to 100 percent of people, pain when walking in 81 percent, swelling in 18 to 44 percent, and how early pain differs from later pain.",
+   "caption": "Figure 1: How often each sign was found, and how the pain changes. Sources: American Family Physician 2011, MedlinePlus, Nature Reviews Disease Primers 2022.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/stress-fracture-foot-signs-infographic.webp",
+   "alt": "Foot stress fracture infographic: how often X-rays show the crack early and after three weeks, which bones are high risk, first steps to take, and when to get urgent care.",
+   "caption": "Infographic: why X-rays miss stress fractures, high-risk bones and first steps. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2962
+  }
+ },
+ "rail": [],
+ "related": [
+  "top-of-foot-pain",
+  "pain-on-outside-of-foot",
+  "extensor-tendonitis-foot",
+  "broken-foot"
+ ],
+ "faqs": [
+  {
+   "q": "Can you walk on a stress fracture in the foot?",
+   "a": "Many people can, and that is why it is often taken for a strain. Walking on it can make the crack worse. Cut down to short, needed steps until you are examined, and stop if the pain grows."
+  },
+  {
+   "q": "How long does a stress fracture in the foot take to heal?",
+   "a": "Cleveland Clinic says usually 6 to 8 weeks, and MedlinePlus says 4 to 12 weeks. A navicular or fifth metatarsal stress fracture can take longer, and may need a cast or surgery."
+  },
+  {
+   "q": "Does a stress fracture hurt all the time?",
+   "a": "Not at first. Early pain comes with activity and eases with rest. As it gets worse, it can stay all the time and be felt at rest or at night."
+  },
+  {
+   "q": "Will a stress fracture in the foot bruise?",
+   "a": "Bruising is rare, according to AOFAS. A clear bruise, above all after a twist or blow, points more to a sudden injury. Use a broken foot check and get it examined."
+  },
+  {
+   "q": "Can a stress fracture heal on its own?",
+   "a": "Most in the shafts of the first four metatarsals do, with rest from the activity (American Family Physician). You still need an exam, because the same kind of pain in a high-risk bone needs stricter treatment."
+  },
+  {
+   "q": "Is ice or heat better for a stress fracture?",
+   "a": "Cold is the usual choice in the first days. Cleveland Clinic lists ice as part of the first treatment. Put a cloth between the pack and your skin, and do not use ice on numb skin."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Family Physician: Stress Fractures: Diagnosis, Treatment, and Prevention (2011)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2011/0101/p39.html"
+  },
+  {
+   "title": "MedlinePlus: Metatarsal stress fractures, aftercare",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000553.htm"
+  },
+  {
+   "title": "Cleveland Clinic: Stress Fractures",
+   "url": "https://my.clevelandclinic.org/health/diseases/15841-stress-fractures"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Stress Fracture",
+   "url": "https://www.footcaremd.org/foot-and-ankle-conditions/midfoot/stress-fracture"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Navicular Stress Fractures",
+   "url": "https://www.footcaremd.org/conditions-treatments/midfoot/navicular-stress-fractures"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Jones Fracture",
+   "url": "https://www.footcaremd.org/conditions-treatments/midfoot/jones-fracture"
+  },
+  {
+   "title": "Foot & Ankle Orthopaedics: Stress Fractures of the Foot and Ankle in Athletes (2023, open access)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426306/"
+  },
+  {
+   "title": "Nature Reviews Disease Primers: Bone stress injuries (2022, author manuscript)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13227457/"
+  },
+  {
+   "title": "American Family Physician: Diagnosis and Management of Metatarsal Fractures (2007)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2007/0915/p817.html"
+  },
+  {
+   "title": "American Family Physician: Tarsal Navicular Stress Fractures (2003)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2003/0101/p85.html"
+  },
+  {
+   "title": "Bexley MSK, NHS: Extensor Tendinopathy (Foot)",
+   "url": "https://msk-bexley.nhs.uk/conditions/foot-and-ankle-pain/extensor-tendinopathy-foot"
+  }
+ ],
+ "about": "<p>This page summarizes published guidance from American Family Physician, MedlinePlus, Cleveland Clinic, AOFAS and two open-access reviews. The checker was built by our team from the signs in those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.</p>",
+ "shop": {
+  "heading": "Things that can help while you rest the foot",
+  "items": [
+   {
+    "name": "Stiff-soled post-op shoe",
+    "why": "AOFAS lists a stiff-soled shoe as a next step when rest alone is not enough. Ask your clinician if it suits your fracture.",
+    "q": "stiff sole post op shoe foot fracture"
+   },
+   {
+    "name": "Reusable gel cold pack for the foot",
+    "why": "Short cold sessions can ease pain and swelling. Keep a cloth between the pack and your skin.",
+    "q": "gel ice pack wrap foot"
+   },
+   {
+    "name": "Forearm crutches",
+    "why": "They take load off the foot when walking hurts, until you are examined.",
+    "q": "forearm crutches adults adjustable"
+   },
+   {
+    "name": "Shock-absorbing sport insoles",
+    "why": "For later, when you are cleared to run. AFP reports fewer stress injuries with cushioned inserts in military recruits.",
+    "q": "shock absorbing running insoles"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/foot-injuries.webp",
+ "rail_default": "tools"
+}

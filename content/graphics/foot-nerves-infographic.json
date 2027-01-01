@@ -1,0 +1,29 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-nerves-infographic.webp",
+ "slug": "foot-nerves",
+ "kicker": "Foot nerves",
+ "title": "Pinched nerve or nerve damage?",
+ "subtitle": "Burning, tingling and numb feet have two main groups of causes. The pattern helps tell them apart.",
+ "hero": {"value": "5", "label": "nerves cross the ankle to serve the foot: tibial, superficial peroneal, deep peroneal, sural and saphenous", "note": "NYSORA: Ankle Block"},
+ "sections": [
+  {"type": "compare", "title": "One nerve or many?", "icon": "layers",
+   "left": {"title": "One pinched nerve", "icon": "info", "tone": "blue", "points": ["Usually one foot", "One patch of skin", "Worse in tight shoes or with long standing", "Example: Morton's neuroma"]},
+   "right": {"title": "Body-wide damage", "icon": "alert", "tone": "amber", "points": ["Both feet, most of the time", "Often worse at night", "Diabetes is the most common cause", "Example: diabetic neuropathy"]},
+   "note": "NIDDK, Cleveland Clinic, Merck Manual, NHS."},
+  {"type": "bars", "title": "Two numbers worth knowing", "icon": "percent", "unit": "%", "max": 100,
+   "items": [
+    {"label": "People with diabetes who have nerve damage", "value": 50, "text": "Up to half", "tone": "amber"},
+    {"label": "Tarsal tunnel cases with no cause found", "value": 40, "text": "Up to 40%", "tone": "blue"}
+   ], "note": "NIDDK; PMC10545616."},
+  {"type": "steps", "title": "Describe it to your doctor", "icon": "check",
+   "items": [
+    {"title": "Where", "text": "Mark the exact patch. Check both feet.", "icon": "eye"},
+    {"title": "What", "text": "Burning, tingling, shooting or numb?", "icon": "spark"},
+    {"title": "When", "text": "At night, walking, standing or at rest?", "icon": "clock"},
+    {"title": "What changes it", "text": "Shoes, laces, rest, or turning the foot.", "icon": "tool"}
+   ]},
+  {"type": "fact", "icon": "alert", "tone": "red", "title": "Get help the same day", "text": "Sudden numbness or weakness, or a sore on a numb foot, needs care today (NHS). Leg numbness with bladder or bowel trouble is an emergency."}
+ ],
+ "sources": ["NYSORA: Ankle Block", "NIDDK: Peripheral Neuropathy", "Cleveland Clinic: Peripheral Neuropathy", "PMC10545616: Nerve entrapment syndromes of the lower limb", "Merck Manual: Interdigital Neuroma", "NHS: Peripheral neuropathy; Morton's neuroma; Sciatica"]
+}

@@ -1,0 +1,685 @@
+{
+ "slug": "sudden-foot-pain-no-injury",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Sudden Foot Pain With No Injury: Find the Likely Cause",
+ "card_title": "Sudden Foot Pain With No Injury: Find the Likely Cause",
+ "meta_description": "Sudden foot pain with no injury? Answer six questions in our checker to see which cause fits, from gout to a stress fracture, and when to get seen today.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-pain-areas",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "paincheck",
+ "date_published": "2027-01-25T14:24:37+00:00",
+ "date_modified": "2027-01-25T14:24:37+00:00",
+ "answer": "<p><strong>Sudden foot pain with no injury is often gout, plantar fasciitis, a stress fracture, an irritated tendon or nerve, or a cramp.</strong> A hot, red big toe joint points to gout. Pain on the first steps points to plantar fasciitis. Call 911 if the foot turns cold, pale or blue. Get seen today for a hot joint with fever, or a warm, swollen foot if you have diabetes.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Where it hurts and how it started sort most causes.</li><li>Gout often starts at night and makes one joint hot, red and very sore (MedlinePlus).</li><li>A joint infection can look like gout, so a first hot, swollen joint needs a call the same day.</li><li>Early X-rays pick up as few as 10% of stress fractures (American Family Physician).</li><li>A cramp is over in minutes. Pain that stays for days is something else.</li></ul>",
+ "tools": {
+  "paincheck": {
+   "type": "checker",
+   "heading": "Sudden foot pain: likely cause checker",
+   "top": 2,
+   "min": 6,
+   "lead": "For pain that came on fast with no fall, twist or knock. Answer six questions. You get the one or two causes your signs fit best, and the first step for each.",
+   "result_label": "Your signs fit these best",
+   "questions": [
+    {
+     "id": "now",
+     "q": "Is any of this true right now?",
+     "multi": true,
+     "options": [
+      {
+       "id": "cold",
+       "label": "The foot suddenly turned cold, pale or blue",
+       "points": {
+        "gout": -5000,
+        "pf": -5000,
+        "sf": -5000,
+        "tendon": -5000,
+        "nerve": -5000,
+        "cramp": -5000,
+        "today": -5000,
+        "er": 5000,
+        "mixed": -5000
+       },
+       "stop": "artery"
+      },
+      {
+       "id": "chest",
+       "label": "My calf or leg is swollen, and I have chest pain or short breath",
+       "points": {
+        "gout": -5000,
+        "pf": -5000,
+        "sf": -5000,
+        "tendon": -5000,
+        "nerve": -5000,
+        "cramp": -5000,
+        "today": -5000,
+        "er": 5000,
+        "mixed": -5000
+       },
+       "stop": "clot"
+      },
+      {
+       "id": "fever",
+       "label": "A joint or the skin is hot and swollen, and I have a fever, chills or feel unwell",
+       "points": {
+        "gout": -900,
+        "pf": -900,
+        "sf": -900,
+        "tendon": -900,
+        "nerve": -900,
+        "cramp": -900,
+        "today": 900,
+        "mixed": -900
+       },
+       "stop": "septic"
+      },
+      {
+       "id": "calf",
+       "label": "One calf is swollen, sore or warm",
+       "points": {
+        "gout": -900,
+        "pf": -900,
+        "sf": -900,
+        "tendon": -900,
+        "nerve": -900,
+        "cramp": -900,
+        "today": 900,
+        "mixed": -900
+       },
+       "stop": "dvt"
+      },
+      {
+       "id": "char",
+       "label": "I have diabetes or numb feet, and the foot is warm, red or swollen",
+       "points": {
+        "gout": -900,
+        "pf": -900,
+        "sf": -900,
+        "tendon": -900,
+        "nerve": -900,
+        "cramp": -900,
+        "today": 900,
+        "mixed": -900
+       },
+       "stop": "charcot"
+      },
+      {
+       "id": "walk",
+       "label": "I cannot put weight on it, or I felt a snap or pop",
+       "points": {
+        "gout": -900,
+        "pf": -900,
+        "sf": -900,
+        "tendon": -900,
+        "nerve": -900,
+        "cramp": -900,
+        "today": 900,
+        "mixed": -900
+       },
+       "stop": "pop"
+      },
+      {
+       "id": "severe",
+       "label": "The pain is severe",
+       "points": {
+        "gout": -6,
+        "pf": -6,
+        "sf": -6,
+        "tendon": -6,
+        "nerve": -6,
+        "cramp": -6,
+        "mixed": 1
+       },
+       "stop": "severe"
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {
+        "gout": -6,
+        "pf": -6,
+        "sf": -6,
+        "tendon": -6,
+        "nerve": -6,
+        "cramp": -6,
+        "mixed": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "where",
+     "q": "Where does it hurt most?",
+     "options": [
+      {
+       "id": "bigtoe",
+       "label": "Base of the big toe",
+       "points": {
+        "gout": 5,
+        "sf": 1
+       }
+      },
+      {
+       "id": "ball",
+       "label": "Ball of the foot, or between the toes",
+       "points": {
+        "nerve": 4,
+        "sf": 3,
+        "gout": 1
+       }
+      },
+      {
+       "id": "top",
+       "label": "Top or middle of the foot",
+       "points": {
+        "sf": 4,
+        "tendon": 4,
+        "gout": 2
+       }
+      },
+      {
+       "id": "heel",
+       "label": "Under the heel, or in the arch",
+       "points": {
+        "pf": 6,
+        "cramp": 2,
+        "sf": 1,
+        "nerve": 1
+       }
+      },
+      {
+       "id": "back",
+       "label": "Back of the heel",
+       "points": {
+        "tendon": 6,
+        "sf": 1
+       }
+      },
+      {
+       "id": "ankle",
+       "label": "Ankle, or one edge of the foot",
+       "points": {
+        "tendon": 4,
+        "gout": 2,
+        "sf": 2
+       }
+      },
+      {
+       "id": "whole",
+       "label": "The whole foot, or it moves around",
+       "points": {
+        "nerve": 4,
+        "cramp": 3
+       }
+      }
+     ]
+    },
+    {
+     "id": "start",
+     "q": "How did it start?",
+     "options": [
+      {
+       "id": "night",
+       "label": "At rest or overnight, and it was severe within hours",
+       "points": {
+        "gout": 5
+       }
+      },
+      {
+       "id": "first",
+       "label": "With my first steps after sleeping or sitting",
+       "points": {
+        "pf": 6,
+        "tendon": 1
+       }
+      },
+      {
+       "id": "grip",
+       "label": "As a tight, gripping pain that eased within minutes",
+       "points": {
+        "cramp": 9,
+        "gout": -4,
+        "sf": -4
+       }
+      },
+      {
+       "id": "active",
+       "label": "During or after walking, sport or standing",
+       "points": {
+        "sf": 4,
+        "tendon": 4,
+        "pf": 2
+       }
+      },
+      {
+       "id": "zap",
+       "label": "As shocks, burning or tingling that come and go",
+       "points": {
+        "nerve": 6,
+        "gout": -2
+       }
+      }
+     ]
+    },
+    {
+     "id": "look",
+     "q": "How does the spot look and feel to your hand?",
+     "options": [
+      {
+       "id": "hot",
+       "label": "Hot, swollen, and red or darker than the skin around it",
+       "points": {
+        "gout": 6,
+        "pf": -4,
+        "cramp": -5,
+        "nerve": -3,
+        "sf": -1
+       },
+       "stop": "hot"
+      },
+      {
+       "id": "swollen",
+       "label": "Swollen, but not hot",
+       "points": {
+        "sf": 3,
+        "tendon": 3,
+        "pf": -1
+       }
+      },
+      {
+       "id": "hard",
+       "label": "A muscle is hard or my toes curled",
+       "points": {
+        "cramp": 5
+       }
+      },
+      {
+       "id": "normal",
+       "label": "It looks normal",
+       "points": {
+        "pf": 2,
+        "nerve": 3,
+        "cramp": 1,
+        "gout": -5
+       }
+      }
+     ]
+    },
+    {
+     "id": "feel",
+     "q": "Which one sounds most like your pain?",
+     "options": [
+      {
+       "id": "touch",
+       "label": "Throbbing, and even a bedsheet hurts",
+       "points": {
+        "gout": 5
+       }
+      },
+      {
+       "id": "spot",
+       "label": "One small spot over a bone is sore to press",
+       "points": {
+        "sf": 5
+       }
+      },
+      {
+       "id": "stab",
+       "label": "Sharp or stabbing under the heel or arch",
+       "points": {
+        "pf": 5
+       }
+      },
+      {
+       "id": "move",
+       "label": "Hurts when I move the foot or toes, and it may creak",
+       "points": {
+        "tendon": 5
+       }
+      },
+      {
+       "id": "burn",
+       "label": "Burning, tingling or numb, or like standing on a pebble",
+       "points": {
+        "nerve": 5
+       }
+      },
+      {
+       "id": "knot",
+       "label": "Like a muscle in a knot",
+       "points": {
+        "cramp": 5
+       }
+      }
+     ]
+    },
+    {
+     "id": "more",
+     "q": "Does any of this apply?",
+     "multi": true,
+     "options": [
+      {
+       "id": "load",
+       "label": "More walking, running or standing than usual lately",
+       "points": {
+        "sf": 3,
+        "tendon": 2,
+        "pf": 2
+       }
+      },
+      {
+       "id": "shoes",
+       "label": "Tight shoes or high heels",
+       "points": {
+        "nerve": 2,
+        "pf": 1
+       }
+      },
+      {
+       "id": "had",
+       "label": "Gout before, or a recent illness, dehydration or very large meal",
+       "points": {
+        "gout": 3
+       }
+      },
+      {
+       "id": "spine",
+       "label": "Pain in my lower back or buttock too",
+       "points": {
+        "nerve": 4
+       }
+      },
+      {
+       "id": "dm",
+       "label": "I have diabetes, numb feet or poor circulation",
+       "points": {},
+       "stop": "dm"
+      },
+      {
+       "id": "preg",
+       "label": "I am pregnant",
+       "points": {},
+       "stop": "preg"
+      },
+      {
+       "id": "child",
+       "label": "The pain is in my child's foot",
+       "points": {},
+       "stop": "child"
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {}
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "er",
+     "level": "stop",
+     "title": "This is an emergency sign, so we do not list causes",
+     "html": "<p>Call 911 now. Do not drive yourself, and do not wait to see if it passes.</p>"
+    },
+    {
+     "id": "today",
+     "level": "stop",
+     "title": "Get checked today, before you guess at a cause",
+     "html": "<p>Your answer matches a reason for same-day care in the guidance we used. Call your doctor or go to urgent care. If you cannot be seen today, go to the emergency department.</p><p>Keep weight off the foot until then.</p>"
+    },
+    {
+     "id": "gout",
+     "level": "caution",
+     "title": "Gout attack",
+     "html": "<p><strong>Why:</strong> gout starts suddenly, often at night, and makes one joint red, hot and very sore. The big toe is the usual place (MedlinePlus).</p><p><strong>First step:</strong> rest and raise the foot, and ice it through a towel for up to 20 minutes (NHS). If this is your first attack, call a doctor today, because a joint infection can look the same.</p>"
+    },
+    {
+     "id": "pf",
+     "level": "ok",
+     "title": "Plantar fasciitis",
+     "html": "<p><strong>Why:</strong> pain under the heel or arch that is worst with the first steps points to the tissue along the sole. It can come on suddenly after intense activity (MedlinePlus).</p><p><strong>First step:</strong> rest from long standing, ice, cushioned shoes and gentle calf stretches. Book a visit if it is no better in 2 weeks.</p>"
+    },
+    {
+     "id": "sf",
+     "level": "caution",
+     "title": "Stress fracture",
+     "html": "<p><strong>Why:</strong> a small crack in a bone hurts on one spot and gets worse with activity, often after a quick rise in exercise (Cleveland Clinic).</p><p><strong>First step:</strong> stop the activity that hurts and call a clinician this week. A first X-ray can look normal, so ask about a repeat or an MRI if the pain stays.</p>"
+    },
+    {
+     "id": "tendon",
+     "level": "ok",
+     "title": "Irritated tendon",
+     "html": "<p><strong>Why:</strong> tendon pain gets worse when you move the joint, and the tendon may creak or swell. It can start suddenly (NHS, Cleveland Clinic).</p><p><strong>First step:</strong> rest it for 2 to 3 days, ice it, and use a snug bandage by day (NHS). A mild case should feel better within 2 to 3 weeks.</p>"
+    },
+    {
+     "id": "nerve",
+     "level": "ok",
+     "title": "Irritated nerve",
+     "html": "<p><strong>Why:</strong> shooting, burning or tingling pain points to a nerve. Between toes 3 and 4 it can be Morton's neuroma. With back or buttock pain it can be sciatica (NHS).</p><p><strong>First step:</strong> wear wide, flat, soft shoes. Call a clinician if the numbness is new or spreading, or if the pain lasts more than 2 weeks. Sudden numbness or weakness needs care the same day. Numbness around the genitals, or trouble peeing, is an emergency (NHS).</p>"
+    },
+    {
+     "id": "cramp",
+     "level": "ok",
+     "title": "Muscle cramp",
+     "html": "<p><strong>Why:</strong> a cramp is a sudden, hard muscle spasm that lasts seconds to minutes. The muscle can stay sore for hours (Cleveland Clinic).</p><p><strong>First step:</strong> pull your toes toward your shin, rub the muscle, and use warmth if you can feel heat normally. Call your doctor if cramps keep coming back. Go to the emergency room if a cramp lasts longer than 10 minutes or the pain is unbearable (Cleveland Clinic).</p>"
+    },
+    {
+     "id": "mixed",
+     "level": "caution",
+     "title": "No clear match? Have it looked at",
+     "html": "<p>If no cause on this page fits how your foot feels, it may be one the checker leaves out, such as arthritis, a skin problem or a sprain you did not notice.</p><p>Rest it, wear roomy shoes, and book a visit if it is no better in 1 to 2 weeks. Call sooner if the pain is severe or getting worse.</p>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "artery",
+     "title": "Call 911: a cold, pale or blue foot",
+     "html": "<p>Sudden severe pain, coldness and numbness with a pale or bluish leg can mean a blocked artery. The Merck Manual calls it a medical emergency.</p>"
+    },
+    {
+     "id": "clot",
+     "title": "Call 911: a swollen leg with chest pain or short breath",
+     "html": "<p>A blood clot can travel from the leg to the lungs. That can be life-threatening (NHS).</p>"
+    },
+    {
+     "id": "septic",
+     "title": "Get checked today: this could be an infection",
+     "html": "<p>Severe pain in one joint that starts suddenly, with swelling and a high temperature, can be septic arthritis (NHS). It is treated in the hospital with antibiotics. Do not wait overnight.</p><p>Call 911 if hot, swollen skin comes with a very high fever, shivering, a fast heartbeat, faintness or confusion. The infection may be spreading (NHS).</p>"
+    },
+    {
+     "id": "dvt",
+     "title": "Get checked today: this could be a blood clot",
+     "html": "<p>Pain and swelling in one leg can be a deep vein thrombosis (NHS). Do not massage the calf. Call 911 if you get chest pain or feel short of breath.</p>"
+    },
+    {
+     "id": "charcot",
+     "title": "Get checked today: a warm, swollen foot with diabetes",
+     "html": "<p>Early Charcot foot shows as redness, swelling and warmth, sometimes with little pain (Cleveland Clinic). Walking on it can collapse the bones. An infection can look the same. Stay off the foot.</p>"
+    },
+    {
+     "id": "pop",
+     "title": "Get checked today: something may be broken or torn",
+     "html": "<p>A snap or pop, or not being able to walk, can mean a broken bone or a torn Achilles tendon (NHS), even if you do not remember an injury.</p>"
+    },
+    {
+     "id": "severe",
+     "level": "caution",
+     "title": "Severe pain needs a call today",
+     "html": "<p>MedlinePlus says to contact your provider for sudden, severe foot pain. The NHS lists severe foot pain as a reason for urgent advice. Call today, whatever cause the checker shows.</p>"
+    },
+    {
+     "id": "hot",
+     "level": "caution",
+     "title": "A hot, swollen joint needs a call today",
+     "html": "<p>Gout and infection look alike at first, and an infection needs treatment fast (Cleveland Clinic). Get help at once if you also have a fever or feel unwell.</p>"
+    },
+    {
+     "id": "dm",
+     "level": "caution",
+     "title": "With diabetes, numb feet or poor circulation, call first",
+     "html": "<p>Skip home treatment and call your clinician, even for mild pain. Do not put ice or heat on skin that cannot feel well.</p>"
+    },
+    {
+     "id": "preg",
+     "level": "caution",
+     "title": "In pregnancy",
+     "html": "<p>Call your midwife or doctor before you take any pain medicine. Get same-day care if one leg is swollen and painful.</p>"
+    },
+    {
+     "id": "child",
+     "level": "caution",
+     "title": "For a child",
+     "html": "<p>Call the pediatrician. This checker uses adult causes, and a child who will not walk on a foot needs to be seen today.</p>"
+    }
+   ],
+   "made_from": "symptom and urgent-care pages from the NHS, MedlinePlus, Cleveland Clinic and the Merck Manual, and a stress fracture review in American Family Physician",
+   "note": "<p><strong>Limits:</strong> the points behind each answer are our own, not a published score. Two causes can share the same signs, and some causes are not in the list. The checker points you to a first step. It is not a diagnosis.</p>"
+  }
+ },
+ "body": "<h2>What causes sudden foot pain with no injury?</h2>\n<p>The usual causes are gout, plantar fasciitis, a stress fracture, an irritated tendon, an irritated nerve and a muscle cramp. Each one has a typical place and a typical start. Those two clues do most of the sorting.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Cause</th><th scope=\"col\">Where it hurts</th><th scope=\"col\">How it starts</th><th scope=\"col\">Best clue</th></tr></thead><tbody>\n<tr><td><strong>Gout</strong></td><td>One joint, usually the big toe</td><td>Suddenly, often at night</td><td>Hot, red, and even a sheet hurts</td></tr>\n<tr><td><strong>Plantar fasciitis</strong></td><td>Under the heel or arch</td><td>First steps after rest</td><td>Sharp pain when you start walking</td></tr>\n<tr><td><strong>Stress fracture</strong></td><td>One spot on a bone</td><td>With activity, after doing more</td><td>Sore to even a light press</td></tr>\n<tr><td><strong>Irritated tendon</strong></td><td>Top of the foot, ankle or back of the heel</td><td>With or after activity</td><td>Hurts when you move the joint</td></tr>\n<tr><td><strong>Irritated nerve</strong></td><td>Between the toes, or spread out</td><td>In shocks or waves</td><td>Burning, tingling or a pebble feeling</td></tr>\n<tr><td><strong>Muscle cramp</strong></td><td>Arch or calf</td><td>Suddenly, often at night</td><td>Hard muscle, over in minutes</td></tr>\n</tbody></table></div>\n<p>The signs come from the NHS, MedlinePlus and Cleveland Clinic pages listed under sources. To see what sits under your sore spot, use our {{link:foot-pain-diagram|foot pain diagram}}.</p>\n\n<h2>Is sudden foot pain gout or something else?</h2>\n<p>Think of gout first when one joint is suddenly hot, red and swollen, most often at the base of the big toe. The pain often starts at night and can be so strong that a sheet on the toe hurts (MedlinePlus).</p>\n{{figure:diagram}}\n<p>Two things can look like gout and need faster care:</p>\n<ul>\n<li><strong>A joint infection.</strong> Sudden, severe pain in one joint with swelling needs an urgent check, and even more so with a fever (NHS).</li>\n<li><strong>Charcot foot.</strong> With diabetes and numb feet, a warm, red, swollen foot can mean that bones are breaking down. Cleveland Clinic says it affects fewer than 1% of people with diabetes, but early care matters.</li>\n</ul>\n<p>Untreated gout usually lasts 1 to 2 weeks (NHS). To weigh your signs, use the scoring tool on our page about {{link:gout-in-foot|gout in the foot}}.</p>\n\n<h2>Why does my foot suddenly hurt when I walk?</h2>\n<p>Pain that appears when you walk usually comes from tissue under load: the plantar fascia, a tendon or a bone. When it hurts tells you which one is more likely.</p>\n<ul>\n<li><strong>Worst on the first steps.</strong> This fits {{link:plantar-fasciitis-symptoms|plantar fasciitis}}. It may build slowly or come on suddenly after intense activity (MedlinePlus).</li>\n<li><strong>Worse the longer you go, on one spot.</strong> This fits a stress fracture. Our guide to {{link:stress-fracture-foot-signs|stress fracture signs}} compares it with tendon pain.</li>\n<li><strong>Sore along the top when you lift your toes.</strong> This fits {{link:extensor-tendonitis-foot|extensor tendonitis}}.</li>\n</ul>\n<p>Do not rely on one clear X-ray. Early on, X-rays pick up as few as 10% of stress fractures (American Family Physician). MedlinePlus says a crack may not show for up to 6 weeks.</p>\n\n<h2>Why does my foot suddenly hurt at night or at rest?</h2>\n<p>Gout, cramps and nerve pain are the main causes that strike at rest. A cramp lasts seconds to minutes. Gout stays for days. Nerve pain comes and goes, with burning or tingling.</p>\n<p>About 3 in 4 reported leg cramps happen at night, and they can hit the foot too (Cleveland Clinic). If your pain burns or tingles, find the nerve on our {{link:foot-nerves|foot nerve map}}.</p>\n\n<h2>Does the spot tell you the cause?</h2>\n<p>The spot narrows the list, but it does not settle it. Match the place with how the pain behaves.</p>\n<ul>\n<li><strong>Big toe joint:</strong> gout first, above all if it is hot and red.</li>\n<li><strong>Ball of the foot:</strong> a shooting pain near the toes, with the feeling of a small stone underfoot, fits Morton's neuroma (NHS).</li>\n<li><strong>Top of the foot:</strong> a tendon, a stress fracture or gout. Press along the long bones. One sore point on a bone matters more than a broad ache.</li>\n<li><strong>Back of the heel:</strong> the Achilles tendon. A sudden pop with sharp pain can mean that it tore, which needs care today (NHS).</li>\n<li><strong>Numb or tingling top of the foot, with pain up the leg:</strong> sciatica can start suddenly and reach the foot (NHS).</li>\n</ul>\n<p>Think about the past two weeks as well. New shoes, a new job on your feet, a long trip or a new sport can all start pain without a single accident.</p>\n\n<h2>What should you do in the first 24 hours?</h2>\n<p>Check for danger signs, then take the load off and watch the spot. These steps suit mild pain with no danger signs.</p>\n<ol>\n<li><strong>Compare both feet.</strong> Look at the color, and feel for heat and swelling.</li>\n<li><strong>Stop the activity</strong> that hurts. Sit, and raise the foot.</li>\n<li><strong>Use ice</strong> in a towel for up to 20 minutes every 2 to 3 hours (NHS). Skip ice and heat if you have numb feet or poor circulation.</li>\n<li><strong>Wear roomy shoes</strong> with a low heel and a soft sole.</li>\n<li><strong>Ask a pharmacist</strong> which pain reliever suits you, and follow the label. Ask your doctor first if you have heart, kidney or stomach problems, or take blood thinners.</li>\n<li><strong>Write down</strong> when it began, the exact spot and what makes it worse. It helps at a visit.</li>\n</ol>\n{{product:powerstep-pinnacle|If the checker points to plantar fasciitis and you have no warning signs, a supportive insole is one way to cushion the heel. This one is full length with a semi-rigid arch shell and foam (maker specs). It will not help gout, a stress fracture or a cramp.}}\n\n<h2>When should you see a doctor for sudden foot pain?</h2>\n<p>Call your provider for any sudden, severe foot pain, even with no injury (MedlinePlus). Call 911 if the foot turns cold, pale or blue, or if a swollen leg comes with chest pain or short breath. Call 911 too if hot, swollen skin comes with a very high fever, a racing heart or confusion (NHS).</p>\n<p>Get seen the same day if:</p>\n<ul>\n<li>A joint is hot and swollen, and you have a fever or feel unwell</li>\n<li>You have diabetes or numb feet, and the foot is warm, red or swollen</li>\n<li>One calf is swollen and sore</li>\n<li>You cannot walk on the foot, or you felt a snap or pop</li>\n</ul>\n<p>Book a visit if mild pain is no better after 1 to 2 weeks of home care (MedlinePlus). Not sure who to call? Our {{link:podiatrist-for-foot-pain|who to see for foot pain}} checker sorts that.</p>\n\n<h2>How did we build this checker?</h2>\n<p>We listed the signs that the NHS, MedlinePlus and Cleveland Clinic give for each cause, then gave each answer points for the causes it fits. The points are our own judgment, and no study has measured how often the result is right. An answer only shows when it passes a minimum score, so a weak match stays hidden. The checker cannot examine you, test a joint or read an X-ray, so let a clinician settle the cause.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/sudden-foot-pain-no-injury-diagram.webp",
+   "alt": "Table comparing six causes of sudden foot pain. Gout: one joint, often overnight, lasts 1 to 2 weeks untreated. Plantar fasciitis: first steps, under the heel. Stress fracture: one spot on a bone, 4 to 12 weeks to heal. Irritated tendon: hurts with movement, 2 to 3 weeks if mild. Irritated nerve: burning or tingling, comes and goes. Cramp: hard muscle, seconds to minutes.",
+   "caption": "Figure 1: How long each cause of sudden foot pain tends to last. Sources: NHS, MedlinePlus, Cleveland Clinic.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/sudden-foot-pain-no-injury-infographic.webp",
+   "alt": "Infographic: sudden foot pain with no injury. Early X-rays pick up as few as 10% of stress fractures. Shows how fast to act, from calling 911 to home care, compares gout with a joint infection, gives four steps for the first day, and warns about a warm, swollen foot with diabetes.",
+   "caption": "Infographic: how fast to act on sudden foot pain, and what to do on day one. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3154
+  }
+ },
+ "rail": [
+  "powerstep-pinnacle"
+ ],
+ "related": [
+  "gout-in-foot",
+  "stress-fracture-foot-signs",
+  "podiatrist-for-foot-pain",
+  "foot-nerves"
+ ],
+ "faqs": [
+  {
+   "q": "Why does my foot hurt all of a sudden for no reason?",
+   "a": "There is usually a cause you did not notice, such as a gout attack, a busy week on your feet or a tight pair of shoes. Gout can start overnight in one joint. A stress fracture or sore tendon often follows a quick rise in activity. Use the checker to compare your signs."
+  },
+  {
+   "q": "Can gout start suddenly without an injury?",
+   "a": "Yes. Gout pain starts suddenly, often during the night, with no injury needed. Illness, dehydration and very large meals can set it off (NHS). See a doctor for a first attack, because an infected joint can look the same."
+  },
+  {
+   "q": "Can you get a stress fracture without an injury?",
+   "a": "Yes. A stress fracture comes from repeated load, not one accident. It often follows a sudden rise in running, walking or standing. The pain sits on one spot and gets worse with activity. Call a clinician this week if that fits."
+  },
+  {
+   "q": "Why does my foot suddenly hurt when I put pressure on it?",
+   "a": "Pain under load points to the plantar fascia, a tendon or a bone. First-step heel pain fits plantar fasciitis. One sore spot on a bone fits a stress fracture. If you cannot put weight on the foot at all, get checked today."
+  },
+  {
+   "q": "When is sudden foot pain an emergency?",
+   "a": "Call 911 if the foot turns cold, pale or blue, or if a swollen leg comes with chest pain or short breath. Get seen the same day for a hot joint with fever. Do the same for a warm, swollen foot with diabetes, or a foot you cannot stand on."
+  },
+  {
+   "q": "How long does sudden foot pain last?",
+   "a": "It depends on the cause. A cramp lasts seconds to minutes. Untreated gout usually lasts 1 to 2 weeks (NHS). A mild tendon problem should feel better in 2 to 3 weeks (NHS), and a stress fracture of a long foot bone may need 4 to 12 weeks to heal (MedlinePlus)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "MedlinePlus: Gout",
+   "url": "https://medlineplus.gov/ency/article/000422.htm"
+  },
+  {
+   "title": "NHS: Gout",
+   "url": "https://www.nhs.uk/conditions/gout/"
+  },
+  {
+   "title": "Cleveland Clinic: Gout",
+   "url": "https://my.clevelandclinic.org/health/diseases/4755-gout"
+  },
+  {
+   "title": "NHS: Septic arthritis",
+   "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+  },
+  {
+   "title": "Cleveland Clinic: Charcot Foot",
+   "url": "https://my.clevelandclinic.org/health/diseases/15836-charcot-foot"
+  },
+  {
+   "title": "American Family Physician: Stress Fractures",
+   "url": "https://www.aafp.org/pubs/afp/issues/2011/0101/p39.html"
+  },
+  {
+   "title": "Cleveland Clinic: Stress Fractures",
+   "url": "https://my.clevelandclinic.org/health/diseases/15841-stress-fractures"
+  },
+  {
+   "title": "MedlinePlus: Metatarsal stress fractures, aftercare",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000553.htm"
+  },
+  {
+   "title": "MedlinePlus: Plantar fasciitis",
+   "url": "https://medlineplus.gov/ency/article/007021.htm"
+  },
+  {
+   "title": "NHS: Tendonitis",
+   "url": "https://www.nhs.uk/conditions/tendonitis/"
+  },
+  {
+   "title": "Cleveland Clinic: Tendonitis",
+   "url": "https://my.clevelandclinic.org/health/diseases/10919-tendonitis"
+  },
+  {
+   "title": "Cleveland Clinic: Leg Cramps",
+   "url": "https://my.clevelandclinic.org/health/diseases/14170-leg-cramps"
+  },
+  {
+   "title": "NHS: Morton's neuroma",
+   "url": "https://www.nhs.uk/conditions/mortons-neuroma/"
+  },
+  {
+   "title": "NHS: Sciatica",
+   "url": "https://www.nhs.uk/conditions/sciatica/"
+  },
+  {
+   "title": "NHS: Pain in the top of the foot",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/pain-in-the-top-of-the-foot/"
+  },
+  {
+   "title": "NHS: Heel pain",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/heel-pain/"
+  },
+  {
+   "title": "MedlinePlus: Foot pain",
+   "url": "https://medlineplus.gov/ency/article/003183.htm"
+  },
+  {
+   "title": "Merck Manual: Occlusive Peripheral Artery Disease",
+   "url": "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/peripheral-artery-disease"
+  },
+  {
+   "title": "NHS: Deep vein thrombosis (DVT)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  },
+  {
+   "title": "NHS: Cellulitis",
+   "url": "https://www.nhs.uk/conditions/cellulitis/"
+  },
+  {
+   "title": "NHS: Peripheral neuropathy",
+   "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/"
+  }
+ ],
+ "about": "This page uses symptom and urgent-care guidance from the NHS, MedlinePlus, Cleveland Clinic and the Merck Manual, and a stress fracture review in American Family Physician. The checker was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/foot-pain-areas.webp",
+ "rail_default": "tools"
+}

@@ -1,0 +1,50 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/flat-foot-exercises-diagram.webp",
+ "slug": "flat-foot-exercises",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Flat foot exercises",
+ "title": "Insoles plus exercise eased pain more",
+ "subtitle": "Drop in pain after 6 weeks, in points on a 0 to 10 scale (painful flexible flat feet)",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": " pts",
+   "max": 5,
+   "items": [
+    {
+     "label": "Insoles alone",
+     "value": 2.8,
+     "tone": "gray"
+    },
+    {
+     "label": "Insoles + short foot",
+     "value": 3.9,
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "40",
+     "label": "people joined the trial",
+     "tone": "teal"
+    },
+    {
+     "value": "3 x 10",
+     "label": "short foot holds a day, 5 seconds each",
+     "tone": "teal"
+    },
+    {
+     "value": "Same",
+     "label": "arch drop: both groups improved equally",
+     "tone": "warn"
+    }
+   ]
+  }
+ ],
+ "source": "European Journal of Physical and Rehabilitation Medicine, 2023 (PMC10272929)"
+}

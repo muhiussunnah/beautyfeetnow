@@ -1,0 +1,117 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/broken-foot-recovery-time-infographic.webp",
+ "slug": "broken-foot-recovery-time",
+ "kicker": "Broken foot recovery",
+ "title": "From boot to running shoes",
+ "subtitle": "The stages of a simple metatarsal break, when sport may restart, and what to check before each step.",
+ "hero": {
+  "value": "6",
+  "label": "months: how long pain and swelling can last, even when the bone heals on time",
+  "note": "East Sussex Healthcare NHS"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "A metatarsal break, stage by stage",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Days 0 to 5: splint",
+     "text": "No weight on the foot. Crutches, ice, foot raised.",
+     "icon": "shield"
+    },
+    {
+     "title": "Weeks 1 to 6: boot or cast",
+     "text": "Add weight only as your clinic allows.",
+     "icon": "layers"
+    },
+    {
+     "title": "Weeks 6 to 8: check",
+     "text": "An exam, often an X-ray, then ease out of the boot.",
+     "icon": "eye"
+    },
+    {
+     "title": "Weeks 8 to 12: normal shoes",
+     "text": "Daily tasks are back. Long walks may still ache.",
+     "icon": "check"
+    }
+   ],
+   "note": "American Family Physician 2016; East Sussex Healthcare NHS."
+  },
+  {
+   "type": "table",
+   "title": "When sport may restart",
+   "icon": "spark",
+   "columns": [
+    "Broken bone",
+    "After the injury"
+   ],
+   "rows": [
+    [
+     "Smaller toe",
+     "6 weeks, or when pain eases"
+    ],
+    [
+     "Big toe",
+     "6 to 8 weeks"
+    ],
+    [
+     "Fifth metatarsal tip",
+     "3 to 4 months"
+    ],
+    [
+     "Jones fracture",
+     "3 to 4 months, or 4 to 6 months"
+    ],
+    [
+     "Heel bone",
+     "Low impact after a few months; running later"
+    ]
+   ],
+   "note": "NHS; American Family Physician; Cleveland Clinic; AOFAS. Two ranges mean that sources differ."
+  },
+  {
+   "type": "compare",
+   "title": "Before you leave the boot behind",
+   "icon": "eye",
+   "left": {
+    "title": "Good signs",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "The spot is not tender to press",
+     "You walk without a limp",
+     "The X-ray shows healing",
+     "Your clinic said yes"
+    ]
+   },
+   "right": {
+    "title": "Not yet",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Pain grows as you walk",
+     "New swelling",
+     "The limp is back",
+     "You were told to keep weight off"
+    ]
+   },
+   "note": "American Family Physician 2016; East Sussex Healthcare NHS; Alberta Health."
+  },
+  {
+   "type": "fact",
+   "title": "Call right away",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Toes cold, numb or a new color, a cast that feels too tight, fever, drainage or severe pain. Chest pain or a swollen calf on one side is an emergency."
+  }
+ ],
+ "sources": [
+  "American Family Physician: Common foot fractures, 2016",
+  "FootCareMD (AOFAS): Jones and heel fractures",
+  "Cleveland Clinic: Jones and 5th metatarsal fracture",
+  "East Sussex Healthcare NHS: 5th metatarsal leaflets",
+  "MyHealth Alberta: Metatarsal fracture; NHS: Broken toe"
+ ]
+}

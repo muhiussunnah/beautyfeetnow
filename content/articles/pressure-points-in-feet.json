@@ -1,0 +1,445 @@
+{
+ "slug": "pressure-points-in-feet",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Pressure Points in Feet: Tap Map With What Studies Say",
+ "card_title": "Pressure Points in Feet: Tap Map With What Studies Say",
+ "meta_description": "Pressure points on the foot, mapped: tap 10 points to see where they are, what they are traditionally used for, and what studies of finger pressure found.",
+ "category": "foot-massagers-and-spas",
+ "cluster": "foot-massagers",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "pointmap",
+ "date_published": "2027-01-24T14:24:38+00:00",
+ "date_modified": "2027-01-24T14:24:38+00:00",
+ "answer": "<p><strong>The main pressure points in the feet are KI1 on the sole, LR3, ST44, GB41 and BL67 on top, and SP4, KI3, KI6 and BL60 around the arch and ankle.</strong> SP6, just above the ankle, is the best studied, for period pain. Proof for headaches, sleep or labor is weak. If you are pregnant, ask your midwife or doctor before you press any of them.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Point locations on this map follow the World Health Organization's standard list.</li><li>A 2024 review of 19 studies found less period pain with SP6, with low to moderate certainty.</li><li>We found no trial showing that pressing a foot point relieves a headache.</li><li>A Cochrane review found that acupressure did not help with any of the labor induction outcomes it examined.</li><li>Traditional sources say to avoid SP6, BL60 and BL67 in pregnancy.</li></ul>",
+ "tools": {
+  "pointmap": {
+   "type": "hotmap",
+   "heading": "Foot pressure points: tap map",
+   "quiz": true,
+   "lead": "Tap a point to see how to find it, what it is traditionally used for, and what studies of finger pressure found. The chips light up points by goal.",
+   "views": [
+    {
+     "view": "sole"
+    },
+    {
+     "view": "top"
+    },
+    {
+     "view": "inner"
+    },
+    {
+     "view": "outer"
+    }
+   ],
+   "chips_label": "Show points traditionally used for",
+   "chips": [
+    {
+     "tag": "head",
+     "label": "Headache"
+    },
+    {
+     "tag": "sleep",
+     "label": "Sleep"
+    },
+    {
+     "tag": "period",
+     "label": "Period pain"
+    },
+    {
+     "tag": "back",
+     "label": "Back pain"
+    },
+    {
+     "tag": "foot",
+     "label": "Foot pain"
+    },
+    {
+     "tag": "study",
+     "label": "Has a pressure trial"
+    },
+    {
+     "tag": "preg",
+     "label": "Has a pregnancy warning"
+    }
+   ],
+   "points": [
+    {
+     "id": "ki1",
+     "view": "sole",
+     "x": 117,
+     "y": 208,
+     "r": 12,
+     "label": "KI1, Yongquan",
+     "html": "<p><strong>Find it:</strong> On the sole, in the hollow that forms when you curl your toes. It is about one third of the way from the base of toes 2 and 3 to the heel (WHO).</p><p><strong>Traditional use:</strong> Insomnia, anxiety, dizziness and headache.</p><p><strong>What studies of pressure say:</strong> Only tried together with other points in the studies we read. In 106 dialysis patients, a four-point routine that included it eased fatigue and improved sleep compared with usual care (2011 review, PMC).</p><p><strong>Pregnancy:</strong> The source we used gives no note for this point. Ask your midwife or doctor first.</p>",
+     "tags": [
+      "head",
+      "sleep",
+      "study"
+     ]
+    },
+    {
+     "id": "lr3",
+     "view": "top",
+     "x": 99,
+     "y": 206,
+     "r": 12,
+     "label": "LR3, Taichong",
+     "html": "<p><strong>Find it:</strong> On top of the foot, in the groove between the first two long bones. Slide a finger up from the gap between toes 1 and 2 until the groove ends (WHO).</p><p><strong>Traditional use:</strong> Headache, irritability, insomnia, period pain and lower back pain.</p><p><strong>What studies of pressure say:</strong> In 194 students, pressing it before each period eased period pain more than a placebo point by the fourth cycle (2010 trial, PubMed). In 80 people with high blood pressure, readings fell more than with a sham point, but only 30 minutes were measured. It does not replace blood pressure medicine.</p><p><strong>Pregnancy:</strong> Me &amp; Qi advises caution with strong pressure in pregnancy.</p>",
+     "tags": [
+      "head",
+      "sleep",
+      "period",
+      "back",
+      "study",
+      "preg"
+     ]
+    },
+    {
+     "id": "st44",
+     "view": "top",
+     "x": 126,
+     "y": 110,
+     "r": 12,
+     "label": "ST44, Neiting",
+     "html": "<p><strong>Find it:</strong> On top of the foot, just behind the web between toes 2 and 3 (WHO).</p><p><strong>Traditional use:</strong> Toothache, jaw pain, face pain and belly pain.</p><p><strong>What studies of pressure say:</strong> We found no trial of finger pressure on this point alone in the reviews we read.</p><p><strong>Pregnancy:</strong> Me &amp; Qi advises caution with strong pressure in pregnancy.</p>",
+     "tags": [
+      "preg"
+     ]
+    },
+    {
+     "id": "gb41",
+     "view": "top",
+     "x": 157,
+     "y": 230,
+     "r": 12,
+     "label": "GB41, Zulinqi",
+     "html": "<p><strong>Find it:</strong> On top of the foot, in the hollow in front of where the 4th and 5th long bones meet (WHO).</p><p><strong>Traditional use:</strong> Migraine, pain at the outer eye, and pain on top of the foot (TCM Wiki).</p><p><strong>What studies of pressure say:</strong> We found no trial of finger pressure on this point alone in the reviews we read.</p><p><strong>Pregnancy:</strong> The source we used gives no note for this point. Ask your midwife or doctor first.</p>",
+     "tags": [
+      "head",
+      "foot"
+     ]
+    },
+    {
+     "id": "bl67",
+     "view": "top",
+     "x": 181,
+     "y": 114,
+     "r": 11,
+     "label": "BL67, Zhiyin",
+     "html": "<p><strong>Find it:</strong> At the outer corner of the little toenail (WHO).</p><p><strong>Traditional use:</strong> Headache, neck pain and a baby in breech position.</p><p><strong>What studies of pressure say:</strong> In 127 women in labor, pressing this point and a hand point eased early labor pain more than light stroking or usual care (2011 review, PMC).</p><p><strong>Pregnancy:</strong> Me &amp; Qi lists this point as contraindicated in pregnancy. For a breech baby, the studies used heat (moxibustion), not pressure.</p>",
+     "tags": [
+      "head",
+      "study",
+      "preg"
+     ]
+    },
+    {
+     "id": "sp4",
+     "view": "inner",
+     "x": 246,
+     "y": 206,
+     "r": 12,
+     "label": "SP4, Gongsun",
+     "html": "<p><strong>Find it:</strong> On the inner edge of the foot, in the hollow in front of the base of the first long bone (WHO).</p><p><strong>Traditional use:</strong> Foot arch pain, heel pain, insomnia, belly pain and period pain.</p><p><strong>What studies of pressure say:</strong> In 53 people after belly surgery, pressing it with three other points did not lower pain scores (2011 review, PMC).</p><p><strong>Pregnancy:</strong> Me &amp; Qi advises caution with strong pressure in pregnancy.</p>",
+     "tags": [
+      "sleep",
+      "period",
+      "foot",
+      "study",
+      "preg"
+     ]
+    },
+    {
+     "id": "ki3",
+     "view": "inner",
+     "x": 123,
+     "y": 128,
+     "r": 12,
+     "label": "KI3, Taixi",
+     "html": "<p><strong>Find it:</strong> In the hollow between the inner ankle bone and the Achilles tendon (WHO).</p><p><strong>Traditional use:</strong> Lower back pain, fatigue, insomnia and dizziness.</p><p><strong>What studies of pressure say:</strong> Only tried together with other points in the studies we read. In two trials of 32 and 100 preterm babies, pressing it with BL60 did not clearly lower pain scores (PubMed).</p><p><strong>Pregnancy:</strong> The source we used gives no note for this point. Ask your midwife or doctor first.</p>",
+     "tags": [
+      "sleep",
+      "back",
+      "study"
+     ]
+    },
+    {
+     "id": "ki6",
+     "view": "inner",
+     "x": 150,
+     "y": 163,
+     "r": 12,
+     "label": "KI6, Zhaohai",
+     "html": "<p><strong>Find it:</strong> In the hollow just below the inner ankle bone (WHO).</p><p><strong>Traditional use:</strong> Insomnia, dry throat, back pain, foot pain and period pain.</p><p><strong>What studies of pressure say:</strong> We found no trial of finger pressure on this point alone in the reviews we read.</p><p><strong>Pregnancy:</strong> Me &amp; Qi advises caution in pregnancy.</p>",
+     "tags": [
+      "sleep",
+      "back",
+      "foot",
+      "period",
+      "preg"
+     ]
+    },
+    {
+     "id": "sp6",
+     "view": "inner",
+     "x": 142,
+     "y": 28,
+     "r": 12,
+     "label": "SP6, Sanyinjiao",
+     "html": "<p><strong>Find it:</strong> On the inner leg, about four finger widths above the ankle bone, just behind the shin bone. WHO puts it at 3 body inches.</p><p><strong>Traditional use:</strong> Period pain, insomnia, fatigue and digestion trouble.</p><p><strong>What studies of pressure say:</strong> The best studied of these points. A 2024 review of 19 studies, 9 of them on pressure and 10 on needles, found less period pain. The certainty was low to moderate.</p><p><strong>Pregnancy:</strong> Me &amp; Qi lists this point as contraindicated in pregnancy. Ask your midwife or doctor first.</p>",
+     "tags": [
+      "period",
+      "sleep",
+      "study",
+      "preg"
+     ]
+    },
+    {
+     "id": "bl60",
+     "view": "outer",
+     "x": 121,
+     "y": 134,
+     "r": 12,
+     "label": "BL60, Kunlun",
+     "html": "<p><strong>Find it:</strong> In the hollow between the outer ankle bone and the Achilles tendon (WHO).</p><p><strong>Traditional use:</strong> Back pain, sciatica, stiff neck and headache.</p><p><strong>What studies of pressure say:</strong> Only tried together with other points in the studies we read. In 162 pregnant women, pressing it with SP6 and a lower back point did not start labor sooner than sham pressure or usual care (2017 trial, PubMed).</p><p><strong>Pregnancy:</strong> Me &amp; Qi lists this point as contraindicated in pregnancy.</p>",
+     "tags": [
+      "head",
+      "back",
+      "study",
+      "preg"
+     ]
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "stops": [
+    {
+     "id": "preg",
+     "label": "I am pregnant",
+     "title": "Ask your midwife or doctor before pressing any of these points",
+     "html": "<p>Traditional sources list SP6, BL60 and BL67 as points to avoid in pregnancy, at least before 37 weeks. A 2015 review found no sign of harm in acupuncture studies, but it did not settle the question for pressure. Do not try to start labor on your own.</p>"
+    },
+    {
+     "id": "clot",
+     "label": "One calf is swollen, sore or warm",
+     "title": "Do not press or massage. Get checked today",
+     "html": "<p>This can be a blood clot (NHS). Call 911 if you also have chest pain or short breath.</p>"
+    },
+    {
+     "id": "head",
+     "label": "Sudden, severe headache",
+     "title": "Call 911",
+     "html": "<p>A headache that starts suddenly and is extremely painful needs emergency care. So does a headache with weakness, confusion, trouble speaking, vision loss, or a stiff neck with a high fever (NHS).</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, numb feet or poor circulation",
+     "level": "caution",
+     "title": "Ask a clinician first",
+     "html": "<p>You may not feel when you press too hard, and small skin injuries can heal slowly. Skip hard tools and strong pressure.</p>"
+    },
+    {
+     "id": "skin",
+     "label": "Open skin, a rash or swelling at the spot",
+     "level": "caution",
+     "title": "Leave that spot alone",
+     "html": "<p>Memorial Sloan Kettering says not to press over an open wound, a rash, blisters, or skin that is red, warm, swollen or leaking pus.</p>"
+    }
+   ],
+   "made_from": "the WHO Standard Acupuncture Point Locations, traditional uses listed by Me &amp; Qi and TCM Wiki, and trials and reviews from Cochrane, PubMed Central and PubMed",
+   "note": "<p><strong>Limits:</strong> the drawing shows the area, not the exact spot. Traditional use is not proof that a point works. This is an acupressure map. It is different from a {{link:foot-reflexology-chart|foot reflexology chart}}, which links zones of the sole to body parts.</p>"
+  }
+ },
+ "body": "<h2>What are the pressure points in the feet?</h2>\n<p>Pressure points in the feet are named spots from acupuncture that people press with a finger or thumb. The World Health Organization published one standard list of their locations. We mapped ten that sit on the foot, the ankle or just above it.</p>\n{{figure:labeled}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Where</th><th scope=\"col\">Traditional use</th><th scope=\"col\">In pregnancy</th></tr></thead><tbody>\n<tr><td><strong>KI1</strong></td><td>Sole, behind the ball</td><td>Sleep, anxiety, headache</td><td>Ask first</td></tr>\n<tr><td><strong>LR3</strong></td><td>Top, between long bones 1 and 2</td><td>Headache, irritability</td><td>Caution</td></tr>\n<tr><td><strong>ST44</strong></td><td>Top, web of toes 2 and 3</td><td>Toothache, jaw pain</td><td>Caution</td></tr>\n<tr><td><strong>GB41</strong></td><td>Top, between long bones 4 and 5</td><td>Migraine, top of foot pain</td><td>Ask first</td></tr>\n<tr><td><strong>BL67</strong></td><td>Outer corner of the little toenail</td><td>Headache, breech baby</td><td>Avoid</td></tr>\n<tr><td><strong>SP4</strong></td><td>Inner edge, front of the arch</td><td>Arch and heel pain, belly pain</td><td>Caution</td></tr>\n<tr><td><strong>KI3</strong></td><td>Behind the inner ankle bone</td><td>Back pain, fatigue</td><td>Ask first</td></tr>\n<tr><td><strong>KI6</strong></td><td>Below the inner ankle bone</td><td>Sleep, foot pain</td><td>Caution</td></tr>\n<tr><td><strong>SP6</strong></td><td>Inner leg, above the ankle</td><td>Period pain, sleep</td><td>Avoid</td></tr>\n<tr><td><strong>BL60</strong></td><td>Behind the outer ankle bone</td><td>Back pain, stiff neck</td><td>Avoid</td></tr>\n</tbody></table></div>\n<p>Locations follow the WHO list. Uses and pregnancy notes come from Me &amp; Qi, and the GB41 use from TCM Wiki. \"Ask first\" is our own default where the source gives no pregnancy note.</p>\n\n<h2>Do pressure points in the feet work?</h2>\n<p>The evidence is thin, and it is strongest for period pain. Most trials are small, and many press several points at once, so nobody can say which point did the work.</p>\n{{figure:diagram}}\n<p>A 2011 review of 43 acupressure studies sums it up. In 84% of the studies, the authors said acupressure helped. Yet the reviewers judged the trials not rigorous enough to prove it.</p>\n<p>A fair way to use these points is as a short, pleasant self-massage. Do not use them in place of a diagnosis or a medicine your doctor gave you.</p>\n\n<h2>Which pressure points on the foot are for headaches and migraine?</h2>\n<p>LR3, GB41, BL60, BL67 and KI1 are the foot and ankle points traditionally used for headache. We found no trial showing that pressing any of them relieves a headache.</p>\n<p>The closest studies tell you little about foot pressure:</p>\n<ul>\n<li><strong>Needles, not fingers.</strong> A trial that randomly assigned 135 people used acupuncture at LR3 and other points to prevent migraine. Attacks fell about as much as with preventive medicine (ACUMIGRAN study).</li>\n<li><strong>Self-pressure for sleep with migraine.</strong> In 76 people, four weeks of acupressure improved sleep no more than pressing sham points. Fatigue fell in both groups, and more with the real points. The summary does not name them.</li><li><strong>A tiny pilot.</strong> In 18 people with menstrual migraine, acupressure cut migraine days more than sham needles during treatment, but not afterwards. The summary does not name the points.</li>\n</ul>\n<p>Pressing LR3 for a few minutes is low risk for most people. See a doctor for headaches that are new, frequent or getting worse.</p>\n\n<h2>Are there labor pressure points on the foot?</h2>\n<p>Yes, SP6 above the ankle, and BL60 and BL67 on the foot, are the points linked with labor. That is why traditional sources say to avoid them in pregnancy. The research does not show that they start labor.</p>\n<ul>\n<li><strong>Starting labor:</strong> a Cochrane review found that acupressure did not help with any of the outcomes it examined. In a later trial of 162 women, pressing SP6, BL60 and a lower back point did not start labor sooner.</li>\n<li><strong>Labor pain:</strong> another Cochrane review, of 28 trials (15 on acupressure), says acupressure may help, but the relief may not be large.</li>\n<li><strong>Breech baby:</strong> heat near BL67, called moxibustion, probably lowers the number of breech babies at birth when added to usual care (Cochrane, 13 studies). That is heat, not pressure, and it can burn.</li>\n</ul>\n<p>Use these points in labor only if your midwife or doctor agrees. For machines, see {{link:can-pregnant-women-safely-use-heated-electric-foot-massagers|foot massagers in pregnancy}}.</p>\n\n<h2>Which foot pressure points are used for sleep, stress and period pain?</h2>\n<p>KI1, KI3, KI6 and SP6 are traditional sleep points, and SP6 is the main one for period pain. SP6 has the most research of the ten.</p>\n<p>A 2024 review pooled 19 studies with 1,171 people. Needles or pressure at SP6 lowered period pain, and pressure did better than needles. The results varied a lot between studies, and the certainty was low to moderate. LR3 has one trial of its own: in 194 students, pressing it for 3 months eased period pain more than a placebo point.</p>\n<p>For sleep, a trial of 62 nursing home residents pressed five points for 20 minutes, three times a week for 8 weeks. Sleep scores improved more than with sham points. One of the five appears to be KI1, which the summary spells \"Yongchung\".</p>\n\n<h2>How do you press a pressure point on your foot?</h2>\n<p>Press with your thumb in small circles for 2 to 3 minutes, firmly but without pain. Those times come from Memorial Sloan Kettering's guide for a hand point. No source we read sets a proven time for the foot.</p>\n<ol>\n<li><strong>Check the skin.</strong> Skip any spot with a wound, a rash, blisters or swelling.</li>\n<li><strong>Sit down</strong> and rest one foot on the other knee.</li>\n<li><strong>Find the hollow.</strong> Most of these points sit in a small dip between bones or tendons.</li>\n<li><strong>Press and circle</strong> with your thumb for 2 to 3 minutes. Some aching is fine. Ease off if it hurts.</li>\n<li><strong>Switch feet.</strong> You can repeat it a few times a day.</li>\n</ol>\n<p>Can you not reach your feet? Ask someone to help, or roll the sole over a ball. Our guide on {{link:how-to-massage-feet|how to massage feet}} has the full routine.</p>\n\n<h2>Can a foot massager reach pressure points?</h2>\n<p>A foot massager kneads wide areas of the sole, so it can press near KI1 but not aim at single points. It cannot reach LR3, ST44 or GB41 on top of the foot with any precision. Pick one for comfort, not to treat a condition. We cover the research in {{link:foot-massager-benefits|foot massager benefits}}.</p>\n{{product:tisscare-reflexology|A shiatsu massager with reflexology-style rolling drums and heat (maker specs). It works the whole sole when your thumbs tire. Ask a clinician first if you have diabetes, numb feet or poor circulation, or if you are pregnant.}}\n{{product:miko-shiatsu-massager|An enclosed massager with rolling nodes, air compression, heat and five intensity levels (maker specs). Start on the lowest level. The same cautions apply.}}\n\n<h2>Who should not use foot pressure points?</h2>\n<p>Ask a clinician before pressing foot points if you are pregnant, or if you have diabetes, numb feet, poor circulation or a clotting problem. Do not press at all if one calf is swollen and sore, because that can be a blood clot.</p>\n<p>See a doctor, and do not rely on pressure points, for:</p>\n<ul>\n<li>A sudden, severe headache, or one with weakness, confusion or vision loss. Call 911.</li>\n<li>Foot pain that has not improved after 2 weeks of home care (NHS).</li>\n<li>Burning, tingling or numb feet. See our {{link:foot-nerves|map of the foot nerves}}.</li>\n<li>High blood pressure. Keep taking your medicine.</li>\n</ul>\n<p>We built the map by placing each WHO location on our drawing, then looking for trials of pressure on that point. We read review articles and summaries, not every trial, so a small study may be missing.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/pressure-points-in-feet-diagram.webp",
+   "alt": "Table of what studies of finger pressure on foot points found. Period pain, SP6: less pain in a review of 9 pressure and 10 needle studies, low to moderate certainty. Labor pain: may help a little. Starting labor: no help. Blood pressure, LR3: lower for 30 minutes in one trial of 80 people. Sleep, KI1 with other points: better in some small trials. Headache: no trial of these points found.",
+   "caption": "Figure 1: What studies say about pressing foot and ankle points, by goal. Sources: PMC11411281, PMC3154967, PMC5075632, Cochrane, PubMed.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/pressure-points-in-feet-infographic.webp",
+   "alt": "Infographic: foot pressure points at a glance. Shows that 84% of 43 acupressure studies reported a benefit, but reviewers judged the trials too weak to prove it. Lists points by traditional goal, five steps to press a point, and the three points to avoid in pregnancy: SP6, BL60 and BL67.",
+   "caption": "Infographic: foot pressure points by goal, and how to press them safely. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3112
+  },
+  "labeled": {
+   "src": "/assets/images/diagrams/pressure-points-in-feet-labeled.webp",
+   "alt": "Pressure Points in the Feet, Labeled, labeled drawing: KI1, Yongquan, LR3, Taichong, ST44, Neiting, GB41, Zulinqi, BL67, Zhiyin, SP4, Gongsun, KI3, Taixi, KI6, Zhaohai, SP6, Sanyinjiao, BL60, Kunlun.",
+   "caption": "Labeled drawing with 10 names, made by our team from the same data as the tap map above.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 1261
+  }
+ },
+ "rail": [
+  "tisscare-reflexology",
+  "miko-shiatsu-massager"
+ ],
+ "related": [
+  "foot-reflexology-chart",
+  "how-to-massage-feet",
+  "foot-massager-benefits",
+  "can-pregnant-women-safely-use-heated-electric-foot-massagers"
+ ],
+ "faqs": [
+  {
+   "q": "Where is the pressure point on the foot for headaches?",
+   "a": "LR3 is the foot point most often named for headaches. It sits on top of the foot, in the groove between the first two long bones. We found no trial showing that pressing it relieves a headache, so use it only as a gentle extra."
+  },
+  {
+   "q": "What pressure point on the foot induces labor?",
+   "a": "Traditional sources name SP6, BL60 and BL67. A Cochrane review found that acupressure did not help with any of the labor induction outcomes it examined. Do not try to start labor on your own. Talk to your midwife or doctor about safe options."
+  },
+  {
+   "q": "What does it mean if a pressure point on your foot hurts?",
+   "a": "It usually means that spot is sore, not that an organ is sick. Tight tendons, bruised tissue or a pinched nerve can all hurt when pressed. See a clinician if the spot stays sore for 2 weeks, or if it is swollen, hot or numb."
+  },
+  {
+   "q": "How long should you press a pressure point on your foot?",
+   "a": "Memorial Sloan Kettering suggests 2 to 3 minutes of firm circles for a hand point, a few times a day. That is a fair guide for the foot too, though no proven time exists. Stop if it hurts."
+  },
+  {
+   "q": "Is a foot pressure point the same as reflexology?",
+   "a": "No. Acupressure points are named spots along lines used in Chinese medicine. Reflexology divides the sole into zones said to match body parts. Neither one can diagnose a disease."
+  },
+  {
+   "q": "Is it safe to press foot pressure points every day?",
+   "a": "It is low risk for most healthy adults if you press gently and the skin is healthy. Ask a clinician first if you are pregnant or have diabetes, numb feet, poor circulation or a clotting problem. Do not press a swollen, painful calf."
+  }
+ ],
+ "sources": [
+  {
+   "title": "WHO: Standard Acupuncture Point Locations in the Western Pacific Region (MEDBOX copy)",
+   "url": "https://medbox.org/document/who-standard-acupuncture-point-locations-in-the-western-pacific-region"
+  },
+  {
+   "title": "Me & Qi: SP-6 Sanyinjiao",
+   "url": "https://www.meandqi.com/knowledge-base/acupuncture/spleen-meridian/sanyinjiao-sp-6"
+  },
+  {
+   "title": "Me & Qi: LR-3 Taichong",
+   "url": "https://www.meandqi.com/knowledge-base/acupuncture/liver-meridian/taichong-lr-3"
+  },
+  {
+   "title": "Me & Qi: BL-60 Kunlun",
+   "url": "https://www.meandqi.com/knowledge-base/acupuncture/bladder-meridian/kunlun-bl-60"
+  },
+  {
+   "title": "Me & Qi: KI-1 Yongquan",
+   "url": "https://www.meandqi.com/knowledge-base/acupuncture/kidney-meridian/yongquan-ki-1"
+  },
+  {
+   "title": "Me & Qi: KI-3 Taixi",
+   "url": "https://www.meandqi.com/knowledge-base/acupuncture/kidney-meridian/taixi-ki-3"
+  },
+  {
+   "title": "Me & Qi: KI-6 Zhaohai",
+   "url": "https://www.meandqi.com/knowledge-base/acupuncture/kidney-meridian/zhaohai-ki-6"
+  },
+  {
+   "title": "Me & Qi: ST-44 Neiting",
+   "url": "https://www.meandqi.com/knowledge-base/acupuncture/stomach-meridian/neiting-st-44"
+  },
+  {
+   "title": "Me & Qi: BL-67 Zhiyin",
+   "url": "https://www.meandqi.com/knowledge-base/acupuncture/bladder-meridian/zhiyin-bl-67"
+  },
+  {
+   "title": "Me & Qi: SP-4 Gongsun",
+   "url": "https://www.meandqi.com/knowledge-base/acupuncture/spleen-meridian/gongsun-sp-4"
+  },
+  {
+   "title": "TCM Wiki: GB41",
+   "url": "https://tcmwiki.com/wiki/gb41"
+  },
+  {
+   "title": "PMC: Sanyinjiao (SP6) for primary dysmenorrhea, updated review (2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411281/"
+  },
+  {
+   "title": "PMC: The Efficacy of Acupressure for Symptom Management, a systematic review (2011)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3154967/"
+  },
+  {
+   "title": "PMC: Acupressure on the Taichong acupoint in hypertension (2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5075632/"
+  },
+  {
+   "title": "Cochrane: Acupuncture or acupressure for relieving pain during labour",
+   "url": "https://www.cochrane.org/evidence/CD009232_acupuncture-or-acupressure-relieving-pain-during-labour"
+  },
+  {
+   "title": "Cochrane: Acupuncture or acupressure for induction of labour",
+   "url": "https://www.cochrane.org/evidence/CD002962_acupuncture-or-acupressure-induction-labour"
+  },
+  {
+   "title": "Cochrane: Moxibustion for turning a baby in breech position",
+   "url": "https://www.cochrane.org/evidence/CD003928_moxibustion-turning-baby-breech-position"
+  },
+  {
+   "title": "PMC: The safety of obstetric acupuncture, forbidden points revisited (2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4680134/"
+  },
+  {
+   "title": "PMC: The ACUMIGRAN study (2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843562/"
+  },
+  {
+   "title": "PubMed abstract: Self-administered acupressure in patients with migraine (2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30600173/"
+  },
+  {
+   "title": "PubMed abstract: Acupressure in nursing home residents (2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30797692/"
+  },
+  {
+   "title": "PubMed abstract: Acupressure at BL60 and K3 in preterm infants (2015)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26242287/"
+  },
+  {
+   "title": "PubMed abstract: Massage of Hegu or Kunlun-Taixi points in premature newborns (2025)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40832506/"
+  },
+  {
+   "title": "PubMed abstract: Acupressure on the initiation of labor (2017)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27444642/"
+  },
+  {
+   "title": "PubMed abstract: Acupressure at the Taichong point for period pain (2010)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20547392/"
+  },
+  {
+   "title": "PubMed abstract: Acupuncture and acupressure for menstrual migraine, pilot study (2018)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29654841/"
+  },
+  {
+   "title": "Memorial Sloan Kettering: Acupressure for Pain and Headaches",
+   "url": "https://www.mskcc.org/cancer-care/patient-education/acupressure-pain-and-headaches"
+  },
+  {
+   "title": "NHS: Headaches",
+   "url": "https://www.nhs.uk/symptoms/headaches/"
+  },
+  {
+   "title": "NHS: Deep vein thrombosis (DVT)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  },
+  {
+   "title": "NHS: Pain in the bottom of the foot",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/pain-in-the-bottom-of-the-foot/"
+  }
+ ],
+ "about": "This page uses the World Health Organization's published point locations, traditional uses from Me &amp; Qi and TCM Wiki, and trials and reviews from Cochrane, PubMed Central and PubMed. The map was built by our team from those sources. We did not try the points or the massagers ourselves. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "labeled": {
+  "title": "Pressure Points in the Feet, Labeled"
+ },
+ "thumb": "/assets/images/thumbs/foot-massagers.webp"
+}

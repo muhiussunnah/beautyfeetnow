@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/broken-foot-diagram.webp",
+ "slug": "broken-foot",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Broken foot",
+ "title": "The Ottawa foot rule: 3 checks",
+ "subtitle": "For adults with midfoot pain after an injury in the last 10 days",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Press the outer bump",
+     "text": "Base of the fifth metatarsal, halfway along the outer edge. Is the bone tender?"
+    },
+    {
+     "title": "Press the inner bump",
+     "text": "Navicular bone, inner side, in front of the ankle bone. Is the bone tender?"
+    },
+    {
+     "title": "Take 4 steps",
+     "text": "Right after the injury and now. Steps with a limp count. Could you do neither?"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Yes to any one",
+    "points": [
+     "The rule calls for a foot X-ray",
+     "It does not prove a break",
+     "Go today and keep weight off the foot"
+    ],
+    "tone": "bad"
+   },
+   "right": {
+    "title": "No to all three",
+    "points": [
+     "The rule does not call for an X-ray",
+     "A break is not ruled out",
+     "Not for under 18s, pregnancy or numb feet"
+    ],
+    "tone": "warn"
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Emergency care now:",
+   "text": "bent shape, open wound, or toes that are numb, cold, pale or blue.",
+   "tone": "bad"
+  }
+ ],
+ "source": "American Family Physician 2016; NSW Agency for Clinical Innovation; NHS Scotland; Merck Manual; NHS"
+}

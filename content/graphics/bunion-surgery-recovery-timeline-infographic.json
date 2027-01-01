@@ -1,0 +1,120 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/bunion-surgery-recovery-timeline-infographic.webp",
+ "slug": "bunion-surgery-recovery-timeline",
+ "kicker": "Bunion surgery recovery",
+ "title": "Which operation, which wait?",
+ "subtitle": "First steps and first sneakers by type of bunion surgery, plus what is normal and what needs a call.",
+ "hero": {
+  "value": "2",
+  "label": "weeks: keep the foot raised as much as you can after bunion surgery",
+  "note": "NHS"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "First weight and first sneakers",
+   "icon": "clock",
+   "columns": [
+    "Operation",
+    "Weight on foot",
+    "Sneakers"
+   ],
+   "rows": [
+    [
+     "Open osteotomy",
+     "Ask your surgeon",
+     "Week 2 to 6"
+    ],
+    [
+     "Minimally invasive",
+     "After about 24 hours",
+     "About week 6"
+    ],
+    [
+     "Lapidus, open",
+     "Week 6 to 8",
+     "About week 10"
+    ],
+    [
+     "Lapidus, min. invasive",
+     "Week 2 to 3",
+     "About week 8"
+    ]
+   ],
+   "note": "Kent Community Health NHS; West Suffolk NHS; AOFAS; HSS. Your surgeon may set other dates."
+  },
+  {
+   "type": "steps",
+   "title": "The first two weeks at home",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Raise it",
+     "text": "Above heart level when you sit or lie down.",
+     "icon": "spark"
+    },
+    {
+     "title": "Keep it dry",
+     "text": "Cover the bandage in the shower. No soaking.",
+     "icon": "drop"
+    },
+    {
+     "title": "Cool it",
+     "text": "Cold pack 10 to 20 minutes, with a thin cloth under it.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Leave the dressing alone",
+     "text": "It holds the toe in place. Call if it gets wet or loose.",
+     "icon": "shield"
+    }
+   ],
+   "note": "MyHealth Alberta; Cleveland Clinic."
+  },
+  {
+   "type": "compare",
+   "title": "Normal, or time to call?",
+   "icon": "eye",
+   "left": {
+    "title": "Usually normal",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Swelling in the evening",
+     "Throbbing with the foot down",
+     "Worst pain in the first 2 days",
+     "A stiff big toe"
+    ]
+   },
+   "right": {
+    "title": "Call your surgeon",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Fever above 101 F",
+     "Pus, smell or red streaks",
+     "Cool, pale or numb toes",
+     "Pain that grows again"
+    ]
+   },
+   "note": "Kent and West Suffolk NHS; Cleveland Clinic; MyHealth Alberta."
+  },
+  {
+   "type": "fact",
+   "title": "Emergency",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Chest pain, trouble breathing or coughing up blood: call 911. One swollen, painful calf: get it checked today."
+  }
+ ],
+ "sources": [
+  "NHS: Bunions",
+  "Kent Community Health NHS: bunion and Lapidus leaflets",
+  "West Suffolk NHS: Bunion surgery",
+  "HSS: Minimally invasive bunion surgery",
+  "FootCareMD (AOFAS): Lapidus procedure",
+  "Cleveland Clinic: Bunion surgery",
+  "MyHealth Alberta: Bunion removal"
+ ]
+}

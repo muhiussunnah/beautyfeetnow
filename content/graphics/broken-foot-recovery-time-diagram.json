@@ -1,0 +1,69 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/broken-foot-recovery-time-diagram.webp",
+ "slug": "broken-foot-recovery-time",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Broken foot recovery time",
+ "title": "Toes heal first, a Jones fracture can take 12 weeks",
+ "subtitle": "Weeks after the injury, for breaks with the bones in line and no surgery",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " wk",
+   "min": 0,
+   "max": 14,
+   "items": [
+    {
+     "label": "Smaller toe: heals",
+     "lo": 4,
+     "hi": 6,
+     "tone": "ok"
+    },
+    {
+     "label": "Big toe: heals",
+     "lo": 4,
+     "hi": 6,
+     "tone": "ok"
+    },
+    {
+     "label": "Fifth metatarsal tip: heals",
+     "lo": 4,
+     "hi": 8,
+     "tone": "teal"
+    },
+    {
+     "label": "Metatarsal shaft: heals",
+     "lo": 6,
+     "hi": 8,
+     "tone": "teal"
+    },
+    {
+     "label": "Jones fracture: heals",
+     "lo": 6,
+     "hi": 12,
+     "tone": "warn"
+    },
+    {
+     "label": "Navicular stress break: no weight",
+     "lo": 6,
+     "hi": 8,
+     "tone": "bad"
+    },
+    {
+     "label": "Serious heel break: no weight",
+     "lo": 8,
+     "hi": 12,
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Note:",
+   "text": "Pain and swelling can last 3 to 6 months, even when the bone heals on time (East Sussex NHS).",
+   "tone": "teal"
+  }
+ ],
+ "source": "American Family Physician 2016; FootCareMD (AOFAS); East Sussex Healthcare NHS"
+}

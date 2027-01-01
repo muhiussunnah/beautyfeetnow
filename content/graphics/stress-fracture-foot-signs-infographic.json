@@ -1,0 +1,114 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/stress-fracture-foot-signs-infographic.webp",
+ "slug": "stress-fracture-foot-signs",
+ "kicker": "Foot stress fracture",
+ "title": "Why a normal X-ray is not the last word",
+ "subtitle": "What early X-rays miss, which foot bones heal slowly, and what to do in the first days.",
+ "hero": {
+  "value": "10%",
+  "label": "of stress fractures show on an early X-ray",
+  "note": "American Family Physician, 2011"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Chance that an X-ray shows the crack",
+   "icon": "eye",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "At first",
+     "value": 10,
+     "tone": "red"
+    },
+    {
+     "label": "After 3 weeks, low end",
+     "value": 30,
+     "tone": "amber"
+    },
+    {
+     "label": "After 3 weeks, high end",
+     "value": 70,
+     "tone": "green"
+    }
+   ],
+   "note": "American Family Physician, 2011. If a fast answer matters, an MRI is the usual next step."
+  },
+  {
+   "type": "table",
+   "title": "Where it hurts changes the plan",
+   "icon": "info",
+   "columns": [
+    "Sore spot",
+    "Healing risk",
+    "See someone"
+   ],
+   "rows": [
+    [
+     "Inner or top midfoot",
+     "High (navicular)",
+     "In 1 to 2 days"
+    ],
+    [
+     "Outer edge, halfway",
+     "High (fifth metatarsal)",
+     "In 1 to 2 days"
+    ],
+    [
+     "Under the big toe joint",
+     "High (sesamoid)",
+     "In 1 to 2 days"
+    ],
+    [
+     "Behind toes 2 to 4",
+     "Low (bone shafts)",
+     "This week"
+    ]
+   ],
+   "note": "Risk groups: Foot & Ankle Orthopaedics, 2023. Visit times are our own advice."
+  },
+  {
+   "type": "steps",
+   "title": "The first days",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Stop running and jumping",
+     "text": "Keep walks short. Skip the hop test.",
+     "icon": "alert"
+    },
+    {
+     "title": "Wear a stiff, supportive shoe",
+     "text": "Use crutches if each step hurts.",
+     "icon": "shield"
+    },
+    {
+     "title": "Book an exam",
+     "text": "Ask about a repeat X-ray in 2 to 3 weeks, or an MRI.",
+     "icon": "clock"
+    },
+    {
+     "title": "Return slowly",
+     "text": "Add no more than 10% distance a week.",
+     "icon": "layers"
+    }
+   ],
+   "note": "AFP; AOFAS; Cleveland Clinic."
+  },
+  {
+   "type": "fact",
+   "title": "Get care today",
+   "icon": "alert",
+   "tone": "red",
+   "text": "You cannot put weight on the foot, it is bent, cold, blue or newly numb, or you have fever, pus or spreading redness. With diabetes, call for any red, warm or swollen foot."
+  }
+ ],
+ "sources": [
+  "American Family Physician: Stress fractures, 2011",
+  "Foot & Ankle Orthopaedics: Stress fractures in athletes, 2023",
+  "FootCareMD (AOFAS): Navicular stress fractures",
+  "Cleveland Clinic: Stress fractures"
+ ]
+}

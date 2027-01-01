@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/foot-nerves-diagram.webp",
+  "slug": "foot-nerves", "size": "wide",
+  "brand_name": "Beauty Feet Now", "site": "beautyfeetnow.com",
+  "kicker": "Foot nerves",
+  "title": "Which nerve serves the spot that hurts?",
+  "subtitle": "Match the patch of skin to the nerve. Areas overlap and differ a little between people.",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Where you feel it", "Nerve", "Common pinch point"],
+     "rows": [
+       ["Arch and inner sole", "Medial plantar", "Under the arch"],
+       ["Outer third of the sole", "Lateral plantar", "Tarsal tunnel or just past it"],
+       ["Heel", "Medial calcaneal", "Tarsal tunnel, inner ankle"],
+       ["Between toes 3 and 4", "Interdigital", "Ball of the foot"],
+       ["Top of the foot", "Superficial peroneal", "Lower outer leg"],
+       ["Gap between toes 1 and 2", "Deep peroneal", "Front of the ankle"],
+       ["Outer edge", "Sural", "Behind the outer ankle bone"],
+       ["Inner edge", "Saphenous", "Above the foot"]
+     ]}
+  ],
+  "source": "TeachMeAnatomy, NYSORA, Merck Manual, PMC10545616"
+}

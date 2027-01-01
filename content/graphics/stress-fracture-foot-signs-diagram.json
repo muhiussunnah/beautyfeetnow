@@ -1,0 +1,54 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/stress-fracture-foot-signs-diagram.webp",
+ "slug": "stress-fracture-foot-signs",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Stress fracture signs",
+ "title": "A tender spot on bone is the main sign",
+ "subtitle": "How often each sign was found in people with a stress fracture (any bone)",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "66-100%",
+     "label": "One tender spot on exam",
+     "tone": "bad"
+    },
+    {
+     "value": "81%",
+     "label": "Pain when walking",
+     "tone": "warn"
+    },
+    {
+     "value": "18-44%",
+     "label": "Swelling over the spot",
+     "tone": "teal"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Early on",
+    "points": [
+     "Ache over a wide area",
+     "Comes with activity",
+     "Goes away with rest"
+    ],
+    "tone": "warn"
+   },
+   "right": {
+    "title": "Later",
+    "points": [
+     "Stronger pain in one spot",
+     "May stay all the time",
+     "Can ache at rest or at night"
+    ],
+    "tone": "bad"
+   }
+  }
+ ],
+ "source": "American Family Physician 2011; MedlinePlus; Nature Reviews Disease Primers 2022"
+}

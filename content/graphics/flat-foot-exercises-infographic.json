@@ -1,0 +1,112 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/flat-foot-exercises-infographic.webp",
+ "slug": "flat-foot-exercises",
+ "kicker": "Flat foot exercises",
+ "title": "The short foot, step by step",
+ "subtitle": "One small move trains the muscles under the arch. Add four more for a full starter routine.",
+ "hero": {
+  "value": "5",
+  "label": "seconds is how long to hold each short foot, 10 times in a row",
+  "note": "Dose used in a 2023 randomized trial"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How to do the short foot",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Sit with your bare foot flat",
+     "text": "Hips, knees and ankles at right angles.",
+     "icon": "check"
+    },
+    {
+     "title": "Pull the ball of the foot to the heel",
+     "text": "The arch lifts a little. The foot gets shorter.",
+     "icon": "spark"
+    },
+    {
+     "title": "Keep your toes long",
+     "text": "No curling or gripping.",
+     "icon": "eye"
+    },
+    {
+     "title": "Hold, relax, repeat",
+     "text": "10 times, rest 1 minute, 3 sets a day.",
+     "icon": "clock"
+    }
+   ],
+   "note": "European Journal of Physical and Rehabilitation Medicine, 2023."
+  },
+  {
+   "type": "table",
+   "title": "A starter routine",
+   "icon": "clock",
+   "columns": [
+    "Move",
+    "Dose"
+   ],
+   "rows": [
+    [
+     "Heel raises",
+     "10 times, 3 times a day"
+    ],
+    [
+     "Single-leg balance",
+     "5 times, up to 20 seconds"
+    ],
+    [
+     "Band pull inward",
+     "3 sets of 15, every other day"
+    ],
+    [
+     "Calf stretch, knee straight",
+     "5 times, 15 to 30 seconds, twice a day"
+    ]
+   ],
+   "note": "UW Medicine; Calderdale and Huddersfield NHS; Bexley NHS."
+  },
+  {
+   "type": "compare",
+   "title": "Keep going, or ease off?",
+   "icon": "eye",
+   "left": {
+    "title": "Keep going",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Mild ache that settles",
+     "Muscles feel tired",
+     "Moves feel clumsy at first"
+    ]
+   },
+   "right": {
+    "title": "Do less next time",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Worse pain later that day",
+     "Worse pain the next morning",
+     "Strong pain: stop, get checked"
+    ]
+   },
+   "note": "Calderdale and Huddersfield NHS; UW Medicine."
+  },
+  {
+   "type": "fact",
+   "title": "Get an exam first",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Only one foot is flat, the arch dropped recently, the inside of the ankle hurts, or you cannot rise onto your toes. With diabetes or numb feet, ask before barefoot moves."
+  }
+ ],
+ "sources": [
+  "Eur J Phys Rehabil Med: short foot trial, 2023",
+  "UW Medicine: Foot core exercises",
+  "Calderdale and Huddersfield NHS: Posterior tibial tendon",
+  "Bexley NHS: Calf stretches",
+  "NHS: Flat feet",
+  "Belfast Trust: Painful flat foot"
+ ]
+}
