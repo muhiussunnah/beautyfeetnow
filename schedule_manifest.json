@@ -1965,7 +1965,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2027-01-01T23:19:52Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2027-01-01T23:37:03Z"
   },
   {
     "id": 165,
