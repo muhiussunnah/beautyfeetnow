@@ -21,7 +21,7 @@
    "lead": "Pick where the rash is, what it looks like and what came before it. You get the closest match, the next closest, and the next step for each.",
    "made_from": "DermNet, NHS, American Academy of Dermatology, Cleveland Clinic, Merck Manual and National Eczema Association pages",
    "top": 2,
-   "min": 4,
+   "min": 6,
    "questions": [
     {
      "id": "where",

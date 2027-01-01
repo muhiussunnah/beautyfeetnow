@@ -1,0 +1,567 @@
+{
+ "slug": "gout-in-foot",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Gout in Foot: Score Your Signs With the Published Gout Rule",
+ "card_title": "Gout in Foot: Score Your Signs With the Published Gout Rule",
+ "meta_description": "Gout foot disease starts as a hot, swollen joint, often the big toe. Score your signs with the published gout rule and see when to call a doctor.",
+ "category": "orthotics-and-insoles",
+ "cluster": "gout",
+ "role": "support",
+ "kicker": "Calculator",
+ "centerpiece": "gout",
+ "date_published": "2027-01-07T19:57:33+00:00",
+ "date_modified": "2027-01-07T19:57:33+00:00",
+ "answer": "<p><strong>Gout in the foot is a sudden, very painful flare in one joint, most often at the base of the big toe, caused by uric acid crystals.</strong> The published gout rule below scores your signs from 0 to 13. A score of 8 or more means gout is likely. A hot, swollen joint with fever or chills can be an infection, so get help the same day.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>The first gout attack hits the base of the big toe in 56% to 78% of patients, according to a 2011 review.</li><li>The gout rule gives 8 points or more to likely gout and 4 or less to unlikely gout.</li><li>In two studies, 80% and 87% of patients who scored 8 or more had gout crystals in the joint.</li><li>An untreated attack usually lasts 1 to 2 weeks, says the NHS.</li><li>The NHS says to see a doctor for a first attack, and to get urgent help if you also feel feverish or sick.</li></ul>",
+ "tools": {
+  "gout": {
+   "type": "calc",
+   "heading": "Gout score for one hot, swollen joint",
+   "lead": "Answer seven questions about the joint that hurts now. You get your score on the published Dutch gout rule, the group it falls in, and what a uric acid result would change.",
+   "inputs": [
+    {
+     "key": "sex",
+     "label": "Sex",
+     "kind": "select",
+     "default": "yes",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Male (2 points)",
+       "v": 2
+      },
+      {
+       "id": "no",
+       "label": "Female (0)",
+       "v": 0
+      }
+     ]
+    },
+    {
+     "key": "prior",
+     "label": "Have you had an attack of joint pain or arthritis before?",
+     "kind": "select",
+     "default": "no",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes (2 points)",
+       "v": 2
+      },
+      {
+       "id": "no",
+       "label": "No, this is the first (0)",
+       "v": 0
+      }
+     ]
+    },
+    {
+     "key": "onset",
+     "label": "Did the pain reach its worst within one day?",
+     "kind": "select",
+     "default": "yes",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes (0.5 points)",
+       "v": 0.5
+      },
+      {
+       "id": "no",
+       "label": "No, it built up slowly (0)",
+       "v": 0
+      }
+     ]
+    },
+    {
+     "key": "red",
+     "label": "Is the joint red?",
+     "kind": "select",
+     "default": "yes",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes (1 point)",
+       "v": 1
+      },
+      {
+       "id": "no",
+       "label": "No (0)",
+       "v": 0
+      }
+     ],
+     "help": "The NHS notes that redness can be harder to see on brown or black skin."
+    },
+    {
+     "key": "bigtoe",
+     "label": "Is it the joint at the base of the big toe?",
+     "kind": "select",
+     "default": "yes",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes (2.5 points)",
+       "v": 2.5
+      },
+      {
+       "id": "no",
+       "label": "No, another joint (0)",
+       "v": 0
+      }
+     ]
+    },
+    {
+     "key": "heart",
+     "label": "Do you have high blood pressure or heart or artery disease?",
+     "kind": "select",
+     "default": "no",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes (1.5 points)",
+       "v": 1.5
+      },
+      {
+       "id": "no",
+       "label": "No (0)",
+       "v": 0
+      }
+     ],
+     "help": "The rule counts angina, a past heart attack, heart failure, stroke, mini-stroke (TIA) and blocked leg arteries."
+    },
+    {
+     "key": "urate",
+     "label": "Uric acid in your blood",
+     "kind": "select",
+     "default": "unknown",
+     "help": "From a blood test your doctor orders. Leave it on the first choice if you have no result.",
+     "options": [
+      {
+       "id": "unknown",
+       "label": "I have no result",
+       "v": -1
+      },
+      {
+       "id": "low",
+       "label": "5.88 mg/dL or lower (0)",
+       "v": 0
+      },
+      {
+       "id": "high",
+       "label": "Above 5.88 mg/dL (3.5 points)",
+       "v": 3.5
+      }
+     ]
+    }
+   ],
+   "formulas": {
+    "base": "sex + prior + onset + red + bigtoe + heart",
+    "score": "base + Math.max(urate, 0)",
+    "most": "urate < 0 ? base + 3.5 : score",
+    "zone": "urate < 0 ? (base >= 8 ? 3 : (base > 4 ? 6 : (base > 0.5 ? 5 : 4))) : (score >= 8 ? 3 : (score > 4 ? 2 : 1))"
+   },
+   "outputs": [
+    {
+     "key": "score",
+     "label": "Your score, out of 13",
+     "decimals": 1,
+     "main": true
+    },
+    {
+     "key": "most",
+     "label": "Highest it could reach with a uric acid result",
+     "decimals": 1
+    }
+   ],
+   "bands": [
+    {
+     "on": "zone",
+     "rows": [
+      {
+       "max": 1,
+       "title": "Low group: 4 points or less",
+       "level": "caution",
+       "html": "<p>In the two studies, 2.8% and 4.5% of patients with this score had gout crystals in the joint. The rule tells doctors to look for another cause. That cause can still be serious, such as a joint infection, so a hot, swollen joint needs a doctor even with a low score.</p>"
+      },
+      {
+       "max": 2,
+       "title": "Middle group: 4.5 to 7.5 points",
+       "level": "caution",
+       "html": "<p>The score cannot settle it. In the two studies, 27% and 46% of patients in this group had gout crystals. The rule tells doctors to take a fluid sample from the joint or refer you to someone who can.</p>"
+      },
+      {
+       "max": 3,
+       "title": "High group: 8 points or more",
+       "level": "caution",
+       "html": "<p>In the two studies, 80% and 87% of patients with this score had gout crystals in the joint. That also means 13% to 20% had something else. Take your answers to a doctor, who decides on tests and treatment.</p>"
+      },
+      {
+       "max": 4,
+       "title": "Low group, and a uric acid result would not change that",
+       "level": "caution",
+       "html": "<p>Even with a high uric acid result, you would stay at 4 points or less. The rule tells doctors to look for another cause. A hot, swollen joint still needs a doctor.</p>"
+      },
+      {
+       "max": 5,
+       "title": "Low group for now: a uric acid result could move you up",
+       "level": "caution",
+       "html": "<p>Your answers give 4 points or less. A result above 5.88 mg/dL adds 3.5 points and would put you in the middle group, where doctors sample the joint fluid. Ask your doctor if the blood test makes sense for you.</p>"
+      },
+      {
+       "title": "Middle group for now: a uric acid result could move you up",
+       "level": "caution",
+       "html": "<p>Your answers give 4.5 to 7.5 points without a blood test. A result above 5.88 mg/dL adds 3.5 points and would put you in the high group, at 8 or more. A result at or below 5.88 mg/dL leaves you in the middle.</p>"
+      }
+     ]
+    }
+   ],
+   "when": [
+    {
+     "if": "bigtoe === 0",
+     "level": "caution",
+     "html": "<p>Gout also hits the midfoot, the ankle and other joints. You lose 2.5 points here, so a lower score does not rule gout out.</p>"
+    },
+    {
+     "if": "sex === 0",
+     "level": "caution",
+     "html": "<p>Cleveland Clinic says females usually do not get gout until after menopause. Before menopause, other causes of a hot joint move up the list.</p>"
+    },
+    {
+     "if": "urate === 0",
+     "level": "caution",
+     "html": "<p>A normal result during a flare does not rule gout out. In two pooled trials, 14% of patients had uric acid below 6 mg/dL during an attack (American Family Physician).</p>"
+    }
+   ],
+   "tests": [
+    {
+     "in": {
+      "sex": "yes",
+      "prior": "yes",
+      "onset": "yes",
+      "red": "yes",
+      "bigtoe": "yes",
+      "heart": "no",
+      "urate": "high"
+     },
+     "out": {
+      "score": 11.5,
+      "most": 11.5,
+      "zone": 3
+     }
+    },
+    {
+     "in": {
+      "sex": "no",
+      "prior": "no",
+      "onset": "yes",
+      "red": "yes",
+      "bigtoe": "no",
+      "heart": "yes",
+      "urate": "unknown"
+     },
+     "out": {
+      "score": 3,
+      "most": 6.5,
+      "zone": 5
+     }
+    },
+    {
+     "in": {
+      "sex": "yes",
+      "prior": "no",
+      "onset": "yes",
+      "red": "yes",
+      "bigtoe": "yes",
+      "heart": "no",
+      "urate": "unknown"
+     },
+     "out": {
+      "score": 6,
+      "most": 9.5,
+      "zone": 6
+     }
+    },
+    {
+     "in": {
+      "sex": "yes",
+      "prior": "yes",
+      "onset": "no",
+      "red": "no",
+      "bigtoe": "no",
+      "heart": "no",
+      "urate": "low"
+     },
+     "out": {
+      "score": 4,
+      "most": 4,
+      "zone": 1
+     }
+    },
+    {
+     "in": {
+      "sex": "yes",
+      "prior": "no",
+      "onset": "no",
+      "red": "no",
+      "bigtoe": "yes",
+      "heart": "no",
+      "urate": "high"
+     },
+     "out": {
+      "score": 8,
+      "most": 8,
+      "zone": 3
+     }
+    },
+    {
+     "in": {
+      "sex": "yes",
+      "prior": "yes",
+      "onset": "no",
+      "red": "no",
+      "bigtoe": "no",
+      "heart": "yes",
+      "urate": "low"
+     },
+     "out": {
+      "score": 5.5,
+      "zone": 2
+     }
+    },
+    {
+     "in": {
+      "sex": "no",
+      "prior": "no",
+      "onset": "yes",
+      "red": "no",
+      "bigtoe": "no",
+      "heart": "no",
+      "urate": "unknown"
+     },
+     "out": {
+      "score": 0.5,
+      "most": 4,
+      "zone": 4
+     }
+    },
+    {
+     "in": {
+      "sex": "yes",
+      "prior": "yes",
+      "onset": "yes",
+      "red": "yes",
+      "bigtoe": "yes",
+      "heart": "yes",
+      "urate": "high"
+     },
+     "out": {
+      "score": 13,
+      "most": 13,
+      "zone": 3
+     }
+    }
+   ],
+   "examples": {
+    "caption": "Worked examples",
+    "cols": [
+     "Who",
+     "Points",
+     "Score",
+     "Group"
+    ],
+    "rows": [
+     [
+      "Man of 37, second attack, red big toe joint, worst within a day, uric acid 6.9 mg/dL (the example in American Family Physician)",
+      "2 + 2 + 0.5 + 1 + 2.5 + 3.5",
+      "11.5",
+      "High"
+     ],
+     [
+      "Man, first attack, red big toe joint, worst within a day, no blood test",
+      "2 + 0.5 + 1 + 2.5",
+      "6",
+      "Middle, 9.5 with a high uric acid"
+     ],
+     [
+      "Woman, first attack, red ankle, worst within a day, high blood pressure, no blood test",
+      "0.5 + 1 + 1.5",
+      "3",
+      "Low, 6.5 with a high uric acid"
+     ]
+    ]
+   },
+   "method": "the points and cut-offs are those of the rule by Janssens and colleagues (Archives of Internal Medicine, 2010), as printed in American Family Physician, added up with no changes. The highest possible score adds the 3.5 uric acid points when you have no result.",
+   "stops_label": "Tap anything that applies to you. These matter more than the score.",
+   "stops": [
+    {
+     "id": "fever",
+     "label": "Fever, chills or feeling sick",
+     "title": "Get medical help today",
+     "html": "<p>A hot, swollen joint with fever, shivering or feeling sick can be an infection inside the joint. The NHS says to get urgent help. The Merck Manual says an infection can destroy cartilage within hours or days. Call your doctor or go to an emergency department, whatever the score says.</p>"
+    },
+    {
+     "id": "cut",
+     "label": "A cut, sore, pus or spreading redness",
+     "title": "Have it seen today",
+     "html": "<p>Bacteria can reach a joint from a nearby skin infection or wound (Merck Manual). Painful, hot, swollen skin can also be cellulitis, a skin infection the NHS says needs an urgent appointment. Do not wait for the flare to pass.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, numb feet or poor circulation",
+     "title": "Call your doctor right away",
+     "html": "<p>NIDDK says people with diabetes should call their provider right away if skin on the foot turns red, warm or painful. Redness, warmth and swelling can also be the start of Charcot foot, where bones shift or break. Ask before you use ice on a foot with poor feeling.</p>"
+    },
+    {
+     "id": "joint",
+     "label": "An artificial joint or a weak immune system",
+     "title": "Call your doctor today",
+     "html": "<p>The Merck Manual lists an artificial joint and a suppressed immune system among the risk factors for joint infection. Do not use the score to decide if you can wait.</p>"
+    },
+    {
+     "id": "injury",
+     "label": "It started with a fall, twist or blow",
+     "title": "Think of an injury first",
+     "html": "<p>The score was made for a joint that flared, not for an injured one. The NHS says to get urgent help if you cannot walk, the foot changed shape, or you heard a snap or pop. Our {{link:broken-foot|broken foot checker}} walks through the signs.</p>"
+    },
+    {
+     "id": "first",
+     "label": "This is my first attack",
+     "level": "caution",
+     "title": "A first attack needs a doctor",
+     "html": "<p>The NHS says to see a doctor if you have gout symptoms for the first time. Gout shares many signs with infections that need treatment right away (Cleveland Clinic).</p>"
+    }
+   ],
+   "note": "<p>The rule was made for doctors to use on one inflamed joint. It was not made for self-diagnosis, for several sore joints at once, or for pain between attacks. Use it to prepare for a visit.</p>",
+   "made_from": "the gout rule by Janssens and colleagues (2010), its 2015 validation study, and guidance from the NHS, Merck Manual, NIDDK and Cleveland Clinic"
+  }
+ },
+ "body": "<h2>What does gout in the foot feel like?</h2>\n<p>Gout in the foot feels like sudden, severe pain in one joint, often starting at night, with swelling, warmth and red or purplish skin. The joint can be so sore that a bedsheet hurts (Cleveland Clinic). The skin may look tight and shiny (Merck Manual).</p>\n<p>A flare usually follows this pattern:</p>\n<ul>\n<li><strong>Start:</strong> no warning, often overnight (Cleveland Clinic).</li>\n<li><strong>Peak:</strong> 12 to 24 hours after it starts (Arthritis Foundation).</li>\n<li><strong>End:</strong> the first flares last 7 to 10 days (Merck Manual). The NHS says 1 to 2 weeks without treatment. Later untreated flares can last up to 3 weeks (Merck Manual).</li>\n<li><strong>Between flares:</strong> often no signs at all (Cleveland Clinic).</li>\n</ul>\n<p>Over years, hard lumps of crystals called tophi can form. In the lower body they show up in the feet and around the Achilles tendon (Merck Manual).</p>\n\n<h2>How does the gout score work?</h2>\n<p>The gout score adds points for seven facts a doctor can collect without a needle, and groups the total as low, middle or high. Dutch researchers built it because gout is often diagnosed without checking the joint fluid. In their study, family doctors who said \"gout\" were right 64% of the time (Janssens, 2010).</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Item in the rule</th><th scope=\"col\">Points</th></tr></thead><tbody><tr><td>Male sex</td><td>2</td></tr><tr><td>Earlier attack of arthritis or joint pain</td><td>2</td></tr><tr><td>Worst pain within one day</td><td>0.5</td></tr><tr><td>Joint redness</td><td>1</td></tr><tr><td>Joint at the base of the big toe</td><td>2.5</td></tr><tr><td>High blood pressure or cardiovascular disease</td><td>1.5</td></tr><tr><td>Uric acid in the blood above 5.88 mg/dL</td><td>3.5</td></tr><tr><td><strong>Highest total</strong></td><td><strong>13</strong></td></tr></tbody></table></div>\n<p>A later study checked the rule in 390 patients with one inflamed joint in secondary (hospital) care. Of those who scored 8 or more, 87% had gout crystals. Of those who scored 4 or less, 95% did not (Kienhorst, 2015).</p>\n<p><strong>How we built the tool:</strong> we copied the items, points and cut-offs from American Family Physician, which reprints the rule. We added one thing. If you have no uric acid result, the tool shows the score without it and the highest score a blood test could give. It cannot see your foot, sample the joint or spot an infection.</p>\n\n<h2>Where in the foot does gout hit?</h2>\n<p>Gout hits the joint at the base of the big toe most often, then the midfoot and the ankle. Doctors call a flare in the big toe podagra.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Joint</th><th scope=\"col\">How often gout affects it</th><th scope=\"col\">What you notice</th></tr></thead><tbody><tr><td>Base of the big toe</td><td>First attack in 56% to 78% of patients (Roddy, 2011). A 2016 review found 43% to 76%</td><td>Hot, swollen joint on the inner side of the ball of the foot</td></tr><tr><td>Midfoot, above the arch</td><td>25% to 50% (Roddy, 2011)</td><td>Pain and swelling over the instep</td></tr><tr><td>Ankle</td><td>18% to 60% (Roddy, 2011)</td><td>Swollen, warm ankle with no sprain</td></tr></tbody></table></div>\n<p>The 2016 review pooled 11 studies. It estimated that 73% of people with gout get a big toe flare at some point, but single studies ranged from 48% to 97% (Stewart).</p>\n<p>So gout pain in the foot arch is real, but less common than gout in the toe. The Merck Manual lists an instep that flares again and again as a clue to gout. Slow, dull arch pain with no heat or swelling has other causes, which our {{link:arch-pain|arch pain guide}} covers. For pain over the instep, see {{link:top-of-foot-pain|pain on top of the foot}}.</p>\n\n<h2>Is it gout or something else?</h2>\n<p>A joint infection is the look-alike you cannot afford to miss, because it also makes one joint hot, red, swollen and very painful. Only fluid from the joint can prove gout (American Family Physician).</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Cause</th><th scope=\"col\">How it starts</th><th scope=\"col\">Clue that sets it apart</th></tr></thead><tbody><tr><td><strong>Gout</strong></td><td>Within hours, often at night</td><td>Peaks in about a day, fades in 1 to 2 weeks, comes back</td></tr><tr><td>Joint infection</td><td>Hours to a few days</td><td>Fever or chills in some people, not all</td></tr><tr><td>Cellulitis (skin infection)</td><td>Often after a cut or athlete's foot</td><td>Skin is red and hot, but the joint itself is usually not tender</td></tr><tr><td>Osteoarthritis</td><td>Gradually</td><td>Slow, aching stiffness, common in the big toe joint</td></tr><tr><td>Calcium crystals (pseudogout)</td><td>Like gout</td><td>A different crystal in the joint fluid</td></tr><tr><td>Broken bone</td><td>With an injury</td><td>Bruising, a snap or pop, a foot that looks out of shape</td></tr></tbody></table></div>\n<p>The clues come from American Family Physician, the Merck Manual, the Arthritis Foundation and the NHS. If your big toe is stiff and sore without hot flares, read about {{link:hallux-rigidus|big toe arthritis}}. Our {{link:big-toe-joint-pain|big toe joint pain guide}} compares the other causes in that joint.</p>\n\n<h2>Why does gout start in the foot?</h2>\n<p>Gout starts in the foot because uric acid crystals form more easily in cool joints that take a lot of stress. Urate dissolves less well at lower temperatures, and the big toe joint also takes small knocks and is prone to osteoarthritis (Roddy, 2011).</p>\n<p>The crystals need high uric acid first. Most often the kidneys clear too little of it, and genes usually decide that (Merck Manual). The NHS lists these triggers for an attack:</p>\n<ul>\n<li>an illness with a high temperature</li>\n<li>too much alcohol or a very large meal</li>\n<li>dehydration</li>\n<li>an injury to the joint</li>\n<li>certain medicines (the Merck Manual names water pills)</li>\n</ul>\n<p>Food plays a smaller part than most people think. The Merck Manual says a strict low-purine diet lowers uric acid only a little. Our {{link:low-purine-foods-for-gout|purine table}} shows which foods are worth cutting.</p>\n\n<h2>What helps a gout flare in the foot at home?</h2>\n<p>Rest, a raised foot, a wrapped ice pack and plenty of water help while you wait for medicine to work. These steps follow the NHS advice for a gout attack:</p>\n<ol>\n<li><strong>Call your doctor</strong> if this is a first attack. If you already have gout medicine, take it as prescribed as soon as the flare starts.</li>\n<li><strong>Get off the foot.</strong> Rest it and raise it. Do not put pressure on the joint.</li>\n<li><strong>Cool it.</strong> Use an ice pack wrapped in a towel for up to 20 minutes at a time.</li>\n<li><strong>Drink plenty of water,</strong> unless a doctor has told you to limit fluids.</li>\n<li><strong>Keep bedclothes off the joint</strong> at night.</li>\n</ol>\n<p>Do not start, stop or double a gout medicine on your own. Flares are usually treated with anti-inflammatory pills, colchicine or steroids, and your doctor decides which one fits you. Cleveland Clinic says you may not be able to take pills such as ibuprofen if you have kidney disease or stomach ulcers.</p>\n{{shop}}\n\n<h2>When should you see a doctor about gout in the foot?</h2>\n<p>See a doctor for every first attack, and get help the same day if a hot joint comes with fever, chills or feeling sick. The Merck Manual sets the line at a fever above 101&deg;F (38.3&deg;C), shaking chills, weakness, vomiting, a rash or shortness of breath.</p>\n<ul>\n<li><strong>Emergency or same day:</strong> fever or chills with a hot joint, an open wound or pus, spreading redness, or a foot you cannot walk on or that has changed shape (NHS).</li>\n<li><strong>Call right away:</strong> a red, warm or painful foot if you have diabetes (NIDDK).</li>\n<li><strong>Book a visit:</strong> a first attack, treatment that is not helping (NHS), more frequent or stronger attacks (Cleveland Clinic), or hard lumps near a joint.</li>\n</ul>\n<p>At the visit, say how fast the pain peaked, which joint it is, if the skin turned red and if it has happened before. Those are four of the seven items in the score. If your pain came on fast but the joint is not hot or swollen, our {{link:sudden-foot-pain-no-injury|sudden foot pain checker}} is a better place to start.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/gout-in-foot-diagram.webp",
+   "alt": "Bar chart of the share of patients with gout crystals in the joint by gout score. Score 4 or less: 2.8% in the first study and 4.5% in the second. Score 4.5 to 7.5: 27% and 46%. Score 8 or more: 80% and 87%.",
+   "caption": "Figure 1: Share of patients who had gout crystals in the joint, by score group, in the 2010 study and the 2015 check. Sources: Janssens et al. and Kienhorst et al., counts as printed in American Family Physician (2016).",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/gout-in-foot-infographic.webp",
+   "alt": "Infographic: gout in the foot. 73% of people with gout get a big toe flare at some point (pooled from 11 studies). Points in the gout rule: uric acid above 5.88 mg/dL 3.5, base of the big toe 2.5, male 2, earlier attack 2, high blood pressure or heart disease 1.5, redness 1, worst within a day 0.5. Where gout hits: big toe base 56 to 78% of first attacks, midfoot 25 to 50%, ankle 18 to 60%. Home steps from the NHS: rest and raise, wrapped ice up to 20 minutes, drink water, keep bedclothes off. See a doctor for a first attack; get help today for fever, chills, a wound, or diabetes with a red, warm foot.",
+   "caption": "Infographic: gout in the foot, from the score to the red flags. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3334
+  }
+ },
+ "rail": [],
+ "related": [
+  "low-purine-foods-for-gout",
+  "big-toe-joint-pain",
+  "top-of-foot-pain",
+  "hallux-rigidus"
+ ],
+ "faqs": [
+  {
+   "q": "What are the first signs of gout in the foot?",
+   "a": "The first sign is usually sudden, severe pain in one joint, most often at the base of the big toe. The joint turns hot, swollen and red or discolored, often overnight. Pain usually peaks 12 to 24 hours after it starts (Arthritis Foundation)."
+  },
+  {
+   "q": "Can you get gout in the arch of your foot?",
+   "a": "Yes. A 2011 review found that gout affects the midfoot in 25% to 50% of patients. It feels like a hot, swollen, very sore spot over the instep. Dull arch pain without heat or swelling usually has another cause."
+  },
+  {
+   "q": "Can gout affect the foot and ankle at the same time?",
+   "a": "Yes, but the first few flares usually affect only one joint, according to the Merck Manual. Untreated gout can later involve several joints. The ankle is affected in 18% to 60% of patients in published studies."
+  },
+  {
+   "q": "How long does gout in the foot last?",
+   "a": "An attack usually lasts 1 to 2 weeks without treatment, says the NHS. The Merck Manual gives 7 to 10 days for the first few flares and up to 3 weeks for later untreated ones. See a doctor if it is not easing or if you feel feverish."
+  },
+  {
+   "q": "Should you walk on a foot with gout?",
+   "a": "Rest the foot during a flare. The NHS says not to put pressure on the joint, because that can make the pain worse, and to rest and raise the limb. You can return to normal walking as the pain and swelling settle."
+  },
+  {
+   "q": "Can you have gout with normal uric acid?",
+   "a": "Yes. In two pooled trials, 14% of patients had a uric acid level below 6 mg/dL during an attack (American Family Physician). Many people with high uric acid also never get gout. That is why the blood test is only one of seven items in the score."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Archives of Internal Medicine: A diagnostic rule for acute gouty arthritis in primary care without joint fluid analysis (Janssens et al., 2010)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20625017/"
+  },
+  {
+   "title": "Rheumatology (Oxford): The validation of a diagnostic rule for gout without joint fluid analysis (Kienhorst et al., 2015)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25231179/"
+  },
+  {
+   "title": "American Family Physician: Clinical Diagnosis of Gout Without Joint Aspirate",
+   "url": "https://www.aafp.org/pubs/afp/issues/2016/0915/p505.html"
+  },
+  {
+   "title": "American Family Physician: Gout: Rapid Evidence Review",
+   "url": "https://www.aafp.org/pubs/afp/issues/2020/1101/p533.html"
+  },
+  {
+   "title": "NHS: Gout",
+   "url": "https://www.nhs.uk/conditions/gout/"
+  },
+  {
+   "title": "Cleveland Clinic: Gout",
+   "url": "https://my.clevelandclinic.org/health/diseases/4755-gout"
+  },
+  {
+   "title": "Merck Manual Consumer Version: Gout",
+   "url": "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout"
+  },
+  {
+   "title": "Merck Manual Consumer Version: Infectious Arthritis",
+   "url": "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/bone-and-joint-infections/infectious-arthritis"
+  },
+  {
+   "title": "Arthritis Foundation: Gout",
+   "url": "https://www.arthritis.org/diseases/gout"
+  },
+  {
+   "title": "Journal of Foot and Ankle Research: Revisiting the pathogenesis of podagra: why does gout target the foot? (Roddy, 2011)",
+   "url": "https://jfootankleres.biomedcentral.com/articles/10.1186/1757-1146-4-13"
+  },
+  {
+   "title": "BMC Musculoskeletal Disorders: The first metatarsophalangeal joint in gout: a systematic review and meta-analysis (Stewart et al., 2016)",
+   "url": "https://bmcmusculoskeletdisord.biomedcentral.com/articles/10.1186/s12891-016-0919-9"
+  },
+  {
+   "title": "NHS: Pain in the top of the foot",
+   "url": "https://www.nhs.uk/symptoms/foot-pain/pain-in-the-top-of-the-foot/"
+  },
+  {
+   "title": "NHS: Cellulitis",
+   "url": "https://www.nhs.uk/conditions/cellulitis/"
+  },
+  {
+   "title": "NIDDK: Diabetes and Foot Problems",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  }
+ ],
+ "about": "This page summarizes published guidance from the NHS, Cleveland Clinic, the Merck Manual, the Arthritis Foundation, NIDDK and American Family Physician, plus two studies of the gout rule and two reviews of gout in the foot. The score was built by our team from the published rule, with its points and cut-offs unchanged. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Soft gel ice pack with a cloth cover",
+    "why": "The NHS suggests a wrapped ice pack for up to 20 minutes at a time during an attack.",
+    "q": "soft gel ice pack with cover for foot"
+   },
+   {
+    "name": "Blanket lifter for the foot of the bed",
+    "why": "It holds the sheets up, since the NHS advises keeping bedclothes off the joint at night.",
+    "q": "blanket lifter for feet foot of bed"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/gout.webp",
+ "rail_default": "tools"
+}

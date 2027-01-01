@@ -1,0 +1,2583 @@
+{
+ "slug": "low-purine-foods-for-gout",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Low-Purine Foods for Gout: Searchable Purine Table",
+ "card_title": "Low-Purine Foods for Gout: Searchable Purine Table",
+ "meta_description": "Low purine foods for gout in one searchable table: 98 foods with purines in mg per 100 g and per 3 oz, each with its source, plus easy swaps.",
+ "category": "orthotics-and-insoles",
+ "cluster": "gout",
+ "role": "support",
+ "kicker": "Dataset",
+ "centerpiece": "purines",
+ "date_published": "2027-01-09T11:52:12+00:00",
+ "date_modified": "2027-01-09T11:52:12+00:00",
+ "answer": "<p><strong>Low-purine foods for gout include eggs, milk, cheese, yogurt, rice, potatoes, beans, most fruit and most vegetables, all under 50 mg of purines per 100 g.</strong> Liver, sardines, canned tuna, turkey lunch meat and cooked chicken breast are high. Diet helps only a little, so keep taking any gout medicine you were given.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Eggs and milk have less than 1 mg of purines per 100 g.</li><li>Every meat and fish in our table has more than 50 mg per 100 g, and cooked US chicken breast has 368.6 mg.</li><li>Purine-rich vegetables were not linked with gout in a study of 47,150 men.</li><li>Canned beans have about 21 to 25 mg per 100 g, so they can stand in for meat.</li><li>The 2020 ACR guideline suggests limiting purines but expects only small changes in uric acid.</li></ul>",
+ "tools": {
+  "purines": {
+   "type": "datatable",
+   "heading": "Purines in common foods, mg per 100 g",
+   "lead": "Type a food, or tap a level and a food group to narrow the 98 foods. The third column turns each value into a 3 oz (85 g) portion.",
+   "checked": "2027-01-01",
+   "compiled_from": "two published lab studies: a USDA-led study of US foods (Journal of Nutrition, 2025) and Kaneko and colleagues (Biological and Pharmaceutical Bulletin, 2014)",
+   "search": "Search foods",
+   "source_head": "Source",
+   "row_note": "Each row links to the study the number comes from.",
+   "columns": [
+    {
+     "key": "food",
+     "label": "Food",
+     "sort": "text"
+    },
+    {
+     "key": "mg",
+     "label": "Purines (mg per 100 g)",
+     "sort": "num"
+    },
+    {
+     "key": "oz",
+     "label": "Purines (mg per 3 oz)",
+     "sort": "num"
+    },
+    {
+     "key": "band",
+     "label": "Level"
+    },
+    {
+     "key": "group",
+     "label": "Food group",
+     "sort": "text"
+    }
+   ],
+   "rows": [
+    {
+     "id": "rice-white",
+     "cells": {
+      "food": "Rice, white",
+      "mg": {
+       "v": 25.9,
+       "t": "25.9"
+      },
+      "oz": {
+       "v": 22.0,
+       "t": "22"
+      },
+      "band": "Very low",
+      "group": "Grains and nuts"
+     },
+     "tags": [
+      "very-low",
+      "grain"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "rice-brown",
+     "cells": {
+      "food": "Rice, brown",
+      "mg": {
+       "v": 37.4,
+       "t": "37.4"
+      },
+      "oz": {
+       "v": 31.8,
+       "t": "32"
+      },
+      "band": "Very low",
+      "group": "Grains and nuts"
+     },
+     "tags": [
+      "very-low",
+      "grain"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "barley",
+     "cells": {
+      "food": "Barley",
+      "mg": {
+       "v": 44.3,
+       "t": "44.3"
+      },
+      "oz": {
+       "v": 37.7,
+       "t": "38"
+      },
+      "band": "Very low",
+      "group": "Grains and nuts"
+     },
+     "tags": [
+      "very-low",
+      "grain"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "bread-flour-wheat",
+     "cells": {
+      "food": "Bread flour (wheat)",
+      "mg": {
+       "v": 25.8,
+       "t": "25.8"
+      },
+      "oz": {
+       "v": 21.9,
+       "t": "22"
+      },
+      "band": "Very low",
+      "group": "Grains and nuts"
+     },
+     "tags": [
+      "very-low",
+      "grain"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "almonds",
+     "cells": {
+      "food": "Almonds",
+      "mg": {
+       "v": 31.4,
+       "t": "31.4"
+      },
+      "oz": {
+       "v": 26.7,
+       "t": "27"
+      },
+      "band": "Very low",
+      "group": "Grains and nuts"
+     },
+     "tags": [
+      "very-low",
+      "grain"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "peanuts",
+     "cells": {
+      "food": "Peanuts",
+      "mg": {
+       "v": 49.1,
+       "t": "49.1"
+      },
+      "oz": {
+       "v": 41.7,
+       "t": "42"
+      },
+      "band": "Very low",
+      "group": "Grains and nuts"
+     },
+     "tags": [
+      "very-low",
+      "grain"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "edamame-green-soybeans",
+     "cells": {
+      "food": "Edamame (green soybeans)",
+      "mg": {
+       "v": 47.9,
+       "t": "47.9"
+      },
+      "oz": {
+       "v": 40.7,
+       "t": "41"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "soy-milk",
+     "cells": {
+      "food": "Soy milk",
+      "mg": {
+       "v": 22.0,
+       "t": "22"
+      },
+      "oz": {
+       "v": 18.7,
+       "t": "19"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "tofu-silken",
+     "cells": {
+      "food": "Tofu, silken",
+      "mg": {
+       "v": 20.0,
+       "t": "20"
+      },
+      "oz": {
+       "v": 17.0,
+       "t": "17"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "tofu-firm",
+     "cells": {
+      "food": "Tofu, firm",
+      "mg": {
+       "v": 31.1,
+       "t": "31.1"
+      },
+      "oz": {
+       "v": 26.4,
+       "t": "26"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "button-mushrooms",
+     "cells": {
+      "food": "Button mushrooms",
+      "mg": {
+       "v": 49.5,
+       "t": "49.5"
+      },
+      "oz": {
+       "v": 42.1,
+       "t": "42"
+      },
+      "band": "Very low",
+      "group": "Fruit and mushrooms"
+     },
+     "tags": [
+      "very-low",
+      "mush"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "shiitake-mushrooms-raw",
+     "cells": {
+      "food": "Shiitake mushrooms, raw",
+      "mg": {
+       "v": 20.8,
+       "t": "20.8"
+      },
+      "oz": {
+       "v": 17.7,
+       "t": "18"
+      },
+      "band": "Very low",
+      "group": "Fruit and mushrooms"
+     },
+     "tags": [
+      "very-low",
+      "mush"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "shiitake-mushrooms-dried",
+     "cells": {
+      "food": "Shiitake mushrooms, dried",
+      "mg": {
+       "v": 379.5,
+       "t": "379.5"
+      },
+      "oz": {
+       "v": 322.6,
+       "t": "323"
+      },
+      "band": "Very high",
+      "group": "Fruit and mushrooms"
+     },
+     "tags": [
+      "high",
+      "mush"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "banana",
+     "cells": {
+      "food": "Banana",
+      "mg": {
+       "v": 3.0,
+       "t": "3"
+      },
+      "oz": {
+       "v": 2.5,
+       "t": "3"
+      },
+      "band": "Very low",
+      "group": "Fruit and mushrooms"
+     },
+     "tags": [
+      "very-low",
+      "mush"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "strawberries",
+     "cells": {
+      "food": "Strawberries",
+      "mg": {
+       "v": 2.1,
+       "t": "2.1"
+      },
+      "oz": {
+       "v": 1.8,
+       "t": "2"
+      },
+      "band": "Very low",
+      "group": "Fruit and mushrooms"
+     },
+     "tags": [
+      "very-low",
+      "mush"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "avocado",
+     "cells": {
+      "food": "Avocado",
+      "mg": {
+       "v": 18.4,
+       "t": "18.4"
+      },
+      "oz": {
+       "v": 15.6,
+       "t": "16"
+      },
+      "band": "Very low",
+      "group": "Fruit and mushrooms"
+     },
+     "tags": [
+      "very-low",
+      "mush"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "asparagus-tips",
+     "cells": {
+      "food": "Asparagus, tips",
+      "mg": {
+       "v": 55.3,
+       "t": "55.3"
+      },
+      "oz": {
+       "v": 47.0,
+       "t": "47"
+      },
+      "band": "Low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "asparagus-lower-stalk",
+     "cells": {
+      "food": "Asparagus, lower stalk",
+      "mg": {
+       "v": 10.2,
+       "t": "10.2"
+      },
+      "oz": {
+       "v": 8.7,
+       "t": "9"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "bean-sprouts",
+     "cells": {
+      "food": "Bean sprouts",
+      "mg": {
+       "v": 35.0,
+       "t": "35"
+      },
+      "oz": {
+       "v": 29.8,
+       "t": "30"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "broccoli",
+     "cells": {
+      "food": "Broccoli",
+      "mg": {
+       "v": 70.0,
+       "t": "70"
+      },
+      "oz": {
+       "v": 59.5,
+       "t": "60"
+      },
+      "band": "Low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "broccoli-sprouts",
+     "cells": {
+      "food": "Broccoli sprouts",
+      "mg": {
+       "v": 129.6,
+       "t": "129.6"
+      },
+      "oz": {
+       "v": 110.2,
+       "t": "110"
+      },
+      "band": "Moderate",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "moderate",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "cabbage",
+     "cells": {
+      "food": "Cabbage",
+      "mg": {
+       "v": 3.2,
+       "t": "3.2"
+      },
+      "oz": {
+       "v": 2.7,
+       "t": "3"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "carrots",
+     "cells": {
+      "food": "Carrots",
+      "mg": {
+       "v": 2.2,
+       "t": "2.2"
+      },
+      "oz": {
+       "v": 1.9,
+       "t": "2"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "cherry-tomatoes",
+     "cells": {
+      "food": "Cherry tomatoes",
+      "mg": {
+       "v": 3.1,
+       "t": "3.1"
+      },
+      "oz": {
+       "v": 2.6,
+       "t": "3"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "corn",
+     "cells": {
+      "food": "Corn",
+      "mg": {
+       "v": 11.7,
+       "t": "11.7"
+      },
+      "oz": {
+       "v": 9.9,
+       "t": "10"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "cucumber",
+     "cells": {
+      "food": "Cucumber",
+      "mg": {
+       "v": 9.4,
+       "t": "9.4"
+      },
+      "oz": {
+       "v": 8.0,
+       "t": "8"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "eggplant",
+     "cells": {
+      "food": "Eggplant",
+      "mg": {
+       "v": 50.7,
+       "t": "50.7"
+      },
+      "oz": {
+       "v": 43.1,
+       "t": "43"
+      },
+      "band": "Low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "garlic",
+     "cells": {
+      "food": "Garlic",
+      "mg": {
+       "v": 17.0,
+       "t": "17"
+      },
+      "oz": {
+       "v": 14.4,
+       "t": "14"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "green-bell-pepper",
+     "cells": {
+      "food": "Green bell pepper",
+      "mg": {
+       "v": 69.2,
+       "t": "69.2"
+      },
+      "oz": {
+       "v": 58.8,
+       "t": "59"
+      },
+      "band": "Low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "okra",
+     "cells": {
+      "food": "Okra",
+      "mg": {
+       "v": 39.5,
+       "t": "39.5"
+      },
+      "oz": {
+       "v": 33.6,
+       "t": "34"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "onion",
+     "cells": {
+      "food": "Onion",
+      "mg": {
+       "v": 2.3,
+       "t": "2.3"
+      },
+      "oz": {
+       "v": 2.0,
+       "t": "2"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "parsley",
+     "cells": {
+      "food": "Parsley",
+      "mg": {
+       "v": 288.9,
+       "t": "288.9"
+      },
+      "oz": {
+       "v": 245.6,
+       "t": "246"
+      },
+      "band": "High",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "high",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "potato",
+     "cells": {
+      "food": "Potato",
+      "mg": {
+       "v": 6.5,
+       "t": "6.5"
+      },
+      "oz": {
+       "v": 5.5,
+       "t": "6"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "pumpkin-japanese",
+     "cells": {
+      "food": "Pumpkin (Japanese)",
+      "mg": {
+       "v": 56.6,
+       "t": "56.6"
+      },
+      "oz": {
+       "v": 48.1,
+       "t": "48"
+      },
+      "band": "Low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "spinach",
+     "cells": {
+      "food": "Spinach",
+      "mg": {
+       "v": 51.4,
+       "t": "51.4"
+      },
+      "oz": {
+       "v": 43.7,
+       "t": "44"
+      },
+      "band": "Low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "spinach-baby-leaves",
+     "cells": {
+      "food": "Spinach, baby leaves",
+      "mg": {
+       "v": 171.8,
+       "t": "171.8"
+      },
+      "oz": {
+       "v": 146.0,
+       "t": "146"
+      },
+      "band": "Moderate",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "moderate",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "sweet-potato",
+     "cells": {
+      "food": "Sweet potato",
+      "mg": {
+       "v": 17.0,
+       "t": "17"
+      },
+      "oz": {
+       "v": 14.4,
+       "t": "14"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "zucchini",
+     "cells": {
+      "food": "Zucchini",
+      "mg": {
+       "v": 13.1,
+       "t": "13.1"
+      },
+      "oz": {
+       "v": 11.1,
+       "t": "11"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "nori-seaweed-dried",
+     "cells": {
+      "food": "Nori seaweed, dried",
+      "mg": {
+       "v": 591.7,
+       "t": "591.7"
+      },
+      "oz": {
+       "v": 502.9,
+       "t": "503"
+      },
+      "band": "Very high",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "high",
+      "veg"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "beef-liver",
+     "cells": {
+      "food": "Beef liver",
+      "mg": {
+       "v": 219.8,
+       "t": "219.8"
+      },
+      "oz": {
+       "v": 186.8,
+       "t": "187"
+      },
+      "band": "High",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "high",
+      "meat"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "beef-kidney",
+     "cells": {
+      "food": "Beef kidney",
+      "mg": {
+       "v": 174.2,
+       "t": "174.2"
+      },
+      "oz": {
+       "v": 148.1,
+       "t": "148"
+      },
+      "band": "Moderate",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "moderate",
+      "meat"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "mutton-sheep-meat",
+     "cells": {
+      "food": "Mutton (sheep meat)",
+      "mg": {
+       "v": 96.2,
+       "t": "96.2"
+      },
+      "oz": {
+       "v": 81.8,
+       "t": "82"
+      },
+      "band": "Low",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "low",
+      "meat"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "chicken-breast-japan",
+     "cells": {
+      "food": "Chicken breast (Japan)",
+      "mg": {
+       "v": 141.2,
+       "t": "141.2"
+      },
+      "oz": {
+       "v": 120.0,
+       "t": "120"
+      },
+      "band": "Moderate",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "moderate",
+      "meat"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "chicken-leg",
+     "cells": {
+      "food": "Chicken leg",
+      "mg": {
+       "v": 122.9,
+       "t": "122.9"
+      },
+      "oz": {
+       "v": 104.5,
+       "t": "104"
+      },
+      "band": "Moderate",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "moderate",
+      "meat"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "chicken-wing",
+     "cells": {
+      "food": "Chicken wing",
+      "mg": {
+       "v": 137.5,
+       "t": "137.5"
+      },
+      "oz": {
+       "v": 116.9,
+       "t": "117"
+      },
+      "band": "Moderate",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "moderate",
+      "meat"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "chicken-liver",
+     "cells": {
+      "food": "Chicken liver",
+      "mg": {
+       "v": 312.2,
+       "t": "312.2"
+      },
+      "oz": {
+       "v": 265.4,
+       "t": "265"
+      },
+      "band": "Very high",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "high",
+      "meat"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "anchovies-dried",
+     "cells": {
+      "food": "Anchovies, dried",
+      "mg": {
+       "v": 1108.6,
+       "t": "1,109"
+      },
+      "oz": {
+       "v": 942.3,
+       "t": "942"
+      },
+      "band": "Very high",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "high",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "herring",
+     "cells": {
+      "food": "Herring",
+      "mg": {
+       "v": 139.6,
+       "t": "139.6"
+      },
+      "oz": {
+       "v": 118.7,
+       "t": "119"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "mackerel",
+     "cells": {
+      "food": "Mackerel (chub)",
+      "mg": {
+       "v": 122.1,
+       "t": "122.1"
+      },
+      "oz": {
+       "v": 103.8,
+       "t": "104"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "rainbow-trout",
+     "cells": {
+      "food": "Rainbow trout",
+      "mg": {
+       "v": 180.9,
+       "t": "180.9"
+      },
+      "oz": {
+       "v": 153.8,
+       "t": "154"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "salmon-japan",
+     "cells": {
+      "food": "Salmon (Japan)",
+      "mg": {
+       "v": 119.3,
+       "t": "119.3"
+      },
+      "oz": {
+       "v": 101.4,
+       "t": "101"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "salmon-canned",
+     "cells": {
+      "food": "Salmon, canned",
+      "mg": {
+       "v": 132.9,
+       "t": "132.9"
+      },
+      "oz": {
+       "v": 113.0,
+       "t": "113"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "sardines",
+     "cells": {
+      "food": "Sardines",
+      "mg": {
+       "v": 210.4,
+       "t": "210.4"
+      },
+      "oz": {
+       "v": 178.8,
+       "t": "179"
+      },
+      "band": "High",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "high",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "tuna-fresh",
+     "cells": {
+      "food": "Tuna, fresh",
+      "mg": {
+       "v": 157.4,
+       "t": "157.4"
+      },
+      "oz": {
+       "v": 133.8,
+       "t": "134"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "clams",
+     "cells": {
+      "food": "Clams",
+      "mg": {
+       "v": 145.5,
+       "t": "145.5"
+      },
+      "oz": {
+       "v": 123.7,
+       "t": "124"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "crab-king",
+     "cells": {
+      "food": "Crab, king",
+      "mg": {
+       "v": 99.6,
+       "t": "99.6"
+      },
+      "oz": {
+       "v": 84.7,
+       "t": "85"
+      },
+      "band": "Low",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "low",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "lobster-spiny",
+     "cells": {
+      "food": "Lobster, spiny",
+      "mg": {
+       "v": 102.1,
+       "t": "102.1"
+      },
+      "oz": {
+       "v": 86.8,
+       "t": "87"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "oysters",
+     "cells": {
+      "food": "Oysters",
+      "mg": {
+       "v": 184.5,
+       "t": "184.5"
+      },
+      "oz": {
+       "v": 156.8,
+       "t": "157"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "scallops",
+     "cells": {
+      "food": "Scallops",
+      "mg": {
+       "v": 76.5,
+       "t": "76.5"
+      },
+      "oz": {
+       "v": 65.0,
+       "t": "65"
+      },
+      "band": "Low",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "low",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "squid",
+     "cells": {
+      "food": "Squid",
+      "mg": {
+       "v": 186.8,
+       "t": "186.8"
+      },
+      "oz": {
+       "v": 158.8,
+       "t": "159"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "honey",
+     "cells": {
+      "food": "Honey",
+      "mg": {
+       "v": 0.9,
+       "t": "0.9"
+      },
+      "oz": {
+       "v": 0.8,
+       "t": "under 1"
+      },
+      "band": "Very low",
+      "group": "Pantry"
+     },
+     "tags": [
+      "very-low",
+      "pantry"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "soy-sauce-dark",
+     "cells": {
+      "food": "Soy sauce, dark",
+      "mg": {
+       "v": 45.2,
+       "t": "45.2"
+      },
+      "oz": {
+       "v": 38.4,
+       "t": "38"
+      },
+      "band": "Very low",
+      "group": "Pantry"
+     },
+     "tags": [
+      "very-low",
+      "pantry"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "oyster-sauce",
+     "cells": {
+      "food": "Oyster sauce",
+      "mg": {
+       "v": 134.4,
+       "t": "134.4"
+      },
+      "oz": {
+       "v": 114.2,
+       "t": "114"
+      },
+      "band": "Moderate",
+      "group": "Pantry"
+     },
+     "tags": [
+      "moderate",
+      "pantry"
+     ],
+     "source": {
+      "label": "Kaneko, 2014",
+      "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+     }
+    },
+    {
+     "id": "ground-beef-93-lean-raw",
+     "cells": {
+      "food": "Ground beef, 93% lean, raw",
+      "mg": {
+       "v": 188.9,
+       "t": "188.9"
+      },
+      "oz": {
+       "v": 160.6,
+       "t": "161"
+      },
+      "band": "Moderate",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "moderate",
+      "meat"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "ground-beef-93-lean-cooked",
+     "cells": {
+      "food": "Ground beef, 93% lean, cooked",
+      "mg": {
+       "v": 251.9,
+       "t": "251.9"
+      },
+      "oz": {
+       "v": 214.1,
+       "t": "214"
+      },
+      "band": "High",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "high",
+      "meat"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "ribeye-steak-raw",
+     "cells": {
+      "food": "Ribeye steak, raw",
+      "mg": {
+       "v": 174.1,
+       "t": "174.1"
+      },
+      "oz": {
+       "v": 148.0,
+       "t": "148"
+      },
+      "band": "Moderate",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "moderate",
+      "meat"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "flank-steak-raw",
+     "cells": {
+      "food": "Flank steak, raw",
+      "mg": {
+       "v": 98.6,
+       "t": "98.6"
+      },
+      "oz": {
+       "v": 83.8,
+       "t": "84"
+      },
+      "band": "Low",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "low",
+      "meat"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "beef-hot-dog-heated",
+     "cells": {
+      "food": "Beef hot dog, heated",
+      "mg": {
+       "v": 115.2,
+       "t": "115.2"
+      },
+      "oz": {
+       "v": 97.9,
+       "t": "98"
+      },
+      "band": "Moderate",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "moderate",
+      "meat"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "chicken-breast-raw-us",
+     "cells": {
+      "food": "Chicken breast, raw (US)",
+      "mg": {
+       "v": 288.5,
+       "t": "288.5"
+      },
+      "oz": {
+       "v": 245.2,
+       "t": "245"
+      },
+      "band": "High",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "high",
+      "meat"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "chicken-breast-cooked-us",
+     "cells": {
+      "food": "Chicken breast, cooked (US)",
+      "mg": {
+       "v": 368.6,
+       "t": "368.6"
+      },
+      "oz": {
+       "v": 313.3,
+       "t": "313"
+      },
+      "band": "Very high",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "high",
+      "meat"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "ground-turkey-raw",
+     "cells": {
+      "food": "Ground turkey, raw",
+      "mg": {
+       "v": 95.7,
+       "t": "95.7"
+      },
+      "oz": {
+       "v": 81.3,
+       "t": "81"
+      },
+      "band": "Low",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "low",
+      "meat"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "turkey-lunch-meat",
+     "cells": {
+      "food": "Turkey lunch meat",
+      "mg": {
+       "v": 235.2,
+       "t": "235.2"
+      },
+      "oz": {
+       "v": 199.9,
+       "t": "200"
+      },
+      "band": "High",
+      "group": "Meat and poultry"
+     },
+     "tags": [
+      "high",
+      "meat"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "american-cheese",
+     "cells": {
+      "food": "American cheese",
+      "mg": {
+       "v": 7.0,
+       "t": "7"
+      },
+      "oz": {
+       "v": 6.0,
+       "t": "6"
+      },
+      "band": "Very low",
+      "group": "Dairy and eggs"
+     },
+     "tags": [
+      "very-low",
+      "dairy"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "monterey-jack-cheese",
+     "cells": {
+      "food": "Monterey Jack cheese",
+      "mg": {
+       "v": 9.2,
+       "t": "9.2"
+      },
+      "oz": {
+       "v": 7.8,
+       "t": "8"
+      },
+      "band": "Very low",
+      "group": "Dairy and eggs"
+     },
+     "tags": [
+      "very-low",
+      "dairy"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "provolone-cheese",
+     "cells": {
+      "food": "Provolone cheese",
+      "mg": {
+       "v": 12.6,
+       "t": "12.6"
+      },
+      "oz": {
+       "v": 10.7,
+       "t": "11"
+      },
+      "band": "Very low",
+      "group": "Dairy and eggs"
+     },
+     "tags": [
+      "very-low",
+      "dairy"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "milk-2-fat",
+     "cells": {
+      "food": "Milk, 2% fat",
+      "mg": {
+       "v": 0.6,
+       "t": "0.6"
+      },
+      "oz": {
+       "v": 0.5,
+       "t": "under 1"
+      },
+      "band": "Very low",
+      "group": "Dairy and eggs"
+     },
+     "tags": [
+      "very-low",
+      "dairy"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "yogurt-plain-nonfat",
+     "cells": {
+      "food": "Yogurt, plain, nonfat",
+      "mg": {
+       "v": 8.2,
+       "t": "8.2"
+      },
+      "oz": {
+       "v": 7.0,
+       "t": "7"
+      },
+      "band": "Very low",
+      "group": "Dairy and eggs"
+     },
+     "tags": [
+      "very-low",
+      "dairy"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "egg-white-boiled",
+     "cells": {
+      "food": "Egg white, boiled",
+      "mg": {
+       "v": 0.7,
+       "t": "0.7"
+      },
+      "oz": {
+       "v": 0.6,
+       "t": "under 1"
+      },
+      "band": "Very low",
+      "group": "Dairy and eggs"
+     },
+     "tags": [
+      "very-low",
+      "dairy"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "egg-yolk-boiled",
+     "cells": {
+      "food": "Egg yolk, boiled",
+      "mg": {
+       "v": 0.5,
+       "t": "0.5"
+      },
+      "oz": {
+       "v": 0.4,
+       "t": "under 1"
+      },
+      "band": "Very low",
+      "group": "Dairy and eggs"
+     },
+     "tags": [
+      "very-low",
+      "dairy"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "catfish-farmed-raw",
+     "cells": {
+      "food": "Catfish, farmed, raw",
+      "mg": {
+       "v": 205.2,
+       "t": "205.2"
+      },
+      "oz": {
+       "v": 174.4,
+       "t": "174"
+      },
+      "band": "High",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "high",
+      "fish"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "cod-raw",
+     "cells": {
+      "food": "Cod, raw",
+      "mg": {
+       "v": 110.0,
+       "t": "110"
+      },
+      "oz": {
+       "v": 93.5,
+       "t": "94"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "blue-crab-lump",
+     "cells": {
+      "food": "Blue crab, lump",
+      "mg": {
+       "v": 147.6,
+       "t": "147.6"
+      },
+      "oz": {
+       "v": 125.5,
+       "t": "125"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "salmon-farmed-raw-us",
+     "cells": {
+      "food": "Salmon, farmed, raw (US)",
+      "mg": {
+       "v": 249.9,
+       "t": "249.9"
+      },
+      "oz": {
+       "v": 212.4,
+       "t": "212"
+      },
+      "band": "High",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "high",
+      "fish"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "shrimp-raw",
+     "cells": {
+      "food": "Shrimp, raw",
+      "mg": {
+       "v": 182.4,
+       "t": "182.4"
+      },
+      "oz": {
+       "v": 155.0,
+       "t": "155"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "tilapia-raw",
+     "cells": {
+      "food": "Tilapia, raw",
+      "mg": {
+       "v": 185.8,
+       "t": "185.8"
+      },
+      "oz": {
+       "v": 157.9,
+       "t": "158"
+      },
+      "band": "Moderate",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "moderate",
+      "fish"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "tuna-canned-drained",
+     "cells": {
+      "food": "Tuna, canned, drained",
+      "mg": {
+       "v": 211.7,
+       "t": "211.7"
+      },
+      "oz": {
+       "v": 179.9,
+       "t": "180"
+      },
+      "band": "High",
+      "group": "Fish and shellfish"
+     },
+     "tags": [
+      "high",
+      "fish"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "black-beans-canned",
+     "cells": {
+      "food": "Black beans, canned",
+      "mg": {
+       "v": 24.0,
+       "t": "24"
+      },
+      "oz": {
+       "v": 20.4,
+       "t": "20"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "kidney-beans-canned",
+     "cells": {
+      "food": "Kidney beans, canned",
+      "mg": {
+       "v": 23.4,
+       "t": "23.4"
+      },
+      "oz": {
+       "v": 19.9,
+       "t": "20"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "navy-beans-canned",
+     "cells": {
+      "food": "Navy beans, canned",
+      "mg": {
+       "v": 21.2,
+       "t": "21.2"
+      },
+      "oz": {
+       "v": 18.0,
+       "t": "18"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "pinto-beans-canned",
+     "cells": {
+      "food": "Pinto beans, canned",
+      "mg": {
+       "v": 25.1,
+       "t": "25.1"
+      },
+      "oz": {
+       "v": 21.3,
+       "t": "21"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "chickpeas-canned",
+     "cells": {
+      "food": "Chickpeas, canned",
+      "mg": {
+       "v": 21.6,
+       "t": "21.6"
+      },
+      "oz": {
+       "v": 18.4,
+       "t": "18"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "black-eyed-peas-canned",
+     "cells": {
+      "food": "Black-eyed peas, canned",
+      "mg": {
+       "v": 34.8,
+       "t": "34.8"
+      },
+      "oz": {
+       "v": 29.6,
+       "t": "30"
+      },
+      "band": "Very low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "very-low",
+      "beans"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "green-peas-canned",
+     "cells": {
+      "food": "Green peas, canned",
+      "mg": {
+       "v": 72.4,
+       "t": "72.4"
+      },
+      "oz": {
+       "v": 61.5,
+       "t": "62"
+      },
+      "band": "Low",
+      "group": "Beans and soy"
+     },
+     "tags": [
+      "low",
+      "beans"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "bok-choy-raw",
+     "cells": {
+      "food": "Bok choy, raw",
+      "mg": {
+       "v": 10.1,
+       "t": "10.1"
+      },
+      "oz": {
+       "v": 8.6,
+       "t": "9"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "brussels-sprouts-raw",
+     "cells": {
+      "food": "Brussels sprouts, raw",
+      "mg": {
+       "v": 38.8,
+       "t": "38.8"
+      },
+      "oz": {
+       "v": 33.0,
+       "t": "33"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "cauliflower-raw",
+     "cells": {
+      "food": "Cauliflower, raw",
+      "mg": {
+       "v": 33.0,
+       "t": "33"
+      },
+      "oz": {
+       "v": 28.1,
+       "t": "28"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "collard-greens-raw",
+     "cells": {
+      "food": "Collard greens, raw",
+      "mg": {
+       "v": 26.1,
+       "t": "26.1"
+      },
+      "oz": {
+       "v": 22.2,
+       "t": "22"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    },
+    {
+     "id": "butternut-squash-raw",
+     "cells": {
+      "food": "Butternut squash, raw",
+      "mg": {
+       "v": 9.5,
+       "t": "9.5"
+      },
+      "oz": {
+       "v": 8.1,
+       "t": "8"
+      },
+      "band": "Very low",
+      "group": "Vegetables"
+     },
+     "tags": [
+      "very-low",
+      "veg"
+     ],
+     "source": {
+      "label": "USDA study, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+     }
+    }
+   ],
+   "sort": "mg",
+   "filters": {
+    "label": "Show me",
+    "mode": "all",
+    "chips": [
+     {
+      "tag": "very-low",
+      "label": "Very low (under 50)"
+     },
+     {
+      "tag": "low",
+      "label": "Low (50 to 100)"
+     },
+     {
+      "tag": "moderate",
+      "label": "Moderate (100 to 200)"
+     },
+     {
+      "tag": "high",
+      "label": "High (200 or more)"
+     },
+     {
+      "tag": "veg",
+      "label": "Vegetables"
+     },
+     {
+      "tag": "mush",
+      "label": "Fruit and mushrooms"
+     },
+     {
+      "tag": "grain",
+      "label": "Grains and nuts"
+     },
+     {
+      "tag": "beans",
+      "label": "Beans and soy"
+     },
+     {
+      "tag": "meat",
+      "label": "Meat and poultry"
+     },
+     {
+      "tag": "fish",
+      "label": "Fish and shellfish"
+     },
+     {
+      "tag": "dairy",
+      "label": "Dairy and eggs"
+     },
+     {
+      "tag": "pantry",
+      "label": "Pantry"
+     },
+     {
+      "tag": "meds",
+      "label": "I take gout medicine",
+      "stop": "<p>Keep taking it. Cleveland Clinic says diet does not work as well as medicine for gout and is not meant to replace it. Use this table alongside your treatment, and ask your doctor before you change any dose.</p>"
+     },
+     {
+      "tag": "kidney",
+      "label": "I have kidney disease or diabetes",
+      "stop": "<p>Ask your doctor or a dietitian before you change what you eat. With kidney disease, your protein and potassium may need their own limits (NIDDK), and some low-purine foods may not fit them.</p>"
+     }
+    ]
+   },
+   "note": "<p>Levels use the cut-offs of Kaneko and colleagues: under 50, 50 to 100, 100 to 200, 200 to 300 and over 300 mg per 100 g. We applied the same cut-offs to the US foods. The 3 oz column is our arithmetic (value x 0.85). Dried foods look high because the water is gone, and you eat only a little of them. Purines vary between brands, cuts and cooking methods, so treat each number as a guide.</p>"
+  }
+ },
+ "body": "<h2>Which foods are low in purines?</h2>\n<p>The foods lowest in purines are eggs, milk, cheese, yogurt, most fruit, potatoes, rice, bread flour and most vegetables. All the ones in our table have under 50 mg per 100 g, and eggs and milk have almost none.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Food group</th><th scope=\"col\">Low picks (mg per 100 g)</th><th scope=\"col\">Watch out for</th></tr></thead><tbody><tr><td>Dairy and eggs</td><td>Milk (0.6), egg yolk (0.5), plain yogurt (8.2), provolone (12.6)</td><td>Nothing high in our table</td></tr><tr><td>Fruit</td><td>Strawberries (2.1), banana (3), avocado (18.4)</td><td>Fruit juice and sweet drinks, for the sugar</td></tr><tr><td>Vegetables</td><td>Carrots (2.2), onion (2.3), cabbage (3.2), potato (6.5)</td><td>Nothing you need to avoid, see below</td></tr><tr><td>Grains and nuts</td><td>Bread flour (25.8), white rice (25.9), almonds (31.4)</td><td>Sugary cereals, for the sugar</td></tr><tr><td>Beans and soy</td><td>Silken tofu (20), canned chickpeas (21.6), canned black beans (24)</td><td>Canned green peas are higher (72.4), still in the low band</td></tr></tbody></table></div>\n<p>Of the 98 foods in our table, 48 are very low, 12 low, 24 moderate and 14 high or very high. Every meat and fish has more than 50 mg per 100 g.</p>\n\n<h2>What counts as a low or high purine food?</h2>\n<p>A food is very low in purines under 50 mg per 100 g and high from 200 mg per 100 g, using the five levels Kaneko and colleagues set in 2014. Purines are natural substances in almost all foods. Your body breaks them down into uric acid.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Level</th><th scope=\"col\">Purines per 100 g</th><th scope=\"col\">Examples from our table</th></tr></thead><tbody><tr><td>Very low</td><td>Under 50 mg</td><td>Eggs, milk, cheese, rice, potatoes, beans, most vegetables</td></tr><tr><td>Low</td><td>50 to 100 mg</td><td>Spinach, broccoli, green peas, scallops, ground turkey (raw)</td></tr><tr><td>Moderate</td><td>100 to 200 mg</td><td>Cod, shrimp, clams, chicken leg, ribeye steak (raw)</td></tr><tr><td>High</td><td>200 to 300 mg</td><td>Sardines, beef liver, canned tuna, turkey lunch meat</td></tr><tr><td>Very high</td><td>Over 300 mg</td><td>Chicken liver, cooked chicken breast (US), dried anchovies</td></tr></tbody></table></div>\n<p>In Japan, the advice is to stay under 400 mg of purines a day to prevent gout and high uric acid (Kaneko, 2014). The American College of Rheumatology (ACR) recommends limiting purines but gives no daily number in that recommendation.</p>\n\n<h2>Which vegetables are high in purines, and do they matter for gout?</h2>\n<p>Parsley (288.9), baby spinach (171.8) and broccoli sprouts (129.6) have the most purines per 100 g among the fresh vegetables in our table, but vegetables do not seem to raise gout risk. Canned green peas (72.4), broccoli (70) and green pepper (69.2) come next.</p>\n<p>A 12-year study of 47,150 men found no link between purine-rich vegetables and new gout (Choi, 2004). Cleveland Clinic gives the same advice: eat vegetables, because even the higher ones have not been shown to affect gout.</p>\n<p>Amounts matter too. A dish uses 2 g of parsley at most (Kaneko, 2014). That is about 6 mg of purines.</p>\n\n<h2>Which meat and fish are highest in purines?</h2>\n<p>Liver, sardines, canned tuna, farmed US salmon, turkey lunch meat, and cooked ground beef and chicken breast all reach the high levels in our table. Dried anchovies top the list at 1,109 mg per 100 g.</p>\n<ul>\n<li><strong>Cooking concentrates purines.</strong> US ground beef (93% lean) went from 188.9 mg raw to 251.9 mg cooked, because the meat lost water and fat.</li>\n<li><strong>White meat is not low.</strong> Cooked US chicken breast had 368.6 mg per 100 g, more than cooked ground beef.</li>\n<li><strong>Lower choices exist.</strong> Scallops (76.5), raw ground turkey (95.7), king crab (99.6) and cod (110) sit near the bottom of this group. Keep portions small all the same: Cleveland Clinic still lists scallops and codfish among the seafood that can trigger gout.</li>\n</ul>\n<p>In the study of 47,150 men, the biggest meat eaters had 1.41 times the gout risk of the smallest. For seafood it was 1.51 times. For dairy it was 0.56 times, so dairy went with less gout (Choi, 2004).</p>\n\n<h2>Does a low-purine diet help gout?</h2>\n<p>A low-purine diet can help a little, but it does not replace gout medicine. The ACR's 2020 guideline says diet changes likely yield only small changes in uric acid, though foods can trigger flares.</p>\n<p>What the ACR guideline recommends, and how sure it is:</p>\n<ul>\n<li><strong>Limit purines:</strong> a conditional recommendation, low certainty.</li>\n<li><strong>Limit high-fructose corn syrup:</strong> conditional, very low certainty.</li>\n<li><strong>Limit alcohol:</strong> conditional, low certainty.</li>\n<li><strong>Lose weight if you have overweight or obesity:</strong> conditional, very low certainty.</li>\n<li><strong>Cherries and dairy protein:</strong> evidence too weak for a recommendation.</li>\n<li><strong>Vitamin C pills:</strong> a conditional recommendation against adding them.</li>\n</ul>\n<p>Big purine loads do matter for flares. In a study of 633 people with gout, the fifth who ate the most purines over 2 days had 4.76 times the odds of an attack, compared with the lowest fifth. For purines from animal foods it was 2.41 times, and from plant foods 1.39 times (Zhang, 2012).</p>\n\n<h2>How do you use the purine table for a day of meals?</h2>\n<p>Use the table to swap the one or two highest foods in your day, not to count every bite. These steps keep it simple:</p>\n<ol>\n<li><strong>Write down the meat and fish you ate yesterday.</strong> In our table, all of them have more purines than milk, eggs, beans or rice.</li>\n<li><strong>Look up each one</strong> and read the 3 oz column. Weigh the portion if you eat more.</li>\n<li><strong>Swap the highest one</strong> for a very low food with protein, such as eggs, beans, tofu or yogurt.</li>\n<li><strong>Cut sweet drinks.</strong> They hold few purines, but fructose raises uric acid (ACR).</li>\n<li><strong>Drink plenty of fluids.</strong> The NHS lists dehydration as a trigger for attacks.</li>\n</ol>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Instead of 3 oz of</th><th scope=\"col\">Try 3 oz of</th><th scope=\"col\">Purines saved (mg)</th></tr></thead><tbody><tr><td>Cooked chicken breast (313 mg)</td><td>Canned chickpeas (18 mg)</td><td>295</td></tr><tr><td>Cooked ground beef, 93% lean (214 mg)</td><td>Canned black beans (20 mg)</td><td>194</td></tr><tr><td>Turkey lunch meat (200 mg)</td><td>Provolone cheese (11 mg)</td><td>189</td></tr><tr><td>Canned tuna (180 mg)</td><td>Firm tofu (26 mg)</td><td>154</td></tr></tbody></table></div>\n<p>These sums are our own arithmetic from the table. A swap changes more than purines, so keep an eye on salt and saturated fat in cheese.</p>\n{{shop}}\n\n<h2>Why do purine tables show different numbers?</h2>\n<p>Purine tables show different numbers because the animals, plant varieties, places and processing differ, say the authors of the US study. Raw chicken breast had 288.5 mg per 100 g in the US study and 141.2 in the Japanese one. Salmon had 249.9 and 119.3. We kept both rows so you can see the gap. Canned green peas differ even more: 72.4 in the US study, which we list, and 18.8 in the Japanese one.</p>\n<p><strong>How we built the table:</strong> we used the US study, led by USDA scientists, for the foods it measured and the Japanese study for the rest. A script copied the totals. For the Japanese rows, we checked that each food's four purine bases add up to its total. The table cannot tell you how your own body handles purines, and it does not cover sugar, which also matters for gout.</p>\n\n<h2>When should you see a doctor about gout and diet?</h2>\n<p>See a doctor if you have gout signs for the first time, or if attacks keep coming even though you eat carefully. Diet alone often does not control gout, and a doctor can measure your uric acid and talk about medicine.</p>\n<ul>\n<li><strong>Get urgent help</strong> for a hot, swollen joint with a fever, shivering or feeling sick. That can be a joint infection (NHS).</li>\n<li><strong>Ask first</strong> if you have kidney disease, diabetes or are pregnant, before you cut food groups.</li>\n<li><strong>Skip crash diets.</strong> The NHS says to avoid them when you lose weight with gout.</li>\n</ul>\n<p>Not sure it is gout? Our {{link:gout-in-foot|gout score for the foot}} uses the rule doctors use. Other causes of a sore toe are in our guides to {{link:big-toe-joint-pain|big toe joint pain}} and {{link:hallux-rigidus|a stiff big toe}}. Swelling that does not go down has its own guide: {{link:swollen-feet-and-ankles|swollen feet and ankles}}.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/low-purine-foods-for-gout-diagram.webp",
+   "alt": "Bar chart of purines in mg per 100 g: chicken breast, cooked 368.6, turkey lunch meat 235.2, beef liver 219.8, canned tuna 211.7, shrimp, raw 182.4, cod, raw 110, broccoli 70, black beans, canned 24, potato 6.5, milk, 2% fat 0.6",
+   "caption": "Figure 1: Purines in 10 common foods, in mg per 100 g. Sources: Wu et al., 2025 (US foods) and Kaneko et al., 2014.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/low-purine-foods-for-gout-infographic.webp",
+   "alt": "Infographic: low-purine swaps for gout. 3 oz swaps: cooked chicken breast 313 mg to canned chickpeas 18 mg; cooked lean ground beef 214 mg to canned black beans 20 mg; turkey lunch meat 200 mg to provolone cheese 11 mg; canned tuna 180 mg to firm tofu 26 mg. Gout risk in men who ate the most: seafood 1.51 times, meat 1.41 times, dairy 0.56 times. Odds of an attack with the most purines over 2 days: animal foods 2.41 times, plant foods 1.39 times. Steps: limit purines, limit high-fructose corn syrup, lose weight if needed, keep taking your medicine.",
+   "caption": "Infographic: low-purine swaps and what the studies say about gout and food. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3113
+  }
+ },
+ "rail": [],
+ "related": [
+  "gout-in-foot",
+  "big-toe-joint-pain",
+  "swollen-feet-and-ankles",
+  "hallux-rigidus"
+ ],
+ "faqs": [
+  {
+   "q": "What foods have almost no purines?",
+   "a": "Eggs and milk have the least, with under 1 mg per 100 g in the US study. Strawberries, carrots, onions, bananas and cabbage have about 2 to 3 mg. Cheese and yogurt stay under 13 mg."
+  },
+  {
+   "q": "Is chicken high in purines?",
+   "a": "Yes, in the US study. Chicken breast had 288.5 mg per 100 g raw and 368.6 mg cooked. A Japanese study measured less, 141.2 mg, which still counts as moderate. Portion size counts too: 3 oz of the cooked US chicken comes to about 313 mg."
+  },
+  {
+   "q": "Are beans and peas bad for gout?",
+   "a": "No. Canned beans had about 21 to 25 mg of purines per 100 g in the US study, and green peas 72.4 mg. A 12-year study of men found no link between purine-rich vegetables and gout. The Arthritis Foundation suggests peas, beans, lentils and tofu as protein choices."
+  },
+  {
+   "q": "Is spinach high in purines?",
+   "a": "Spinach leaves have 51.4 mg per 100 g, which is in the low band. Baby spinach is higher at 171.8 mg. Vegetables have not been linked with more gout, so you do not need to avoid it."
+  },
+  {
+   "q": "How many purines a day are safe with gout?",
+   "a": "No single number fits everyone. In Japan, the advice to prevent gout is under 400 mg a day. The American College of Rheumatology recommends limiting purines without a daily number. Ask your doctor what fits your treatment."
+  },
+  {
+   "q": "Can diet alone control gout?",
+   "a": "Often not. The ACR guideline says diet changes likely bring only small changes in uric acid. Cleveland Clinic says diet does not replace medicine. Cutting big portions of meat, fish and sweet drinks may still help you avoid triggers."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Journal of Nutrition: Determination of Purine Contents in Commonly Consumed United States Foods (Wu et al., 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799428/"
+  },
+  {
+   "title": "Biological and Pharmaceutical Bulletin: Total Purine and Purine Base Content of Common Foodstuffs (Kaneko et al., 2014)",
+   "url": "https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html/-char/en"
+  },
+  {
+   "title": "American College of Rheumatology: 2020 Guideline for the Management of Gout",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+  },
+  {
+   "title": "New England Journal of Medicine: Purine-rich foods, dairy and protein intake, and the risk of gout in men (Choi et al., 2004)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15014182/"
+  },
+  {
+   "title": "Annals of the Rheumatic Diseases: Purine-rich foods intake and recurrent gout attacks (Zhang et al., 2012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22648933/"
+  },
+  {
+   "title": "Cleveland Clinic: Gout Low Purine Diet",
+   "url": "https://my.clevelandclinic.org/health/treatments/22548-gout-low-purine-diet"
+  },
+  {
+   "title": "NHS: Gout",
+   "url": "https://www.nhs.uk/conditions/gout/"
+  },
+  {
+   "title": "NIDDK: Healthy Eating for Adults with Chronic Kidney Disease",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease"
+  },
+  {
+   "title": "Arthritis Foundation: Gout Diet: Dos and Don'ts",
+   "url": "https://www.arthritis.org/health-wellness/healthy-living/nutrition/healthy-eating/gout-diet-dos-and-donts"
+  }
+ ],
+ "about": "We compiled this table of 98 foods from two published studies, one led by USDA scientists (2025) and one from Teikyo University in Japan (2014), last checked January 1, 2027. The guide also summarizes the American College of Rheumatology guideline, two studies of food and gout, and guidance from Cleveland Clinic, the NHS, NIDDK and the Arthritis Foundation. We did not measure any food ourselves. It is general information, not a diagnosis or a diet plan. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Digital kitchen scale",
+    "why": "It shows what 3 oz (85 g) of meat or fish looks like, so the table matches your plate.",
+    "q": "digital kitchen food scale"
+   },
+   {
+    "name": "Low-sodium canned chickpeas or black beans",
+    "why": "Canned beans had about 21 to 25 mg of purines per 100 g in the US study, far less than meat.",
+    "q": "low sodium canned chickpeas"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/gout.webp",
+ "rail_default": "tools"
+}

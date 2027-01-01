@@ -1,0 +1,394 @@
+{
+ "slug": "toe-walking",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Toe Walking: When It Is Normal by Age and When to Ask",
+ "card_title": "Toe Walking: When It Is Normal by Age and When to Ask",
+ "meta_description": "Toe walking is common in toddlers. Answer six questions on age, heels and one or both legs to see whether to watch, ask the doctor or book a visit.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-pain-areas",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "toewalk",
+ "date_published": "2027-01-30T21:33:08+00:00",
+ "date_modified": "2027-01-30T21:33:08+00:00",
+ "answer": "<p><strong>Toe walking is normal for many toddlers, and most children stop by age 2. Ask your pediatrician if it goes on after age 2.</strong> About 8 in 10 children who toe walk stop by age 10 without treatment. Book a visit soon if it is only one leg, the heels cannot touch down, or your child walked flat before.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Most toddlers who toe walk stop by age 2, according to KidsHealth.</li><li>In a Swedish study, about 5% of children had toe walked, and 79% of them had stopped by age 10.</li><li>Toe walking on one leg needs a medical check at any age.</li><li>Toe walking on its own does not mean a child has autism.</li><li>A child who walked flat and then starts to toe walk should see a doctor.</li></ul>",
+ "tools": {
+  "toewalk": {
+   "type": "checker",
+   "heading": "Toe walking: watch, ask or book?",
+   "lead": "Six quick questions about the child who walks on their toes. You get one of three next steps. Adults can use the last age option.",
+   "top": 1,
+   "min": 6,
+   "result_label": "Suggested next step",
+   "questions": [
+    {
+     "id": "age",
+     "q": "How old is the child?",
+     "options": [
+      {
+       "id": "u2",
+       "label": "Under 2 years",
+       "points": {
+        "watch": 3,
+        "book": -50
+       }
+      },
+      {
+       "id": "a2",
+       "label": "2 to 4 years",
+       "points": {
+        "raise": 10,
+        "watch": -50,
+        "book": -50
+       }
+      },
+      {
+       "id": "a5",
+       "label": "5 to 12 years",
+       "points": {
+        "raise": 10,
+        "book": 8,
+        "watch": -50
+       }
+      },
+      {
+       "id": "adult",
+       "label": "Teen or adult",
+       "points": {
+        "adult": 5000
+       }
+      }
+     ]
+    },
+    {
+     "id": "legs",
+     "q": "Is it one leg or both?",
+     "help": "Film a few steps from behind and from the side.",
+     "options": [
+      {
+       "id": "both",
+       "label": "Both legs, about the same",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "one",
+       "label": "Only one leg, or much more on one side",
+       "points": {
+        "book": 200
+       },
+       "stop": "oneleg"
+      },
+      {
+       "id": "ns",
+       "label": "I am not sure",
+       "points": {
+        "raise": 1,
+        "watch": -50
+       }
+      }
+     ]
+    },
+    {
+     "id": "heel",
+     "q": "Standing still, can both heels rest flat on the floor?",
+     "help": "Look when the child is calm. Do not push the heel down.",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes, easily",
+       "points": {
+        "watch": 2
+       }
+      },
+      {
+       "id": "no",
+       "label": "No, or only for a moment with effort",
+       "points": {
+        "book": 200
+       },
+       "stop": "tight"
+      },
+      {
+       "id": "ns",
+       "label": "I could not check",
+       "points": {
+        "watch": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "since",
+     "q": "When did it start?",
+     "options": [
+      {
+       "id": "first",
+       "label": "With the first steps",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "new",
+       "label": "After a time of walking flat",
+       "points": {
+        "book": 200
+       },
+       "stop": "new"
+      },
+      {
+       "id": "ns",
+       "label": "I am not sure",
+       "points": {
+        "raise": 1,
+        "watch": -50
+       }
+      }
+     ]
+    },
+    {
+     "id": "much",
+     "q": "How much of the time?",
+     "options": [
+      {
+       "id": "now",
+       "label": "Now and then",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "half",
+       "label": "About half the time or more",
+       "points": {
+        "raise": 2,
+        "book": 8
+       }
+      },
+      {
+       "id": "all",
+       "label": "Always, never heel to toe",
+       "points": {
+        "raise": 3,
+        "book": 9,
+        "watch": -50
+       }
+      }
+     ]
+    },
+    {
+     "id": "more",
+     "q": "Do you see any of these?",
+     "multi": true,
+     "options": [
+      {
+       "id": "lost",
+       "label": "Weak legs, or the child has lost a skill",
+       "points": {
+        "book": 200
+       },
+       "stop": "skills"
+      },
+      {
+       "id": "pain",
+       "label": "Pain in the feet or legs",
+       "points": {
+        "book": 200
+       }
+      },
+      {
+       "id": "trip",
+       "label": "Trouble with balance or keeping up with other kids",
+       "points": {
+        "book": 200
+       }
+      },
+      {
+       "id": "dev",
+       "label": "I have other worries about talking, play or movement",
+       "points": {
+        "book": 200
+       }
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {
+        "watch": 1
+       }
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "watch",
+     "title": "Common at this age: watch, and mention it at the next checkup",
+     "level": "ok",
+     "html": "<p>Many toddlers walk on their toes while they learn. KidsHealth says most stop on their own by age 2. Film a few steps now and again in two or three months, so you can see if it fades.</p><p>If you tapped a warning above, follow that first.</p>"
+    },
+    {
+     "id": "raise",
+     "title": "Raise it with the pediatrician",
+     "level": "caution",
+     "html": "<p>Your answers show no clear alarm sign, but this is worth a question. KidsHealth says to call the doctor if a child over 2 still toe walks. Boston Children's says it is often considered normal until 5 in a healthy child.</p><p>If you picked \"not sure\", film a few steps and look again. Only one leg, a new start, or heels that will not come down all mean: book a visit soon. If you tapped a warning above, follow that first.</p>"
+    },
+    {
+     "id": "book",
+     "title": "Book a visit soon",
+     "level": "stop",
+     "html": "<p>At least one answer is a sign that Boston Children's or KidsHealth tells parents to have checked. Many causes are mild, but only an exam can tell. A doctor should look at the legs, muscles and reflexes. If a warning above says to call today or go to the emergency room, do that first.</p>"
+    },
+    {
+     "id": "adult",
+     "title": "For a teen or adult: see a doctor if it is new",
+     "level": "caution",
+     "html": "<p>If you have always walked this way and have no pain, a doctor or physical therapist can check how far your ankles bend. If it started later, see a doctor soon, because a nerve, muscle or foot problem can be the reason. Book a visit too if it hurts, if it is only one leg, or if a heel will not come down. New weakness, numbness or trouble with balance needs prompt care.</p>"
+    }
+   ],
+   "stops_label": "Get care today if any of these apply",
+   "stops": [
+    {
+     "id": "oneleg",
+     "title": "One-sided toe walking needs a check at any age",
+     "html": "<p>OrthoKids, from pediatric orthopedic surgeons, lists leg length difference, a hip that is out of place and cerebral palsy among the causes.</p>"
+    },
+    {
+     "id": "tight",
+     "title": "A heel that will not come down needs a check",
+     "html": "<p>The calf or the Achilles tendon may be tight. Do not force the foot. The authors of the Swedish study say children with a short tendon should be treated early.</p>"
+    },
+    {
+     "id": "new",
+     "title": "A change after normal walking needs a check",
+     "html": "<p>KidsHealth tells parents to call the doctor if a child walked normally and then starts to toe walk.</p>"
+    },
+    {
+     "id": "skills",
+     "title": "Weakness or a lost skill: call the doctor now",
+     "html": "<p>Call the pediatrician today and say what has changed, such as climbing stairs, getting up from the floor, or talking.</p>"
+    },
+    {
+     "id": "limp",
+     "label": "Sudden hip, knee or thigh pain, or cannot put weight on the leg",
+     "html": "<p>Go to the emergency room. The NHS lists these as reasons for emergency care in a child who limps.</p>"
+    },
+    {
+     "id": "fever",
+     "label": "A limp with a fever, or the child seems ill",
+     "html": "<p>Go to the emergency room. The NHS lists a high temperature, or feeling unwell, as a reason for emergency care in a child who limps.</p>"
+    }
+   ],
+   "note": "<p>This checker follows simple rules and does not diagnose. Any warning sign leads to \"book a visit soon\". Without one, age and how often it happens decide the rest. The points are our own and only put the rules in order.</p>"
+  }
+ },
+ "body": "<h2>What is toe walking, and when is it normal?</h2>\n<p>Toe walking is walking on the balls of the feet with the heels off the floor, and it is common in toddlers who are learning to walk. It is a pattern, not a disease. Most children grow out of it.</p>\n<p>Good sources draw the age line in different places:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Age</th><th scope=\"col\">What the source says</th><th scope=\"col\">What to do</th></tr></thead><tbody><tr><td>Under 2</td><td>Most children stop by age 2 (KidsHealth)</td><td>Watch, and mention it at a checkup</td></tr><tr><td>2 to 4</td><td>Call the doctor if a child over 2 still toe walks (KidsHealth). Most walk flat by 2 or 3, and it is often considered normal until 5 in a healthy child (Boston Children's)</td><td>Raise it with the pediatrician</td></tr><tr><td>5 and older</td><td>Seek care if the child still toe walks more than half the time (Boston Children's)</td><td>Book a visit</td></tr><tr><td>Any age</td><td>One leg only needs a check (OrthoKids)</td><td>Book a visit</td></tr></tbody></table></div>\n<p>An 18-month-old who goes up on tiptoe is usually exploring. Standing on tiptoe is even on the American Academy of Pediatrics list of movement milestones for the second year. The Academy does want to hear about a 2-year-old who walks only on the toes.</p>\n\n<h2>How many children toe walk, and do they stop?</h2>\n<p>About 5% of healthy children toe walk at some point, and about 8 in 10 of them stop without treatment by age 10. The numbers come from a Swedish study of 1,401 children (Engström, 2018).</p>\n{{figure:diagram}}\n<p>In that study, 63 children had ever toe walked. At 5.5 years 26 still did, at 8 years 20, and at 10 years 13. None of the children with true idiopathic toe walking developed a tight calf. A small group had tight ankles early, and the authors say those children have a separate condition that needs early treatment. Of the 13 who still toe walked at age 10, 4 also had a developmental condition, so keep up the checkups.</p>\n\n<h2>What causes toe walking?</h2>\n<p>Most toe walking has no known cause, and doctors then call it idiopathic toe walking. They use that name only after an exam has ruled out other reasons.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Possible cause</th><th scope=\"col\">Clues</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><td>Idiopathic (no known cause)</td><td>Both feet, since the first steps, can stand flat when asked</td><td>OrthoKids</td></tr><tr><td>Tight calf or Achilles tendon</td><td>Heels do not reach the floor</td><td>KidsHealth</td></tr><tr><td>Cerebral palsy</td><td>Stiff muscles, late walking, sometimes only one side</td><td>NINDS</td></tr><tr><td>Muscular dystrophy</td><td>Walked flat before, now weaker, trouble getting up from the floor</td><td>NINDS, Healthline</td></tr><tr><td>Leg length difference or hip problem</td><td>Toe walking on one side</td><td>OrthoKids</td></tr><tr><td>Tethered spinal cord</td><td>An unusual signal from the spine, found by a doctor</td><td>Boston Children's</td></tr></tbody></table></div>\n<p>The last five are much less common. They are the reason a doctor should see a child with a warning sign.</p>\n\n<h2>Is toe walking a sign of autism?</h2>\n<p>Toe walking on its own does not mean a child has autism. Boston Children's says many children without autism toe walk, and parents with no other developmental concerns should not worry that it means autism.</p>\n<p>It is more common in autistic children. In one clinic's records, 20.1% of 324 children on the autism spectrum kept toe walking (Barrow, 2011). Boston Children's describes it as a sensory or self-soothing behavior. If you also have worries about talking, play or eye contact, tell the pediatrician about all of them together.</p>\n\n<h2>How is toe walking treated?</h2>\n<p>Most young children with a normal exam need no treatment, only time and a follow-up visit. When treatment is needed, the evidence is thin. A Cochrane review in 2019 found four small studies with 104 children and could not say which treatment works better.</p>\n<ul>\n<li><strong>Stretching and physical therapy</strong> can help tight muscles. They do not usually change the habit (Boston Children's).</li>\n<li><strong>Braces</strong> worn in the shoe block the foot from tipping up.</li>\n<li><strong>Casts</strong>, changed every one to two weeks, stretch a tight calf step by step (Boston Children's).</li>\n<li><strong>Surgery</strong> to lengthen the tendon is an option when therapy, braces or casts have not loosened the ankle (Boston Children's).</li>\n</ul>\n\n<h2>What can parents do at home?</h2>\n<p>Watch, film and remind gently, but do not scold, because the child is not doing it on purpose. These steps give the doctor a clear picture:</p>\n<ol>\n<li><strong>Film 10 steps</strong> barefoot, from the side and from behind. Do it again in two or three months.</li>\n<li><strong>Check the stand.</strong> Ask your child to stand still. Note if both heels rest on the floor.</li>\n<li><strong>Write down the start.</strong> Was it there from the first steps, or is it new?</li>\n<li><strong>Try stiffer shoes.</strong> Boston Children's says sturdy high-top boots with a hard sole make toe walking harder. Check that they fit well.</li>\n<li><strong>Stretch only as shown.</strong> Ask the doctor or a physical therapist to show you how.</li>\n</ol>\n<p>Heel pain in a school-age child is a different problem. Our guide to {{link:severs-disease|Sever's disease}} explains it. If the feet turn in, see {{link:pigeon-toed|pigeon toes by age}}.</p>\n\n<h2>Why do some adults walk on their toes?</h2>\n<p>Some adults have toe walked since childhood, and others start because of pain, nerve damage or a muscle problem. Healthline lists corns, calluses and peripheral neuropathy, a loss of feeling in the feet, among the reasons.</p>\n<p>In one study, 43 people who had toe walked as children were checked again about 13 years later. Almost half (49%) still did it now and then (Davies, 2018). The habit can lead to sore calves and {{link:callus-on-bottom-of-foot|calluses under the ball of the foot}} (OrthoKids). Pain above the heel has its own guide: {{link:achilles-tendonitis|Achilles tendonitis}}.</p>\n<p>Toe walking that starts in adulthood needs a doctor's visit. Say when it began, whether it is one leg or both, and whether you have numb feet, weakness or falls. People with diabetes or known nerve damage should call sooner, because they may not feel a sore on the ball of the foot.</p>\n\n<h2>When should you call the doctor about toe walking?</h2>\n<p>Call the pediatrician if your child is over 2 and still toe walks, or at any age with one of these signs:</p>\n<ul>\n<li>Only one leg is on the toes.</li>\n<li>The heels cannot rest flat on the floor.</li>\n<li>Your child walked flat before and has now changed.</li>\n<li>Your child has leg or foot pain, poor balance, or cannot keep up with friends.</li>\n<li>Your child seems weak or has lost a skill. Call the same day.</li>\n</ul>\n<p>Go to the emergency room if your child has sudden hip, knee or thigh pain, cannot put weight on a leg, or limps with a fever (NHS).</p>\n<p><strong>About the checker:</strong> we turned the warning signs from Boston Children's Hospital, KidsHealth and OrthoKids into six questions. It cannot measure the ankle or check reflexes, so a doctor's exam always comes first.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/toe-walking-diagram.webp",
+   "alt": "Bar chart: of 63 children who had ever toe walked, 26 (41%) still did at 5.5 years, 20 (32%) at 8 years and 13 (21%) at 10 years",
+   "caption": "Figure 1: Share of 63 toe walkers who still toe walked at each age. Source: Engström and Tedroff, 2018 (percentages are our arithmetic).",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/toe-walking-infographic.webp",
+   "alt": "Infographic: toe walking by age. Under 2 watch, 2 to 4 raise it with the pediatrician, 5 and older book a visit. 79% stop by age 10. Both legs since the first steps with heels that reach the floor is the common pattern. One leg, a new start, or heels that do not reach the floor need a check. What to film and write down before the visit.",
+   "caption": "Infographic: toe walking by age, the signs that need a visit, and what to write down first. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3310
+  }
+ },
+ "rail": [],
+ "related": [
+  "pigeon-toed",
+  "severs-disease",
+  "achilles-tendonitis",
+  "fallen-arches"
+ ],
+ "faqs": [
+  {
+   "q": "Is it normal for an 18-month-old to walk on tiptoe?",
+   "a": "Yes, it is common. KidsHealth says most children stop toe walking on their own by age 2. Mention it at the next checkup, and call sooner if it is only one leg or the heels cannot touch the floor."
+  },
+  {
+   "q": "What is idiopathic toe walking?",
+   "a": "Idiopathic toe walking means a child walks on the toes and a doctor finds no cause. It often starts with the first steps and affects both feet. Most of these children can stand flat when asked."
+  },
+  {
+   "q": "Does toe walking mean my child has autism?",
+   "a": "No, not on its own. Boston Children's says many children who toe walk do not have autism. Tell your pediatrician if you also have worries about talking, play or how your child connects with others."
+  },
+  {
+   "q": "Can toe walking cause harm later?",
+   "a": "OrthoKids says no major long-term problems have been documented. It can cause calluses, tired or sore calves, and more trips and falls. Some children develop a tight calf and need treatment."
+  },
+  {
+   "q": "Do special shoes stop toe walking?",
+   "a": "Firm high-top boots make it harder to go up on the toes, and Boston Children's lists them as an early step. They do not fix a tight tendon. Ask your pediatrician before you buy braces or inserts for a child."
+  },
+  {
+   "q": "Why do I walk on my toes as an adult?",
+   "a": "You may have done it since childhood, or something new may be behind it, such as foot pain or nerve damage. See a doctor if it began in adulthood. Go promptly if you also have weakness, numbness or poor balance."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Nemours KidsHealth: Toe Walking",
+   "url": "https://kidshealth.org/en/parents/toe-walking.html"
+  },
+  {
+   "title": "Boston Children's Hospital: Toe Walking in Children",
+   "url": "https://www.childrenshospital.org/conditions-treatments/toe-walking"
+  },
+  {
+   "title": "OrthoKids (Pediatric Orthopaedic Society of North America): Toe Walking",
+   "url": "https://orthokids.org/conditions/toe-walking/"
+  },
+  {
+   "title": "American Academy of Pediatrics (HealthyChildren.org): Developmental Milestones, 2 Year Olds",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Developmental-Milestones-2-Year-Olds.aspx"
+  },
+  {
+   "title": "Journal of Bone and Joint Surgery: Idiopathic Toe-Walking, Prevalence and Natural History from Birth to Ten Years of Age (Engström and Tedroff, 2018)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29664850/"
+  },
+  {
+   "title": "Cochrane Database of Systematic Reviews: Interventions for idiopathic toe walking (Caserta et al., 2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31587271/"
+  },
+  {
+   "title": "Journal of Child Neurology: Persistent toe walking in autism (Barrow et al., 2011)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21285033/"
+  },
+  {
+   "title": "Gait and Posture: Long-term gait outcomes of idiopathic toe walking (Davies et al., 2018)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29571089/"
+  },
+  {
+   "title": "NINDS: Cerebral Palsy",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/cerebral-palsy"
+  },
+  {
+   "title": "NINDS: Muscular Dystrophy",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/muscular-dystrophy"
+  },
+  {
+   "title": "Healthline: Toe Walking",
+   "url": "https://www.healthline.com/health/toe-walking"
+  },
+  {
+   "title": "NHS: Limping in Children",
+   "url": "https://www.nhs.uk/symptoms/limp-in-children/"
+  }
+ ],
+ "about": "We compiled this guide and checker from pages for parents by Boston Children's Hospital, Nemours KidsHealth, OrthoKids and the American Academy of Pediatrics, plus NINDS, the NHS and four published studies and reviews. The rules in the checker follow their warning signs, and the order is ours. It is general information, not a diagnosis, and it does not replace your pediatrician. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/foot-pain-areas.webp",
+ "rail_default": "tools"
+}

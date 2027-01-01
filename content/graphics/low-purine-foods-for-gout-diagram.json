@@ -1,0 +1,120 @@
+{
+ "slug": "low-purine-foods-for-gout",
+ "kicker": "Purine table",
+ "title": "Meat and fish hold most of the purines on your plate",
+ "subtitle": "Purines in 10 common foods, mg per 100 g",
+ "source": "Wu et al., Journal of Nutrition, 2025 (US foods); Kaneko et al., 2014 (liver, broccoli, potato)",
+ "axis": "Purines (mg per 100 g)",
+ "max": 400,
+ "step": 100,
+ "series": [
+  {
+   "name": "Purines",
+   "color": "#00866A"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Chicken breast, cooked",
+   "sub": "",
+   "values": [
+    368.6
+   ],
+   "texts": [
+    "368.6 mg"
+   ]
+  },
+  {
+   "label": "Turkey lunch meat",
+   "sub": "",
+   "values": [
+    235.2
+   ],
+   "texts": [
+    "235.2 mg"
+   ]
+  },
+  {
+   "label": "Beef liver",
+   "sub": "",
+   "values": [
+    219.8
+   ],
+   "texts": [
+    "219.8 mg"
+   ]
+  },
+  {
+   "label": "Canned tuna",
+   "sub": "",
+   "values": [
+    211.7
+   ],
+   "texts": [
+    "211.7 mg"
+   ]
+  },
+  {
+   "label": "Shrimp, raw",
+   "sub": "",
+   "values": [
+    182.4
+   ],
+   "texts": [
+    "182.4 mg"
+   ]
+  },
+  {
+   "label": "Cod, raw",
+   "sub": "",
+   "values": [
+    110.0
+   ],
+   "texts": [
+    "110 mg"
+   ]
+  },
+  {
+   "label": "Broccoli",
+   "sub": "",
+   "values": [
+    70.0
+   ],
+   "texts": [
+    "70 mg"
+   ]
+  },
+  {
+   "label": "Black beans, canned",
+   "sub": "",
+   "values": [
+    24.0
+   ],
+   "texts": [
+    "24 mg"
+   ]
+  },
+  {
+   "label": "Potato",
+   "sub": "",
+   "values": [
+    6.5
+   ],
+   "texts": [
+    "6.5 mg"
+   ]
+  },
+  {
+   "label": "Milk, 2% fat",
+   "sub": "",
+   "values": [
+    0.6
+   ],
+   "texts": [
+    "0.6 mg"
+   ]
+  }
+ ],
+ "note": "Very low: under 50 mg. Low: 50 to 100. Moderate: 100 to 200. High: 200 to 300. Very high: over 300.",
+ "tag": "From our table of 98 foods"
+}

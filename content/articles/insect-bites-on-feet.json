@@ -21,7 +21,7 @@
    "lead": "Pick the pattern, the spot on your foot and when it started. You get the most likely biter, the next most likely one, and what to do about each.",
    "made_from": "CDC, NHS, MedlinePlus, Merck Manual, DermNet, Cleveland Clinic and university extension pages on bites",
    "top": 2,
-   "min": 5,
+   "min": 6,
    "result_label": "Most likely biter",
    "questions": [
     {

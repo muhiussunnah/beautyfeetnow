@@ -8,9 +8,13 @@ import itertools
 import json
 import os
 import random
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+SOFT = re.compile(r'no (?:alarm|warning|clear|danger)[a-z ]{0,12}sign|not serious|nothing serious|nothing to worry|no need to (?:worry|see)|watch and wait|try home care|home care first|treat it at home|can wait', re.I)
 
 
 def shown(t, picks):
@@ -39,8 +43,8 @@ def run(slug, t, cap=40000):
         n *= len(s)
     rnd = random.Random(7)
     combos = itertools.product(*Q) if n <= cap else ([rnd.choice(s) for s in Q] for _ in range(cap))
-    stop = bad = none = tot = 0
-    ex, by = [], {}
+    stop = bad = none = tot = soft = 0
+    by, sb = {}, {}
     for c in combos:
         picks = [o for s in c for o in s]
         tot += 1
@@ -49,6 +53,12 @@ def run(slug, t, cap=40000):
         hot = [o for o in picks if o.get('stop') in red]
         if hot:
             stop += 1
+            for r in res:
+                m = SOFT.search(re.sub('<[^>]+>', '', r['title'] + ' ' + r['html']))
+                if m and r.get('level', 'ok') != 'ok':
+                    soft += 1
+                    k = (hot[0]['label'][:60], r['title'][:50], m.group(0))
+                    sb[k] = sb.get(k, 0) + 1
             ok = [r for r in res if r.get('level', 'ok') == 'ok']
             if ok:
                 bad += 1
@@ -58,6 +68,11 @@ def run(slug, t, cap=40000):
     print(f'{"FIX" if bad else "ok "} {slug}: {tot} answer sets, {stop} with a red stop, {bad} of them also show an "ok" result; {none} with no result')
     for (o, r), k in sorted(by.items(), key=lambda x: -x[1])[:6]:
         print(f'      {k:6}  "{o}"  ->  {r}')
+    for (o, r, w), k in sorted(sb.items(), key=lambda x: -x[1])[:4]:
+        print(f'      LOOK {k:6}  "{o}"  ->  {r}  says "{w}"')
+    skip = [q['q'][:60] for q in t['questions'] if any(o.get('stop') in red for o in q['options'])]
+    if skip and int(t.get('min', 1)) < len(t['questions']):
+        print(f'      LOOK a result shows after {t.get("min", 1)} of {len(t["questions"])} answers, so a question with a red stop can be skipped: {skip}')
 
 
 if __name__ == '__main__':

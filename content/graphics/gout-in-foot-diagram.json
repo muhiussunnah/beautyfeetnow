@@ -1,0 +1,22 @@
+{
+ "slug": "gout-in-foot",
+ "kicker": "Gout score",
+ "title": "A score of 8 or more pointed to gout in 8 of 10 patients",
+ "subtitle": "Share of patients with gout crystals in the joint, by score on the published gout rule",
+ "source": "Janssens 2010; Kienhorst 2015, counts as printed in American Family Physician, 2016",
+ "axis": "Patients with gout crystals in the joint (%)",
+ "max": 100,
+ "step": 20,
+ "tag": "From two studies",
+ "series": [
+  {"name": "First study (2010)", "color": "#00866A"},
+  {"name": "Check in new patients (2015)", "color": "#D2691E"}
+ ],
+ "rows": [
+  {"label": "8 points or more", "sub": "High: doctors can diagnose gout", "values": [80, 87], "texts": ["80% (197 of 245)", "87% (141 of 162)"]},
+  {"label": "4.5 to 7.5 points", "sub": "Middle: sample the joint fluid", "values": [27, 46], "texts": ["27% (17 of 63)", "46% (75 of 162)"]},
+  {"label": "4 points or less", "sub": "Low: look for another cause", "values": [2.8, 4.5], "texts": ["2.8% (2 of 72)", "4.5% (3 of 66)"]}
+ ],
+ "note": "The rule is for one inflamed joint. Fever or chills with a hot joint needs urgent care at any score.",
+ "right_pad": 300
+}

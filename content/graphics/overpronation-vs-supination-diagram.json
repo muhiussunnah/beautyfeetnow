@@ -1,0 +1,70 @@
+{
+ "slug": "overpronation-vs-supination",
+ "kicker": "Foot posture",
+ "title": "Most feet are close to neutral",
+ "subtitle": "Foot posture of 1,854 feet in 927 new runners",
+ "source": "Nielsen et al., British Journal of Sports Medicine, 2014 (percentages are our arithmetic)",
+ "axis": "Share of feet (%)",
+ "max": 80,
+ "step": 20,
+ "series": [
+  {
+   "name": "Share",
+   "color": "#00866A"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Neutral",
+   "sub": "1,292 feet",
+   "values": [
+    69.7
+   ],
+   "texts": [
+    "69.7%"
+   ]
+  },
+  {
+   "label": "Supinated",
+   "sub": "369 feet",
+   "values": [
+    19.9
+   ],
+   "texts": [
+    "19.9%"
+   ]
+  },
+  {
+   "label": "Pronated",
+   "sub": "122 feet",
+   "values": [
+    6.6
+   ],
+   "texts": [
+    "6.6%"
+   ]
+  },
+  {
+   "label": "Highly supinated",
+   "sub": "53 feet",
+   "values": [
+    2.9
+   ],
+   "texts": [
+    "2.9%"
+   ]
+  },
+  {
+   "label": "Highly pronated",
+   "sub": "18 feet",
+   "values": [
+    1.0
+   ],
+   "texts": [
+    "1.0%"
+   ]
+  }
+ ],
+ "note": "Measured standing, with the Foot Posture Index. Supinated = weight to the outside. Pronated = rolled inward.",
+ "tag": "Overpronation vs supination"
+}

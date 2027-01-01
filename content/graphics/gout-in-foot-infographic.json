@@ -1,0 +1,82 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/gout-in-foot-infographic.webp",
+ "slug": "gout-in-foot",
+ "kicker": "Gout in the foot",
+ "title": "Gout in the foot: where it hits and how doctors score it",
+ "subtitle": "Seven facts, 13 points, and the signs that should send you to a doctor today.",
+ "hero": {
+  "value": "73%",
+  "label": "of people with gout get a flare at the base of the big toe at some point",
+  "note": "Pooled from 11 studies that ranged from 48% to 97%. Stewart et al., 2016"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "The gout rule: points per answer",
+   "icon": "check",
+   "unit": "",
+   "max": 4,
+   "items": [
+    {"label": "Uric acid above 5.88 mg/dL", "value": 3.5, "text": "3.5", "tone": "amber"},
+    {"label": "Joint at the base of the big toe", "value": 2.5, "text": "2.5", "tone": "blue"},
+    {"label": "Male sex", "value": 2, "text": "2", "tone": "blue"},
+    {"label": "Earlier attack of joint pain", "value": 2, "text": "2", "tone": "blue"},
+    {"label": "High blood pressure or heart disease", "value": 1.5, "text": "1.5", "tone": "blue"},
+    {"label": "Joint redness", "value": 1, "text": "1", "tone": "blue"},
+    {"label": "Worst pain within one day", "value": 0.5, "text": "0.5", "tone": "blue"}
+   ],
+   "note": "4 or less: gout unlikely. 4.5 to 7.5: unclear. 8 or more: gout likely. Janssens et al., 2010."
+  },
+  {
+   "type": "table",
+   "title": "Where gout hits",
+   "icon": "eye",
+   "columns": ["Joint", "Share of patients"],
+   "rows": [
+    ["Big toe base, first attack", "56% to 78%"],
+    ["Midfoot, above the arch", "25% to 50%"],
+    ["Ankle", "18% to 60%"]
+   ],
+   "note": "Range across studies. Roddy, Journal of Foot and Ankle Research, 2011."
+  },
+  {
+   "type": "steps",
+   "title": "During a flare at home",
+   "icon": "clock",
+   "items": [
+    {"title": "Rest and raise the foot", "text": "Keep pressure off the joint.", "icon": "moon"},
+    {"title": "Cool it", "text": "Wrapped ice pack, up to 20 minutes at a time.", "icon": "thermo"},
+    {"title": "Drink plenty of water", "text": "Unless a doctor told you to limit fluids.", "icon": "drop"},
+    {"title": "Keep the sheets off", "text": "Bedclothes can hurt the joint at night.", "icon": "shield"}
+   ],
+   "note": "NHS advice for a gout attack."
+  },
+  {
+   "type": "compare",
+   "title": "Book a visit or go today?",
+   "icon": "alert",
+   "left": {
+    "title": "Book a visit",
+    "icon": "check",
+    "tone": "amber",
+    "points": ["First attack", "Treatment is not helping", "Flares come more often", "Hard lumps near a joint"]
+   },
+   "right": {
+    "title": "Get help today",
+    "icon": "alert",
+    "tone": "red",
+    "points": ["Fever, chills or feeling sick", "Open wound, pus, spreading redness", "You cannot walk on the foot", "Diabetes and a red, warm foot"]
+   },
+   "note": "NHS, Merck Manual, Cleveland Clinic and NIDDK."
+  }
+ ],
+ "sources": [
+  "Janssens et al., Archives of Internal Medicine, 2010",
+  "American Family Physician, 2016",
+  "Roddy, Journal of Foot and Ankle Research, 2011",
+  "Stewart et al., BMC Musculoskeletal Disorders, 2016",
+  "NHS: Gout",
+  "Merck Manual: Gout"
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "slug": "overpronation-vs-supination",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Overpronation vs Supination: Shoe Wear Test",
+ "card_title": "Overpronation vs Supination: Shoe Wear Test",
+ "meta_description": "Overpronation vs supination: answer five questions on shoe wear, heel tilt and footprint to see which pattern you match, and if insoles help.",
+ "category": "orthotics-and-insoles",
+ "cluster": "arch-pain",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "gait",
+ "date_published": "2027-01-18T12:58:48+00:00",
+ "date_modified": "2027-01-18T12:58:48+00:00",
+ "answer": "<p><strong>Overpronation means your foot rolls too far inward when you step, and supination means it rolls too little and stays on its outer edge.</strong> Inner-edge shoe wear points to overpronation, outer-edge wear to supination. Wear is only a rough clue, so see a podiatrist if your feet hurt or one arch has dropped.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>A small inward roll is normal: the average healthy foot is slightly pronated.</li><li>Overpronation wears the inner edge of the heel and ball, and supination wears the outer edge.</li><li>In one study of new runners, only 1.0% of 1,854 feet were highly pronated.</li><li>Matching running shoes to foot type did not lower injuries in three trials of 7,203 recruits.</li><li>An arch that drops in adulthood, or a change in only one foot, needs a medical check.</li></ul>",
+ "tools": {
+  "gait": {
+   "type": "checker",
+   "heading": "Do you overpronate or supinate? Shoe wear checker",
+   "lead": "Get an old pair of flat shoes you wore for months, and stand barefoot near a mirror. Answer five questions to see which pattern your signs match.",
+   "top": 1,
+   "min": 5,
+   "result_label": "What your signs match",
+   "questions": [
+    {
+     "id": "sole",
+     "q": "Turn the shoes over. Where are the heel and the ball of the sole worn most?",
+     "help": "Look at both shoes. Wear can take weeks or months to show (Ohio State).",
+     "options": [
+      {
+       "id": "in",
+       "label": "On the inner edge, the big toe side",
+       "points": {
+        "over": 3
+       }
+      },
+      {
+       "id": "out",
+       "label": "On the outer edge, the little toe side",
+       "points": {
+        "sup": 3
+       }
+      },
+      {
+       "id": "mid",
+       "label": "In the middle, or evenly",
+       "points": {
+        "neutral": 3
+       }
+      },
+      {
+       "id": "diff",
+       "label": "One shoe is worn very differently from the other",
+       "points": {
+        "unclear": 6,
+        "neutral": -20
+       },
+       "stop": "oneside"
+      },
+      {
+       "id": "cant",
+       "label": "The shoes are too new, or I cannot tell",
+       "points": {
+        "unclear": 3
+       }
+      }
+     ]
+    },
+    {
+     "id": "heel",
+     "q": "Stand relaxed and have someone take a photo of your heels from behind. What do they do?",
+     "options": [
+      {
+       "id": "in",
+       "label": "The heels and ankles lean in toward each other",
+       "points": {
+        "over": 2
+       }
+      },
+      {
+       "id": "str",
+       "label": "They look straight, or lean in only a little",
+       "points": {
+        "neutral": 2
+       }
+      },
+      {
+       "id": "out",
+       "label": "The heels lean out, away from each other",
+       "points": {
+        "sup": 2
+       }
+      },
+      {
+       "id": "cant",
+       "label": "I cannot tell",
+       "points": {
+        "unclear": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "print",
+     "q": "Wet one foot and step on brown paper. What does the print show?",
+     "options": [
+      {
+       "id": "full",
+       "label": "The whole outline of the foot",
+       "points": {
+        "over": 2
+       }
+      },
+      {
+       "id": "part",
+       "label": "The heel, the ball and part of the middle",
+       "points": {
+        "neutral": 2
+       }
+      },
+      {
+       "id": "two",
+       "label": "Only the heel and the ball, with little or nothing between",
+       "points": {
+        "sup": 2
+       }
+      },
+      {
+       "id": "cant",
+       "label": "I have not tried it, or it is smudged",
+       "points": {
+        "unclear": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "arch",
+     "q": "Look at the inner side of the foot while you stand. Is there a gap under it?",
+     "options": [
+      {
+       "id": "flat",
+       "label": "No, the inner side is flat on the floor",
+       "points": {
+        "over": 1
+       }
+      },
+      {
+       "id": "mid",
+       "label": "Yes, a small gap",
+       "points": {
+        "neutral": 1
+       }
+      },
+      {
+       "id": "high",
+       "label": "Yes, a high and hollow gap",
+       "points": {
+        "sup": 1
+       }
+      },
+      {
+       "id": "new",
+       "label": "It used to have a gap, but the arch has dropped",
+       "points": {
+        "over": 1,
+        "unclear": 4,
+        "neutral": -20
+       },
+       "stop": "dropped"
+      }
+     ]
+    },
+    {
+     "id": "feel",
+     "q": "Which of these do you notice most?",
+     "options": [
+      {
+       "id": "inner",
+       "label": "An ache in the arch or along the inner ankle",
+       "points": {
+        "over": 1
+       }
+      },
+      {
+       "id": "roll",
+       "label": "My ankles roll outward or sprain easily",
+       "points": {
+        "sup": 1
+       }
+      },
+      {
+       "id": "none",
+       "label": "Nothing, my feet feel fine",
+       "points": {
+        "neutral": 1
+       }
+      },
+      {
+       "id": "weak",
+       "label": "Weak, numb or stiff feet, or trouble with balance",
+       "points": {
+        "unclear": 5,
+        "neutral": -20
+       },
+       "stop": "nerve"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "over",
+     "title": "Your signs match overpronation",
+     "level": "caution",
+     "html": "<p><strong>If a red warning shows above, follow it first.</strong> Your foot may roll inward more than usual. With no warning and no pain, that is common and needs no fix. If it does hurt, try a supportive shoe or a firm insole that feels comfortable, and see a podiatrist if the pain stays.</p><p>If a second result shows below, your signs point both ways. Trust comfort over the label.</p>"
+    },
+    {
+     "id": "sup",
+     "title": "Your signs match supination (underpronation)",
+     "level": "caution",
+     "html": "<p><strong>If a red warning shows above, follow it first.</strong> Your foot may stay on its outer edge and roll in less than usual. This often goes with high arches. If your feet hurt, a cushioned shoe or insole may feel better. High arches that cause symptoms are worth a check, because some come from a nerve or muscle condition (Cleveland Clinic).</p>"
+    },
+    {
+     "id": "neutral",
+     "title": "Your signs match a neutral foot",
+     "level": "ok",
+     "html": "<p>Your signs sit in the middle range. A little inward roll is normal. Choose shoes by fit and comfort. If you tapped a warning above, follow that first.</p>"
+    },
+    {
+     "id": "unclear",
+     "title": "Your signs do not give a clear answer",
+     "level": "caution",
+     "html": "<p><strong>If a red warning shows above, follow it first.</strong> A worn shoe cannot explain weak or numb feet, a dropped arch or two feet that differ.</p><p>With no warning, you could not check enough signs. Try again with an older pair and a wet footprint. If you have pain, a podiatrist can watch you walk, which tells more than a worn shoe.</p>"
+    }
+   ],
+   "stops_label": "Tap anything that applies to you",
+   "stops": [
+    {
+     "id": "dropped",
+     "title": "An arch that drops in adulthood needs a check",
+     "html": "<p>A tendon problem on the inner ankle can flatten the arch and get worse over time (Cleveland Clinic). See a doctor or podiatrist, sooner if you cannot rise onto your toes on that foot.</p>"
+    },
+    {
+     "id": "oneside",
+     "title": "One foot is different from the other",
+     "html": "<p>The NHS says to see a doctor about flat feet that affect only one foot. Have a podiatrist look at both feet and your legs.</p>"
+    },
+    {
+     "id": "nerve",
+     "title": "Weak, numb or stiff feet need a doctor",
+     "html": "<p>These can be signs of a nerve, muscle or joint problem. Do not try to solve them with shoes or insoles first.</p>"
+    },
+    {
+     "id": "diabetes",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "html": "<p>See your clinician before you use a firm insole. It can rub, and you may not feel a sore starting.</p>"
+    },
+    {
+     "id": "injury",
+     "label": "It started with a fall or a twist",
+     "html": "<p>Get the foot checked first. Cleveland Clinic says to see a provider right away if you think you have a sprain or a broken bone.</p>"
+    }
+   ],
+   "note": "<p>The points behind this checker are our own matching weights. Sole wear counts most, then heel tilt and footprint. An answer that brings up a red warning switches the neutral result off. The result is not a diagnosis or a probability.</p>"
+  }
+ },
+ "body": "<h2>What is the difference between overpronation and supination?</h2>\n<p>Overpronation means the foot rolls inward more than usual when you step, and supination means it stays on its outer edge and rolls in too little. Supination is also called underpronation (Cleveland Clinic).</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Sign</th><th scope=\"col\">Overpronation</th><th scope=\"col\">Neutral</th><th scope=\"col\">Supination</th></tr></thead><tbody><tr><td>Direction of the roll</td><td>Too far inward</td><td>A little inward</td><td>Not enough, weight stays outside</td></tr><tr><td>Sole wear</td><td>Inner edge of heel and ball</td><td>Middle of heel and ball</td><td>Outer edge of heel and ball</td></tr><tr><td>Wet footprint</td><td>Often the whole outline</td><td>Heel, ball and part of the middle</td><td>Often only heel and ball</td></tr><tr><td>Often goes with</td><td>Flat feet</td><td>An arch of medium height</td><td>High arches</td></tr><tr><td>Linked problems</td><td>Shin splints, bunions, Achilles pain</td><td>None in particular</td><td>Ankle sprains, corns, ball-of-foot pain</td></tr></tbody></table></div>\n<p>Sources for the table: Ohio State Wexner Medical Center (sole wear), Henry Ford Health (footprint) and Cleveland Clinic (the rest). A link does not mean the roll caused the problem.</p>\n\n<h2>What is pronation, and how much is normal?</h2>\n<p>Pronation is the normal inward roll of the foot as your weight moves from heel to toes. Everyone does it. It helps the foot absorb shock and adapt to uneven ground (Cleveland Clinic).</p>\n{{figure:diagram}}\n<p>A little inward roll is the usual state. Researchers scored the standing feet of 619 healthy people with the Foot Posture Index, a six-part check. The average was +4, a slightly pronated foot (Redmond, 2008).</p>\n<p>Strong patterns are less common. In a Danish study of new runners, 69.7% of 1,854 feet were neutral. Another 6.6% were pronated and only 1.0% highly pronated (Nielsen, 2014; percentages are our arithmetic).</p>\n\n<h2>What does shoe wear tell you about pronation?</h2>\n<p>Shoe wear gives you a first clue, not an answer. A physical therapist at Ohio State describes three patterns: inner-edge wear for overpronation, outer-edge wear for supination, and wear in the middle for a normal step.</p>\n<p>Here is how to check your own shoes:</p>\n<ol>\n<li><strong>Pick an old pair</strong> with a flat sole that you wore most days. Wear can take weeks or months to appear (Ohio State).</li>\n<li><strong>Turn both shoes over</strong> and compare the heel first, then the ball of the foot.</li>\n<li><strong>Compare left and right.</strong> A clear difference between the two is worth showing to a podiatrist.</li>\n<li><strong>Add a second sign.</strong> Do the wet footprint, or look at your heels from behind.</li>\n</ol>\n<p>Treat the result as rough. We searched PubMed and did not find a study that checked how well home sole reading picks out overpronation. Shoe shape, your job and the surfaces you walk on may change the wear too. The same goes for the wet footprint: it shows your arch while you stand still, not how the foot moves.</p>\n\n<h2>What causes overpronation and supination?</h2>\n<p>Overpronation usually comes from the natural shape of your feet, above all flat feet, and supination usually comes with high arches (Cleveland Clinic).</p>\n<ul>\n<li><strong>Overpronation:</strong> flat feet, weak or tight leg and foot muscles, or a changed walk after an injury. Pregnancy and extra weight raise the chance (Cleveland Clinic).</li>\n<li><strong>Supination:</strong> a high arch does not roll in well, so the weight stays on the outer edge. High arches can be inherited, or come from a nerve or muscle condition (Cleveland Clinic).</li>\n</ul>\n<p>Not sure about your arch? Our {{link:foot-type|foot type quiz}} sorts arch and toe shape. You can also read about {{link:fallen-arches|fallen arches}} and {{link:high-arches|high arches}}.</p>\n\n<h2>Do stability shoes and insoles fix overpronation?</h2>\n<p>No shoe or insole changes the way your foot is built, and the evidence for matching running shoes to foot type is weak. The trials do not all agree, so here they are side by side.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Who</th><th scope=\"col\">Result</th></tr></thead><tbody><tr><td>Cochrane review, 2022</td><td>7,203 military recruits in 3 trials</td><td>Shoes chosen by foot posture did not lower injuries (rate ratio 1.03)</td></tr><tr><td>Malisoux, 2016</td><td>372 runners, 6 months</td><td>Fewer injuries with motion control shoes, but only in pronated feet</td></tr><tr><td>Ryan, 2011</td><td>81 women runners, 13 weeks</td><td>Motion control shoes gave more pain in neutral and pronated feet</td></tr><tr><td>Nielsen, 2014</td><td>927 new runners in neutral shoes, 1 year</td><td>Pronated feet did not get more injuries than neutral feet</td></tr></tbody></table></div>\n<p>A review of 21 studies did link a pronated foot with shin splints, but the effect was small (Neal, 2014). Insoles have slightly better support: across 11 trials, foot orthoses cut overall injuries by 28% (Bonanno, 2017). Soft shock-absorbing insoles did not.</p>\n<p>What does this mean for you? Do not buy a shoe only because a store scan called you an overpronator. Pick the pair that feels comfortable from the first steps, and change something only if you have pain.</p>\n\n<h2>What can you do for overpronation or supination?</h2>\n<p>Do nothing if your feet feel fine, and start with a comfortable, well-fitting shoe if they hurt. Cleveland Clinic suggests supportive shoes, inserts, and exercises to strengthen and stretch the legs and feet.</p>\n<ul>\n<li><strong>For overpronation:</strong> a firmer insert gives the foot something to push off from (Ohio State).</li>\n<li><strong>For supination:</strong> extra cushioning helps take up shock (Ohio State).</li>\n<li><strong>For both:</strong> leave a quarter to half an inch in front of your longest toe, and shop in the afternoon (Ohio State).</li>\n</ul>\n{{product:superfeet-green-insole|A firm insole with a rigid stabilizer cap and a deep heel cup (maker specs). It fits people who want firm support for an inward roll. It is high volume, so take out the shoe's own liner first.}}\n{{product:sole-active-thick|A thick cork and EVA footbed that you warm in the oven and stand on, so it takes your shape (maker specs). The extra padding suits a foot that stays on its outer edge. It needs roomy shoes.}}\n<p>Give a new insole time. Start with short spells, and stop if it makes the pain worse. If a store-bought pair does not help, these {{link:signs-you-need-custom-orthotics-vs-otc-insoles|signs you need custom orthotics}} can guide the next step. If the ache sits under the middle of your foot, start with our guide to {{link:arch-pain|arch pain}}.</p>\n\n<h2>How does the checker decide, and what can it not tell you?</h2>\n<p>The checker adds points for each sign and shows the pattern with the most. We gave sole wear the most weight, then heel tilt and footprint, then arch and symptoms. Those weights are our choice, not a published score. Weak or numb feet, a dropped arch or two shoes that differ switch the neutral result off, because they need a check first.</p>\n<p>It cannot see you walk. Even the Foot Posture Index, done by a trained person, explained only 41% of the variation in foot position during walking (Redmond, 2006). A gait check by a podiatrist or physical therapist tells more.</p>\n\n<h2>When should you see a podiatrist about how your feet roll?</h2>\n<p>See a podiatrist if you have constant pain or stiffness, or new pain in the foot, ankle or lower leg (Cleveland Clinic). Go sooner if:</p>\n<ul>\n<li>One arch has dropped, or only one foot is flat.</li>\n<li>You cannot rise onto your toes on one foot.</li>\n<li>Your feet are weak, numb or stiff, or you have trouble with balance (NHS).</li>\n<li>You twisted your ankle and cannot put weight on it. Get that seen today.</li>\n<li>You have diabetes, numb feet or poor circulation. Ask before you use firm insoles.</li>\n</ul>\n<p>If you are pregnant and your feet have changed or hurt, ask your midwife or doctor. Take a child with foot pain or an odd walk to the pediatrician.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/overpronation-vs-supination-diagram.webp",
+   "alt": "Bar chart of foot posture in 1,854 feet of new runners: neutral 69.7%, supinated 19.9%, pronated 6.6%, highly supinated 2.9%, highly pronated 1.0%",
+   "caption": "Figure 1: Foot posture of 927 new runners, both feet. Source: Nielsen et al., 2014 (percentages are our arithmetic).",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/overpronation-vs-supination-infographic.webp",
+   "alt": "Infographic: overpronation vs supination. Inner-edge sole wear and a full wet footprint point to overpronation, outer-edge wear and a print of only heel and ball point to supination. Shoes matched to foot type did not lower injuries in 7,203 recruits. Foot orthoses cut overall injuries by 28% across 11 trials, soft insoles did not. See a podiatrist if one arch drops, one foot differs, or feet are weak or numb.",
+   "caption": "Infographic: how to read your shoes and footprint, and what the trials say. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3270
+  }
+ },
+ "rail": [
+  "superfeet-green-insole",
+  "sole-active-thick"
+ ],
+ "related": [
+  "foot-type",
+  "fallen-arches",
+  "high-arches",
+  "how-to-tell-if-you-have-flat-feet-or-high-arches"
+ ],
+ "faqs": [
+  {
+   "q": "What is overpronation?",
+   "a": "Overpronation is when the foot rolls inward more than it should as you walk or run. The arch flattens more than usual, which puts strain on the tissues that hold it up (Cleveland Clinic). Many people have it without any symptoms."
+  },
+  {
+   "q": "What is supination in feet?",
+   "a": "Supination, or underpronation, is when the foot rolls in too little and the weight stays on the outer edge. Cleveland Clinic links it with high arches. It can go with ankle sprains, corns and pain in the ball or heel."
+  },
+  {
+   "q": "Is it better to overpronate or supinate?",
+   "a": "Neither is better. Both are patterns of movement, and both can be painless. Pain, a new change or a clear difference between your feet matters more than the label."
+  },
+  {
+   "q": "Can you overpronate with high arches?",
+   "a": "It is possible, because the arch you see when you stand does not fully predict how the foot moves. High arches go more often with supination (Cleveland Clinic). A gait check by a podiatrist can settle it."
+  },
+  {
+   "q": "Do I need stability shoes if I overpronate?",
+   "a": "Not always. One trial found fewer injuries with motion control shoes in runners with pronated feet, but three trials in recruits found no gain from matching shoes to foot type. Choose the pair that fits and feels comfortable."
+  },
+  {
+   "q": "Should shoes wear evenly?",
+   "a": "Ohio State describes normal wear as the middle of the heel and the middle of the ball of the foot. A little unevenness is common. Heavy wear on one edge, or a clear difference between left and right, is worth showing to a podiatrist."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Ohio State Wexner Medical Center: What Are the Bottoms of Your Shoes Telling You?",
+   "url": "https://health.osu.edu/health/skin-and-body/what-are-the-bottoms-of-your-shoes-telling-you"
+  },
+  {
+   "title": "Cleveland Clinic: Overpronation",
+   "url": "https://my.clevelandclinic.org/health/diseases/22474-overpronation"
+  },
+  {
+   "title": "Cleveland Clinic: High Arch Feet (Pes Cavus)",
+   "url": "https://my.clevelandclinic.org/health/diseases/high-arch-feet-pes-cavus"
+  },
+  {
+   "title": "Cleveland Clinic: Posterior Tibial Tendon Dysfunction",
+   "url": "https://my.clevelandclinic.org/health/diseases/posterior-tibial-tendonitis-posterior-tibial-tendon-dysfunction"
+  },
+  {
+   "title": "Henry Ford Health: High Arches or Flat Feet?",
+   "url": "https://www.henryford.com/blog/2024/12/high-arches-or-flat-feet"
+  },
+  {
+   "title": "NHS: Flat Feet",
+   "url": "https://www.nhs.uk/conditions/flat-feet/"
+  },
+  {
+   "title": "Cochrane Database of Systematic Reviews: Running shoes for preventing lower limb running injuries in adults (Relph et al., 2022)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35993829/"
+  },
+  {
+   "title": "British Journal of Sports Medicine: Injury risk in runners using standard or motion control shoes (Malisoux et al., 2016)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26746907/"
+  },
+  {
+   "title": "British Journal of Sports Medicine: Three levels of footwear stability in women runners (Ryan et al., 2011)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20584759/"
+  },
+  {
+   "title": "British Journal of Sports Medicine: Foot pronation and injury risk in novice runners (Nielsen et al., 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23766439/"
+  },
+  {
+   "title": "Journal of Foot and Ankle Research: Normative values for the Foot Posture Index (Redmond et al., 2008)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18822155/"
+  },
+  {
+   "title": "Clinical Biomechanics: Development and validation of the Foot Posture Index (Redmond et al., 2006)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16182419/"
+  },
+  {
+   "title": "Journal of Foot and Ankle Research: Foot posture as a risk factor for lower limb overuse injury (Neal et al., 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25558288/"
+  },
+  {
+   "title": "British Journal of Sports Medicine: Foot orthoses and shock-absorbing insoles for the prevention of injury (Bonanno et al., 2017)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27919918/"
+  }
+ ],
+ "about": "We put this checker and guide together from pages by Ohio State Wexner Medical Center, Cleveland Clinic, Henry Ford Health and the NHS, and from eight published studies and reviews on foot posture, shoes and insoles. The points in the checker are our own. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/arch-pain.webp"
+}

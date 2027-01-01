@@ -20,7 +20,7 @@
    "heading": "One swollen foot: how urgent is it?",
    "lead": "Answer six quick questions about the swollen side. You get the causes that match your signs best and how fast to have the foot checked.",
    "top": 2,
-   "min": 3,
+   "min": 6,
    "result_label": "What your answers point to",
    "questions": [
     {

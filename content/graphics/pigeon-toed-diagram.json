@@ -1,0 +1,68 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/pigeon-toed-diagram.webp",
+ "slug": "pigeon-toed",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Pigeon toes by age",
+ "title": "Where pigeon toes start, and when they fade",
+ "subtitle": "From the age it is usually noticed to the age it is usually gone",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " yr",
+   "min": 0,
+   "max": 10,
+   "items": [
+    {
+     "label": "Foot: metatarsus adductus",
+     "lo": 0,
+     "hi": 1,
+     "tone": "ok",
+     "text": "birth to 1 year"
+    },
+    {
+     "label": "Shinbone: tibial torsion",
+     "lo": 2,
+     "hi": 5,
+     "tone": "teal",
+     "text": "2 to 5 years"
+    },
+    {
+     "label": "Thighbone: femoral anteversion",
+     "lo": 4,
+     "hi": 8,
+     "tone": "warn",
+     "text": "4 to 8 years"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "85-90%",
+     "label": "Foot: straight by age 1 without treatment",
+     "tone": "ok"
+    },
+    {
+     "value": "90%",
+     "label": "Shinbone: gone by age 8",
+     "tone": "teal"
+    },
+    {
+     "value": "80%+",
+     "label": "Thighbone: gone by age 8",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "See a doctor for:",
+   "text": "pain, a limp, a walk that gets worse, or no change by kindergarten.",
+   "tone": "bad"
+  }
+ ],
+ "source": "American Family Physician, 2003 and 2017; OrthoKids"
+}

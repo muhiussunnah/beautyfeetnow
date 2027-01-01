@@ -1,0 +1,129 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/toe-walking-infographic.webp",
+ "slug": "toe-walking",
+ "kicker": "For parents",
+ "title": "Toe walking: watch, ask or book?",
+ "subtitle": "A calm guide by age, and the signs that need a visit.",
+ "hero": {
+  "value": "79%",
+  "label": "of children who toe walked had stopped by age 10, without treatment",
+  "note": "Engström and Tedroff, 2018"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What to do by age",
+   "icon": "clock",
+   "columns": [
+    "Age",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Under 2",
+     "Watch. Mention it at the next checkup"
+    ],
+    [
+     "2 to 4",
+     "Raise it with the pediatrician"
+    ],
+    [
+     "5 and older",
+     "Book a visit if it is more than half the time"
+    ],
+    [
+     "Any age, one leg only",
+     "Book a visit soon"
+    ]
+   ],
+   "note": "KidsHealth; Boston Children's Hospital; OrthoKids"
+  },
+  {
+   "type": "compare",
+   "title": "Common pattern or warning sign?",
+   "icon": "eye",
+   "left": {
+    "title": "Common pattern",
+    "icon": "check",
+    "tone": "green",
+    "value": "Watch",
+    "points": [
+     "Both legs",
+     "Since the first steps",
+     "Heels rest flat when standing"
+    ]
+   },
+   "right": {
+    "title": "Needs a check",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "Book",
+    "points": [
+     "One leg only",
+     "New after walking flat",
+     "Heels do not reach the floor"
+    ]
+   },
+   "note": "Boston Children's Hospital; KidsHealth; OrthoKids"
+  },
+  {
+   "type": "steps",
+   "title": "Before the visit",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Film 10 steps barefoot",
+     "text": "From the side and from behind.",
+     "icon": "eye"
+    },
+    {
+     "title": "Check the heels",
+     "text": "Do both rest on the floor when your child stands still?",
+     "icon": "layers"
+    },
+    {
+     "title": "Write down when it began",
+     "text": "First steps, or after walking flat?",
+     "icon": "clock"
+    },
+    {
+     "title": "List other worries",
+     "text": "Trips, pain, talking, keeping up.",
+     "icon": "info"
+    }
+   ],
+   "note": "Do not force the heel down."
+  },
+  {
+   "type": "steps",
+   "title": "Get care today if",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Your child lost a skill or seems weak",
+     "text": "Call the pediatrician the same day.",
+     "icon": "alert"
+    },
+    {
+     "title": "Sudden hip, knee or thigh pain",
+     "text": "Go to the emergency room.",
+     "icon": "spark"
+    },
+    {
+     "title": "No weight on the leg, or a limp with fever",
+     "text": "Go to the emergency room.",
+     "icon": "thermo"
+    }
+   ],
+   "note": "NHS: Limping in Children"
+  }
+ ],
+ "sources": [
+  "Boston Children's Hospital",
+  "Nemours KidsHealth",
+  "OrthoKids",
+  "Engström and Tedroff, 2018",
+  "NHS"
+ ]
+}

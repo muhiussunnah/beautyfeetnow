@@ -1,0 +1,60 @@
+{
+ "slug": "toe-walking",
+ "kicker": "Toe walking",
+ "title": "Most toe walkers stop on their own",
+ "subtitle": "Of 63 children who had ever toe walked, how many still did at each age",
+ "source": "Engström and Tedroff, Journal of Bone and Joint Surgery, 2018 (percentages are our arithmetic)",
+ "axis": "Still toe walking (% of 63 children)",
+ "max": 100,
+ "step": 20,
+ "series": [
+  {
+   "name": "Still toe walking",
+   "color": "#00866A"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Ever toe walked",
+   "sub": "63 of 63 children",
+   "values": [
+    100
+   ],
+   "texts": [
+    "100%"
+   ]
+  },
+  {
+   "label": "At 5.5 years",
+   "sub": "26 of 63 children",
+   "values": [
+    41
+   ],
+   "texts": [
+    "41%"
+   ]
+  },
+  {
+   "label": "At 8 years",
+   "sub": "20 of 63 children",
+   "values": [
+    32
+   ],
+   "texts": [
+    "32%"
+   ]
+  },
+  {
+   "label": "At 10 years",
+   "sub": "13 of 63 children",
+   "values": [
+    21
+   ],
+   "texts": [
+    "21%"
+   ]
+  }
+ ],
+ "note": "Group: 1,401 healthy children in Sweden, 63 of whom had ever toe walked.",
+ "tag": "Toe walking by age"
+}

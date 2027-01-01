@@ -1,0 +1,127 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/pigeon-toed-infographic.webp",
+ "slug": "pigeon-toed",
+ "kicker": "For parents",
+ "title": "Pigeon toes: foot, shin or thigh?",
+ "subtitle": "Three places to look, what helps, and when to ask a doctor.",
+ "hero": {
+  "value": "3",
+  "label": "places the turn can start: the foot, the shinbone or the thighbone",
+  "note": "American Family Physician, 2017"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Read the clues",
+   "icon": "eye",
+   "columns": [
+    "What you see",
+    "Points to"
+   ],
+   "rows": [
+    [
+     "Outer edge of the foot curved like a half-moon",
+     "The foot"
+    ],
+    [
+     "Kneecaps straight, feet turned in",
+     "The shinbone"
+    ],
+    [
+     "Kneecaps and feet both turned in",
+     "The thighbone"
+    ],
+    [
+     "Likes to sit in a W",
+     "The thighbone"
+    ]
+   ],
+   "note": "American Family Physician; American Academy of Pediatrics"
+  },
+  {
+   "type": "compare",
+   "title": "Does treatment help?",
+   "icon": "tool",
+   "left": {
+    "title": "Stiff baby foot",
+    "icon": "check",
+    "tone": "green",
+    "value": "Yes",
+    "points": [
+     "Casts or adjustable shoes",
+     "Works best before walking"
+    ]
+   },
+   "right": {
+    "title": "Twisted leg bone",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "No",
+    "points": [
+     "Shoes, braces and inserts",
+     "Time does the work"
+    ]
+   },
+   "note": "American Family Physician, 2003 and 2017; OrthoKids"
+  },
+  {
+   "type": "steps",
+   "title": "Film it once a year",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Barefoot and in shorts",
+     "text": "10 steps toward you, 10 steps away.",
+     "icon": "eye"
+    },
+    {
+     "title": "Same spot, same light",
+     "text": "It makes the videos easy to compare.",
+     "icon": "sun"
+    },
+    {
+     "title": "Save it with the date",
+     "text": "Show both videos at the checkup.",
+     "icon": "check"
+    }
+   ],
+   "note": "The yearly video is a tip from OrthoKids."
+  },
+  {
+   "type": "steps",
+   "title": "See a doctor if",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Pain or a limp",
+     "text": "In-toeing alone rarely hurts.",
+     "icon": "alert"
+    },
+    {
+     "title": "The walk gets worse",
+     "text": "Or there is no change by kindergarten.",
+     "icon": "layers"
+    },
+    {
+     "title": "A baby's foot is stiff",
+     "text": "Or it still turns in after 6 months.",
+     "icon": "shield"
+    },
+    {
+     "title": "Hip or knee pain and the leg has turned",
+     "text": "Get care the same day.",
+     "icon": "spark"
+    }
+   ],
+   "note": "OrthoKids; American Academy of Pediatrics; NHS"
+  }
+ ],
+ "sources": [
+  "American Family Physician, 2003 and 2017",
+  "American Academy of Pediatrics",
+  "OrthoKids",
+  "Boston Children's Hospital",
+  "NHS"
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "slug": "pigeon-toed",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Pigeon Toed: Causes by Age and a Parent Checker",
+ "card_title": "Pigeon Toed: Causes by Age and a Parent Checker",
+ "meta_description": "Pigeon toed means the feet turn in. Use the parent checker to see if the turn starts in the foot, shin or thigh, and at what age it usually fades.",
+ "category": "orthotics-and-insoles",
+ "cluster": "foot-pain-areas",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "intoeing",
+ "date_published": "2027-02-01T18:08:09+00:00",
+ "date_modified": "2027-02-01T18:08:09+00:00",
+ "answer": "<p><strong>Pigeon toed means the feet point inward when you stand or walk. It is common in young children, rarely hurts, and usually straightens on its own.</strong> The turn starts in the foot in babies, the shinbone in toddlers and the thighbone in school-age children. See a doctor for pain, a limp or a walk that gets worse.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>A curved foot seen at birth straightens by age 1 in 85 to 90% of cases.</li><li>In toddlers the shinbone is the usual cause, and the kneecaps still point straight ahead.</li><li>In school-age children the thighbone is the usual cause, and more than 80% outgrow it by age 8.</li><li>Special shoes, braces and inserts do not make the leg bones untwist faster.</li><li>Pain, a limp or a walk that gets worse needs a doctor.</li></ul>",
+ "tools": {
+  "intoeing": {
+   "type": "checker",
+   "heading": "Where do the pigeon toes start? Parent checker",
+   "lead": "The turn can start in the foot, the shin or the thigh. Watch your child walk barefoot toward you, in shorts, then answer six questions.",
+   "top": 1,
+   "min": 6,
+   "result_label": "What your answers match",
+   "questions": [
+    {
+     "id": "age",
+     "q": "How old is your child?",
+     "options": [
+      {
+       "id": "u1",
+       "label": "Under 1 year",
+       "points": {
+        "foot": 3
+       }
+      },
+      {
+       "id": "a1",
+       "label": "1 to 3 years",
+       "points": {
+        "shin": 3
+       }
+      },
+      {
+       "id": "a4",
+       "label": "4 to 10 years",
+       "points": {
+        "thigh": 3,
+        "shin": 1
+       }
+      },
+      {
+       "id": "teen",
+       "label": "11 to 17 years",
+       "points": {
+        "thigh": 2
+       },
+       "stop": "late"
+      },
+      {
+       "id": "adult",
+       "label": "I am an adult",
+       "points": {
+        "adult": 100
+       }
+      }
+     ]
+    },
+    {
+     "id": "knee",
+     "q": "When the child walks toward you, where do the kneecaps point?",
+     "options": [
+      {
+       "id": "str",
+       "label": "Straight ahead, but the feet turn in",
+       "points": {
+        "shin": 4,
+        "foot": 2
+       }
+      },
+      {
+       "id": "in",
+       "label": "Inward, toward each other, like the feet",
+       "points": {
+        "thigh": 4
+       }
+      },
+      {
+       "id": "no",
+       "label": "Not walking yet, or I cannot tell",
+       "points": {
+        "foot": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "sole",
+     "q": "Look at the sole. What shape is the outer edge of the foot?",
+     "options": [
+      {
+       "id": "curve",
+       "label": "Curved like a half-moon",
+       "points": {
+        "foot": 5
+       }
+      },
+      {
+       "id": "str",
+       "label": "Straight",
+       "points": {
+        "shin": 1,
+        "thigh": 1
+       }
+      },
+      {
+       "id": "no",
+       "label": "I cannot tell"
+      }
+     ]
+    },
+    {
+     "id": "sit",
+     "q": "How does the child like to sit on the floor?",
+     "options": [
+      {
+       "id": "w",
+       "label": "In a W, with the feet out beside the hips",
+       "points": {
+        "thigh": 2
+       }
+      },
+      {
+       "id": "feet",
+       "label": "On the feet, or cross-legged",
+       "points": {
+        "shin": 1
+       }
+      },
+      {
+       "id": "no",
+       "label": "Not sitting yet, or no clear habit",
+       "points": {
+        "foot": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "q": "Is it one side or both?",
+     "options": [
+      {
+       "id": "both",
+       "label": "Both feet, about the same",
+       "points": {
+        "shin": 1,
+        "thigh": 1,
+        "foot": 1
+       }
+      },
+      {
+       "id": "one",
+       "label": "Only one side, or one side much more",
+       "points": {
+        "shin": 1,
+        "foot": 1
+       },
+       "stop": "oneside"
+      }
+     ]
+    },
+    {
+     "id": "more",
+     "q": "Do you see any of these?",
+     "multi": true,
+     "options": [
+      {
+       "id": "trip",
+       "label": "Trips often, but has no pain",
+       "points": {
+        "shin": 1,
+        "thigh": 1
+       }
+      },
+      {
+       "id": "pain",
+       "label": "Pain or a limp",
+       "stop": "pain"
+      },
+      {
+       "id": "worse",
+       "label": "It is getting worse",
+       "stop": "worse"
+      },
+      {
+       "id": "late",
+       "label": "Late to walk, or other worries about movement",
+       "stop": "late2"
+      },
+      {
+       "id": "stiff",
+       "label": "A baby's foot that feels stiff and will not straighten",
+       "points": {
+        "foot": 2
+       },
+       "stop": "stiff"
+      },
+      {
+       "id": "none",
+       "label": "None of these"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "foot",
+     "title": "Matches a curved foot (metatarsus adductus)",
+     "level": "caution",
+     "html": "<p><strong>If a warning shows above, it comes first. Do not wait for the foot to straighten.</strong></p><p>The front of the foot turns in, mostly because of how the baby lay in the womb. It usually straightens by the first birthday: 85 to 90% of cases seen at birth do so without treatment (AAFP). With no warning sign, ask the pediatrician to check how flexible the foot is at the next visit, and how the hips move. Call sooner if the foot still turns in after 6 months (American Academy of Pediatrics).</p>"
+    },
+    {
+     "id": "shin",
+     "title": "Matches a twist in the shinbone (internal tibial torsion)",
+     "level": "caution",
+     "html": "<p><strong>If a warning shows above, it comes first. Do not wait for the turn to fade.</strong></p><p>This is the most common cause in toddlers. The kneecaps look straight ahead while the feet turn in. It usually goes away by about age 5 (AAFP). With no warning sign, mention it at the next checkup and film the walk once a year. Book a visit if it has not improved by kindergarten (OrthoKids).</p>"
+    },
+    {
+     "id": "thigh",
+     "title": "Matches a twist in the thighbone (femoral anteversion)",
+     "level": "caution",
+     "html": "<p><strong>If a warning shows above, it comes first. Do not wait for the turn to fade.</strong></p><p>This is the most common cause in school-age children. The knees and feet both turn in. More than 80% of children outgrow it by age 8 (AAFP), and some take until the teen years. With no warning sign, mention it at the next checkup. Book a visit if it has not improved by kindergarten (OrthoKids).</p>"
+    },
+    {
+     "id": "adult",
+     "title": "For adults: a check helps if it hurts or is new",
+     "level": "caution",
+     "html": "<p>Often this is a bone shape left over from childhood. If nothing hurts, you do not need to fix it. See a doctor or physical therapist for hip, knee or foot pain. Go soon if the turn is new, on one side, or comes with weakness or numbness.</p>"
+    }
+   ],
+   "stops_label": "Get care today if any of these apply",
+   "stops": [
+    {
+     "id": "pain",
+     "title": "Pain or a limp needs a doctor",
+     "html": "<p>In-toeing by itself rarely hurts. OrthoKids says a child with in-toeing plus pain or a limp should see a doctor. Sudden hip, knee or thigh pain, a limp with a fever, or a leg that cannot take weight needs the emergency room (NHS).</p>"
+    },
+    {
+     "id": "worse",
+     "title": "Getting worse needs a doctor",
+     "html": "<p>In-toeing should slowly fade as a child grows. Book a visit if the walk is getting worse (OrthoKids).</p>"
+    },
+    {
+     "id": "late2",
+     "title": "Tell the pediatrician about other worries",
+     "html": "<p>Developmental delay is on the OrthoKids list of reasons to see a doctor. Book a visit, and do not wait for the next checkup.</p>"
+    },
+    {
+     "id": "stiff",
+     "title": "A stiff foot should be seen early",
+     "html": "<p>Treatment works better when it starts before 8 months of age (AAFP). Call the pediatrician now, and ask before you stretch the foot yourself.</p>"
+    },
+    {
+     "id": "oneside",
+     "level": "caution",
+     "title": "One side only is worth a check",
+     "html": "<p>Have a doctor compare the hips, legs and feet, above all if it is new. A shin or foot can turn in more on one side without a serious cause, but that is for the doctor to decide.</p>"
+    },
+    {
+     "id": "late",
+     "level": "caution",
+     "title": "Still turning in after age 10",
+     "html": "<p>Most children have outgrown it by now, so book a visit. Go sooner if it causes trips, pain or trouble with sport.</p>"
+    },
+    {
+     "id": "hip",
+     "label": "Hip, groin, thigh or knee pain, and the leg has started to turn",
+     "html": "<p>Get care today and keep weight off the leg. Go to an emergency room if the pain came on suddenly or no doctor can see your child at once. The NHS lists a slipped growth plate at the hip as a possible cause in children.</p>"
+    },
+    {
+     "id": "er",
+     "label": "Cannot put weight on the leg, or a limp with a fever",
+     "html": "<p>Go to the emergency room. The NHS lists both as reasons for emergency care in a child who limps.</p>"
+    }
+   ],
+   "note": "<p>The points are our own matching weights, built on the signs that AAFP and the American Academy of Pediatrics describe. Two causes can be present at once. The result is not a diagnosis.</p>"
+  }
+ },
+ "body": "<h2>What is pigeon toed?</h2>\n<p>Pigeon toed means the feet point inward instead of straight ahead when you stand or walk. Doctors call it in-toeing or intoeing. It is common in young children, usually does not hurt, and mostly goes away with growth.</p>\n<p>The opposite of pigeon toed is out-toeing, or duck feet, where the feet point outward. Out-toeing is less common and is seen more in older children (AAFP).</p>\n\n<h2>What causes pigeon toes at each age?</h2>\n<p>Pigeon toes start in one of three places: the foot in babies, the shinbone in toddlers, and the thighbone in school-age children. The age and the kneecaps give the best clues at home.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Cause</th><th scope=\"col\">Where it turns</th><th scope=\"col\">Usually noticed</th><th scope=\"col\">Signs at home</th><th scope=\"col\">How often it straightens alone</th></tr></thead><tbody><tr><td>Metatarsus adductus</td><td>Front of the foot</td><td>Birth to 1 year</td><td>Outer edge curved like a half-moon</td><td>85 to 90% by 1 year</td></tr><tr><td>Internal tibial torsion</td><td>Shinbone</td><td>2 to 4 years</td><td>Kneecaps straight, feet turned in</td><td>90% by 8 years</td></tr><tr><td>Femoral anteversion</td><td>Thighbone</td><td>4 to 7 years</td><td>Kneecaps and feet both turn in, likes to sit in a W</td><td>More than 80% by 8 years</td></tr></tbody></table></div>\n<p>Source: American Family Physician (AAFP), 2003 and 2017. Sources differ on the end age for shinbone twist. AAFP says usually by 5 in its 2017 review, and Boston Children's Hospital says usually by 4.</p>\n<p>Each cause often runs in families or comes from the way the baby lay in the womb. Thighbone twist is seen in up to 10% of children and more often in girls (Boston Children's). A curved baby foot is a reason to have the hips checked too: about 2% of these babies also have a hip that did not form as it should (AAFP, 2017).</p>\n\n<h2>How do you tell where the turn starts?</h2>\n<p>Look at the kneecaps first, because they show if the twist sits above or below the knee. Here is a five-minute check for a child who walks:</p>\n<ol>\n<li><strong>Film the walk.</strong> Barefoot and in shorts, 10 steps toward you and 10 away.</li>\n<li><strong>Find the kneecaps.</strong> If they point ahead while the feet turn in, think shin. If they turn in too, think thigh.</li>\n<li><strong>Look at the sole.</strong> A half-moon outer edge points to the foot.</li>\n<li><strong>Watch how your child sits.</strong> Children with a thighbone twist often like the W position.</li>\n<li><strong>Save the video with the date.</strong> OrthoKids suggests one a year, because the change is too slow to notice day by day.</li>\n</ol>\n<p>A doctor does the same with more detail. They measure how far the hips turn and the angle between the thigh and the foot. Most children need no X-ray (AAFP).</p>\n<p>Tripping alone is not an alarm sign in a toddler. OrthoKids points out that toddlers are still building balance and muscle control, and in-toeing can make the trips more obvious. They should get fewer as your child grows stronger.</p>\n\n<h2>Do special shoes, braces or exercises help pigeon toes?</h2>\n<p>No, in most cases they do not make the bones untwist faster. AAFP says braces and other orthotics do not work for shinbone or thighbone twist, and OrthoKids says the same about special shoes and chiropractic care.</p>\n<p>The American Academy of Pediatrics goes further. It advises against corrective shoes, twister cables, daytime braces, exercises and inserts that no doctor has ordered, because they can get in the way of normal play.</p>\n<p>There are two exceptions:</p>\n<ul>\n<li><strong>A stiff or severe curved foot in a baby.</strong> Casts or adjustable shoes can straighten it, and they work best before the child walks (AAFP).</li>\n<li><strong>A severe twist after about age 8</strong> that causes real trouble. Surgery to turn the bone is possible but rare.</li>\n</ul>\n<p>Some small trials look at shoe inserts. In one with 11 girls, special soles changed the foot angle by 4 to 10 degrees after four weeks (Parian, 2024). The authors say larger and longer studies are needed.</p>\n\n<h2>Is W-sitting bad for a pigeon-toed child?</h2>\n<p>There is no evidence that W-sitting causes or worsens the problem, according to AAFP's 2017 review. Children with a thighbone twist sit that way because it is comfortable for their hips.</p>\n<p>An older AAFP review from 2003 is a little more careful. It says avoiding sitting on the feet may help a shinbone twist. You can offer a low stool or a cross-legged game, but there is no need to correct your child all day.</p>\n\n<h2>Can you fix pigeon toes as an adult?</h2>\n<p>Usually not, because shoes and braces do not untwist leg bones (AAFP), but pain can often be helped. OrthoKids says most children who keep in-toeing have no pain or trouble with activities.</p>\n<p>Some do feel it. Norwegian researchers followed 58 untreated people with a strong thighbone twist to an average age of 46. They had more hip pain and more limits in sport than others, mostly small to moderate. Only one had hip arthritis (Grønseth, 2026).</p>\n<p>If you have pain, ask a doctor or physical therapist to find where the turn starts. Comfortable shoes with room for the toes are a fair first step. These guides may also help: {{link:big-toe-joint-pain|big toe joint pain}}, {{link:what-is-a-bunion|bunions}} and {{link:overpronation-vs-supination|overpronation vs supination}}.</p>\n\n<h2>When should you take a pigeon-toed child to the doctor?</h2>\n<p>Book a visit if the feet still turn in by kindergarten with no sign of change, or at any age with one of these signs (OrthoKids):</p>\n<ul>\n<li>Pain or a limp.</li>\n<li>The walk is getting worse.</li>\n<li>Your child is late to walk or has other movement delays.</li>\n<li>A baby's foot still turns in after 6 months, or feels stiff (American Academy of Pediatrics).</li>\n<li>Only one side turns in, or the turn is new. This last one is our own caution.</li>\n</ul>\n<p>Get care the same day for hip, groin, thigh or knee pain with a leg that has started to turn. Go to the emergency room if the pain came on suddenly, if your child cannot put weight on the leg, or if they limp with a fever (NHS). If your child also walks on tiptoe, use our {{link:toe-walking|toe walking checker}}.</p>\n<p><strong>How the checker works:</strong> it adds points for age, kneecaps, foot shape, sitting and sides. We set the points ourselves from the signs in the AAFP reviews. It cannot measure your child's hips or feel how flexible the foot is, and two causes can overlap.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/pigeon-toed-diagram.webp",
+   "alt": "Range chart of pigeon toe causes by age. Foot (metatarsus adductus) from birth to 1 year. Shinbone (internal tibial torsion) from 2 to 5 years. Thighbone (femoral anteversion) from 4 to 8 years. Shares that straighten alone: 85 to 90%, 90% and more than 80%.",
+   "caption": "Figure 1: Age when each cause is usually noticed and when it is usually gone. Source: American Family Physician, 2003 and 2017.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/pigeon-toed-infographic.webp",
+   "alt": "Infographic: pigeon toes. Kneecaps straight with feet turned in point to the shinbone, kneecaps turned in point to the thighbone, and a half-moon outer edge points to the foot. Shoes, braces and inserts do not speed it up for leg bones, while casts or adjustable shoes can help a stiff baby foot. See a doctor for pain, a limp, a walk that gets worse, or a turn that has not changed by kindergarten.",
+   "caption": "Infographic: how to tell where pigeon toes start, what helps, and when to see a doctor. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3270
+  }
+ },
+ "rail": [],
+ "related": [
+  "toe-walking",
+  "overpronation-vs-supination",
+  "severs-disease",
+  "bones-of-the-foot"
+ ],
+ "faqs": [
+  {
+   "q": "What is pigeon toed walk?",
+   "a": "A pigeon-toed walk is a walk with the toes pointing inward. Doctors call it in-toeing. The turn can come from the foot, the shinbone or the thighbone."
+  },
+  {
+   "q": "At what age should pigeon toes go away?",
+   "a": "It depends on the cause. A curved foot usually straightens by age 1, a shinbone twist by about 5, and a thighbone twist by about 8 (AAFP). Boston Children's says some children take until the teen years."
+  },
+  {
+   "q": "What is the opposite of pigeon toed?",
+   "a": "The opposite is out-toeing, often called duck feet. The feet point outward when you walk. In a teenager, out-toeing on one side with hip, thigh or knee pain needs a doctor right away (OrthoKids)."
+  },
+  {
+   "q": "Does being pigeon toed cause arthritis?",
+   "a": "Boston Children's says thighbone twist does not usually lead to arthritis. In a Norwegian study of 58 untreated adults, one had hip arthritis. They did report more hip pain and limits in sport than other adults."
+  },
+  {
+   "q": "My toddler is pigeon toed and trips a lot. Is that normal?",
+   "a": "Often, yes. Toddlers are still learning balance, and OrthoKids says the tripping gets better as they grow stronger. See the doctor if there is pain, a limp, or if the trips increase."
+  },
+  {
+   "q": "What is the treatment for pigeon toes?",
+   "a": "Most children only need time and a checkup once in a while. A stiff curved foot in a baby may need casts or adjustable shoes. Surgery is rare and is mainly for children over 8 with a severe twist."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Family Physician: Lower Extremity Abnormalities in Children (2017)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2017/0815/p226.html"
+  },
+  {
+   "title": "American Family Physician: Rotational and Angular Problems in Children (2003)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2003/0801/p461.html"
+  },
+  {
+   "title": "American Academy of Pediatrics (HealthyChildren.org): Pigeon Toes (Intoeing)",
+   "url": "https://www.healthychildren.org/English/health-issues/conditions/orthopedic/Pages/Pigeon-Toes-Intoeing.aspx"
+  },
+  {
+   "title": "OrthoKids (Pediatric Orthopaedic Society of North America): In-Toeing",
+   "url": "https://orthokids.org/conditions/in-toeing/"
+  },
+  {
+   "title": "Boston Children's Hospital: Tibial Torsion",
+   "url": "https://www.childrenshospital.org/conditions-treatments/tibial-torsion"
+  },
+  {
+   "title": "Boston Children's Hospital: Femoral Anteversion",
+   "url": "https://www.childrenshospital.org/conditions-treatments/femoral-anteversion"
+  },
+  {
+   "title": "Boston Children's Hospital: Metatarsus Adductus",
+   "url": "https://www.childrenshospital.org/conditions-treatments/metatarsus-adductus"
+  },
+  {
+   "title": "Journal of Pediatric Orthopaedics: Long-Term Outcome of Idiopathic Increased Femoral Anteversion (Grønseth et al., 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40842023/"
+  },
+  {
+   "title": "Gait and Posture: Gait plate insole and lateral sole wedged shoes in children with in-toeing (Parian et al., 2024)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38301334/"
+  },
+  {
+   "title": "NHS: Limping in Children",
+   "url": "https://www.nhs.uk/symptoms/limp-in-children/"
+  }
+ ],
+ "about": "We compiled this guide and checker from two reviews in American Family Physician, pages for parents by the American Academy of Pediatrics, OrthoKids and Boston Children's Hospital, NHS guidance, and two published studies. The points in the checker are our own. It is general information, not a diagnosis, and it does not replace your pediatrician. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/foot-pain-areas.webp",
+ "rail_default": "tools"
+}

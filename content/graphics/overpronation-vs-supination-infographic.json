@@ -1,0 +1,133 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/overpronation-vs-supination-infographic.webp",
+ "slug": "overpronation-vs-supination",
+ "kicker": "Shoe wear",
+ "title": "Overpronation or supination?",
+ "subtitle": "Read your soles and your footprint in two minutes.",
+ "hero": {
+  "value": "7,203",
+  "label": "recruits in 3 trials: shoes matched to foot type did not lower injuries",
+  "note": "Cochrane review, 2022"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What each pattern looks like",
+   "icon": "layers",
+   "columns": [
+    "Sign",
+    "Overpronation",
+    "Supination"
+   ],
+   "rows": [
+    [
+     "Roll",
+     "Too far inward",
+     "Too little"
+    ],
+    [
+     "Sole wear",
+     "Inner edge",
+     "Outer edge"
+    ],
+    [
+     "Wet footprint",
+     "Whole outline",
+     "Heel and ball only"
+    ],
+    [
+     "Goes with",
+     "Flat feet",
+     "High arches"
+    ]
+   ],
+   "note": "Ohio State Wexner Medical Center; Henry Ford Health; Cleveland Clinic"
+  },
+  {
+   "type": "steps",
+   "title": "Check at home",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Turn over an old pair",
+     "text": "Look at the heel, then the ball of the foot.",
+     "icon": "layers"
+    },
+    {
+     "title": "Compare left and right",
+     "text": "A clear difference is worth a check.",
+     "icon": "eye"
+    },
+    {
+     "title": "Make a wet footprint",
+     "text": "Step on brown paper with a wet foot.",
+     "icon": "drop"
+    },
+    {
+     "title": "Look at your heels from behind",
+     "text": "Ask someone to take a photo.",
+     "icon": "flashlight"
+    }
+   ],
+   "note": "Sole wear is a rough clue. It is not a diagnosis."
+  },
+  {
+   "type": "compare",
+   "title": "Do insoles prevent injuries?",
+   "icon": "shield",
+   "left": {
+    "title": "Foot orthoses",
+    "icon": "check",
+    "tone": "green",
+    "value": "-28%",
+    "points": [
+     "Overall injuries, 11 trials",
+     "Fewer stress fractures too"
+    ]
+   },
+   "right": {
+    "title": "Soft insoles",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "No",
+    "points": [
+     "No clear effect, 7 trials",
+     "Same for stress fractures"
+    ]
+   },
+   "note": "Bonanno et al., British Journal of Sports Medicine, 2017"
+  },
+  {
+   "type": "steps",
+   "title": "See a podiatrist if",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "One arch has dropped",
+     "text": "A tendon on the inner ankle may be failing.",
+     "icon": "alert"
+    },
+    {
+     "title": "You cannot rise onto your toes",
+     "text": "Check one foot at a time.",
+     "icon": "tool"
+    },
+    {
+     "title": "Your feet are weak, numb or stiff",
+     "text": "Or you have trouble with balance.",
+     "icon": "spark"
+    }
+   ],
+   "note": "Cleveland Clinic; NHS"
+  }
+ ],
+ "sources": [
+  "Ohio State Wexner Medical Center",
+  "Cleveland Clinic",
+  "Henry Ford Health",
+  "NHS",
+  "Cochrane review, 2022",
+  "Bonanno et al., 2017"
+ ]
+}

@@ -2419,5 +2419,60 @@
     "archetype": "tool",
     "scheduled_publish_utc": "2027-01-31T21:55:35Z",
     "status": "scheduled"
+  },
+  {
+    "id": 206,
+    "keyword": "gout foot disease",
+    "title": "Gout in Foot: Score Your Signs With the Published Gout Rule",
+    "slug": "gout-in-foot",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Calculator for the gout cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-07T19:57:33Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 207,
+    "keyword": "low purine foods gout",
+    "title": "Low-Purine Foods for Gout: Searchable Purine Table",
+    "slug": "low-purine-foods-for-gout",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Dataset for the gout cluster (non-commodity page)",
+    "archetype": "data",
+    "scheduled_publish_utc": "2027-01-09T11:52:12Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 208,
+    "keyword": "what is overpronation",
+    "title": "Overpronation vs Supination: Shoe Wear Test",
+    "slug": "overpronation-vs-supination",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the arch-pain cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-18T12:58:48Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 209,
+    "keyword": "toe walking",
+    "title": "Toe Walking: When It Is Normal by Age and When to Ask",
+    "slug": "toe-walking",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the foot-pain-areas cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-30T21:33:08Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 210,
+    "keyword": "what is pigeon toed",
+    "title": "Pigeon Toed: Causes by Age and a Parent Checker",
+    "slug": "pigeon-toed",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Checker for the foot-pain-areas cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-02-01T18:08:09Z",
+    "status": "scheduled"
   }
 ]

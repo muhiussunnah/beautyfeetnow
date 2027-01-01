@@ -1,0 +1,133 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/low-purine-foods-for-gout-infographic.webp",
+ "slug": "low-purine-foods-for-gout",
+ "kicker": "Gout and food",
+ "title": "Low-purine swaps for gout",
+ "subtitle": "Small changes that take the most purines off your plate.",
+ "hero": {
+  "value": "369",
+  "label": "mg of purines in 100 g of cooked chicken breast. Milk and eggs have less than 1 mg.",
+  "note": "Wu et al., Journal of Nutrition, 2025 (US foods)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Four swaps, 3 oz for 3 oz",
+   "icon": "check",
+   "columns": [
+    "Instead of",
+    "Try"
+   ],
+   "rows": [
+    [
+     "Cooked chicken breast: 313 mg",
+     "Canned chickpeas: 18 mg"
+    ],
+    [
+     "Cooked lean ground beef: 214 mg",
+     "Canned black beans: 20 mg"
+    ],
+    [
+     "Turkey lunch meat: 200 mg",
+     "Provolone cheese: 11 mg"
+    ],
+    [
+     "Canned tuna: 180 mg",
+     "Firm tofu: 26 mg"
+    ]
+   ],
+   "note": "Our arithmetic: mg per 100 g x 0.85. Wu et al., 2025; Kaneko et al., 2014."
+  },
+  {
+   "type": "bars",
+   "title": "Gout risk in men who ate the most",
+   "icon": "percent",
+   "unit": "x",
+   "max": 2,
+   "items": [
+    {
+     "label": "Most seafood",
+     "value": 1.51,
+     "text": "1.51x",
+     "tone": "amber"
+    },
+    {
+     "label": "Most meat",
+     "value": 1.41,
+     "text": "1.41x",
+     "tone": "amber"
+    },
+    {
+     "label": "Most dairy",
+     "value": 0.56,
+     "text": "0.56x",
+     "tone": "green"
+    }
+   ],
+   "note": "Top fifth compared with bottom fifth, 47,150 men, 12 years. Purine-rich vegetables: no link. Choi et al., 2004."
+  },
+  {
+   "type": "compare",
+   "title": "Purines over 2 days and the odds of an attack",
+   "icon": "alert",
+   "left": {
+    "title": "From animal foods",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "2.41x",
+    "points": [
+     "Highest fifth compared with lowest",
+     "Meat, fish and organ meats"
+    ]
+   },
+   "right": {
+    "title": "From plant foods",
+    "icon": "check",
+    "tone": "green",
+    "value": "1.39x",
+    "points": [
+     "Highest fifth compared with lowest",
+     "Beans, grains and vegetables"
+    ]
+   },
+   "note": "633 people with gout. Zhang et al., Annals of the Rheumatic Diseases, 2012."
+  },
+  {
+   "type": "steps",
+   "title": "What to do with your diet",
+   "icon": "law",
+   "items": [
+    {
+     "title": "Limit purines",
+     "text": "Expect small changes in uric acid.",
+     "icon": "layers"
+    },
+    {
+     "title": "Limit high-fructose corn syrup",
+     "text": "Sweet drinks count, even with few purines.",
+     "icon": "drop"
+    },
+    {
+     "title": "Lose weight if you need to",
+     "text": "No crash diets, says the NHS.",
+     "icon": "clock"
+    },
+    {
+     "title": "Keep taking your medicine",
+     "text": "Diet does not replace it (Cleveland Clinic).",
+     "icon": "shield"
+    }
+   ],
+   "note": "Steps 1 to 3: American College of Rheumatology guideline, 2020. First attack, or a hot joint with fever? See a doctor."
+  }
+ ],
+ "sources": [
+  "Wu et al., Journal of Nutrition, 2025",
+  "Kaneko et al., Biol Pharm Bull, 2014",
+  "Choi et al., NEJM, 2004",
+  "Zhang et al., Ann Rheum Dis, 2012",
+  "ACR gout guideline, 2020",
+  "NHS: Gout"
+ ]
+}
