@@ -1,0 +1,54 @@
+{
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "slug": "white-spots-on-toenails",
+ "size": "wide",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/white-spots-on-toenails-diagram.webp",
+ "kicker": "White spots on toenails",
+ "title": "Polish, injury or fungus: four checks tell them apart",
+ "subtitle": "How the three common causes differ on a toenail",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Check",
+    "Nail polish",
+    "Small injury",
+    "White surface fungus"
+   ],
+   "rows": [
+    [
+     "When you see it",
+     "Right after polish comes off",
+     "After a knock, tight shoes or sport",
+     "Any time, often with athlete's foot"
+    ],
+    [
+     "Rub the spot",
+     "Chalky, scrapes off",
+     "Smooth, does not scrape off",
+     "Chalky or powdery, scrapes off"
+    ],
+    [
+     "Next weeks",
+     "Does not spread",
+     "Moves to the tip as the nail grows",
+     "Slowly spreads, patches can join"
+    ],
+    [
+     "Fingernails too?",
+     "Yes, if they were painted",
+     "Yes",
+     "Very rarely"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "Scraping alone cannot decide:",
+   "text": "Polish damage and surface fungus both scrape off. Spreading is the clue, and a lab test settles it."
+  }
+ ],
+ "source": "Iorizzo et al., Am J Clin Dermatol 2022; AAD; Merck Manual; DermNet; nail cosmetics review (PMC4898583)"
+}

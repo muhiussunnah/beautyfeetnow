@@ -1,0 +1,170 @@
+{
+ "brand": "beautyfeetnow",
+ "slug": "sock-size-chart",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/sock-size-chart-infographic.webp",
+ "kicker": "Sock size chart",
+ "title": "Women's and European sock sizes",
+ "subtitle": "What 8 sock makers list for the same shoe size, and how to pick when you fall between two sizes.",
+ "hero": {
+  "value": "8",
+  "label": "to 9.5: the women's US shoe sizes that are a Medium at all 8 makers",
+  "note": "Below and above that, the letters start to differ."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Women's sock size by shoe size",
+   "icon": "table",
+   "columns": [
+    "Maker",
+    "Shoe 6",
+    "Shoe 7",
+    "Shoe 9",
+    "Shoe 10"
+   ],
+   "rows": [
+    [
+     "Darn Tough",
+     "S",
+     "S",
+     "M",
+     "L"
+    ],
+    [
+     "Smartwool",
+     "S",
+     "M",
+     "M",
+     "L"
+    ],
+    [
+     "Nike",
+     "S or M",
+     "M",
+     "M",
+     "M or L"
+    ],
+    [
+     "Feetures",
+     "S",
+     "M",
+     "M",
+     "L"
+    ],
+    [
+     "FITS",
+     "S",
+     "S",
+     "M",
+     "L"
+    ],
+    [
+     "Wigwam",
+     "S or M",
+     "S or M",
+     "M",
+     "M or L"
+    ],
+    [
+     "Swiftwick",
+     "S",
+     "S",
+     "M",
+     "M"
+    ],
+    [
+     "Danner",
+     "S",
+     "S",
+     "M",
+     "M"
+    ]
+   ],
+   "note": "Each maker's own size page, read January 2027."
+  },
+  {
+   "type": "table",
+   "title": "European sock size to US shoe size",
+   "icon": "layers",
+   "columns": [
+    "EU",
+    "US women",
+    "US men",
+    "UK"
+   ],
+   "rows": [
+    [
+     "34-37",
+     "4-6.5",
+     "3-5.5",
+     "2-4.5"
+    ],
+    [
+     "38-41",
+     "7-9.5",
+     "6-8.5",
+     "5-7.5"
+    ],
+    [
+     "42-45",
+     "10-12.5",
+     "9-11.5",
+     "8-10.5"
+    ],
+    [
+     "46-49",
+     "not listed",
+     "12-14.5",
+     "11-13.5"
+    ]
+   ],
+   "note": "Smartwool adult chart. Other makers cut the ranges one or two sizes apart."
+  },
+  {
+   "type": "steps",
+   "title": "Between two sizes?",
+   "icon": "info",
+   "items": [
+    {
+     "title": "Use your shoe size, not a guess",
+     "text": "Sock numbers are not shoe numbers.",
+     "icon": "check"
+    },
+    {
+     "title": "Size up first",
+     "text": "Darn Tough and Feetures both say so.",
+     "icon": "tool"
+    },
+    {
+     "title": "Check the heel",
+     "text": "The heel pocket should sit on your heel, not above it.",
+     "icon": "eye"
+    },
+    {
+     "title": "Try one pair first",
+     "text": "Then buy the multi-pack.",
+     "icon": "drop"
+    }
+   ],
+   "note": "Darn Tough; Feetures. The last two steps are our tips."
+  },
+  {
+   "type": "fact",
+   "title": "Numb or swollen feet",
+   "icon": "alert",
+   "tone": "red",
+   "text": "With diabetes, skip tight socks and elastic stockings unless your care team chose them. Socks with no seams are best (NIDDK)."
+  }
+ ],
+ "sources": [
+  "Darn Tough",
+  "Smartwool",
+  "Nike",
+  "Feetures",
+  "FITS",
+  "Wigwam",
+  "Swiftwick",
+  "Danner",
+  "NIDDK: Diabetes & Foot Problems"
+ ]
+}

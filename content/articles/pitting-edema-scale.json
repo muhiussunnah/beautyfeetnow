@@ -1,0 +1,447 @@
+{
+ "slug": "pitting-edema-scale",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Pitting Edema Scale: Grade 1+ to 4+ Calculator",
+ "card_title": "Pitting Edema Scale: Grade 1+ to 4+ Calculator",
+ "meta_description": "Pitting edema scale calculator: enter the pit depth in mm and the seconds to refill to get grade 1+ to 4+, see why charts differ, and know when to call.",
+ "category": "foot-massagers-and-spas",
+ "cluster": "circulation",
+ "role": "support",
+ "kicker": "Calculator",
+ "centerpiece": "calc",
+ "date_published": "2027-01-16T11:15:17+00:00",
+ "date_modified": "2027-01-16T11:15:17+00:00",
+ "answer": "<p><strong>The pitting edema scale grades swelling from 1+ to 4+ by the depth and refill time of a finger dent, from a 2 mm pit that refills at once to an 8 mm pit that takes minutes.</strong> The calculator below gives you the grade for both numbers. The grade does not show the cause, so any new pitting needs a medical check. Chest pain or short breath with swelling means call 911.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Cleveland Clinic sets grade 1 at a 2 mm pit, grade 2 at 3 to 4 mm, grade 3 at 5 to 6 mm and grade 4 at 8 mm.</li><li>Refill time runs from immediate (grade 1) to two to three minutes (grade 4) on the same scale.</li><li>Published scales differ: a 5 mm pit is grade 3 at Cleveland Clinic and 2+ in a 2024 edema ruler study.</li><li>American Family Physician says the scale lacks reliability and reproducibility, so record the millimeters and seconds, not only the grade.</li><li>New swelling in only one leg needs a call to your provider right away, whatever the grade (MedlinePlus).</li></ul>",
+ "tools": {
+  "calc": {
+   "type": "calc",
+   "heading": "Pitting edema grade calculator",
+   "lead": "Press a finger on the swollen skin for 5 to 15 seconds and lift it. Enter how deep the dent is and how long it takes to flatten. You get the grade for each number and what to do next.",
+   "inputs": [
+    {
+     "key": "depth",
+     "label": "Depth of the pit",
+     "default": 4,
+     "min": 0,
+     "max": 30,
+     "step": 0.5,
+     "unit": "mm",
+     "help": "Enter 0 if no dent stays. Hold a millimeter ruler next to the dent and estimate."
+    },
+    {
+     "key": "sec",
+     "label": "Time until the skin is flat again",
+     "default": 10,
+     "min": 0,
+     "max": 1800,
+     "units": [
+      {
+       "label": "seconds",
+       "factor": 1
+      },
+      {
+       "label": "minutes",
+       "factor": 60
+      }
+     ],
+     "help": "Enter 0 or 1 second if the dent is gone at once."
+    }
+   ],
+   "formulas": {
+    "gd": "depth <= 0 ? 0 : depth <= 2 ? 1 : depth <= 4 ? 2 : depth <= 6 ? 3 : 4",
+    "gt": "depth <= 0 ? 0 : sec <= 1 ? 1 : sec < 15 ? 2 : sec <= 60 ? 3 : 4",
+    "g": "Math.max(gd, gt)",
+    "gr": "depth <= 0 ? 0 : depth < 2 ? 0.5 : depth < 4 ? 1 : depth < 6 ? 2 : depth < 8 ? 3 : 4"
+   },
+   "outputs": [
+    {
+     "key": "g",
+     "label": "Your grade (the higher of the two)",
+     "prefix": "Grade ",
+     "main": true
+    },
+    {
+     "key": "gd",
+     "label": "Grade by depth",
+     "prefix": "Grade "
+    },
+    {
+     "key": "gt",
+     "label": "Grade by refill time",
+     "prefix": "Grade "
+    },
+    {
+     "key": "gr",
+     "label": "Same depth on the edema ruler study scale",
+     "prefix": "Grade ",
+     "decimals": 1
+    }
+   ],
+   "bands": [
+    {
+     "on": "g",
+     "rows": [
+      {
+       "max": 0,
+       "title": "No pit: this is not pitting edema",
+       "html": "<p>A pressing test only works on pitting swelling. Swelling that does not dent is called nonpitting edema and has its own causes, such as thyroid or lymph problems. If the area is still swollen, have it checked. If only one leg is swollen, call your provider today.</p>",
+       "level": "caution"
+      },
+      {
+       "max": 1,
+       "title": "Grade 1: a slight pit that refills at once",
+       "html": "<p>If only one leg is swollen, call your provider today. If it is both legs and new, book a visit. Cleveland Clinic says it is very important to see a provider when you notice pitting edema, above all with no clear reason. Until then, raise your legs, keep moving and cut back on salt.</p>",
+       "level": "caution"
+      },
+      {
+       "max": 2,
+       "title": "Grade 2: a shallow pit that refills in under 15 seconds",
+       "html": "<p>If only one leg is swollen, call your provider today. If it is both legs, book a visit, even if it does not hurt. Write down both numbers, the time of day and the date. Tell the clinician about new medicines, because several common ones cause swelling.</p>",
+       "level": "caution"
+      },
+      {
+       "max": 3,
+       "title": "Grade 3: a deep pit that lasts up to a minute",
+       "html": "<p>Ask for a prompt appointment. One nursing textbook calls grade 3 severe, and the NHS lists severe swelling as a reason to get an urgent appointment. Watch the skin for cracks or sores.</p>",
+       "level": "stop"
+      },
+      {
+       "title": "Grade 4: a very deep pit that takes minutes",
+       "html": "<p>Call your provider today. This is the top of the scale. The NHS lists severe swelling as a reason to get an urgent appointment. Do not start compression socks on your own at this point.</p>",
+       "level": "stop"
+      }
+     ]
+    }
+   ],
+   "when": [
+    {
+     "if": "depth > 0 && gd !== gt",
+     "html": "<p><strong>Your two numbers give different grades.</strong> That is common. In a study of 20 people, pit depth and refill time matched only moderately. Write down both numbers for your clinician.</p>"
+    },
+    {
+     "if": "depth > 6 && depth < 8",
+     "html": "<p>Cleveland Clinic lists 5 to 6 mm as grade 3 and 8 mm as grade 4. Your depth falls in the gap, so we show the higher grade.</p>"
+    },
+    {
+     "if": "depth > 0 && sec > 60 && sec < 120",
+     "html": "<p>Cleveland Clinic lists 15 to 60 seconds as grade 3 and two to three minutes as grade 4. Your time falls in the gap, so we show the higher grade.</p>"
+    }
+   ],
+   "tests": [
+    {
+     "in": {
+      "depth": 2,
+      "sec": 0
+     },
+     "out": {
+      "gd": 1,
+      "gt": 1,
+      "g": 1,
+      "gr": 1
+     }
+    },
+    {
+     "in": {
+      "depth": 4,
+      "sec": 10
+     },
+     "out": {
+      "gd": 2,
+      "gt": 2,
+      "g": 2,
+      "gr": 2
+     }
+    },
+    {
+     "in": {
+      "depth": 5,
+      "sec": 15
+     },
+     "out": {
+      "gd": 3,
+      "gt": 3,
+      "g": 3,
+      "gr": 2
+     }
+    },
+    {
+     "in": {
+      "depth": 8,
+      "sec": 150
+     },
+     "out": {
+      "gd": 4,
+      "gt": 4,
+      "g": 4,
+      "gr": 4
+     }
+    },
+    {
+     "in": {
+      "depth": 3,
+      "sec": 45
+     },
+     "out": {
+      "gd": 2,
+      "gt": 3,
+      "g": 3,
+      "gr": 1
+     }
+    },
+    {
+     "in": {
+      "depth": 7,
+      "sec": 60
+     },
+     "out": {
+      "gd": 4,
+      "gt": 3,
+      "g": 4,
+      "gr": 3
+     }
+    },
+    {
+     "in": {
+      "depth": 1,
+      "sec": 1
+     },
+     "out": {
+      "gd": 1,
+      "gt": 1,
+      "g": 1,
+      "gr": 0.5
+     }
+    },
+    {
+     "in": {
+      "depth": 0,
+      "sec": 30
+     },
+     "out": {
+      "gd": 0,
+      "gt": 0,
+      "g": 0,
+      "gr": 0
+     }
+    }
+   ],
+   "examples": {
+    "caption": "Worked examples",
+    "cols": [
+     "Pit depth",
+     "Refill time",
+     "By depth",
+     "By time",
+     "Edema ruler study"
+    ],
+    "rows": [
+     [
+      "2 mm",
+      "At once",
+      "Grade 1",
+      "Grade 1",
+      "1+"
+     ],
+     [
+      "4 mm",
+      "10 seconds",
+      "Grade 2",
+      "Grade 2",
+      "2+"
+     ],
+     [
+      "5 mm",
+      "30 seconds",
+      "Grade 3",
+      "Grade 3",
+      "2+"
+     ],
+     [
+      "3 mm",
+      "45 seconds",
+      "Grade 2",
+      "Grade 3",
+      "1+"
+     ],
+     [
+      "8 mm",
+      "2.5 minutes",
+      "Grade 4",
+      "Grade 4",
+      "4+"
+     ]
+    ]
+   },
+   "method": "the grades follow the depth and refill ranges published by Cleveland Clinic. Values in a gap go to the higher grade, and 0 or 1 second counts as immediate. Those two rules are ours. The fourth line uses the depth ranges of an edema ruler study (J Vasc Surg Cases Innov Tech, 2024).",
+   "stops_label": "Tap anything that applies to you. These matter more than the grade.",
+   "stops": [
+    {
+     "id": "chest",
+     "label": "Chest pain or short breath",
+     "title": "Call 911 now",
+     "html": "<p>Swelling with short breath or chest pain can mean a blood clot in the lungs or a heart problem. MedlinePlus says to call 911. Do not drive yourself.</p>"
+    },
+    {
+     "id": "one",
+     "label": "Only one leg or foot is swollen",
+     "title": "Call your provider right away",
+     "html": "<p>New or worse swelling in only one leg can be a blood clot, an infection or an injury. MedlinePlus says to contact your provider right away. If you cannot reach them today, go to urgent care or the emergency room. Our {{link:one-swollen-foot|one swollen foot checker}} helps you sort the signs.</p>"
+    },
+    {
+     "id": "preg",
+     "label": "Pregnant, or gave birth in the last few weeks",
+     "title": "Call your maternity unit or doctor today if you also have a bad headache, vision changes or sudden swelling",
+     "html": "<p>The NHS lists a severe headache, vision problems, pain below the ribs and sudden swelling of the face, hands or feet as signs of pre-eclampsia. It says these need to be checked immediately. Mild swelling can be normal in pregnancy, but tell your midwife or doctor about it.</p>"
+    },
+    {
+     "id": "hot",
+     "label": "Red, hot or sore skin, an open sore, or fever",
+     "title": "Get seen today",
+     "html": "<p>A red or warm swollen leg, or swelling with a fever, needs a call to your provider right away (MedlinePlus). Cleveland Clinic adds an open sore or discolored skin on the swollen area. Do not press on that skin.</p>"
+    },
+    {
+     "id": "organ",
+     "label": "Heart, kidney or liver disease",
+     "title": "Call your care team about new or worse swelling",
+     "html": "<p>MedlinePlus says to contact your provider right away if you have heart or kidney disease and the swelling gets worse, or a history of liver disease and new swelling in the legs or belly.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, numb feet or poor circulation",
+     "title": "Get checked before you treat swelling at home",
+     "html": "<p>The NHS lists swollen feet, ankles or legs with diabetes as a reason for an urgent appointment. Do not use compression socks until a clinician has checked the blood flow in your legs.</p>",
+     "level": "caution"
+    }
+   ],
+   "made_from": "the scale on Cleveland Clinic's pitting edema page, an edema ruler study on PubMed Central, and call-a-doctor advice from MedlinePlus and the NHS",
+   "note": "<p>The calculator grades a dent. It cannot tell you why the area is swollen or how serious the cause is.</p>"
+  }
+ },
+ "body": "<h2>What is the pitting edema scale?</h2>\n<p>The pitting edema scale is a four-step grade, 1+ to 4+, for swelling that holds a dent when you press it. Edema is swelling from extra fluid in the tissue. A clinician presses on the area, looks at how deep the pit is, and times how long it takes to fill back in. A deeper pit and a slower refill mean more severe swelling, according to <a href=\"https://my.clevelandclinic.org/health/symptoms/pitting-edema\">Cleveland Clinic</a>.</p>\n<p>Not all swelling dents. Nonpitting edema bounces straight back, and the scale does not apply to it.</p>\n\n<h2>What does each pitting edema grade from 1+ to 4+ mean?</h2>\n<p>Each grade pairs a pit depth with a refill time, and both go up together.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Grade</th><th scope=\"col\">Pit depth</th><th scope=\"col\">Refill time</th><th scope=\"col\">Common wording</th></tr></thead><tbody><tr><td>1+</td><td>2 mm</td><td>Immediate</td><td>Mild</td></tr><tr><td>2+</td><td>3 to 4 mm</td><td>Under 15 seconds</td><td>Moderate</td></tr><tr><td>3+</td><td>5 to 6 mm</td><td>15 to 60 seconds</td><td>Severe</td></tr><tr><td>4+</td><td>8 mm</td><td>2 to 3 minutes</td><td>Very severe</td></tr></tbody></table></div>\n<p>The depths and times are Cleveland Clinic's. The wording comes from a nursing textbook by Toronto Metropolitan University, which says grades are often described this way.</p>\n\n<h2>Why do pitting edema scales not match each other?</h2>\n<p>Pitting edema scales do not match because no single version has been made standard. We compiled the versions we could open. Look at the cutoffs for 2+ and 3+.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Published version</th><th scope=\"col\">1+</th><th scope=\"col\">2+</th><th scope=\"col\">3+</th><th scope=\"col\">4+</th></tr></thead><tbody>\n<tr><td><a href=\"https://my.clevelandclinic.org/health/symptoms/pitting-edema\">Cleveland Clinic</a> (used in the calculator)</td><td>2 mm, immediate</td><td>3 to 4 mm, under 15 sec</td><td>5 to 6 mm, 15 to 60 sec</td><td>8 mm, 2 to 3 min</td></tr>\n<tr><td><a href=\"https://wtcs.pressbooks.pub/nursingskills/chapter/9-3-cardiovascular-assessment/\">Open RN Nursing Skills</a></td><td>0 to 2 mm, immediate</td><td>3 to 4 mm, under 15 sec</td><td>5 to 6 mm, up to 30 sec</td><td>8 mm, over 20 sec</td></tr>\n<tr><td><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2705274/\">Brodovicz and colleagues, 2009</a></td><td>2 mm</td><td>4 mm</td><td>6 mm</td><td>8 mm (time recorded separately)</td></tr>\n<tr><td><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10731607/\">Edema ruler study, 2024</a></td><td>2 to under 4 mm (under 2 mm is &frac12;+)</td><td>4 to under 6 mm</td><td>6 to under 8 mm</td><td>8 mm or more (no time)</td></tr>\n<tr><td><a href=\"https://geriatrictoolkit.missouri.edu/cv/pitting_edema.html\">University of Missouri</a>, from a 2007 rehabilitation textbook</td><td>Barely detectable</td><td>Slight, 15 sec</td><td>Deeper, 30 sec</td><td>Over 30 sec (no mm)</td></tr>\n</tbody></table></div>\n<p>So a 5 mm pit is grade 3 on one chart and 2+ on another. A dent that lasts 25 seconds fits both 3+ and 4+ on the Open RN chart. When you share a grade, share the millimeters and seconds too.</p>\n<h3>How we built the calculator</h3>\n<p>We used Cleveland Clinic's ranges because they give both a depth and a time for every grade. That chart leaves gaps, for example at 7 mm. Our rule puts a gap value in the higher grade. The tool cannot judge how hard you pressed, and it cannot name a cause.</p>\n\n<h2>How do you check for pitting edema at home?</h2>\n<p>You check for pitting edema by pressing one finger on the swollen skin over a bone, lifting it, and watching the dent. Skip the test on broken, red or very sore skin.</p>\n<ol>\n<li><strong>Sit down</strong> with your feet flat on the floor.</li>\n<li><strong>Pick the spot.</strong> The edema ruler study used the shin bone 5 cm above the inner ankle bone. The 2009 study also checked behind the inner ankle bone and the top of the foot.</li>\n<li><strong>Press gently and hold</strong> for 5 to 15 seconds (Cleveland Clinic).</li>\n<li><strong>Lift the finger and start a timer.</strong></li>\n<li><strong>Estimate the depth</strong> in millimeters with a small ruler held beside the dent.</li>\n<li><strong>Stop the timer</strong> when the skin is flat.</li>\n<li><strong>Repeat on the other leg,</strong> and write down the spot, both numbers and the time of day.</li>\n</ol>\n<p>Press times vary as well. The Toronto textbook says about 3 to 5 seconds, a large international edema study used 10 seconds, and the edema ruler study used 20 seconds. Use the same spot and the same press time every day, or your numbers will not compare.</p>\n\n<h2>How reliable is the pitting edema scale?</h2>\n<p>The pitting edema scale is not very reliable from one examiner to the next. A 2022 review in American Family Physician says it lacks reliability and reproducibility.</p>\n<p>In the 2009 study, three nurses each examined the same 20 people with type 2 diabetes. Agreement on refill time was low at every spot. A tape measure around the ankle did far better, with an agreement score of 0.97 on both legs, where 1 is perfect. The nurses used a tape with tension control, which pulls with the same force each time. That makes a weekly ankle measurement a useful partner to the press test. For sizing, see our {{link:compression-sock-size-chart|compression sock size chart}}.</p>\n{{shop}}\n\n<h2>What causes pitting edema in the feet and ankles?</h2>\n<p>Pitting edema comes from extra fluid that settles in the lowest part of the body. Cleveland Clinic and MedlinePlus list these common causes:</p>\n<ul>\n<li><strong>Weak vein valves</strong> (venous insufficiency), often with varicose veins. See {{link:compression-socks-for-venous-insufficiency|compression socks for venous insufficiency}}.</li>\n<li><strong>Heart, kidney, liver or lung disease,</strong> usually in both legs.</li>\n<li><strong>A blood clot or an infection,</strong> often in one leg. Read more on {{link:one-swollen-foot|swelling in only one foot}}.</li>\n<li><strong>Medicines,</strong> such as calcium channel blockers, NSAIDs, steroids, estrogen and some antidepressants. Do not stop a medicine without asking.</li>\n<li><strong>Long sitting or standing,</strong> salty food and {{link:swollen-feet-during-pregnancy|swelling during pregnancy}}.</li>\n</ul>\n<p>Our guide to {{link:swollen-feet-and-ankles|swollen feet and ankles}} covers the causes in more detail.</p>\n\n<h2>What can you do about mild pitting edema at home?</h2>\n<p>You can ease mild pitting edema by raising your legs, moving more and eating less salt, while you wait for your visit. MedlinePlus and Cleveland Clinic give this advice:</p>\n<ul>\n<li>Lie down with your legs on pillows, above the level of your heart.</li>\n<li>Take short walks, and do not sit or stand still for long.</li>\n<li>Follow a low-salt diet.</li>\n<li>Do not start compression on your own. New swelling in one leg needs a check for a blood clot first. American Family Physician also says people at risk of peripheral artery disease need an ankle-brachial index test first, because compression is not for people with that disease. Once a clinician has said yes, see {{link:compression-socks-for-swelling|compression socks for swelling}}.</li>\n</ul>\n\n<h2>When should you see a doctor about pitting edema?</h2>\n<p>See a doctor for any pitting edema that is new or has no clear reason, and get help faster if one of these signs is present.</p>\n<ul>\n<li><strong>Call 911:</strong> short breath or chest pain (MedlinePlus).</li>\n<li><strong>Call right away:</strong> swelling in only one leg, red or warm skin, fever, or known heart or kidney disease with worse swelling (MedlinePlus).</li>\n<li><strong>Call right away:</strong> pain, discolored skin or an open sore on the swollen area, or trouble walking (Cleveland Clinic).</li>\n<li><strong>Pregnant or just gave birth:</strong> sudden swelling of the face, hands or feet, a severe headache or vision problems need a check immediately (NHS).</li>\n<li><strong>Diabetes:</strong> swollen feet, ankles or legs need an urgent appointment (NHS).</li>\n</ul>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/pitting-edema-scale-diagram.webp",
+   "alt": "Pitting edema scale by grade. Grade 1: 2 mm pit, refills right away. Grade 2: 3 to 4 mm, refills in under 15 seconds. Grade 3: 5 to 6 mm, refills in 15 to 60 seconds. Grade 4: 8 mm, refills in 2 to 3 minutes.",
+   "caption": "Figure 1: Pit depth and refill time for pitting edema grades 1 to 4. Sources: Cleveland Clinic, MedlinePlus.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/pitting-edema-scale-infographic.webp",
+   "alt": "Infographic: how to do the pitting edema press test in five steps (pick a bony spot, press 5 to 15 seconds, read the depth, time the refill, check the other leg), why a 5 mm pit is grade 3 on the Cleveland Clinic scale and 2+ in an edema ruler study, how well examiners agree (0.97 for an ankle tape measure, 0.53 and 0.03 for refill time), and when to call 911 or your provider.",
+   "caption": "Infographic: how to press, time and grade a swollen ankle. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3441
+  }
+ },
+ "rail": [],
+ "related": [
+  "one-swollen-foot",
+  "swollen-feet-and-ankles",
+  "poor-circulation-in-feet",
+  "swollen-feet-during-pregnancy"
+ ],
+ "faqs": [
+  {
+   "q": "What is 2+ pitting edema?",
+   "a": "On the Cleveland Clinic scale, 2+ pitting edema is a 3 to 4 mm pit that refills in under 15 seconds. Other charts set 2+ at 4 mm, or at 4 to under 6 mm. It is often called moderate. Have it checked if it is new."
+  },
+  {
+   "q": "Is 4+ pitting edema dangerous?",
+   "a": "4+ is the most severe grade: an 8 mm pit that takes two to three minutes to refill. The grade does not name the cause, but swelling this deep needs a call to your provider today. Call 911 if you also have chest pain or short breath."
+  },
+  {
+   "q": "How long do you press to check for pitting edema?",
+   "a": "Cleveland Clinic says 5 to 15 seconds of gentle pressure. Other published methods use from 3 to 5 seconds up to 20 seconds. Pick one time and use it every day so your results compare."
+  },
+  {
+   "q": "What is the difference between pitting and nonpitting edema?",
+   "a": "Pitting edema keeps a dent after you press it. Nonpitting edema does not. American Family Physician links nonpitting swelling to a thyroid-related skin change and to later stages of lymphedema, and pitting to vein disease, blood clots or early lymphedema."
+  },
+  {
+   "q": "Can pitting edema go away on its own?",
+   "a": "Mild swelling after long sitting, standing or travel often settles once you move and raise your legs. Pitting that stays, returns or gets worse has a cause that needs treatment. Cleveland Clinic says to see a provider when you notice it."
+  },
+  {
+   "q": "Should pitting edema be the same in both legs?",
+   "a": "Swelling from the heart, kidneys or liver is usually similar in both legs, according to the Merck Manual. Swelling in only one leg points to a local problem such as a clot, an infection or an injury. MedlinePlus says to contact your provider right away for new swelling in one leg."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cleveland Clinic: Pitting Edema",
+   "url": "https://my.clevelandclinic.org/health/symptoms/pitting-edema"
+  },
+  {
+   "title": "MedlinePlus: Foot, leg, and ankle swelling",
+   "url": "https://medlineplus.gov/ency/article/003104.htm"
+  },
+  {
+   "title": "Brodovicz et al., Clinical Medicine & Research 2009: Reliability and feasibility of methods to quantitatively assess peripheral edema",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2705274/"
+  },
+  {
+   "title": "J Vasc Surg Cases Innov Tech 2024: Quantitative measurement of pitting edema with a novel edema ruler",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10731607/"
+  },
+  {
+   "title": "American Family Physician 2022: Peripheral Edema: Evaluation and Management in Primary Care",
+   "url": "https://www.aafp.org/pubs/afp/issues/2022/1100/peripheral-edema.html"
+  },
+  {
+   "title": "Open RN Nursing Skills: Cardiovascular Assessment (Figure 9.12, Grading of Edema)",
+   "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/9-3-cardiovascular-assessment/"
+  },
+  {
+   "title": "University of Missouri Geriatric Toolkit: Pitting Edema measurement",
+   "url": "https://geriatrictoolkit.missouri.edu/cv/pitting_edema.html"
+  },
+  {
+   "title": "Toronto Metropolitan University: Assessment of Lymphedema",
+   "url": "https://pressbooks.library.torontomu.ca/assessmentnursing2/chapter/assessment-of-lymphedema/"
+  },
+  {
+   "title": "LIMPRINT methodology (PubMed Central): the 10-second pitting test",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6636670/"
+  },
+  {
+   "title": "Merck Manual Professional: Edema",
+   "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+  },
+  {
+   "title": "NHS: Swollen ankles, feet and legs (oedema)",
+   "url": "https://www.nhs.uk/conditions/oedema/"
+  },
+  {
+   "title": "NHS: Pre-eclampsia",
+   "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+  }
+ ],
+ "about": "This page summarizes published guidance from Cleveland Clinic, MedlinePlus, American Family Physician and the NHS. The scale table was compiled by our team from the pages and studies linked in each row, and the calculator was built by our team from the Cleveland Clinic ranges. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "Simple things that help you track swelling",
+  "items": [
+   {
+    "name": "Soft tape measure",
+    "why": "For measuring around the ankle at the same spot each week. The 2009 study used a type with tension control, so pull an ordinary tape snug, not tight.",
+    "q": "soft tape measure body measuring"
+   },
+   {
+    "name": "Small clear millimeter ruler",
+    "why": "For judging the depth of the dent in millimeters instead of guessing a grade.",
+    "q": "small clear ruler millimeter"
+   },
+   {
+    "name": "Leg elevation pillow",
+    "why": "For resting with the legs above the heart, which MedlinePlus suggests for swelling.",
+    "q": "leg elevation pillow"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/circulation.webp",
+ "rail_default": "tools"
+}

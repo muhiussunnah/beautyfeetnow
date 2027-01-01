@@ -1,0 +1,90 @@
+{
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "slug": "sock-size-chart",
+ "size": "wide",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/sock-size-chart-diagram.webp",
+ "kicker": "Men's sock size chart",
+ "title": "Men's 10 is a Large in 8 charts. Men's 9 is not.",
+ "subtitle": "The sock size each maker lists for the same US men's shoe size",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Maker",
+    "Shoe 8",
+    "Shoe 9",
+    "Shoe 10",
+    "Shoe 12",
+    "Shoe 13"
+   ],
+   "rows": [
+    [
+     "Darn Tough",
+     "M",
+     "M",
+     "L",
+     "L",
+     "XL"
+    ],
+    [
+     "Smartwool",
+     "M",
+     "L",
+     "L",
+     "XL",
+     "XL"
+    ],
+    [
+     "Nike",
+     "M or L",
+     "L",
+     "L",
+     "L or XL",
+     "XL"
+    ],
+    [
+     "Feetures",
+     "M",
+     "L",
+     "L",
+     "L",
+     "XL"
+    ],
+    [
+     "FITS",
+     "M",
+     "L",
+     "L",
+     "XL",
+     "XXL"
+    ],
+    [
+     "Wigwam",
+     "M",
+     "M or L",
+     "L",
+     "L or XL",
+     "XL"
+    ],
+    [
+     "Swiftwick",
+     "M",
+     "M",
+     "L",
+     "XL",
+     "XL"
+    ],
+    [
+     "Danner",
+     "M",
+     "L",
+     "L",
+     "L",
+     "XL"
+    ]
+   ]
+  }
+ ],
+ "source": "Size pages of Darn Tough, Smartwool, Nike, Feetures, FITS, Wigwam, Swiftwick and Danner, read January 2027"
+}

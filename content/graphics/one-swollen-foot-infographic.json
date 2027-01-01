@@ -1,0 +1,114 @@
+{
+ "brand": "beautyfeetnow",
+ "slug": "one-swollen-foot",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/one-swollen-foot-infographic.webp",
+ "kicker": "One swollen foot",
+ "title": "Edema in only one foot: sudden or slow?",
+ "subtitle": "Doctors first ask how fast one-sided swelling came on. Here is why, and what to tell them.",
+ "hero": {
+  "value": "24h",
+  "label": "how soon the NHS says a suspected leg clot should be referred for a scan",
+  "note": "NHS, DVT (deep vein thrombosis), reviewed April 2026."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Causes of swelling on one side",
+   "icon": "clock",
+   "left": {
+    "title": "Sudden",
+    "icon": "alert",
+    "tone": "red",
+    "value": "<3 mo",
+    "points": [
+     "Blood clot in the leg (most common)",
+     "Infection",
+     "Insect or animal bite",
+     "Burst cyst behind the knee",
+     "Injury or broken bone"
+    ]
+   },
+   "right": {
+    "title": "Slow",
+    "icon": "clock",
+    "tone": "amber",
+    "value": ">3 mo",
+    "points": [
+     "Weak leg veins (most common)",
+     "Lymphedema",
+     "After-effects of an old clot",
+     "Complex regional pain syndrome",
+     "A pressed vein higher up"
+    ]
+   },
+   "note": "Under or over three months of swelling. American Family Physician, 2022, Table 1."
+  },
+  {
+   "type": "stats",
+   "title": "Tell the clinician if one of these is true",
+   "icon": "info",
+   "items": [
+    {
+     "value": "4 h+",
+     "label": "trip by plane, car or train",
+     "icon": "sun",
+     "tone": "amber"
+    },
+    {
+     "value": "3 days+",
+     "label": "in bed, or a recent hospital stay or surgery",
+     "icon": "moon",
+     "tone": "amber"
+    },
+    {
+     "value": "6 weeks",
+     "label": "or less since giving birth, or pregnant now",
+     "icon": "clock",
+     "tone": "amber"
+    }
+   ],
+   "note": "NHS: times with a higher chance of a clot. Past clots, cancer and estrogen also raise it."
+  },
+  {
+   "type": "steps",
+   "title": "Mild twist? The first 2 to 3 days",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Protect and rest",
+     "text": "Stop the activity. Keep weight off the foot.",
+     "icon": "shield"
+    },
+    {
+     "title": "Ice",
+     "text": "Wrapped ice pack, up to 20 minutes, every 2 to 3 hours.",
+     "icon": "thermo"
+    },
+    {
+     "title": "Raise",
+     "text": "Foot up on a pillow as much as you can.",
+     "icon": "check"
+    },
+    {
+     "title": "Check for clot signs",
+     "text": "Sore or swollen calf? No bandage, no massage. Get checked today.",
+     "icon": "alert"
+    }
+   ],
+   "note": "NHS steps for sprains and DVT. Only when you can walk on it and it is not numb, cold or crooked."
+  },
+  {
+   "type": "fact",
+   "title": "Diabetes changes the rules",
+   "icon": "alert",
+   "tone": "red",
+   "text": "A warm, swollen foot with diabetes or numbness can be Charcot foot, even without pain. Stay off it and call today."
+  }
+ ],
+ "sources": [
+  "NHS: DVT; Swollen ankles; Sprains and strains",
+  "American Family Physician 2022: Peripheral Edema",
+  "FootCareMD: Charcot Arthropathy",
+  "MedlinePlus: Foot, leg, and ankle swelling"
+ ]
+}

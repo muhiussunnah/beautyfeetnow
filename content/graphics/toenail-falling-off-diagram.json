@@ -1,0 +1,57 @@
+{
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "slug": "toenail-falling-off",
+ "size": "wide",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/toenail-falling-off-diagram.webp",
+ "kicker": "Toenail falling off",
+ "title": "How many months until a lost nail is back?",
+ "subtitle": "Time from losing the whole nail to a full new one, by source",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " mo",
+   "min": 0,
+   "max": 20,
+   "items": [
+    {
+     "label": "Toenail (Dermatology Academy)",
+     "lo": 12,
+     "hi": 18,
+     "tone": "teal"
+    },
+    {
+     "label": "Toenail (Cleveland Clinic)",
+     "lo": 12,
+     "hi": 18,
+     "tone": "teal"
+    },
+    {
+     "label": "Toenail (MyHealth Alberta)",
+     "lo": 12,
+     "hi": 18,
+     "tone": "teal"
+    },
+    {
+     "label": "Toenail after surgery (review)",
+     "lo": 10,
+     "hi": 18,
+     "tone": "ok"
+    },
+    {
+     "label": "Fingernail after surgery (review)",
+     "lo": 4,
+     "hi": 5,
+     "tone": "gray"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "It may look different:",
+   "text": "A nail can grow back ridged or misshapen if the nail root was hurt."
+  }
+ ],
+ "source": "American Academy of Dermatology; Cleveland Clinic; MyHealth Alberta; case report and review (PMC4093773). NHS: up to 18 months for toenails."
+}

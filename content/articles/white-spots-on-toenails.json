@@ -1,0 +1,432 @@
+{
+ "slug": "white-spots-on-toenails",
+ "type": "info",
+ "status": "scheduled",
+ "title": "White Spots on Toenails: Polish, Injury or Fungus?",
+ "card_title": "White Spots on Toenails: Polish, Injury or Fungus?",
+ "meta_description": "White spots on toenails and fingernails: answer six questions in the checker to tell nail polish damage, a small injury and surface fungus apart.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "checker",
+ "date_published": "2027-01-20T22:16:54+00:00",
+ "date_modified": "2027-01-20T22:16:54+00:00",
+ "answer": "<p><strong>White spots on toenails are most often polish damage, a small injury to the nail, or a surface fungus.</strong> Chalky patches right after you remove polish point to dry, rough nail keratin. Smooth dots that move with the nail point to a knock or tight shoes. Patches that spread point to fungus and need a test. Show a doctor white lines across several nails or nails that turn mostly white.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Small white dots inside the nail are usually due to injury, not to low calcium, according to a 2022 dermatology review.</li><li>Chalky white patches after removing polish are called keratin granulation, and they sit on the nail surface.</li><li>White superficial fungus also scrapes off, so scraping alone cannot tell it from polish damage.</li><li>That type of fungus almost always affects toenails. On fingernails it is so rare that single cases get published.</li><li>Toenails grew 1.62 mm a month on average in a 2010 study, so a spot can take months to grow out.</li></ul>",
+ "tools": {
+  "checker": {
+   "type": "checker",
+   "heading": "What caused the white spots on your toenails?",
+   "lead": "Answer six questions about your polish, the spots and the nails around them. You get the causes that fit best and what to do next.",
+   "top": 2,
+   "min": 3,
+   "result_label": "What your answers point to",
+   "questions": [
+    {
+     "id": "polish",
+     "q": "Was there polish on these nails?",
+     "options": [
+      {
+       "id": "after",
+       "label": "Yes, and the white showed when I took it off",
+       "points": {
+        "polish": 4
+       }
+      },
+      {
+       "id": "gel",
+       "label": "Yes, gel or glued-on nails came off",
+       "points": {
+        "polish": 4
+       }
+      },
+      {
+       "id": "old",
+       "label": "Yes, but the white was there before",
+       "points": {
+        "polish": 1
+       }
+      },
+      {
+       "id": "no",
+       "label": "No polish in the last 6 months",
+       "points": {
+        "polish": -9
+       }
+      }
+     ]
+    },
+    {
+     "id": "look",
+     "q": "What does the white look like?",
+     "options": [
+      {
+       "id": "dots",
+       "label": "Small separate dots",
+       "points": {
+        "injury": 3
+       }
+      },
+      {
+       "id": "chalk",
+       "label": "Rough, chalky or powdery patches",
+       "points": {
+        "polish": 2,
+        "fungus": 2
+       }
+      },
+      {
+       "id": "line",
+       "label": "A line or band across the full width",
+       "points": {
+        "lines": 5
+       }
+      },
+      {
+       "id": "most",
+       "label": "Most of the nail, or half of it, is white",
+       "points": {
+        "whole": 6
+       }
+      },
+      {
+       "id": "tip",
+       "label": "White at the tip or side, where the nail lifts off the skin",
+       "points": {
+        "lifted": 6
+       }
+      }
+     ]
+    },
+    {
+     "id": "rub",
+     "q": "Rub one spot gently with a soft nail file. What happens?",
+     "help": "Skip this one if you have diabetes, numb feet or poor circulation, or if the nail is sore.",
+     "options": [
+      {
+       "id": "powder",
+       "label": "White powder or flakes come off",
+       "points": {
+        "polish": 2,
+        "fungus": 3
+       }
+      },
+      {
+       "id": "smooth",
+       "label": "Nothing. The white is inside a smooth nail",
+       "points": {
+        "injury": 3
+       }
+      },
+      {
+       "id": "skip",
+       "label": "I skipped this"
+      }
+     ]
+    },
+    {
+     "id": "change",
+     "q": "What has the white done over the last weeks?",
+     "options": [
+      {
+       "id": "spread",
+       "label": "It spreads, or there are more patches",
+       "points": {
+        "fungus": 4
+       }
+      },
+      {
+       "id": "move",
+       "label": "It moves toward the tip as the nail grows",
+       "points": {
+        "injury": 3
+       }
+      },
+      {
+       "id": "same",
+       "label": "No new spots since the polish came off",
+       "points": {
+        "polish": 3
+       }
+      },
+      {
+       "id": "unsure",
+       "label": "I only just saw it"
+      }
+     ]
+    },
+    {
+     "id": "where",
+     "q": "Which nails have it?",
+     "options": [
+      {
+       "id": "one",
+       "label": "One or two toenails",
+       "points": {
+        "injury": 1
+       }
+      },
+      {
+       "id": "painted",
+       "label": "The nails I had painted",
+       "points": {
+        "polish": 2
+       }
+      },
+      {
+       "id": "both",
+       "label": "Toenails and fingernails, and they look alike",
+       "points": {
+        "lines": 2,
+        "whole": 2
+       },
+       "stop": "many"
+      },
+      {
+       "id": "several",
+       "label": "Several toenails, no clear pattern",
+       "points": {
+        "fungus": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "else",
+     "q": "What else do you notice?",
+     "multi": true,
+     "options": [
+      {
+       "id": "af",
+       "label": "Itchy, peeling skin between the toes (athlete's foot)",
+       "points": {
+        "fungus": 3
+       }
+      },
+      {
+       "id": "thick",
+       "label": "The nail is thick, yellow or crumbly",
+       "points": {
+        "fungus": 4
+       }
+      },
+      {
+       "id": "shoe",
+       "label": "Tight shoes, running, a stubbed toe or long toenails",
+       "points": {
+        "injury": 3
+       }
+      },
+      {
+       "id": "pits",
+       "label": "Tiny pits in the nails, or psoriasis",
+       "points": {
+        "psoriasis": 6
+       }
+      },
+      {
+       "id": "none",
+       "label": "None of these"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "polish",
+     "title": "Keratin granulation from nail polish",
+     "level": "ok",
+     "html": "<p>Polish can pull tiny flakes off the nail surface when it comes off. The white patches are dry, rough keratin. Take a break from polish, gel and remover, and rub in a plain moisturizer. If patches spread or the nail gets thick while it is bare, have it tested for fungus.</p>"
+    },
+    {
+     "id": "injury",
+     "title": "A small injury to the nail",
+     "level": "ok",
+     "html": "<p>A knock, tight shoes or a long nail pressed by the shoe can leave white dots that show up later. No treatment is needed, and the dots move out as the nail grows. Trim the nail short and straight across, and check your shoe length.</p>"
+    },
+    {
+     "id": "fungus",
+     "title": "Possible surface fungus",
+     "level": "caution",
+     "html": "<p>White superficial fungus makes chalky patches that spread and can join. Ask a doctor or podiatrist for a nail sample before you treat it, because other nail problems look alike. Our {{link:podiatrist-for-toenail-fungus|toenail fungus checker}} helps you decide how soon.</p>"
+    },
+    {
+     "id": "lines",
+     "title": "White lines across the nail",
+     "level": "caution",
+     "html": "<p>On toenails only, lines often come from a long nail that hits the shoe. Lines across the full width of several nails, above all on fingers and toes, can follow an illness, chemotherapy or a toxin. Show those to a doctor.</p>"
+    },
+    {
+     "id": "whole",
+     "title": "Mostly white nails: show a doctor",
+     "level": "caution",
+     "html": "<p>Nails that turn mostly white, with a thin darker band at the tip, can go with liver disease, kidney disease, heart failure or diabetes. Half-white nails can go with kidney disease. They can also occur in healthy people. A doctor can check.</p>"
+    },
+    {
+     "id": "lifted",
+     "title": "The nail is lifting off its bed",
+     "level": "caution",
+     "html": "<p>A nail looks white where it has come loose. Injury, fungus and psoriasis are common reasons. The American Academy of Dermatology says a dermatologist should examine any nail that is lifting. Keep it dry and trimmed, and do not clean under it with a sharp tool.</p>"
+    },
+    {
+     "id": "psoriasis",
+     "title": "Possible nail psoriasis",
+     "level": "caution",
+     "html": "<p>Pits, white areas and loose nails can come from psoriasis. Nail fungus is also more common in people with psoriasis, so a test matters. Book a visit with a dermatologist.</p>"
+    }
+   ],
+   "stops_label": "Tap anything that applies to you.",
+   "stops": [
+    {
+     "id": "dm",
+     "label": "Diabetes, numb feet or poor circulation",
+     "title": "Do not file, scrape or trim a problem nail yourself",
+     "html": "<p>Small cuts can turn serious when you have diabetes, numbness or poor blood flow. Ask your clinician or podiatrist to look at the nail.</p>"
+    },
+    {
+     "id": "hot",
+     "label": "Pain, swelling, pus or hot skin around the nail",
+     "title": "Get the toe checked today",
+     "html": "<p>Sore, red or darker, swollen, warm skin around a nail can be an infection (NHS).</p>"
+    },
+    {
+     "id": "dark",
+     "label": "A new dark or black stripe in the nail",
+     "title": "Show a dark stripe to a dermatologist soon",
+     "html": "<p>A dark streak down the nail can be a sign of melanoma (MedlinePlus). Do not cover it with polish before the visit.</p>"
+    },
+    {
+     "id": "many",
+     "label": "White lines or white nails on hands and feet",
+     "title": "The same change on fingers and toes needs a doctor",
+     "html": "<p>The 2022 review says a body-wide cause should be ruled out when both fingernails and toenails have white bands. Tell the doctor about new medicines, chemotherapy and any recent illness.</p>",
+     "level": "caution"
+    }
+   ],
+   "made_from": "a 2022 review of white nails in the American Journal of Clinical Dermatology, a review of nail cosmetics, and pages from the American Academy of Dermatology, DermNet and the Merck Manual",
+   "note": "<p>The points behind each answer are our own way to match signs to causes. They are not a probability, and only a lab test of the nail can confirm fungus.</p>"
+  }
+ },
+ "body": "<h2>What causes white spots on toenails?</h2>\n<p>White spots on toenails come from the nail surface, from inside the nail, or from the skin under it. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8809498/\">2022 review in the American Journal of Clinical Dermatology</a> sorts them that way:</p>\n<ul>\n<li><strong>On the surface:</strong> flaking from polish and remover, or a surface fungus. The white is powdery and scrapes off.</li>\n<li><strong>Inside the nail:</strong> usually a small injury. The spot is smooth and grows out with the nail.</li>\n<li><strong>Under the nail:</strong> a change in the nail bed, sometimes from an illness. It fades when you press on the nail, and it does not move as the nail grows.</li>\n</ul>\n<p>DermNet lists knocks and bangs, tight footwear, nail biting and manicures as common reasons for small dots. The mark can show up weeks after the knock, because nails grow slowly. The checker above uses these clues. For other colors, see {{link:toenail-color|toenail color and health}}.</p>\n\n<h2>How can you tell polish damage from fungus?</h2>\n<p>You tell polish damage from fungus by watching for spread, not by scraping, because both can scrape off as white powder.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Cause</th><th scope=\"col\">Look and feel</th><th scope=\"col\">Over the next weeks</th><th scope=\"col\">What to do</th><th scope=\"col\">Source</th></tr></thead><tbody>\n<tr><td>Keratin granulation (polish)</td><td>White streaks or patches on painted nails, fine and scaly</td><td>Does not spread once polish is off</td><td>Pause polish, moisturize</td><td><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4898583/\">Nail cosmetics review</a></td></tr>\n<tr><td>Small injury (punctate leukonychia)</td><td>Small smooth dots on a few nails</td><td>Moves to the tip</td><td>Nothing. Fix the shoe or trim</td><td><a href=\"https://dermnetnz.org/topics/white-nail\">DermNet</a></td></tr>\n<tr><td>White superficial fungus</td><td>Soft, dry, powdery white patches</td><td>Slowly spreads</td><td>Nail test, then treatment</td><td><a href=\"https://www.aad.org/public/diseases/a-z/nail-fungus-symptoms\">AAD</a>, <a href=\"https://www.merckmanuals.com/professional/dermatologic-disorders/nail-disorders/onychomycosis\">Merck Manual</a></td></tr>\n<tr><td>Lifted nail</td><td>White at the tip or side</td><td>Stays loose</td><td>See a dermatologist</td><td><a href=\"https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine\">AAD</a></td></tr>\n<tr><td>Lines across several nails</td><td>Full-width white bands</td><td>Grow out if the cause has stopped</td><td>See a doctor</td><td><a href=\"https://www.merckmanuals.com/home/skin-disorders/nail-disorders/deformities-dystrophies-and-discoloration-of-the-nails\">Merck Manual</a></td></tr>\n</tbody></table></div>\n<p>Look at your hands as well. This type of fungus is very rare on fingernails (<a href=\"https://pubmed.ncbi.nlm.nih.gov/10467501/\">Cutis, 1999</a>), so chalky patches on painted fingernails and toenails together fit polish better.</p>\n\n<h2>Why do toenails have white spots after removing polish?</h2>\n<p>Toenails have white spots after removing polish because the polish sticks to the nail and takes tiny flakes of keratin with it. Frequent remover also dries the nail. Doctors call the result keratin granulation or degranulation.</p>\n<p>The authors of the nail cosmetics review say that, in their experience, longer-lasting polish may harm the nail more. Gel removal can also leave nails thin, weak and white. It is not clear which polish types cause the most damage.</p>\n\n<h2>Are white spots on nails a sign of low calcium or zinc?</h2>\n<p>No, white spots on nails are not a sign of low calcium. The 2022 review says small white spots are not related to reduced calcium in the nail, as many people believe. They are usually due to injury.</p>\n<p>Zinc is less clear-cut. The same review lists zinc deficiency as a possible cause, and the source it gives is a letter to a medical journal from 1974. So a few dots on one or two toenails are not a reason to buy a supplement. If you have other signs of a poor diet or poor absorption, ask your doctor for a blood test.</p>\n\n<h2>How do you get rid of white spots on toenails?</h2>\n<p>You get rid of white spots on toenails by removing the cause and letting the nail grow. DermNet says there is no treatment for spots that come from an injury, so time does the work.</p>\n<ol>\n<li><strong>Take the polish off and leave it off</strong> until the nail looks clear. Skip glue-on nails too.</li>\n<li><strong>Do not file the patches hard.</strong> Overfiling thins the nail.</li>\n<li><strong>Moisturize.</strong> The 2022 review says frequent moisturizer can help, and the NHS suggests rubbing hand cream into the nails.</li>\n<li><strong>Trim straight across and keep nails short.</strong> Our guide to {{link:how-to-cut-toenails|cutting toenails}} shows where to stop.</li>\n<li><strong>Check your shoes.</strong> The NHS says not to wear shoes that pinch your toes, above all for sport.</li>\n<li><strong>Take a photo every month.</strong> Compare the size of the patch.</li>\n<li><strong>Ask for a nail test if it spreads.</strong> The Merck Manual says fungus should be confirmed before treatment.</li>\n</ol>\n<p>Athlete's foot can go along with nail fungus, so treat the skin as well. See {{link:over-the-counter-athletes-foot-treatment|over-the-counter athlete's foot treatment}}. Those creams are not labeled for nails. For the evidence on kitchen-cupboard fixes, see {{link:toenail-fungus-home-remedies|toenail fungus home remedies}}.</p>\n{{shop}}\n\n<h2>How long do white spots on toenails take to grow out?</h2>\n<p>White spots on toenails take about 3 months to grow out if they sit 5 mm from the tip, and about 6 months at 10 mm. That is our arithmetic from the average toenail growth of 1.62 mm a month, measured in 22 healthy young adults (2010).</p>\n<p>Fingernails grew about twice as fast, at 3.47 mm a month. DermNet gives around 6 to 9 months for a spot to leave a fingernail. The {{link:yellow-toenails|yellow toenails grow-out calculator}} uses the same method for a stained nail.</p>\n\n<h2>When should you see a doctor about white toenails?</h2>\n<p>See a doctor about white toenails when the white spreads, when it covers most of the nail, or when it crosses several nails in lines.</p>\n<ul>\n<li><strong>Patches that spread, thicken or crumble.</strong> Ask for a nail sample.</li>\n<li><strong>White lines across the full width of several nails.</strong> The Merck Manual links them to serious illness, chemotherapy and toxins such as arsenic.</li>\n<li><strong>Nails that turn mostly or half white.</strong> These can go with liver, kidney or heart disease.</li>\n<li><strong>A nail that lifts off,</strong> or a nail that changes color and you do not know why.</li>\n<li><strong>Diabetes, numb feet or poor circulation.</strong> Have any nail problem checked first.</li>\n</ul>\n<h3>What the doctor may do</h3>\n<p>The doctor looks at all your nails, asks about medicines and recent illness, and may press on the nail to see if the white fades. For chalky patches, a scraping can be checked under a microscope or grown in a lab. When many nails are white, the review recommends blood tests to rule out kidney, liver and other diseases. Leave polish off before the visit so the whole nail can be seen.</p>\n<h3>How we built the checker</h3>\n<p>We used the 2022 review to split causes by where the white sits, then added the signs listed by the AAD, DermNet and the Merck Manual. The checker cannot see your nail, and it cannot confirm a fungus.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/white-spots-on-toenails-diagram.webp",
+   "alt": "Table comparing white spots on toenails from nail polish, a small injury and white surface fungus. Polish: seen right after polish comes off, chalky, scrapes off, does not spread. Injury: after a knock, tight shoes or sport, smooth, does not scrape off, moves to the tip. Fungus: often with athlete's foot, powdery, scrapes off, slowly spreads, very rare on fingernails. Scraping alone cannot decide.",
+   "caption": "Figure 1: Four checks that separate polish damage, a small injury and white surface fungus. Sources: Iorizzo et al. 2022, AAD, Merck Manual, DermNet, nail cosmetics review.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/white-spots-on-toenails-infographic.webp",
+   "alt": "Infographic: how long white spots take to grow out. Toenails grew 1.62 mm a month on average, so a spot 5 mm from the tip takes about 3 months, 10 mm about 6 and 15 mm about 9. White spots are not related to calcium; small injuries are the usual cause. Steps: pause the polish, trim short, moisturize, take a photo each month. Show a doctor lines across several nails, mostly white nails or spreading patches.",
+   "caption": "Infographic: how long white spots on toenails take to grow out. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2896
+  }
+ },
+ "rail": [],
+ "related": [
+  "toenail-color",
+  "yellow-toenails",
+  "podiatrist-for-toenail-fungus",
+  "toenail-falling-off"
+ ],
+ "faqs": [
+  {
+   "q": "Are white spots on toenails fungus?",
+   "a": "Sometimes. White superficial fungus makes powdery patches that slowly spread on toenails. Patches that show up right after polish comes off and do not spread are more likely keratin granulation. A lab test of the nail settles it."
+  },
+  {
+   "q": "What do keratin granulations look like?",
+   "a": "They look like white streaks, dots or patches with a dry, slightly rough surface on a nail that was painted. They sit on top of the nail, and some of the white can flake off. They do not hurt."
+  },
+  {
+   "q": "Can I paint over white spots on my toenails?",
+   "a": "It is better to wait. Polish and remover are the cause of keratin granulation, so new polish can keep it going. It also hides patches that spread, which is the sign of a fungus."
+  },
+  {
+   "q": "Do white spots on nails mean a vitamin deficiency?",
+   "a": "Usually not. A 2022 dermatology review says the common small spots are not related to calcium and are usually due to injury. Zinc deficiency is on its list of possible causes, but it is not the usual one."
+  },
+  {
+   "q": "Why do I have white lines on my toenails?",
+   "a": "On toenails only, white lines are often caused by pressure on a nail that is not trimmed short. Lines across the full width of several nails on fingers and toes can follow an illness or a medicine such as chemotherapy. Show those to a doctor."
+  },
+  {
+   "q": "Will white spots on toenails go away?",
+   "a": "Spots from polish or a small injury grow out with the nail. At about 1.62 mm a month, a spot 10 mm from the tip needs about 6 months. Fungus tends to get worse without treatment, and it can infect other nails (AAD)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Iorizzo et al., American Journal of Clinical Dermatology 2022: Leukonychia: What Can White Nails Tell Us?",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8809498/"
+  },
+  {
+   "title": "Journal of Clinical and Aesthetic Dermatology (PubMed Central): Cosmetically Induced Disorders of the Nail",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4898583/"
+  },
+  {
+   "title": "Cutis 1999 (PubMed): White superficial onychomycosis of the fingernail caused by Trichophyton rubrum",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10467501/"
+  },
+  {
+   "title": "DermNet: White nail",
+   "url": "https://dermnetnz.org/topics/white-nail"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail fungus: Signs and symptoms",
+   "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-symptoms"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail changes a dermatologist should examine",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine"
+  },
+  {
+   "title": "Merck Manual Professional: Onychomycosis",
+   "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/nail-disorders/onychomycosis"
+  },
+  {
+   "title": "Merck Manual Consumer: Deformities, Dystrophies, and Discoloration of the Nails",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/nail-disorders/deformities-dystrophies-and-discoloration-of-the-nails"
+  },
+  {
+   "title": "Yaemsiri et al., J Eur Acad Dermatol Venereol 2010: Growth rate of human fingernails and toenails",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+  },
+  {
+   "title": "NHS: Nail problems",
+   "url": "https://www.nhs.uk/symptoms/nail-problems/"
+  },
+  {
+   "title": "MedlinePlus: Nail abnormalities",
+   "url": "https://medlineplus.gov/ency/article/003247.htm"
+  }
+ ],
+ "about": "This page summarizes published guidance from the American Academy of Dermatology, DermNet, the Merck Manual and the NHS, and two dermatology reviews. The checker was built by our team from those sources, and its answer weights are our own. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What can help while the nail grows",
+  "items": [
+   {
+    "name": "Nail and cuticle cream",
+    "why": "For dry, rough nails after polish. The 2022 review says frequent moisturizer can help.",
+    "q": "nail and cuticle cream"
+   },
+   {
+    "name": "Straight-edge toenail clippers",
+    "why": "For keeping nails short and straight, so the shoe does not push on the nail edge.",
+    "q": "straight edge toenail clippers"
+   },
+   {
+    "name": "Moisture-wicking socks",
+    "why": "For drier feet. The Merck Manual suggests absorbent socks to keep fungus from coming back.",
+    "q": "moisture wicking socks"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

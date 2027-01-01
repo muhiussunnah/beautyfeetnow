@@ -1,0 +1,140 @@
+{
+ "brand": "beautyfeetnow",
+ "slug": "pitting-edema-scale",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/pitting-edema-scale-infographic.webp",
+ "kicker": "Pitting edema scale",
+ "title": "How to press, time and grade a swollen ankle",
+ "subtitle": "The press test step by step, and why two charts can give the same dent two grades.",
+ "hero": {
+  "value": "5-15",
+  "label": "seconds of gentle finger pressure for the press test",
+  "note": "Cleveland Clinic. Other published versions press for 3 to 20 seconds."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The press test",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Pick a bony spot",
+     "text": "The shin bone just above the inner ankle bone, or the top of the foot.",
+     "icon": "info"
+    },
+    {
+     "title": "Press and hold",
+     "text": "Press one finger gently for 5 to 15 seconds, then lift it.",
+     "icon": "clock"
+    },
+    {
+     "title": "Read the depth",
+     "text": "Judge how deep the dent is in millimeters.",
+     "icon": "layers"
+    },
+    {
+     "title": "Time the refill",
+     "text": "Count the seconds until the skin is flat again.",
+     "icon": "clock"
+    },
+    {
+     "title": "Check the other leg",
+     "text": "Swelling in only one leg needs a prompt call.",
+     "icon": "alert"
+    }
+   ],
+   "note": "Cleveland Clinic; Brodovicz 2009; MedlinePlus."
+  },
+  {
+   "type": "table",
+   "title": "Same dent, two grades",
+   "icon": "table",
+   "columns": [
+    "Pit depth",
+    "Cleveland Clinic",
+    "Edema ruler study"
+   ],
+   "rows": [
+    [
+     "1 mm",
+     "Grade 1",
+     "1/2+"
+    ],
+    [
+     "3 mm",
+     "Grade 2",
+     "1+"
+    ],
+    [
+     "5 mm",
+     "Grade 3",
+     "2+"
+    ],
+    [
+     "8 mm",
+     "Grade 4",
+     "4+"
+    ]
+   ],
+   "note": "Cleveland Clinic lists 2, 3 to 4, 5 to 6 and 8 mm. We count a 1 mm dent as grade 1. Ruler study: J Vasc Surg Cases 2024."
+  },
+  {
+   "type": "stats",
+   "title": "How well do two examiners agree?",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "0.97",
+     "label": "ankle tape measure, both legs",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "0.53",
+     "label": "refill time at the lower calf, right leg",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "0.03",
+     "label": "refill time at the lower calf, left leg",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ],
+   "note": "Agreement score: 1 is perfect. Three nurses, 20 people with type 2 diabetes (Brodovicz 2009)."
+  },
+  {
+   "type": "compare",
+   "title": "Who should you call?",
+   "icon": "alert",
+   "left": {
+    "title": "Book a visit",
+    "icon": "clock",
+    "tone": "amber",
+    "points": [
+     "Any new pitting, even grade 1",
+     "Both legs, slow build-up",
+     "Swelling after a new medicine"
+    ]
+   },
+   "right": {
+    "title": "Get help now",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "911: chest pain or short breath",
+     "Today: one leg only, red or warm skin, fever",
+     "Today: pregnant with sudden swelling or a bad headache"
+    ]
+   },
+   "note": "MedlinePlus, NHS, Cleveland Clinic."
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic: Pitting Edema",
+  "Brodovicz et al., Clin Med Res 2009",
+  "Edema ruler study, J Vasc Surg Cases 2024",
+  "MedlinePlus: Foot, leg, and ankle swelling",
+  "NHS: Swollen ankles; Pre-eclampsia"
+ ]
+}

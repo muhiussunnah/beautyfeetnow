@@ -1,0 +1,111 @@
+{
+ "brand": "beautyfeetnow",
+ "slug": "white-spots-on-toenails",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/white-spots-on-toenails-infographic.webp",
+ "kicker": "White spots on toenails",
+ "title": "How long white spots take to grow out",
+ "subtitle": "Toenails grow slowly, so a harmless spot can stay for months. Here is the math, the myth and the signs to show a doctor.",
+ "hero": {
+  "value": "1.62",
+  "label": "millimeters a month: average toenail growth in 22 healthy young adults",
+  "note": "Yaemsiri and colleagues, 2010. Fingernails grew 3.47 mm a month."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Months until a spot reaches the nail tip",
+   "icon": "clock",
+   "unit": " months",
+   "max": 10,
+   "items": [
+    {
+     "label": "Spot 5 mm from the tip",
+     "value": 3.1,
+     "text": "about 3",
+     "tone": "cyan"
+    },
+    {
+     "label": "Spot 10 mm from the tip",
+     "value": 6.2,
+     "text": "about 6",
+     "tone": "blue"
+    },
+    {
+     "label": "Spot 15 mm from the tip",
+     "value": 9.3,
+     "text": "about 9",
+     "tone": "navy"
+    }
+   ],
+   "note": "Our arithmetic: distance divided by 1.62 mm a month. Your nails may grow slower or faster."
+  },
+  {
+   "type": "compare",
+   "title": "Is it calcium?",
+   "icon": "info",
+   "left": {
+    "title": "The myth",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "White spots mean you need calcium",
+     "Milk or a supplement clears them"
+    ]
+   },
+   "right": {
+    "title": "The evidence",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "A 2022 review: not related to calcium in the nail",
+     "Small injuries are the usual cause",
+     "For zinc, it cites one letter from 1974"
+    ]
+   },
+   "note": "Iorizzo et al., Am J Clin Dermatol 2022."
+  },
+  {
+   "type": "steps",
+   "title": "Let the nail recover",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Pause the polish",
+     "text": "Skip polish, gel and remover until the nail is clear.",
+     "icon": "drop"
+    },
+    {
+     "title": "Trim short, straight across",
+     "text": "A long nail pushed by the shoe can get white lines.",
+     "icon": "tool"
+    },
+    {
+     "title": "Moisturize",
+     "text": "Rub a plain cream into the nail and cuticle.",
+     "icon": "check"
+    },
+    {
+     "title": "Take a photo each month",
+     "text": "Spreading patches need a nail test.",
+     "icon": "eye"
+    }
+   ],
+   "note": "Iorizzo 2022; NHS. The monthly photo is our tip."
+  },
+  {
+   "type": "fact",
+   "title": "Show a doctor",
+   "icon": "alert",
+   "tone": "red",
+   "text": "White lines across the full width of several nails, nails that turn mostly white, or white patches that spread, thicken or crumble."
+  }
+ ],
+ "sources": [
+  "Iorizzo et al., Am J Clin Dermatol 2022",
+  "Yaemsiri et al., J Eur Acad Dermatol Venereol 2010",
+  "Merck Manual",
+  "AAD",
+  "DermNet",
+  "NHS: Nail problems"
+ ]
+}

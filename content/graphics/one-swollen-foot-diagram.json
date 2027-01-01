@@ -1,0 +1,53 @@
+{
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "slug": "one-swollen-foot",
+ "size": "wide",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/one-swollen-foot-diagram.webp",
+ "kicker": "One swollen foot",
+ "title": "One foot swollen: what you notice sets how fast to act",
+ "subtitle": "One-sided swelling only. Swelling in both feet has other causes",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "What you notice",
+    "It can be",
+    "How fast"
+   ],
+   "rows": [
+    [
+     "Swelling plus chest pain or short breath",
+     "A clot that moved to the lungs",
+     "Call 911"
+    ],
+    [
+     "New swelling, no injury, calf sore or not",
+     "A blood clot in the leg (DVT)",
+     "Call today"
+    ],
+    [
+     "Hot, painful, red or darker skin",
+     "A skin infection (cellulitis)",
+     "Call today"
+    ],
+    [
+     "Diabetes or numb feet, warm swollen foot",
+     "Charcot foot or an infection",
+     "Call today"
+    ],
+    [
+     "A twist or fall, and you cannot walk on it",
+     "A broken bone or bad sprain",
+     "Urgent care"
+    ],
+    [
+     "Slow swelling over months",
+     "Vein or lymph problem",
+     "Book a visit"
+    ]
+   ]
+  }
+ ],
+ "source": "NHS; MedlinePlus; Cleveland Clinic; American Family Physician 2022; FootCareMD (AOFAS)"
+}

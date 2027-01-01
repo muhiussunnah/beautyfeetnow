@@ -1,0 +1,518 @@
+{
+ "slug": "one-swollen-foot",
+ "type": "info",
+ "status": "scheduled",
+ "title": "One Swollen Foot: How Urgent Is It? Checker",
+ "card_title": "One Swollen Foot: How Urgent Is It? Checker",
+ "meta_description": "Edema in only one foot can be an injury, infection, vein problem or blood clot. Answer six questions in the checker to see how fast to get it looked at.",
+ "category": "foot-massagers-and-spas",
+ "cluster": "circulation",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "checker",
+ "date_published": "2027-01-19T19:40:44+00:00",
+ "date_modified": "2027-01-19T19:40:44+00:00",
+ "answer": "<p><strong>One swollen foot usually means a problem in that leg: an injury, a skin infection, a blood clot, or a vein or lymph problem.</strong> New swelling on one side with no clear reason needs a call to your provider the same day. Chest pain or short breath with it means call 911. The checker below sorts your signs by how urgent they are.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>MedlinePlus says to contact your provider right away for new or worse swelling in only one leg.</li><li>A 2022 review in American Family Physician lists a deep vein clot as the most common cause of sudden one-sided leg swelling.</li><li>Hot, painful, swollen skin can be cellulitis, and early antibiotics can stop it from getting more serious (NHS).</li><li>A warm, swollen foot with diabetes or numbness can be Charcot foot, even when it does not hurt.</li><li>Slow one-sided swelling over months is often a vein or lymph problem and still needs a visit.</li></ul>",
+ "tools": {
+  "checker": {
+   "type": "checker",
+   "heading": "One swollen foot: how urgent is it?",
+   "lead": "Answer six quick questions about the swollen side. You get the causes that match your signs best and how fast to have the foot checked.",
+   "top": 2,
+   "min": 3,
+   "result_label": "What your answers point to",
+   "questions": [
+    {
+     "id": "start",
+     "q": "How did the swelling start?",
+     "options": [
+      {
+       "id": "new",
+       "label": "Over hours or days, with no injury I know of",
+       "points": {
+        "clot": 3,
+        "infection": 2
+       },
+       "stop": "new"
+      },
+      {
+       "id": "weeks",
+       "label": "Over the last few weeks, up to about 3 months",
+       "points": {
+        "clot": 3,
+        "slow": 2
+       },
+       "stop": "new"
+      },
+      {
+       "id": "twist",
+       "label": "After a twist, a fall or a blow",
+       "points": {
+        "injury": 4
+       }
+      },
+      {
+       "id": "bite",
+       "label": "After a bite or sting",
+       "points": {
+        "bite": 4
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slowly, over more than 3 months",
+       "points": {
+        "slow": 4
+       }
+      },
+      {
+       "id": "day",
+       "label": "It has come and gone for months, worse at the end of the day",
+       "points": {
+        "slow": 4
+       }
+      }
+     ]
+    },
+    {
+     "id": "load",
+     "q": "If you hurt it, can you walk on it?",
+     "help": "Pick the first answer if there was no injury.",
+     "options": [
+      {
+       "id": "none",
+       "label": "There was no injury"
+      },
+      {
+       "id": "walk",
+       "label": "Yes, I can walk more than a few steps",
+       "points": {
+        "injury": 2
+       }
+      },
+      {
+       "id": "no",
+       "label": "No, I cannot put weight on it or walk more than a few steps",
+       "points": {
+        "injury": 3
+       },
+       "stop": "fracture"
+      },
+      {
+       "id": "bad",
+       "label": "I heard a crack, or the foot is crooked, numb or blue",
+       "points": {
+        "injury": 3
+       },
+       "stop": "cold"
+      }
+     ]
+    },
+    {
+     "id": "skin",
+     "q": "How does the skin look and feel next to the other foot?",
+     "options": [
+      {
+       "id": "same",
+       "label": "Same color and same temperature"
+      },
+      {
+       "id": "hot",
+       "label": "Hot or sore, redder or darker than the other side, or newly swollen veins",
+       "points": {
+        "infection": 4,
+        "clot": 2
+       },
+       "stop": "hot"
+      },
+      {
+       "id": "joint",
+       "label": "One joint is hot, red and very sore to touch, such as the big toe",
+       "points": {
+        "gout": 5,
+        "infection": 2
+       }
+      },
+      {
+       "id": "bruise",
+       "label": "Bruised",
+       "points": {
+        "injury": 3
+       }
+      },
+      {
+       "id": "brown",
+       "label": "Brown, dry, itchy or thick skin, or varicose veins I have had for years",
+       "points": {
+        "slow": 3
+       }
+      },
+      {
+       "id": "cold",
+       "label": "Cold, pale or blue",
+       "stop": "cold"
+      }
+     ]
+    },
+    {
+     "id": "where",
+     "q": "Where is it swollen or sore?",
+     "options": [
+      {
+       "id": "calf",
+       "label": "The calf too, or the whole lower leg",
+       "points": {
+        "clot": 4
+       },
+       "stop": "clot"
+      },
+      {
+       "id": "wound",
+       "label": "Around a cut, blister, sore or cracked skin between the toes",
+       "points": {
+        "infection": 3
+       }
+      },
+      {
+       "id": "knee",
+       "label": "It began with a pain or a lump behind the knee",
+       "points": {
+        "clot": 4,
+        "cyst": 5
+       },
+       "stop": "clot"
+      },
+      {
+       "id": "foot",
+       "label": "Only the foot or the ankle"
+      }
+     ]
+    },
+    {
+     "id": "risk",
+     "q": "Does any of this apply to you now or in the last few weeks?",
+     "multi": true,
+     "options": [
+      {
+       "id": "bed",
+       "label": "Surgery, a hospital stay, or 3 days or more in bed",
+       "points": {
+        "clot": 3
+       },
+       "stop": "clot"
+      },
+      {
+       "id": "trip",
+       "label": "A trip of more than 4 hours by plane, car or train",
+       "points": {
+        "clot": 2
+       },
+       "stop": "clot"
+      },
+      {
+       "id": "past",
+       "label": "A past blood clot, a clotting disorder, cancer or heart failure",
+       "points": {
+        "clot": 3
+       },
+       "stop": "clot"
+      },
+      {
+       "id": "horm",
+       "label": "Birth control with estrogen, or hormone therapy",
+       "points": {
+        "clot": 1
+       },
+       "stop": "clot"
+      },
+      {
+       "id": "preg",
+       "label": "Pregnant, or gave birth in the last 6 weeks",
+       "points": {
+        "clot": 2
+       },
+       "stop": "preg"
+      },
+      {
+       "id": "lymph",
+       "label": "Cancer surgery or radiation near the groin at any time",
+       "points": {
+        "slow": 3
+       }
+      },
+      {
+       "id": "none",
+       "label": "None of these"
+      }
+     ]
+    },
+    {
+     "id": "dm",
+     "q": "Do you have diabetes, or numb feet?",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes",
+       "points": {
+        "charcot": 4
+       },
+       "stop": "dm"
+      },
+      {
+       "id": "no",
+       "label": "No"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "clot",
+     "title": "Possible blood clot in the leg: get checked today",
+     "level": "stop",
+     "html": "<p>A clot in a deep vein (DVT) can swell the foot, the ankle or the whole leg on one side. Some people have little pain or none. Call your provider now, or go to urgent care or the emergency room if you cannot be seen today. Do not wait to see if it settles, and do not massage the leg. An ultrasound scan can show it.</p>"
+    },
+    {
+     "id": "infection",
+     "title": "Possible skin infection: get checked today",
+     "level": "stop",
+     "html": "<p>Cellulitis makes skin hot, swollen and painful. It is treated with prescription antibiotics, and it will not go away on its own (Cleveland Clinic). Raise the foot while you arrange the visit, and do not wear compression stockings.</p>"
+    },
+    {
+     "id": "injury",
+     "title": "Possible sprain, strain or broken bone",
+     "level": "caution",
+     "html": "<p>If you can walk on it and it keeps improving, use the steps for a mild injury further down this page. A sore or swollen calf after an injury still needs a clot check today. Get an urgent check if you cannot walk on it, or if the swelling, bruising or pain gets worse. See {{link:sprained-or-broken-ankle|sprained or broken ankle}}.</p>"
+    },
+    {
+     "id": "gout",
+     "title": "A hot, sore joint: possible gout",
+     "level": "caution",
+     "html": "<p>Gout often hits one joint, such as the big toe or ankle, which turns warm, red and very tender (MedlinePlus). Call your doctor today if the pain is getting worse, or if you have a fever or feel sick. The NHS says that can mean an infection inside the joint. Read more on {{link:gout-in-foot|gout in the foot}}.</p>"
+    },
+    {
+     "id": "bite",
+     "title": "Reaction to a bite or sting",
+     "level": "caution",
+     "html": "<p>A bite or sting should get better in a few days. Ice for up to 20 minutes and raise the foot (NHS). Call a clinician if it gets worse, or if you have a fever. Call 911 for swollen lips, face or throat, or trouble breathing. See {{link:insect-bites-on-feet|insect bites on feet}}.</p>"
+    },
+    {
+     "id": "cyst",
+     "title": "Possible Baker's cyst that leaked or burst",
+     "level": "stop",
+     "html": "<p>A fluid lump behind the knee can burst and swell the calf. Cleveland Clinic warns that it can look like a blood clot, which is an emergency. You cannot tell the two apart at home, so get checked today.</p>"
+    },
+    {
+     "id": "charcot",
+     "title": "Diabetes or numbness: treat this as urgent",
+     "level": "stop",
+     "html": "<p>Swelling, redness and warmth can be the only early signs of Charcot foot, where weak bones break with little or no pain. An infection can look the same. Keep weight off the foot and call your care team today.</p>"
+    },
+    {
+     "id": "slow",
+     "title": "Slow one-sided swelling: book a visit",
+     "level": "caution",
+     "html": "<p>Weak leg veins, lymphedema and the after-effects of an old clot build up slowly. Book a visit to find the cause before you buy compression socks. If the swelling suddenly gets worse, call the same day.</p>"
+    }
+   ],
+   "stops_label": "Tap anything that applies right now.",
+   "stops": [
+    {
+     "id": "chest",
+     "label": "Chest pain, short breath, coughing blood or feeling faint",
+     "title": "Call 911 now",
+     "html": "<p>A leg clot can travel to the lungs. This can be life-threatening and needs treatment straight away (NHS). Do not drive yourself.</p>"
+    },
+    {
+     "id": "cold",
+     "label": "The foot is cold, pale, blue, newly numb or crooked",
+     "title": "Go to the emergency room now",
+     "html": "<p>A cold, pale or blue foot can mean the blood flow is blocked. After an injury, a crack you heard, a crooked shape, numbness or a color change can mean a broken bone (NHS). Do not walk on it.</p>"
+    },
+    {
+     "id": "fever",
+     "label": "Fever, chills or feeling very ill",
+     "title": "Get seen today",
+     "html": "<p>Swelling with a fever needs a call to your provider right away (MedlinePlus). Call 911 if you also have a fast heartbeat or fast breathing, confusion, or cold, clammy skin. With cellulitis, these can be signs of a serious complication (NHS).</p>"
+    },
+    {
+     "id": "new",
+     "title": "New swelling on one side with no clear reason: call today",
+     "html": "<p>MedlinePlus says to contact your provider right away for new or worse swelling in only one leg. The NHS also lists it as a reason for an urgent appointment. Do not massage the leg or wear compression socks before a clot has been ruled out.</p>"
+    },
+    {
+     "id": "clot",
+     "title": "These signs raise the chance of a blood clot: get checked today",
+     "html": "<p>Call your provider now, or go to urgent care or the emergency room. Do not rub or massage the leg, and do not put on compression socks. Call 911 if chest pain or short breath starts.</p>"
+    },
+    {
+     "id": "hot",
+     "title": "Hot, sore skin or newly swollen veins: get checked today",
+     "html": "<p>The NHS lists painful, hot and swollen skin as a reason for an urgent appointment. It lists darker skin and swollen veins as signs of a blood clot. Color changes can be harder to see on brown or black skin, so trust the heat and the soreness.</p>"
+    },
+    {
+     "id": "fracture",
+     "title": "You cannot walk on it: get it checked today",
+     "html": "<p>Not being able to put weight on a hurt foot, or to walk more than a few steps, is a reason for urgent care. You may need an X-ray (NHS).</p>"
+    },
+    {
+     "id": "preg",
+     "title": "Pregnant or just gave birth: call your maternity unit or doctor today",
+     "html": "<p>A leg clot is more likely in pregnancy and in the 6 weeks after birth (NHS). Sudden swelling of the face, hands or feet, a severe headache or vision changes also need a check immediately.</p>"
+    },
+    {
+     "id": "dm",
+     "title": "Diabetes or numb feet: call today",
+     "html": "<p>The NHS lists swollen feet, ankles or legs with diabetes as a reason for an urgent appointment. Keep weight off the foot until someone has looked at it.</p>"
+    }
+   ],
+   "made_from": "the cause list in a 2022 American Family Physician review, and the symptom and when-to-call lists from the NHS, MedlinePlus, Cleveland Clinic and FootCareMD",
+   "note": "<p>The points behind each answer are our own way to match signs to causes. They are not a medical score and not a probability. Clinicians use the Wells score and an ultrasound scan to rule a clot in or out, and this tool does not replace that.</p>"
+  }
+ },
+ "body": "<h2>Why is only one foot swollen?</h2>\n<p>Only one foot is swollen when something local affects that leg, such as an injury, an infection, a clot or a damaged vein. Heart, kidney and liver problems send fluid to both legs, so they usually swell both sides. If both of yours are swollen, use our guide to {{link:swollen-feet-and-ankles|swollen feet and ankles}} instead.</p>\n<p>Doctors first ask how fast it came on. American Family Physician counts swelling of under three months as acute or subacute, and swelling of more than three months as chronic. The two lists of causes are very different.</p>\n\n<h2>Is swelling in one foot an emergency?</h2>\n<p>Swelling in one foot is an emergency if you also have chest pain or short breath, or if the foot is cold, pale, blue or crooked. Most other new one-sided swelling needs a check the same day, not the same hour.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Possible cause</th><th scope=\"col\">How it starts</th><th scope=\"col\">Typical signs</th><th scope=\"col\">How fast to act</th></tr></thead><tbody>\n<tr><td><a href=\"https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/\">Blood clot (DVT)</a></td><td>Suddenly, or over days to weeks</td><td>Throbbing calf or thigh pain, swelling, warm or darker skin, swollen veins</td><td>Same day. 911 with chest pain or short breath</td></tr>\n<tr><td><a href=\"https://www.nhs.uk/conditions/cellulitis/\">Cellulitis</a></td><td>Often after a skin break</td><td>Painful, hot, swollen skin, sometimes blisters or flu-like signs</td><td>Same day</td></tr>\n<tr><td><a href=\"https://www.nhs.uk/conditions/sprains-and-strains/\">Sprain, strain or break</a></td><td>At the injury</td><td>Pain, bruising, hard to walk on</td><td>Urgent care if you cannot walk on it</td></tr>\n<tr><td><a href=\"https://medlineplus.gov/ency/article/000422.htm\">Gout</a></td><td>Sudden attack</td><td>One joint is warm, red and very tender</td><td>Call your doctor</td></tr>\n<tr><td><a href=\"https://www.footcaremd.org/conditions-treatments/the-diabetic-foot/charcot-arthropathy\">Charcot foot</a></td><td>Little or no injury</td><td>Warm, red, swollen foot in someone with numbness</td><td>Same day, and stay off it</td></tr>\n<tr><td><a href=\"https://my.clevelandclinic.org/health/diseases/15183-bakers-cyst\">Burst Baker's cyst</a></td><td>Sudden</td><td>Sharp knee or calf pain, swollen calf</td><td>Same day, as it can look like a clot</td></tr>\n<tr><td><a href=\"https://my.clevelandclinic.org/health/diseases/16872-chronic-venous-insufficiency-cvi\">Weak leg veins</a></td><td>Slowly</td><td>Worse after standing and late in the day</td><td>Book a visit</td></tr>\n<tr><td><a href=\"https://www.nhs.uk/conditions/lymphoedema/\">Lymphedema</a></td><td>Slowly</td><td>Heavy, aching, may dent at first, later firm</td><td>Book a visit</td></tr>\n</tbody></table></div>\n\n<h2>How can you tell a blood clot from other swelling?</h2>\n<p>You cannot rule out a blood clot at home, because a clot can cause mild signs or none at all. Cleveland Clinic lists one-sided swelling, pain or tenderness, warmth, skin color changes and larger veins near the surface. The same signs fit other problems.</p>\n<p>What doctors weigh next is your risk. The NHS lists these times as higher risk:</p>\n<ul>\n<li>a recent hospital stay or surgery, or 3 days or more in bed</li>\n<li>a trip of more than 4 hours by plane, car or train</li>\n<li>pregnancy, and the 6 weeks after birth</li>\n<li>a past clot, cancer, heart failure, or medicines with estrogen</li>\n</ul>\n<p>A doctor may add up a Wells score, order a blood test called D-dimer, or send you for an ultrasound. The NHS says people with a suspected DVT should be referred to a hospital within 24 hours for the scan.</p>\n<h3>What to write down before you call</h3>\n<ul>\n<li>When the swelling started, and if it is there all the time or worse in the morning or evening.</li>\n<li>If it goes down when you raise the leg.</li>\n<li>Any injury, bite, trip, surgery, hospital stay or new medicine in the last few weeks.</li>\n<li>The distance around each calf or ankle at the same height, if you have a tape measure. A clear difference between the two sides is useful to report.</li>\n</ul>\n\n<h2>What should you do about a mildly injured swollen foot?</h2>\n<p>A mild twist that you can walk on can start with home care for the first 2 to 3 days. This is only for swelling that a twist or a blow clearly caused. If your calf is sore or swollen, or a clot risk from the list above fits you, get checked today instead. These are the NHS steps:</p>\n<ol>\n<li><strong>Protect</strong> the foot with a support or a supportive shoe.</li>\n<li><strong>Rest</strong> it and keep weight off it when you can.</li>\n<li><strong>Ice</strong> it with a wrapped ice pack for up to 20 minutes, every 2 to 3 hours.</li>\n<li><strong>Elevate</strong> it on a pillow as much as possible.</li>\n</ol>\n<p>The NHS list also has a bandage for support during the day. Leave it off until you are sure that the injury is the only cause. Avoid heat and massage for the first couple of days. Most sprains feel better after 2 weeks. If yours is getting worse, or you have diabetes or poor circulation, get it seen instead. Our {{link:ankle-sprain-recovery-time|ankle sprain recovery planner}} gives the next dates.</p>\n{{shop}}\n\n<h2>What if the swelling in one foot came on slowly?</h2>\n<p>Slow swelling in one foot points to veins or the lymph system. American Family Physician lists weak leg veins as the most common cause of chronic one-sided leg swelling. Lymphedema, an old clot and complex regional pain syndrome are on the same list.</p>\n<p>Weak veins tend to swell the ankle after standing and toward evening. Lymphedema can follow cancer treatment, infection or injury. At first it may be soft and go down overnight, and later the skin gets firm (NHS).</p>\n<p>Both can need compression, but only after a check. People at risk of peripheral artery disease need a test called an ankle-brachial index first. Then see {{link:compression-socks-for-venous-insufficiency|compression socks for venous insufficiency}}. If pressing leaves a dent, our {{link:pitting-edema-scale|pitting edema scale}} helps you describe it.</p>\n\n<h2>What should you avoid until you know the cause?</h2>\n<p>Avoid anything that squeezes or rubs the leg until a clinician has ruled out a clot and an infection.</p>\n<ul>\n<li><strong>No foot or calf massager.</strong> RENPHO's massager manual, for example, names thrombosis, phlebitis and a higher risk of blood clots among the conditions that need medical advice first.</li>\n<li><strong>No new compression socks.</strong> The NHS says not to wear compression stockings with cellulitis until you are better.</li>\n<li><strong>No stopping a prescribed medicine</strong> because you think it causes the swelling. Ask first (MedlinePlus).</li>\n</ul>\n\n<h2>When should you see a doctor about one swollen foot?</h2>\n<p>See a doctor the same day for new swelling in one foot that you cannot explain. Use this list to decide where to go:</p>\n<ul>\n<li><strong>Call 911:</strong> chest pain, short breath, coughing up blood or feeling faint.</li>\n<li><strong>Emergency room:</strong> a cold, pale, blue, numb or crooked foot.</li>\n<li><strong>Same day:</strong> a sore, swollen calf, hot and painful skin, fever, or swelling with diabetes or numb feet.</li>\n<li><strong>Same day:</strong> one-sided swelling in pregnancy or after birth.</li>\n<li><strong>Urgent care:</strong> an injury you cannot walk on, or swelling and bruising that keep getting worse.</li>\n<li><strong>Book a visit:</strong> slow swelling over more than 3 months that comes back or never fully goes down.</li>\n</ul>\n<h3>How we built the checker</h3>\n<p>We took the cause list for one-sided swelling from American Family Physician, then matched each cause to the signs and call times on NHS, MedlinePlus, Cleveland Clinic and FootCareMD pages. It cannot see your foot, and it cannot rule out a clot.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/one-swollen-foot-diagram.webp",
+   "alt": "Table: one foot swollen, what you notice, what it can be and how fast to act. Chest pain or short breath: a clot in the lungs, call 911. New swelling with no injury, calf sore or not: blood clot in the leg (DVT), call today. Hot painful skin: cellulitis, call today. Diabetes or numb feet with a warm swollen foot: Charcot foot or infection, call today. Cannot walk after a twist or fall: break or bad sprain, urgent care. Slow swelling over months: vein or lymph problem, book a visit.",
+   "caption": "Figure 1: What you notice on one swollen foot, what it can be, and how fast to act. Sources: NHS, MedlinePlus, Cleveland Clinic, American Family Physician, FootCareMD.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/one-swollen-foot-infographic.webp",
+   "alt": "Infographic: edema in only one foot. Sudden causes (under 3 months) are a blood clot, infection, bite, burst cyst or injury; slow causes (over 3 months) are weak veins, lymphedema, an old clot, complex regional pain syndrome or a pressed vein. Tell the clinician about a trip over 4 hours, 3 days or more in bed, or birth in the last 6 weeks. Steps for a mild twist: protect and rest, ice up to 20 minutes every 2 to 3 hours, raise, and check for clot signs. A warm swollen foot with diabetes needs a call today.",
+   "caption": "Infographic: sudden or slow swelling in one foot, and what to tell the clinician. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3157
+  }
+ },
+ "rail": [],
+ "related": [
+  "swollen-feet-and-ankles",
+  "pitting-edema-scale",
+  "sprained-or-broken-ankle",
+  "poor-circulation-in-feet"
+ ],
+ "faqs": [
+  {
+   "q": "Why is one foot swollen and not the other?",
+   "a": "Something local is affecting that leg. Common reasons are an injury, a skin infection, a blood clot, gout, weak veins or a lymph problem. Body-wide causes such as heart or kidney disease usually swell both legs."
+  },
+  {
+   "q": "Should I worry if only one foot is swollen?",
+   "a": "Take it seriously if it is new and you did not hurt the foot. MedlinePlus says to contact your provider right away for new or worse swelling in only one leg. Call 911 if you also have chest pain or short breath."
+  },
+  {
+   "q": "Can a blood clot cause swelling only in the foot?",
+   "a": "Yes, it can. The Merck Manual says the calf often swells, and the ankle, foot or thigh may also swell, depending on which veins are involved. Many people with a clot have no symptoms at all, so a swollen foot without pain can still need a check."
+  },
+  {
+   "q": "Why is my left foot swollen but not painful?",
+   "a": "Painless swelling can come from weak veins, lymphedema or a blood clot. With diabetes or numb feet, it can also be Charcot foot, because the numbness hides the pain. New painless swelling on one side needs a same-day call."
+  },
+  {
+   "q": "How long does it take for a swollen foot to go down?",
+   "a": "It depends on the cause. The NHS says most sprains and strains feel better after 2 weeks. A bite or sting should get better in a few days. Swelling from veins or the lymph system tends to come back until the cause is treated."
+  },
+  {
+   "q": "Can I use a foot massager on one swollen foot?",
+   "a": "No, not until a clinician has found the cause and ruled out a blood clot. Massager manuals name blood clots and inflammation among the conditions that need medical advice first. Raise the foot and get it checked."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Family Physician 2022: Peripheral Edema: Evaluation and Management in Primary Care",
+   "url": "https://www.aafp.org/pubs/afp/issues/2022/1100/peripheral-edema.html"
+  },
+  {
+   "title": "NHS: DVT (deep vein thrombosis)",
+   "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  },
+  {
+   "title": "NHS: Swollen ankles, feet and legs (oedema)",
+   "url": "https://www.nhs.uk/conditions/oedema/"
+  },
+  {
+   "title": "MedlinePlus: Foot, leg, and ankle swelling",
+   "url": "https://medlineplus.gov/ency/article/003104.htm"
+  },
+  {
+   "title": "Cleveland Clinic: Deep Vein Thrombosis (DVT)",
+   "url": "https://my.clevelandclinic.org/health/diseases/16911-deep-vein-thrombosis-dvt"
+  },
+  {
+   "title": "NHS: Cellulitis",
+   "url": "https://www.nhs.uk/conditions/cellulitis/"
+  },
+  {
+   "title": "Cleveland Clinic: Cellulitis",
+   "url": "https://my.clevelandclinic.org/health/diseases/15071-cellulitis"
+  },
+  {
+   "title": "FootCareMD (AOFAS): Charcot Arthropathy",
+   "url": "https://www.footcaremd.org/conditions-treatments/the-diabetic-foot/charcot-arthropathy"
+  },
+  {
+   "title": "Cleveland Clinic: Baker's Cyst",
+   "url": "https://my.clevelandclinic.org/health/diseases/15183-bakers-cyst"
+  },
+  {
+   "title": "Cleveland Clinic: Chronic Venous Insufficiency",
+   "url": "https://my.clevelandclinic.org/health/diseases/16872-chronic-venous-insufficiency-cvi"
+  },
+  {
+   "title": "NHS: Lymphoedema",
+   "url": "https://www.nhs.uk/conditions/lymphoedema/"
+  },
+  {
+   "title": "NHS: Sprains and strains",
+   "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+  },
+  {
+   "title": "NHS: Insect bites and stings",
+   "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+  },
+  {
+   "title": "NHS: Pre-eclampsia",
+   "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+  },
+  {
+   "title": "MedlinePlus: Gout",
+   "url": "https://medlineplus.gov/ency/article/000422.htm"
+  },
+  {
+   "title": "NHS: Gout",
+   "url": "https://www.nhs.uk/conditions/gout/"
+  },
+  {
+   "title": "Merck Manual Consumer: Deep Vein Thrombosis",
+   "url": "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt"
+  },
+  {
+   "title": "RENPHO: RF-FM059 Shiatsu Foot Massager manual",
+   "url": "https://cdn.shopify.com/s/files/1/0083/4630/4597/files/RF-FM059_Shiatsu_Foot_Massager.pdf?v=1781060503"
+  }
+ ],
+ "about": "This page summarizes published guidance from the NHS, MedlinePlus, Cleveland Clinic, American Family Physician and FootCareMD. The checker was built by our team from those sources, and its answer weights are our own. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "For a mild twist you can walk on",
+  "items": [
+   {
+    "name": "Reusable cold pack with a cloth cover",
+    "why": "For icing up to 20 minutes at a time in the first 2 to 3 days, as the NHS suggests.",
+    "q": "reusable ice pack foot ankle wrap"
+   },
+   {
+    "name": "Leg elevation pillow",
+    "why": "For keeping the foot raised while you rest, one of the NHS steps for a sprain.",
+    "q": "leg elevation pillow"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/circulation.webp",
+ "rail_default": "tools"
+}

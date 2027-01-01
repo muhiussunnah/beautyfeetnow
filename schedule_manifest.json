@@ -2364,5 +2364,60 @@
     "archetype": "tool",
     "scheduled_publish_utc": "2027-02-02T11:21:43Z",
     "status": "scheduled"
+  },
+  {
+    "id": 201,
+    "keyword": "pitting edema scale",
+    "title": "Pitting Edema Scale: Grade 1+ to 4+ Calculator",
+    "slug": "pitting-edema-scale",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Calculator for the circulation cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-16T11:15:17Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 202,
+    "keyword": "edema in only one foot",
+    "title": "One Swollen Foot: How Urgent Is It? Checker",
+    "slug": "one-swollen-foot",
+    "category_slug": "foot-massagers-and-spas",
+    "macro_context": "Checker for the circulation cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-19T19:40:44Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 203,
+    "keyword": "white spots on toenails and fingernails",
+    "title": "White Spots on Toenails: Polish, Injury or Fungus?",
+    "slug": "white-spots-on-toenails",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Checker for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-20T22:16:54Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 204,
+    "keyword": "antibiotic ointment for toenail falling off",
+    "title": "Toenail Falling Off: Regrowth Date Planner and Care",
+    "slug": "toenail-falling-off",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Date planner for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-30T13:00:38Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 205,
+    "keyword": "men's sock size chart",
+    "title": "Sock Size Chart: Shoe Size to Sock Size by Brand",
+    "slug": "sock-size-chart",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Size matcher for the shoe-fit cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-31T21:55:35Z",
+    "status": "scheduled"
   }
 ]

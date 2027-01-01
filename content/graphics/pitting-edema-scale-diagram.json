@@ -1,0 +1,85 @@
+{
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "slug": "pitting-edema-scale",
+ "size": "wide",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/pitting-edema-scale-diagram.webp",
+ "kicker": "Pitting edema scale",
+ "title": "Grade 1 refills at once. Grade 4 is a deep pit that takes minutes",
+ "subtitle": "Pit depth and refill time by grade, as published by Cleveland Clinic",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "bars",
+     "title": "Depth of the pit",
+     "unit": " mm",
+     "max": 8,
+     "items": [
+      {
+       "label": "Grade 1",
+       "value": 2,
+       "text": "2 mm",
+       "tone": "teal"
+      },
+      {
+       "label": "Grade 2",
+       "value": 4,
+       "text": "3 to 4 mm",
+       "tone": "teal"
+      },
+      {
+       "label": "Grade 3",
+       "value": 6,
+       "text": "5 to 6 mm",
+       "tone": "warn"
+      },
+      {
+       "label": "Grade 4",
+       "value": 8,
+       "text": "8 mm",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Time to refill",
+     "columns": [
+      "Grade",
+      "The dent is gone"
+     ],
+     "rows": [
+      [
+       "1",
+       "Right away"
+      ],
+      [
+       "2",
+       "In under 15 seconds"
+      ],
+      [
+       "3",
+       "In 15 to 60 seconds"
+      ],
+      [
+       "4",
+       "In 2 to 3 minutes"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "bad",
+   "label": "Any grade:",
+   "text": "New swelling in one leg, chest pain or short breath matters more than the number. Get help first."
+  }
+ ],
+ "source": "Cleveland Clinic, Pitting Edema (updated March 2026); MedlinePlus. Bars show the deepest pit in each grade."
+}

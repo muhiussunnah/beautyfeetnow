@@ -1,0 +1,312 @@
+{
+ "slug": "toenail-falling-off",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Toenail Falling Off: Regrowth Date Planner and Care",
+ "card_title": "Toenail Falling Off: Regrowth Date Planner and Care",
+ "meta_description": "Toenail falling off? Enter the date to get a care and regrowth planner, and see whether antibiotic ointment or petroleum jelly belongs on the toe.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Date planner",
+ "centerpiece": "planner",
+ "date_published": "2027-01-30T13:00:38+00:00",
+ "date_modified": "2027-01-30T13:00:38+00:00",
+ "answer": "<p><strong>If your toenail is falling off, wash the toe, cover it with petroleum jelly and a nonstick bandage, and protect it until the skin is firm.</strong> Most clean toes do not need antibiotic ointment. A toenail can take 12 to 18 months to grow back. Get care the same day for pus, red streaks, fever or a crushed toe, or if you have diabetes.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>A lost toenail does not reattach. A new nail grows from the root at the cuticle.</li><li>The NHS says a toenail can take up to 18 months to grow back after an injury.</li><li>The American Academy of Dermatology says a clean wound that is washed daily does not need antibiotic ointment.</li><li>The Neosporin label says to ask a doctor before you use it on a deep wound or for longer than 1 week.</li><li>Trim only the loose part of a hanging nail, back to where it is still attached.</li></ul>",
+ "tools": {
+  "planner": {
+   "type": "planner",
+   "heading": "When will your toenail grow back?",
+   "lead": "Pick the day the nail came off or came loose, and how much of it is gone. You get the care steps and the regrowth stages with real dates.",
+   "date_label": "Day the nail came off or came loose",
+   "variant_label": "Is the nail off or still attached?",
+   "variants": [
+    {
+     "id": "off",
+     "label": "The whole nail came off",
+     "html": "<p>Full regrowth: 12 to 18 months for a toenail (American Academy of Dermatology, Cleveland Clinic, MyHealth Alberta). These pages give no shorter time for the smaller toes.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 2,
+       "title": "Clean it, cover it, raise it",
+       "html": "<p>Wash with mild soap and clean water. Put on a thin layer of petroleum jelly and a nonstick bandage. Rest with the foot on a pillow. If a clinic dressed the toe, leave that dressing dry for the first 24 to 48 hours.</p>"
+      },
+      {
+       "from": 2,
+       "to": 7,
+       "title": "Wash twice a day, new bandage each time",
+       "html": "<p>Some swelling, color change and bloody crusting for 2 or 3 days is normal (MyHealth Alberta). If the bandage sticks, loosen it with warm water. Do not scrub the toe and do not swim.</p>"
+      },
+      {
+       "from": 7,
+       "to": 28,
+       "title": "The bare skin gets firm",
+       "html": "<p>The wound should heal within a few weeks. Keep it covered until the skin feels firm. Day 7 is also the label limit for an over-the-counter antibiotic ointment unless a doctor says to go on.</p>"
+      },
+      {
+       "from": 28,
+       "to": 91,
+       "span": "Months 1 to 3",
+       "title": "Look for a new nail at the cuticle",
+       "html": "<p>Toenails grow about 1.6 mm a month, so expect only a thin edge at first. One foot clinic asks people to call if they see no new nail after 3 months.</p>"
+      },
+      {
+       "from": 91,
+       "to": 365,
+       "span": "Months 3 to 12",
+       "title": "The nail covers the toe",
+       "html": "<p>At the average rate, about 10 mm of nail has grown by month 6 (our arithmetic). Trim it straight across and wear shoes with room at the front.</p>"
+      },
+      {
+       "from": 365,
+       "to": 548,
+       "span": "Months 12 to 18",
+       "title": "Full new toenail",
+       "html": "<p>The new nail can look thicker, ridged or a little different. See a podiatrist if it stays thick, yellow or painful.</p>"
+      }
+     ]
+    },
+    {
+     "id": "loose",
+     "label": "Loose, but still attached",
+     "html": "<p>Do not pull it off. The loose part will not stick down again, but it can protect the skin for a while.</p>",
+     "phases": [
+      {
+       "from": 0,
+       "to": 1,
+       "title": "Trim the loose edge or tape it down",
+       "html": "<p>Cut a loose nail back to where it is still attached so it does not catch (NHS). Or leave it and cover it with tape or a bandage. Have a doctor do the trimming if you have diabetes, poor circulation or a weak immune system.</p>"
+      },
+      {
+       "from": 0,
+       "to": 3,
+       "title": "Salt-water soaks, if the skin is not cut open",
+       "html": "<p>MyHealth Alberta: 1 teaspoon of salt in 4 cups of warm water, 20 minutes, 2 or 3 times a day for 3 days. Then petroleum jelly and a fresh bandage. Skip soaks if you have stitches or diabetes.</p>"
+      },
+      {
+       "from": 3,
+       "to": 28,
+       "title": "Keep it dry and covered",
+       "html": "<p>Change the bandage whenever it gets wet. Cover it until the skin under it is firm.</p>"
+      },
+      {
+       "from": 28,
+       "to": 365,
+       "span": "Months 1 to 12",
+       "title": "The new nail pushes the old one off",
+       "html": "<p>A nail you leave in place falls off when the new one grows in. If it is black from blood under the nail, the Merck Manual says the color takes about 1 year to clear from a toenail.</p>"
+      },
+      {
+       "from": 365,
+       "to": 548,
+       "span": "Months 12 to 18",
+       "title": "Full new nail",
+       "html": "<p>Toenails can take up to 18 months (NHS).</p>"
+      }
+     ]
+    }
+   ],
+   "stops_label": "Tap anything that is true now.",
+   "stops": [
+    {
+     "id": "inf",
+     "label": "Pus, red streaks, fever, or more pain, heat and swelling",
+     "title": "Possible infection: get care today",
+     "html": "<p>These are signs of an infected wound. On darker skin the area can look brownish red, purple or brown instead of bright red. Call a doctor or go to urgent care today.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "Diabetes, poor circulation, numb feet or a weak immune system",
+     "title": "Have a clinician look at the toe first",
+     "html": "<p>A nail injury can lead to an infection or a foot ulcer. Do not trim, soak or treat it on your own. Call your doctor or podiatrist today.</p>"
+    },
+    {
+     "id": "crush",
+     "label": "The toe was crushed, is crooked, or hurts too much to walk",
+     "title": "You may need an X-ray",
+     "html": "<p>A hard blow can break the bone or cut the skin under the nail. Get it checked today.</p>"
+    },
+    {
+     "id": "cut",
+     "label": "A deep cut under the nail, or blood that soaks the bandage",
+     "title": "Go to urgent care now",
+     "html": "<p>Press on it with a clean cloth and go. Deep cuts under the nail can need stitches.</p>"
+    },
+    {
+     "id": "cold",
+     "label": "The skin near the nail is cool, pale or changing color",
+     "title": "Get medical care right away",
+     "html": "<p>This can mean that blood is not reaching the toe.</p>"
+    },
+    {
+     "id": "why",
+     "label": "It fell off or turned dark and I do not know why",
+     "title": "See a doctor about the cause",
+     "html": "<p>Fungus, psoriasis, a recent illness and some medicines can loosen a nail. The NHS says to see a doctor when a nail falls off or changes color and you do not know why. In rare cases, a dark spot under a nail is a skin cancer (Cleveland Clinic).</p>",
+     "level": "caution"
+    }
+   ],
+   "made_from": "care instructions from MyHealth Alberta, the NHS, the American Academy of Dermatology and the Merck Manual, regrowth times from the Academy and Cleveland Clinic, and a 2010 nail growth study",
+   "note": "<p>These are typical ranges, not a promise. If your doctor or podiatrist gives you other dates, follow theirs.</p>"
+  }
+ },
+ "body": "<h2>What should you do when a toenail is falling off?</h2>\n<p>When a toenail is falling off, keep the toe clean, moist under a bandage, and safe from knocks. These steps are for a toe with no red flags:</p>\n<ol>\n<li><strong>Wash your hands,</strong> then wash the toe with mild soap and clean water.</li>\n<li><strong>Deal with the loose part.</strong> The NHS says to cut a loose nail back to where it is still attached. Do not pull.</li>\n<li><strong>Put on petroleum jelly.</strong> The American Academy of Dermatology (AAD) prefers a tube to a jar, to keep dirt out.</li>\n<li><strong>Cover it</strong> with a nonstick bandage. Change it when it gets wet.</li>\n<li><strong>Raise the foot</strong> when you sit or lie down for the first 3 days.</li>\n<li><strong>Protect the skin</strong> until it is firm, then wear shoes that do not touch the toe.</li>\n</ol>\n<p>Two pages from the same health service differ on soaking. MyHealth Alberta suggests short salt-water soaks for a <a href=\"https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=sig256776\">torn nail</a>, but its sheet for a <a href=\"https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=zp4213\">nail lost in an injury</a> says not to soak. So if the skin is open or stitched, wash and do not soak.</p>\n<h3>What is normal in the first days?</h3>\n<p>Some swelling, color change and bloody crusting for 2 or 3 days is normal, and so is oozing a little blood. The bare skin under the nail is tender at first. It should get drier and firmer over the next few weeks, not redder or more painful.</p>\n<h3>What if the nail is black and throbbing?</h3>\n<p>Call a doctor the same day if a fresh hit left blood under the nail and it throbs. The Merck Manual says a doctor can drain the blood through a small hole, but after 24 hours the blood has clotted and draining no longer helps. Do not make the hole yourself.</p>\n\n<h2>How long does a toenail take to grow back?</h2>\n<p>A toenail takes about 12 to 18 months to grow back if the whole nail is gone, according to the <a href=\"https://www.aad.org/public/diseases/a-z/nail-fungus-treatment\">AAD</a>, <a href=\"https://my.clevelandclinic.org/health/body/nail-anatomy\">Cleveland Clinic</a> and MyHealth Alberta. The NHS says up to 18 months. None of them gives a shorter time for the smaller toes, so plan with the same range for any toe.</p>\n{{figure:diagram}}\n<p>The reason is speed. In a 2010 study of 22 healthy young adults, toenails grew 1.62 mm a month and fingernails 3.47 mm. The big toenail grew faster than the other toenails, so a short nail on a small toe is not sure to be back sooner. If the nail root is damaged, the new nail can stay ridged or misshapen.</p>\n\n<h2>Do you need antibiotic ointment for a toenail falling off?</h2>\n<p>You usually do not need antibiotic ointment for a toenail falling off if the toe is clean and shows no sign of infection. The <a href=\"https://www.aad.org/news/when-to-use-antibiotics-skin\">AAD</a> advises daily washing and plain petroleum jelly instead, because these ointments can cause an itchy rash and add to antibiotic resistance.</p>\n<p>The evidence is mixed, and neither trial below looked at lost toenails:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Trial</th><th scope=\"col\">Wounds</th><th scope=\"col\">Infected with petroleum jelly</th><th scope=\"col\">Infected with antibiotic ointment</th></tr></thead><tbody>\n<tr><td><a href=\"https://pubmed.ncbi.nlm.nih.gov/7606610/\">Dire, 1995</a></td><td>426 emergency patients, stitched wounds</td><td>17.6%</td><td>5.5% bacitracin, 4.5% triple antibiotic</td></tr>\n<tr><td><a href=\"https://pubmed.ncbi.nlm.nih.gov/8805732/\">Smack, 1996</a></td><td>922 patients enrolled, skin surgery</td><td>2.0%</td><td>0.9% bacitracin (gap could be chance)</td></tr>\n</tbody></table></div>\n<p>So an ointment makes more sense for a dirty wound than for a clean one. If you use one, follow the label. The <a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3e6fe2e-1b74-4f22-9c7c-a00057439690\">Neosporin Original label</a> says a small amount 1 to 3 times daily. It says to ask a doctor first for a deep or puncture wound, and to stop and ask if you need it for longer than 1 week. An ointment does not treat an infection that is already spreading. For a nail that digs into the skin, see {{link:ingrown-toenail-antibiotic-cream|ingrown toenail antibiotic cream}}.</p>\n\n<h2>Why is your toenail falling off?</h2>\n<p>Your toenail is most likely falling off because of an injury, repeated pressure from shoes, or a fungal infection. The clues differ:</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Cause</th><th scope=\"col\">Typical clue</th><th scope=\"col\">What helps</th><th scope=\"col\">Source</th></tr></thead><tbody>\n<tr><td>Stubbed or crushed toe</td><td>Sudden pain, blood under the nail</td><td>Clean and cover; X-ray after a hard blow</td><td><a href=\"https://www.ummhealth.org/health-library/subungual-hematoma\">UMass Memorial Health</a></td></tr>\n<tr><td>Running or tight shoes</td><td>Dark or loose nail with no single injury</td><td>More room in the shoe, shorter nails</td><td><a href=\"https://www.merckmanuals.com/professional/dermatologic-disorders/nail-disorders/nail-trauma\">Merck Manual</a></td></tr>\n<tr><td>Fungus</td><td>Thick, yellow, crumbly nail for months</td><td>Nail test, then treatment</td><td><a href=\"https://www.aad.org/public/diseases/a-z/nail-fungus-symptoms\">AAD</a></td></tr>\n<tr><td>Psoriasis</td><td>Small pits, several loose nails</td><td>Dermatologist</td><td><a href=\"https://medlineplus.gov/ency/article/003247.htm\">MedlinePlus</a></td></tr>\n<tr><td>Hand, foot and mouth disease</td><td>Nails shed about 2 months after the illness</td><td>Nails return to normal</td><td><a href=\"https://dermnetnz.org/topics/hand-foot-and-mouth-disease\">DermNet</a></td></tr>\n<tr><td>Medicines</td><td>Loose nails after chemotherapy or some antibiotics plus sun</td><td>Call the prescriber</td><td><a href=\"https://dermnetnz.org/topics/onycholysis\">DermNet</a></td></tr>\n</tbody></table></div>\n<p>Color gives another hint. Compare yours with the {{link:toenail-color|toenail color chart}}.</p>\n\n<h2>What if the toenail is falling off from fungus?</h2>\n<p>If the toenail is falling off from fungus, the new nail can get infected too unless the fungus is treated. The AAD says an untreated infection can damage the nail, and sometimes the nail falls off.</p>\n<p>Ask for a nail sample before you start treatment, because injury and psoriasis can look the same. The {{link:podiatrist-for-toenail-fungus|podiatrist or dermatologist guide}} shows who to see. For chalky white patches, try the {{link:white-spots-on-toenails|white spots checker}}.</p>\n\n<h2>How do you protect the toe while the nail grows?</h2>\n<p>You protect the toe with room, padding and short nails. The NHS says not to wear shoes that pinch, above all for sport.</p>\n<ul>\n<li>Check your fit with the {{link:shoe-width-chart|shoe width chart}}.</li>\n<li>Cover the toe for long walks and sport, even after the skin is firm. That is our tip.</li>\n<li>Trim the new nail straight across. See {{link:how-to-cut-toenails|how to cut toenails}}.</li>\n<li>Wait with polish until the nail is fully attached, so you can see its color.</li>\n</ul>\n{{shop}}\n\n<h2>When should you see a doctor about a lost toenail?</h2>\n<p>See a doctor the same day about a lost toenail if you have signs of infection, a crushed toe, heavy bleeding or diabetes.</p>\n<ul>\n<li><strong>Infection:</strong> more pain, swelling or warmth, pus, red streaks or fever.</li>\n<li><strong>Blood flow:</strong> cool, pale or color-changing skin near the wound.</li>\n<li><strong>Dirty wound:</strong> ask if you need a tetanus shot.</li>\n<li><strong>Diabetes, arterial disease or weak immunity:</strong> let a clinician trim and dress the toe.</li>\n<li><strong>A child:</strong> call the pediatrician after a hard blow to the toe.</li>\n<li><strong>A dark spot with no injury,</strong> or a nail that fell off for no clear reason.</li>\n</ul>\n<h3>How we built the planner</h3>\n<p>We turned the published care steps and regrowth ranges into day numbers, with a month counted as about 30 days. The stage dates inside that range are our arithmetic from the average growth rate, so treat them as a guide.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/toenail-falling-off-diagram.webp",
+   "alt": "Range chart of months until a lost nail is fully back. Toenail 12 to 18 months (American Academy of Dermatology), 12 to 18 months (Cleveland Clinic) and 12 to 18 months (MyHealth Alberta). Toenail after surgery 10 to 18 months (review). Fingernail after surgery 4 to 5 months (review). A nail can grow back ridged if the root was hurt.",
+   "caption": "Figure 1: Months from losing the whole nail to a full new one. Sources: American Academy of Dermatology, Cleveland Clinic, MyHealth Alberta, review in PMC4093773.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/toenail-falling-off-infographic.webp",
+   "alt": "Infographic: what to put on a lost toenail. In a 1995 trial of stitched wounds, 17.6% got infected with petroleum jelly, 5.5% with bacitracin and 4.5% with triple antibiotic. In a 1996 skin surgery trial the rates were 2.0% and 0.9%, a gap that could be chance. Antibiotic ointment can cause a rash and resistance; the label limit is 7 days. Steps: wash, petroleum jelly, nonstick bandage, cover until firm. Get care the same day for pus, red streaks, fever, a crushed toe, heavy bleeding or diabetes.",
+   "caption": "Infographic: petroleum jelly or antibiotic ointment for a lost toenail. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 2926
+  }
+ },
+ "rail": [],
+ "related": [
+  "white-spots-on-toenails",
+  "how-to-cut-toenails",
+  "podiatrist-for-toenail-fungus",
+  "broken-toe-symptoms"
+ ],
+ "faqs": [
+  {
+   "q": "Should I pull off a toenail that is falling off?",
+   "a": "No. Trim the loose part back to where the nail is still attached, or tape it down. Pulling can tear and scar the skin under the nail, a Cleveland Clinic podiatrist warns. The rest comes off when the new nail grows in."
+  },
+  {
+   "q": "What can I put on a toe when the nail fell off?",
+   "a": "Use a thin layer of plain petroleum jelly and a nonstick bandage after you wash the toe. The American Academy of Dermatology says antibiotic ointment is not necessary if you clean the wound daily. Call a doctor if you see pus or spreading redness."
+  },
+  {
+   "q": "Will my toenail grow back normal?",
+   "a": "It often does if the nail root was not hurt. Injured nails may look different when they grow back, for example ridged or thicker. See a podiatrist if the nail grows in painful, curved or very thick."
+  },
+  {
+   "q": "Should I keep a lost toenail covered or let it air out?",
+   "a": "Keep it covered at first. The skin heals better when it stays moist under petroleum jelly and a bandage. You can stop once the skin feels firm and dry."
+  },
+  {
+   "q": "Can I run or walk after losing a toenail?",
+   "a": "The pages we read give no set number of days, so go by the toe. Walk if it does not hurt and the toe is covered. Wait with running until the skin is firm and the shoe does not press on it. Get the toe checked if it hurts to put weight on it."
+  },
+  {
+   "q": "Does a black toenail always fall off?",
+   "a": "No. Blood under the nail can grow out with it, and the Merck Manual says that takes about 1 year in a toenail. A larger bruise makes the nail more likely to come off. Show a doctor a dark mark that appeared without an injury."
+  }
+ ],
+ "sources": [
+  {
+   "title": "MyHealth Alberta: Toenail or Fingernail Avulsion: Care Instructions",
+   "url": "https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=zp4213"
+  },
+  {
+   "title": "MyHealth Alberta: Torn or Detached Nail",
+   "url": "https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=sig256776"
+  },
+  {
+   "title": "NHS: Nail problems",
+   "url": "https://www.nhs.uk/symptoms/nail-problems/"
+  },
+  {
+   "title": "American Academy of Dermatology: When to Use (or Not Use) Antibiotics on Your Skin",
+   "url": "https://www.aad.org/news/when-to-use-antibiotics-skin"
+  },
+  {
+   "title": "Dire et al., Academic Emergency Medicine 1995: Topical antibiotics for uncomplicated soft-tissue wounds",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7606610/"
+  },
+  {
+   "title": "Smack et al., JAMA 1996: White petrolatum vs bacitracin ointment",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8805732/"
+  },
+  {
+   "title": "DailyMed: Neosporin Original ointment label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3e6fe2e-1b74-4f22-9c7c-a00057439690"
+  },
+  {
+   "title": "American Family Physician 2015: Common Questions About Wound Care",
+   "url": "https://www.aafp.org/pubs/afp/issues/2015/0115/p86.html"
+  },
+  {
+   "title": "Merck Manual Professional: Nail Trauma",
+   "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/nail-disorders/nail-trauma"
+  },
+  {
+   "title": "Yaemsiri et al., J Eur Acad Dermatol Venereol 2010: Growth rate of human fingernails and toenails",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+  },
+  {
+   "title": "PubMed Central: Photo-Documentation of Thumbnail Regrowth After Surgical Avulsion",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4093773/"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail fungus: Diagnosis and treatment",
+   "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-treatment"
+  },
+  {
+   "title": "Cleveland Clinic: Nails: Fingernail & Toenail Anatomy",
+   "url": "https://my.clevelandclinic.org/health/body/nail-anatomy"
+  },
+  {
+   "title": "Cleveland Clinic: Runner's toe",
+   "url": "https://health.clevelandclinic.org/how-to-prevent-and-treat-runners-toe"
+  },
+  {
+   "title": "Balance Foot & Ankle: Toenail regrowth (only for the 3-month check)",
+   "url": "https://www.michiganfootdoctors.com/toenail-regrowth/"
+  },
+  {
+   "title": "UMass Memorial Health: Subungual Hematoma",
+   "url": "https://www.ummhealth.org/health-library/subungual-hematoma"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail fungus: Signs and symptoms",
+   "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-symptoms"
+  },
+  {
+   "title": "DermNet: Onycholysis",
+   "url": "https://dermnetnz.org/topics/onycholysis"
+  },
+  {
+   "title": "DermNet: Hand, foot and mouth disease",
+   "url": "https://dermnetnz.org/topics/hand-foot-and-mouth-disease"
+  },
+  {
+   "title": "MedlinePlus: Nail abnormalities",
+   "url": "https://medlineplus.gov/ency/article/003247.htm"
+  }
+ ],
+ "about": "This page summarizes published care instructions from MyHealth Alberta, the NHS, the American Academy of Dermatology and the Merck Manual, two wound trials and one product label. The planner was built by our team from those sources. It is general information and does not replace your clinician. See <a href=\"/how-we-test/\">how we research</a>.",
+ "shop": {
+  "heading": "What to keep at home for the toe",
+  "items": [
+   {
+    "name": "Nonstick dressing pads",
+    "why": "They lift off without pulling on the healing skin.",
+    "q": "nonstick sterile gauze pads small"
+   },
+   {
+    "name": "Toe protector sleeve",
+    "why": "For shoes and sport once the skin is closed and firm. Not over an open wound.",
+    "q": "toe protector sleeve big toe"
+   },
+   {
+    "name": "Straight-edge toenail clippers",
+    "why": "For keeping the new nail short and straight.",
+    "q": "straight edge toenail clippers"
+   }
+  ]
+ },
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

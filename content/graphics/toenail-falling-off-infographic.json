@@ -1,0 +1,112 @@
+{
+ "brand": "beautyfeetnow",
+ "slug": "toenail-falling-off",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/toenail-falling-off-infographic.webp",
+ "kicker": "Toenail falling off",
+ "title": "Lost a toenail: what to put on it",
+ "subtitle": "Petroleum jelly or antibiotic ointment? What dermatologists, a product label and two trials say.",
+ "hero": {
+  "value": "7",
+  "label": "days: the label limit for antibiotic ointment before you ask a doctor",
+  "note": "Neosporin Original label, DailyMed."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Stitched wounds that got infected",
+   "icon": "shield",
+   "unit": "%",
+   "max": 20,
+   "items": [
+    {
+     "label": "Petroleum jelly",
+     "value": 17.6,
+     "text": "17.6%",
+     "tone": "amber"
+    },
+    {
+     "label": "Bacitracin",
+     "value": 5.5,
+     "text": "5.5%",
+     "tone": "blue"
+    },
+    {
+     "label": "Triple antibiotic",
+     "value": 4.5,
+     "text": "4.5%",
+     "tone": "green"
+    }
+   ],
+   "note": "426 emergency patients with stitched wounds, Dire et al., 1995. Not lost toenails."
+  },
+  {
+   "type": "compare",
+   "title": "Why dermatologists still say jelly",
+   "icon": "info",
+   "left": {
+    "title": "Clean skin surgery",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "922 patients, 1996 trial",
+     "Infected with jelly: 2.0%",
+     "Infected with bacitracin: 0.9%",
+     "The gap could be chance"
+    ]
+   },
+   "right": {
+    "title": "The catch",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Antibiotic ointment can cause an itchy rash",
+     "Overuse helps resistant germs grow",
+     "Daily washing makes it unnecessary for most clean wounds"
+    ]
+   },
+   "note": "Smack et al., JAMA 1996; American Academy of Dermatology."
+  },
+  {
+   "type": "steps",
+   "title": "Dress the toe",
+   "icon": "drop",
+   "items": [
+    {
+     "title": "Wash your hands, then the toe",
+     "text": "Mild soap and clean water. Do not scrub.",
+     "icon": "drop"
+    },
+    {
+     "title": "Thin layer of petroleum jelly",
+     "text": "From a tube, not a jar.",
+     "icon": "layers"
+    },
+    {
+     "title": "Nonstick bandage",
+     "text": "Change it when it gets wet.",
+     "icon": "shield"
+    },
+    {
+     "title": "Keep going until the skin is firm",
+     "text": "Then cover it in tight shoes or sport.",
+     "icon": "check"
+    }
+   ],
+   "note": "AAD; MyHealth Alberta. Cover for sport: our tip."
+  },
+  {
+   "type": "fact",
+   "title": "Get care the same day",
+   "icon": "alert",
+   "tone": "red",
+   "text": "Pus, red streaks, fever, spreading redness, a crushed toe, bleeding that soaks the bandage, or diabetes."
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology",
+  "Dire et al., Acad Emerg Med 1995;2:4",
+  "JAMA 1996;276:972",
+  "DailyMed: Neosporin Original",
+  "MyHealth Alberta"
+ ]
+}
