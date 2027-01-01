@@ -1,0 +1,2335 @@
+[
+ {
+  "slug": "broken-foot",
+  "builder": "b4",
+  "title": "Broken Foot: Signs, Types and the Ottawa Rule Checker",
+  "keyword": "broken foot",
+  "sv": 14800,
+  "sd": 13,
+  "supporting": [
+   [
+    "broken foot signs",
+    5400,
+    10
+   ],
+   [
+    "treatment of a broken foot",
+    4400,
+    10
+   ],
+   [
+    "broken foot versus sprain",
+    4400,
+    13
+   ],
+   [
+    "symptoms for broken foot",
+    6600,
+    23
+   ],
+   [
+    "how to know if you have a broken foot",
+    480,
+    12
+   ],
+   [
+    "can you walk on broken foot",
+    1600,
+    12
+   ]
+  ],
+  "serp": "leading-medicine-guide 40, beaconortho 38, florencefootcenter 18, orthoinfo 71, iowafoot 29: mostly small clinic posts, none interactive (Mayo ranks for the 'signs' variant)",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-injuries",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-06T13:42:39+00:00",
+  "notes": "Checker on the Ottawa foot rules exactly (midfoot pain plus tenderness at the base of the 5th metatarsal or the navicular, or unable to take 4 steps). Also cover symptoms of broken bones in foot (4,400, SD 12), broken foot vs sprain, treatment. Table of fracture types by bone. Stops for deformity, open wound, numb or cold toes. Never say a foot is not broken. Toe fractures: link broken-toe-symptoms."
+ },
+ {
+  "slug": "trench-foot",
+  "builder": "b6",
+  "title": "Trench Foot: Stages, Treatment and a Wet-Feet Risk Check",
+  "keyword": "trench foot",
+  "sv": 135000,
+  "sd": 12,
+  "supporting": [
+   [
+    "trench foot disease",
+    135000,
+    11
+   ],
+   [
+    "what was trench foot",
+    18100,
+    16
+   ],
+   [
+    "trench foot symptoms",
+    1900,
+    20
+   ],
+   [
+    "foot powder for trench foot",
+    880,
+    6
+   ],
+   [
+    "how long does it take to get trench foot",
+    480,
+    23
+   ],
+   [
+    "trench foot vs gangrene",
+    70,
+    22
+   ]
+  ],
+  "serp": "certifiedfoot 32, metairiepodiatrist 17, facebook 96, footandanklehealthcenter 15, ctfootcare 28: thin clinic blogs",
+  "category": "foot-creams-and-lotions",
+  "cluster": "skin-conditions",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-06T20:25:12+00:00",
+  "notes": "Checker: hours wet, water and air temperature band, footwear, symptoms now. Results from CDC / NHS / military guidance: low, rising risk, likely trench foot. Table of stages. Short history section for \"what was trench foot\". How it differs from frostbite and chilblains. Stops: numb, white, blistered or wounded feet. Creams only for later dry skin. Shop: waterproof boots liner socks, wool or wicking socks, boot dryer."
+ },
+ {
+  "slug": "parts-of-the-foot",
+  "builder": "b1",
+  "title": "Parts of the Foot: Tap the Map to Name Each Area",
+  "keyword": "parts of the foot",
+  "sv": 49500,
+  "sd": 14,
+  "supporting": [
+   [
+    "parts of the foot bottom",
+    6600,
+    18
+   ],
+   [
+    "name the parts of the foot",
+    5400,
+    12
+   ],
+   [
+    "foot & ankle anatomy",
+    5400,
+    12
+   ],
+   [
+    "parts of the foot diagram",
+    1900,
+    28
+   ],
+   [
+    "different parts of the foot",
+    1000,
+    22
+   ],
+   [
+    "what are the parts of the foot",
+    320,
+    14
+   ]
+  ],
+  "serp": "silverspringfootandankle DA10, centralcoastfootclinics DA14, goodfeet DA47, ummhealth DA60, orthopaedia DA34; thin clinic posts with static pictures",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-anatomy",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-01-07T13:20:54+00:00",
+  "notes": "Views top, sole, inner, outer. About 18 to 22 surface zones in plain and medical words (toes, ball, arch, instep, heel, ankle bones, Achilles). quiz: true. Chips forefoot / midfoot / hindfoot. Each panel: what lies under it, and the matching guide on our site. Do not teach the 26 bones here; link bones-of-the-foot."
+ },
+ {
+  "slug": "gout-in-foot",
+  "builder": "b5",
+  "title": "Gout in Foot: Score Your Signs With the Published Gout Rule",
+  "keyword": "gout foot disease",
+  "sv": 49500,
+  "sd": 13,
+  "supporting": [
+   [
+    "gout foot symptoms",
+    9900,
+    15
+   ],
+   [
+    "gout foot",
+    5400,
+    15
+   ],
+   [
+    "gout foot arch",
+    210,
+    13
+   ],
+   [
+    "gout foot ankle",
+    260,
+    18
+   ]
+  ],
+  "serp": "fairview blog 64, resurgens 41, Cleveland service page 89, a2foot 19, NIAMS 95; only one exact-intent authority page, rest are small clinics",
+  "category": "orthotics-and-insoles",
+  "cluster": "gout",
+  "kicker": "Calculator",
+  "tool": "calc",
+  "slot": "2027-01-07T19:57:33+00:00",
+  "notes": "Use the published acute gout diagnostic rule for primary care (Janssens 2010, Arch Intern Med): copy the items, points and cut-offs exactly from the paper or a page that reproduces them, and name it. Uric acid is optional for the reader: show the score without it and say what it would add. Say it was made for doctors. Stops: fever or chills with a hot joint (joint infection), diabetes, first attack. Cover where gout hits in the foot, what an attack looks like, home steps, when to see a doctor. No drug doses."
+ },
+ {
+  "slug": "chilblains-on-feet",
+  "builder": "b6",
+  "title": "Chilblains on Feet: Symptom Check and Treatment",
+  "keyword": "what is chilblains",
+  "sv": 3600,
+  "sd": 14,
+  "supporting": [
+   [
+    "chilblains meaning",
+    2900,
+    15
+   ],
+   [
+    "chilblains treatment",
+    2400,
+    13
+   ],
+   [
+    "chilblains in feet",
+    480,
+    14
+   ],
+   [
+    "chilblains toes",
+    590,
+    19
+   ],
+   [
+    "warm socks for chilblains",
+    720,
+    13
+   ],
+   [
+    "chilblains vs frostbite",
+    260,
+    18
+   ],
+   [
+    "chilblains vs athlete's foot",
+    140,
+    17
+   ]
+  ],
+  "serp": "rencicderm 20, lakecountyin.gov 43, PMC 95, IU blog 90 (lupus, off intent), cprseattle 32: no consumer health giant",
+  "category": "foot-creams-and-lotions",
+  "cluster": "skin-conditions",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-08T15:04:05+00:00",
+  "notes": "Canonical what is chilblains 3,600 SD 14. Checker: cold and damp exposure, how many hours later it started, color, itch, blisters, both feet. Results: fits chilblains, think frostbite, think Raynaud, other. Stops: open sores, still there after the time the source gives, lupus or circulation disease, diabetes. No direct heat."
+ },
+ {
+  "slug": "bones-of-the-foot",
+  "builder": "b1",
+  "title": "Bones of the Foot: Interactive Map of All 26 Bones",
+  "keyword": "bones in the foot",
+  "sv": 110000,
+  "sd": 26,
+  "supporting": [
+   [
+    "how many bones in foot",
+    8100,
+    27
+   ],
+   [
+    "diagram bones in foot",
+    8100,
+    26
+   ],
+   [
+    "bones in foot labeled",
+    8100,
+    36
+   ],
+   [
+    "bones in foot and ankle",
+    3600,
+    22
+   ],
+   [
+    "pictures of bones in foot",
+    2400,
+    33
+   ]
+  ],
+  "serp": "footandanklesnh DA13, casciosports DA9, NCBI DA95, URMC DA89, simplenursing DA32, facebook and quora. SD is above the brief's ceiling of 22; volume for the head term came from the brief, not my calls",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-anatomy",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-01-08T20:50:53+00:00",
+  "notes": "View bones. All 26 bones as points (use one point per bone; phalanges may be separate points, keep numbers readable). quiz: true. Chips tarsals / metatarsals / phalanges. Answer \"how many bones in the foot\" (26, plus the 2 sesamoids, sourced). Each panel: name, group, what it connects to, common injury with a link."
+ },
+ {
+  "slug": "low-purine-foods-for-gout",
+  "builder": "b5",
+  "title": "Low-Purine Foods for Gout: Searchable Purine Table",
+  "keyword": "low purine foods gout",
+  "sv": 27100,
+  "sd": 16,
+  "supporting": [
+   [
+    "low purine foods for gout",
+    27100,
+    25
+   ],
+   [
+    "gout low purine foods",
+    22200,
+    22
+   ],
+   [
+    "high purine foods vegetables",
+    880,
+    14
+   ]
+  ],
+  "serp": "SERP checked for 'low purine foods for gout': myrtuemedical PDF 32, gouteducation 43, NHS leaflet 52, mountelizabeth 48, drbolling 16: PDFs and static lists",
+  "category": "orthotics-and-insoles",
+  "cluster": "gout",
+  "kicker": "Dataset",
+  "tool": "datatable",
+  "slot": "2027-01-09T11:52:12+00:00",
+  "notes": "60 to 100 foods with purines in mg per 100 g, band low / moderate / high with the cut-offs of the source (for example Kaneko 2014 and USDA purine data). One source link per row. Search box, chips by band and food group. LEAVE OUT pork and every alcoholic drink, without comment in the table; the text may say that guidelines tell people with gout to avoid alcohol. Say what guidelines (ACR 2020) really conclude about diet. Figure 1: bar chart of about 10 foods."
+ },
+ {
+  "slug": "ingrown-toenail-epsom-salt-soak",
+  "builder": "b8",
+  "title": "Ingrown Toenail Epsom Salt Soak: Dated Soak Planner",
+  "keyword": "ingrown toenail epsom salt",
+  "sv": 40500,
+  "sd": 12,
+  "supporting": [
+   [
+    "ingrown toenail warm soak",
+    3600,
+    21
+   ],
+   [
+    "foot soak ingrown toenail",
+    1900,
+    23
+   ]
+  ],
+  "serp": "richardsonpodiatrycenter DA9, paragonpodiatry 18, northpod 21, drnoahblum 7, feetforlifepodiatry 8; small clinics, Healthline only #11",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Date planner",
+  "tool": "planner",
+  "slot": "2027-01-09T19:34:27+00:00",
+  "notes": "Planner: start date, mild redness vs after a clinic visit if sources differ. Phases: soak steps, lifting and drying, when to stop. Soak ratio and minutes from sources you open (AAOS, Cleveland Clinic, maker label). Be honest: say what evidence exists for salt against plain warm water. Link epsom-salt-foot-soak (its calculator gives the salt for any basin). Stops: pus, spreading redness, diabetes, poor circulation."
+ },
+ {
+  "slug": "cracked-heels",
+  "builder": "b6",
+  "title": "Cracked Heels: Severity Check and What to Use for Each Level",
+  "keyword": "cracked heels",
+  "sv": 9900,
+  "sd": 15,
+  "supporting": [
+   [
+    "what causes cracked heels",
+    1900,
+    11
+   ],
+   [
+    "dry cracked heels",
+    2900,
+    16
+   ],
+   [
+    "cure for cracked heels",
+    1900,
+    14
+   ],
+   [
+    "painful deep cracked heels",
+    320,
+    11
+   ],
+   [
+    "bleeding cracked heels",
+    480,
+    14
+   ],
+   [
+    "soak feet cracked heels",
+    720,
+    11
+   ],
+   [
+    "cracked heels podiatrist",
+    590,
+    11
+   ]
+  ],
+  "serp": "gothamfootcare 45, joelfosterdpm 13, pedifix 28, reddit 92, solfoot 20: thin blogs and a Reddit thread",
+  "category": "foot-creams-and-lotions",
+  "cluster": "heel-creams",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-10T11:28:43+00:00",
+  "notes": "Checker: crack depth, pain, bleeding, diabetes, shoes, standing hours. Results: dry skin, mild cracks, deep fissures, see a clinician. Each result says what kind of cream (urea percent per sources) and tool. Hub page: link how-to-heal-deep-cracked-heels-overnight, best-cracked-heel-creams-with-urea, petroleum-jelly-vs-medical-grade-urea-cream-for-heel-cracks, urea-cream-20-vs-40-percent-difference. Do not repeat those. Products: 2 or 3 creams from the catalog."
+ },
+ {
+  "slug": "how-to-fix-an-ingrown-toenail",
+  "builder": "b8",
+  "title": "How to Fix an Ingrown Toenail: Home Care or Podiatrist?",
+  "keyword": "how to repair ingrown toenail",
+  "sv": 14800,
+  "sd": 11,
+  "supporting": [
+   [
+    "podiatrist ingrown toenail",
+    40500,
+    10
+   ],
+   [
+    "how to get rid of ingrown toenail at home",
+    2900,
+    9
+   ],
+   [
+    "will ingrown toenail go away on its own",
+    1900,
+    9
+   ],
+   [
+    "ingrown toenail urgent care",
+    1900,
+    12
+   ]
+  ],
+  "serp": "patrickhalldpm DA11, St. Jude 81, premierpodiatrygroup 16, youtube, socalfootandankle 23, premierfoot 26; thin clinic posts",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-10T20:02:53+00:00",
+  "notes": "Checker: pain, redness, pus, how long, how often it returns, diabetes or circulation. Results by stage: home care, book a podiatrist, urgent. Table of stages 1 to 3 (AAFP). Also podiatrist ingrown toenail 40,500 SD 10: what the podiatrist does. Never tell readers to cut a V or dig."
+ },
+ {
+  "slug": "ankle-anatomy",
+  "builder": "b2",
+  "title": "Ankle Anatomy: Tap the Bones, Ligaments and Tendons",
+  "keyword": "ankle anatomy",
+  "sv": 22200,
+  "sd": 14,
+  "supporting": [
+   [
+    "foot & ankle anatomy",
+    5400,
+    12
+   ],
+   [
+    "ligament ankle anatomy",
+    3600,
+    18
+   ],
+   [
+    "ankle anatomy lateral",
+    2400,
+    28
+   ],
+   [
+    "ankle anatomy bone",
+    2400,
+    32
+   ],
+   [
+    "outer ankle anatomy",
+    140,
+    19
+   ]
+  ],
+  "serp": "medi.de DA47, richardyoonmd DA14, orthospecialistsjacksonville DA18, physio-pedia DA74, orthobullets DA53; mostly static clinic pages",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-anatomy",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-01-11T11:09:53+00:00",
+  "notes": "Views inner, outer (and bones for talus, calcaneus if useful). Chips bone / ligament / tendon / nerve. 14 to 18 points. quiz: true. Explain ankle joint vs subtalar joint. Link ankle-ligaments for detail."
+ },
+ {
+  "slug": "sprained-or-broken-ankle",
+  "builder": "b2",
+  "title": "Sprained or Broken Ankle? Check the Ottawa Ankle Rules",
+  "keyword": "ankle sprain versus broken",
+  "sv": 27100,
+  "sd": 15,
+  "supporting": [
+   [
+    "ankle sprain or broken",
+    22200,
+    16
+   ],
+   [
+    "ankle sprain v break",
+    9900,
+    15
+   ]
+  ],
+  "serp": "SERP checked for 'ankle sprain or broken': utah.edu 89, campbellclinic 44, mdorthospecialists 28, nhs.uk 58, osfhealthcare 61; articles only, no checker, two DA under 45 in top 5",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-injuries",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-11T21:31:49+00:00",
+  "notes": "Follow the published Ottawa ankle rules exactly: bone tenderness at the back edge or tip of either ankle bone, base of the fifth metatarsal, navicular, and unable to take 4 steps both right away and in the clinic. Any one = X-ray is advised. State the sensitivity from a systematic review. Limits: the rules are for clinicians; not for reduced feeling, drunk or distracted people, very young children. Deformity, numb or cold foot, bone through skin = emergency stop. Never tell a reader the ankle is not broken."
+ },
+ {
+  "slug": "ankle-sprain-grades",
+  "builder": "b2",
+  "title": "Ankle Sprain Grades 1, 2 and 3: Check Your Signs",
+  "keyword": "grades of ankle sprain",
+  "sv": 5400,
+  "sd": 9,
+  "supporting": [
+   [
+    "level 2 ankle sprain",
+    8100,
+    16
+   ],
+   [
+    "level 3 ankle sprain",
+    6600,
+    18
+   ],
+   [
+    "ankle sprain levels",
+    5400,
+    17
+   ],
+   [
+    "ankle sprain types",
+    3600,
+    20
+   ],
+   [
+    "high vs low ankle sprain",
+    1900,
+    17
+   ]
+  ],
+  "serp": "orthotexas 30, footankledr 17, newyorkshoulderandknee 9, advancedpodiatryma 8, hcahealthcare.co.uk 64: tiny clinic blogs",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-injuries",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-12T12:30:22+00:00",
+  "notes": "Checker on swelling, bruising, weight bearing, looseness. Results grade 1, 2, 3 and high ankle sprain. Comparison table per grade with sourced recovery ranges. Link ankle-sprain-recovery-time and sprained-or-broken-ankle."
+ },
+ {
+  "slug": "podiatrist-for-toenail-fungus",
+  "builder": "b9",
+  "title": "Podiatrist for Toenail Fungus: Do You Need One Yet?",
+  "keyword": "podiatrist and toenail fungus",
+  "sv": 27100,
+  "sd": 10,
+  "supporting": [
+   [
+    "toenail fungus dermatologist",
+    3600,
+    13
+   ],
+   [
+    "can thick toenails be reversed",
+    1000,
+    14
+   ]
+  ],
+  "serp": "achillesfootandankle DA24, victoriafoot 9, cedargrovefoot 12, austinfootandankle 26, northflfootankle 13, drcapuanoking 2; all thin clinic pages",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-12T19:06:42+00:00",
+  "notes": "Canonical podiatrist and toenail fungus 27,100 SD 10. Checker: number of nails, share of nail, root involved, pain, diabetes or weak immunity, tried OTC and for how long. Results: see one now, see one this month, OTC and watch. What a podiatrist does (test the nail first, trim, topical, oral, laser) with sourced cure rates per treatment and the honest word \"clear nail takes 12 to 18 months\" style numbers from sources."
+ },
+ {
+  "slug": "eczema-on-feet",
+  "builder": "b6",
+  "title": "Eczema on Feet: Is It Eczema, Athlete's Foot or Psoriasis?",
+  "keyword": "eczema on feet",
+  "sv": 9900,
+  "sd": 12,
+  "supporting": [
+   [
+    "eczema on feet and hands",
+    1000,
+    25
+   ],
+   [
+    "eczema on feet vs athlete's foot",
+    140,
+    19
+   ],
+   [
+    "psoriasis athlete's foot eczema on feet",
+    110,
+    17
+   ],
+   [
+    "athlete's foot vs eczema on feet",
+    70,
+    16
+   ],
+   [
+    "dyshidrotic eczema vs athlete's foot",
+    320,
+    12
+   ]
+  ],
+  "serp": "kaiserpermanente 85 (care sheet), dfwfoot 21, suncoastskin 35, facebook 96, feetbypody 34: no strong exact-match page",
+  "category": "foot-creams-and-lotions",
+  "cluster": "skin-conditions",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-13T16:26:35+00:00",
+  "notes": "Checker: where (sole, between toes, top), blisters, scale, border, one or both feet, nails, hands too, new shoes. Results: dyshidrotic eczema, contact dermatitis, athlete's foot, psoriasis. Comparison table. Note that steroid cream on a fungal rash can make it worse (sourced). Links: what-does-athletes-foot-look-like, rash-on-feet, itchy-feet, over-the-counter-athletes-foot-treatment."
+ },
+ {
+  "slug": "ankle-sprain-recovery-time",
+  "builder": "b2",
+  "title": "Ankle Sprain Recovery Time: Day-by-Day Planner by Grade",
+  "keyword": "how long does it take ankle sprain to heal",
+  "sv": 22200,
+  "sd": 20,
+  "supporting": [
+   [
+    "recovery time from ankle sprain",
+    5400,
+    9
+   ],
+   [
+    "healing time for high ankle sprain",
+    5400,
+    7
+   ],
+   [
+    "how long recovery ankle sprain",
+    5400,
+    15
+   ],
+   [
+    "how long to heal from ankle sprain",
+    1600,
+    8
+   ],
+   [
+    "how long can a ankle sprain last",
+    2400,
+    6
+   ],
+   [
+    "how to heal ankle sprain fast",
+    3600,
+    14
+   ],
+   [
+    "level 2 ankle sprain recovery time",
+    1900,
+    15
+   ]
+  ],
+  "serp": "clevelandclinic 89, emergeortho 45, massgeneralbrigham 83, orthony 38, corycalendinemd 23 (plus DA 17-24 clinics and forums)",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-injuries",
+  "kicker": "Date planner",
+  "tool": "planner",
+  "slot": "2027-01-13T20:12:41+00:00",
+  "notes": "Variants grade 1, 2, 3, high ankle sprain. Phases from AAOS, AAFP or NHS style sources. Say where sources differ. Shop: lace-up ankle brace, elastic wrap, reusable ice pack, balance pad."
+ },
+ {
+  "slug": "compression-socks-for-swelling",
+  "builder": "b10",
+  "title": "Compression Socks for Swelling: Which Pressure to Ask About",
+  "keyword": "edema and compression socks",
+  "sv": 49500,
+  "sd": 17,
+  "supporting": [
+   [
+    "compression socks for swelling",
+    14800,
+    11
+   ],
+   [
+    "compression socks for aching legs",
+    12100,
+    10
+   ],
+   [
+    "leg swelling compression socks",
+    40500,
+    20
+   ],
+   [
+    "compression socks for edema",
+    40500,
+    22
+   ],
+   [
+    "pitting edema compression socks",
+    12100,
+    18
+   ],
+   [
+    "compression socks for water retention",
+    18100,
+    18
+   ]
+  ],
+  "serp": "Mayo image page DA92, nebraskamed DA69, medi.de DA47, funkysockco DA21, caringtouchmed DA20. Medium: two authorities then thin shop blogs (cached 2026-11-07).",
+  "category": "foot-massagers-and-spas",
+  "cluster": "compression",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-14T15:49:06+00:00",
+  "notes": "Checker: one or both legs, evening or all day, skin pits, cause known, artery disease, diabetes with numb feet, heart failure. Results: mild class is a reasonable start, ask a clinician about a firmer class, do not use before a check. mmHg bands from named sources. Stops: sudden one-sided swelling, chest pain. Shop block for 8-15 / 15-20 / 20-30 mmHg and a donning aid."
+ },
+ {
+  "slug": "toenail-color",
+  "builder": "b9",
+  "title": "Toenail Color and Health: What Each Color Can Mean",
+  "keyword": "toenail and health",
+  "sv": 14800,
+  "sd": 14,
+  "supporting": [
+   [
+    "white spots on toenails and fingernails",
+    5400,
+    12
+   ],
+   [
+    "what causes yellow thick toenails",
+    170,
+    8
+   ],
+   [
+    "toenail color change",
+    880,
+    22
+   ],
+   [
+    "healthy toenail color",
+    880,
+    24
+   ]
+  ],
+  "serp": "goldsmithpodiatry DA12, triadfoot 32 (x2), aad.org 79, etlpodiatry 16, beyond-podiatry 19; clinic blogs, no tool",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-14T23:20:41+00:00",
+  "notes": "Canonical toenail and health 14,800 SD 14, toenail color change. Checker with swatches: white, yellow, brown, black or purple, green, blue, dark stripe, half and half; plus texture, number of nails, injury. Results with sources (AAD, Merck, DermNet). Stop: new dark stripe or color spreading to the skin (possible melanoma), blue nails with short breath. Say nails cannot show vitamin lacks reliably if the source says so."
+ },
+ {
+  "slug": "ankle-ligaments",
+  "builder": "b2",
+  "title": "Ankle Ligaments: Which One Did You Sprain?",
+  "keyword": "lateral ankle ligaments",
+  "sv": 4400,
+  "sd": 18,
+  "supporting": [
+   [
+    "anterior ankle ligaments",
+    18100,
+    18
+   ],
+   [
+    "deltoid ankle ligaments",
+    6600,
+    20
+   ],
+   [
+    "medial ankle ligaments",
+    2400,
+    20
+   ],
+   [
+    "ankle ligaments",
+    27100,
+    27
+   ],
+   [
+    "outside ankle ligaments",
+    210,
+    14
+   ]
+  ],
+  "serp": "twinboro DA33, medality DA27, harvard catalyst stub, ovid journal, youtube; Cleveland only at position 15",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-injuries",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-15T15:53:22+00:00",
+  "notes": "Checker: where it hurts (outer front, outer below, inner side, above the ankle in front), how the foot rolled, which movement hurts. Results: lateral (ATFL / CFL), deltoid, syndesmosis (high sprain). Include a table of each ligament: bones it joins, motion it stops, how it is injured. Ottawa-type red flags as stops. Link sprained-or-broken-ankle."
+ },
+ {
+  "slug": "blister-on-foot",
+  "builder": "b7",
+  "title": "Blister on Foot: Match the Spot to the Cause",
+  "keyword": "skin blister on foot",
+  "sv": 27100,
+  "sd": 9,
+  "supporting": [
+   [
+    "water blister on foot",
+    1600,
+    17
+   ],
+   [
+    "blister on foot from walking",
+    1600,
+    22
+   ],
+   [
+    "how to remove a blister on foot",
+    1900,
+    22
+   ],
+   [
+    "callus blister on foot",
+    170,
+    14
+   ],
+   [
+    "blister on foot not healing",
+    40,
+    19
+   ]
+  ],
+  "serp": "footdoctorokc 16, diagnosticfootspecialists 22, compeedusa 29, hopkinsmedicine 89, compeed.ie 14: short clinic posts",
+  "category": "foot-creams-and-lotions",
+  "cluster": "skin-conditions",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-01-15T19:18:12+00:00",
+  "notes": "Canonical skin blister on foot 27,100 SD 9. Views top, sole, (inner). Points: heel, ball, arch, toe tips, between toes, top under laces. Each panel: likely shoe cause, other causes, what to change. Table: friction, water, blood, fever-like causes. Link blister-on-bottom-of-foot and blood-blister-on-foot; do not repeat them. Leave intact blisters closed (AAD). Diabetes: diabetic-blister-on-foot."
+ },
+ {
+  "slug": "pitting-edema-scale",
+  "builder": "b11",
+  "title": "Pitting Edema Scale: Grade 1+ to 4+ Calculator",
+  "keyword": "pitting edema scale",
+  "sv": 9900,
+  "sd": 15,
+  "supporting": [
+   [
+    "scale for pitting edema",
+    9900,
+    22
+   ]
+  ],
+  "serp": "Checked 'pitting edema grading scale': Cleveland Clinic DA89, osmosis.org DA60, PMC DA95, lympha-press.com DA25, onlinejcf DA42. Medium: no interactive grader seen.",
+  "category": "foot-massagers-and-spas",
+  "cluster": "circulation",
+  "kicker": "Calculator",
+  "tool": "calc",
+  "slot": "2027-01-16T11:15:17+00:00",
+  "notes": "Inputs: pit depth in mm and seconds to refill. Output: the grade by depth and by refill time. Published versions differ: compile them in a table (source per row) and say which one the calculator follows. Bands with what to do. Stops: short breath, chest pain, one leg only, pregnancy with headache. Shop: none or a soft measuring tape."
+ },
+ {
+  "slug": "how-to-cut-toenails",
+  "builder": "b8",
+  "title": "How to Cut Toenails So They Do Not Grow In: Tap Diagram",
+  "keyword": "how to prevent an ingrown toenail",
+  "sv": 6600,
+  "sd": 9,
+  "supporting": [
+   [
+    "cutting thick toenails elderly",
+    390,
+    24
+   ],
+   [
+    "how to cut thick toenails",
+    880,
+    31
+   ],
+   [
+    "how to cut an ingrown toenail",
+    12100,
+    33
+   ],
+   [
+    "how to cut ingrown toenail at home",
+    1900,
+    29
+   ]
+  ],
+  "serp": "mariettapodiatry DA8, footcaregroup 19, healthdirect 69, reisingerfarmer 12, premierfoot 26, alberta 87; mostly tiny clinic blogs",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-01-16T22:50:21+00:00",
+  "notes": "Canonical how to prevent an ingrown toenail 6,600 SD 9. Views nail and nail-side. Points: free edge (straight across), corners, side folds, cuticle, moon, root, nail bed. Each panel: cut, file, or leave alone. Numbered method, thick nails section, diabetes and poor circulation: have a clinician trim. Shop: straight-edge toenail clippers, long-handle clippers, nail file."
+ },
+ {
+  "slug": "toe-names",
+  "builder": "b1",
+  "title": "Toe Names: What Each Toe Is Called, in Plain and Medical Words",
+  "keyword": "toe names",
+  "sv": 6600,
+  "sd": 23,
+  "supporting": [
+   [
+    "toe names medical",
+    2900,
+    34
+   ],
+   [
+    "big toe names",
+    720,
+    31
+   ],
+   [
+    "toe names anatomy",
+    480,
+    34
+   ],
+   [
+    "toe names on foot",
+    140,
+    30
+   ]
+  ],
+  "serp": "reddit, mjtaranto DA12, quora, hinative, nickfinder; forums fill the page. SD 23 is just above the brief's ceiling",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-anatomy",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-01-17T13:08:20+00:00",
+  "notes": "View top or bones. 5 toes with common names, medical names, and bones and joints per toe (the big toe has 2 phalanges). quiz: true. Keep folk names and \"toe meaning\" stories to a clearly labeled short note or leave them out."
+ },
+ {
+  "slug": "compression-socks-for-venous-insufficiency",
+  "builder": "b10",
+  "title": "Compression Socks for Venous Insufficiency: What Guidelines Say by Stage",
+  "keyword": "compression socks venous insufficiency",
+  "sv": 33100,
+  "sd": 12,
+  "supporting": [
+   [
+    "compression socks for venous insufficiency",
+    74000,
+    30
+   ],
+   [
+    "compression socks for chronic venous insufficiency",
+    14800,
+    13
+   ],
+   [
+    "stasis dermatitis compression socks",
+    12100,
+    16
+   ],
+   [
+    "compression socks spider veins",
+    18100,
+    17
+   ]
+  ],
+  "serp": "PMC DA95, artemis-colorado.com DA23, MedlinePlus DA91, canadianveininstitute.ca DA13, annalsofvascularsurgery DA39. Weak-to-medium: several low-DA clinics; spider-vein SERP also weak (albertvein DA18).",
+  "category": "foot-massagers-and-spas",
+  "cluster": "compression",
+  "kicker": "Dataset",
+  "tool": "datatable",
+  "slot": "2027-01-17T22:39:07+00:00",
+  "notes": "Different from the swelling page: a table we compiled, one row per guideline or trial: CEAP stage or condition, pressure used (mmHg), length, wear time, outcome, source. Chips by stage C1 to C6. Include Cochrane reviews on ulcers and after DVT. Stops: artery disease, wound."
+ },
+ {
+  "slug": "overpronation-vs-supination",
+  "builder": "b5",
+  "title": "Overpronation vs Supination: Shoe Wear Test",
+  "keyword": "what is overpronation",
+  "sv": 6600,
+  "sd": 14,
+  "supporting": [
+   [
+    "supination in feet",
+    6600,
+    17
+   ],
+   [
+    "overpronation feet",
+    4400,
+    15
+   ],
+   [
+    "foot pronation vs supination",
+    1900,
+    15
+   ],
+   [
+    "underpronation vs overpronation",
+    1900,
+    16
+   ],
+   [
+    "what is supination",
+    1600,
+    18
+   ],
+   [
+    "pronation vs supination",
+    27100,
+    23
+   ],
+   [
+    "overpronation insoles",
+    5400,
+    18
+   ]
+  ],
+  "serp": "overpronation: drleecohen DA20, youtube, nike DA91, freedomclinics DA27, runnersworld DA86. foot pronation vs supination: DA7, DA12, DA48, DA26 thin posts",
+  "category": "orthotics-and-insoles",
+  "cluster": "arch-pain",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-18T12:58:48+00:00",
+  "notes": "Checker: sole wear pattern (heel and forefoot), wet footprint, heel tilt from behind, arch height. Results: neutral, overpronation, supination, unclear. Canonical \"what is overpronation\" 6,600 SD 14, plus foot pronation vs supination. Be honest: wear patterns are a rough clue and evidence on shoes matched to foot type is weak (cite a trial or review). Link foot-type. Products: insoles."
+ },
+ {
+  "slug": "ingrown-toenail-antibiotic-cream",
+  "builder": "b8",
+  "title": "Ingrown Toenail Antibiotic Cream: What the Labels Cover",
+  "keyword": "ingrown toenail antibiotic cream",
+  "sv": 27100,
+  "sd": 20,
+  "supporting": [
+   [
+    "antiseptic cream for ingrown toenail",
+    4400,
+    37
+   ],
+   [
+    "antibiotic ointment ingrown toenail",
+    60500,
+    32
+   ],
+   [
+    "dr scholl ingrown toenail pain reliever",
+    1900,
+    30
+   ],
+   [
+    "pain relief for ingrown toenail",
+    1900,
+    34
+   ]
+  ],
+  "serp": "staywell DA55, mayoclinic news 92, carlislepediatric 13, cvpeds 19, palmmedical 26, walgreens 87, instacart; misses intent, no label comparison",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Dataset",
+  "tool": "datatable",
+  "slot": "2027-01-18T19:05:19+00:00",
+  "notes": "8 to 12 OTC products read on DailyMed: first-aid antibiotics (bacitracin, neomycin and polymyxin B, triple), antiseptics, and ingrown toenail relief gel (sodium sulfide) if a label exists. Columns: active ingredient, use on the label, how often, limit in days, allergy or do-not-use line. Evidence: AAFP says what about topical or oral antibiotics for ingrown nails. Stops: pus, spreading redness, diabetes, neomycin allergy."
+ },
+ {
+  "slug": "broken-foot-recovery-time",
+  "builder": "b4",
+  "title": "Broken Foot Recovery Time: Planner by Bone",
+  "keyword": "broken foot recovery time",
+  "sv": 3600,
+  "sd": 14,
+  "supporting": [
+   [
+    "how long does it take a broken foot to heal",
+    2900,
+    5
+   ],
+   [
+    "how long do broken foot take to heal",
+    1600,
+    16
+   ],
+   [
+    "walking on a broken foot too soon",
+    390,
+    11
+   ],
+   [
+    "jones broken foot",
+    5400,
+    15
+   ]
+  ],
+  "serp": "Kaiser 85, Mayo 92, Alberta 87, accessortho 18, bonedrs 24 (forums present); authority top 2 but generic care sheets",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-injuries",
+  "kicker": "Date planner",
+  "tool": "planner",
+  "slot": "2027-01-19T12:49:40+00:00",
+  "notes": "Variants: toe, metatarsal shaft, 5th metatarsal base avulsion, Jones fracture, heel bone, navicular (only those you can source). Phases: boot or cast, weight bearing, normal shoes, sport. Show ranges and name the source per variant. Link broken-toe-healing-time. Shop: cast cover for showers, knee scooter, crutch pads, shoe leveler."
+ },
+ {
+  "slug": "one-swollen-foot",
+  "builder": "b11",
+  "title": "One Swollen Foot: How Urgent Is It? Checker",
+  "keyword": "edema in only one foot",
+  "sv": 5400,
+  "sd": 16,
+  "supporting": [
+   [
+    "edema legs and ankles",
+    5400,
+    14
+   ],
+   [
+    "edema in feet and legs",
+    14800,
+    17
+   ]
+  ],
+  "serp": "SERP not retrieved (tool returned no cached SERP); check before writing. Keep strictly to one-sided swelling so it does not compete with swollen-feet-and-ankles.",
+  "category": "foot-massagers-and-spas",
+  "cluster": "circulation",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-19T19:40:44+00:00",
+  "notes": "Canonical edema in only one foot 5,400 SD 16; why is one foot swollen. One-sided only. Checker: how it started, injury, warmth and redness, calf pain, recent surgery or long trip, diabetes. Results: emergency or same-day check for a clot or infection, injury care, slow causes to book. Use the published Wells-type risk factors only as plain questions, not as a score. Link swollen-feet-and-ankles."
+ },
+ {
+  "slug": "podiatrist-for-foot-pain",
+  "builder": "b3",
+  "title": "Podiatrist for Foot Pain: Who to See and How Soon",
+  "keyword": "podiatrist for foot pain",
+  "sv": 14800,
+  "sd": 14,
+  "supporting": [],
+  "serp": "local pack, then gundersenhealth 59, panoramaortho 37, mercyone 54, clevelandclinic 89, chapelhillfootandankle 27",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-pain-areas",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-20T12:07:23+00:00",
+  "notes": "Checker that returns urgency (emergency, same day, this week, home care first) and who fits: podiatrist, orthopedic foot surgeon, primary care, physical therapist. Table: each clinician, training, what they treat (sourced). How to prepare for the visit. Different from when-to-see-a-podiatrist-for-heel-pain: link it."
+ },
+ {
+  "slug": "white-spots-on-toenails",
+  "builder": "b11",
+  "title": "White Spots on Toenails: Polish, Injury or Fungus?",
+  "keyword": "white spots on toenails and fingernails",
+  "sv": 5400,
+  "sd": 12,
+  "supporting": [
+   [
+    "white spots on toenails",
+    5400,
+    25
+   ],
+   [
+    "white spots on toenails after removing polish",
+    1300,
+    15
+   ],
+   [
+    "cause of white spots on toenails",
+    480,
+    13
+   ],
+   [
+    "keratin granulations white spots on toenails after removing polish",
+    320,
+    14
+   ]
+  ],
+  "serp": "potomacpodiatry DA27, triadfoot 32, aadermatology 43, sparoyale 19, drarnoldfarbstein 6, Mayo #8 off-intent; weak",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-20T22:16:54+00:00",
+  "notes": "Checker: polish use, does it scrape off, spread, one or many nails, injury. Results: keratin granulation from polish, minor injury, white superficial fungus, lines worth showing a doctor. Address the calcium and zinc myth with a source. Link yellow-toenails, toenail-color."
+ },
+ {
+  "slug": "foot-tendons-and-ligaments-diagram",
+  "builder": "b1",
+  "title": "Foot Tendons and Ligaments Diagram: Tap to See What Each One Does",
+  "keyword": "foot anatomy tendon",
+  "sv": 3600,
+  "sd": 9,
+  "supporting": [
+   [
+    "foot & ankle anatomy",
+    5400,
+    12
+   ],
+   [
+    "foot and ankle ligaments",
+    1000,
+    26
+   ],
+   [
+    "foot and ankle ligaments and tendons",
+    170,
+    21
+   ],
+   [
+    "foot and ankle anatomy tendons",
+    90,
+    14
+   ]
+  ],
+  "serp": "anthonyyimd DA11, annapolisfootandanklecenter DA18, babureddymd DA9, footlogic DA15, one NSW PDF DA92; old surgeon library pages",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-anatomy",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-01-21T15:17:27+00:00",
+  "notes": "Views top, sole, inner, outer. Chips tendon / ligament. 14 to 20 structures: where it runs, what movement it controls, which problem it causes (link guides: extensor tendonitis, Achilles tendonitis, plantar fasciitis, turf toe, plantar plate tear). quiz: true. The ankle ligaments in detail belong to ankle-ligaments."
+ },
+ {
+  "slug": "ski-boot-size-chart",
+  "builder": "b12",
+  "title": "Ski Boot Size Chart: Foot Length to Mondo",
+  "keyword": "ski boot size chart",
+  "sv": 14800,
+  "sd": 21,
+  "supporting": [
+   [
+    "youth ski boot size chart",
+    3600,
+    18
+   ],
+   [
+    "ski boot size translation",
+    2900,
+    20
+   ],
+   [
+    "ski boot size conversion",
+    2400,
+    20
+   ],
+   [
+    "ski boot size to mm",
+    1000,
+    17
+   ],
+   [
+    "ski boot size mm",
+    880,
+    16
+   ],
+   [
+    "ski boot size chart mm",
+    880,
+    20
+   ],
+   [
+    "ski boot size calculator",
+    320,
+    19
+   ]
+  ],
+  "serp": "newmoonski 34, pinterest 94, then spam domains (capirari 16, sigavirtual 9, sixelevenbpo 25, younextnow 6). Very weak. Data dated 2026-10; seasonal, peaks now.",
+  "category": "orthotics-and-insoles",
+  "cluster": "shoe-fit",
+  "kicker": "Size matcher",
+  "tool": "sizer",
+  "slot": "2027-01-21T21:07:08+00:00",
+  "notes": "Mode lookup. Columns: foot length cm (input), Mondo, US men, US women, EU. Values from 1 or 2 maker or retailer charts (for example REI, evo, Salomon) you opened; say that charts differ by half a size. Youth rows if sourced. How to measure, shell fit check, whole vs half sizes share a shell. Products: an insole fits here if its maker lists ski boots."
+ },
+ {
+  "slug": "second-toe-longer-than-big-toe",
+  "builder": "b1",
+  "title": "Second Toe Longer Than Big Toe: Toe Length Checker and Shoe Fit",
+  "keyword": "second toe longer than big toe",
+  "sv": 4400,
+  "sd": 10,
+  "supporting": [
+   [
+    "second toe longer than big toe personality",
+    1300,
+    30
+   ],
+   [
+    "second toe longer than big toe superstition",
+    590,
+    31
+   ],
+   [
+    "female second toe longer than big toe",
+    260,
+    29
+   ]
+  ],
+  "serp": "advancedfootdocs DA20, foreverfitptw DA17, drravaei DA10, brooklyn-podiatrists DA15, forums; small clinic pages only",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-anatomy",
+  "kicker": "Calculator",
+  "tool": "calc",
+  "slot": "2027-01-22T15:33:05+00:00",
+  "notes": "Inputs: heel to big toe tip and heel to second toe tip (cm or in). Outputs: difference, longest toe, inside shoe length to look for (foot length plus the toe room a named source gives). Cover Morton toe, how common it is (sourced, show that studies differ), forefoot load and calluses, insoles. No personality or ancestry claims; say plainly they are folklore."
+ },
+ {
+  "slug": "compression-socks-for-pots",
+  "builder": "b10",
+  "title": "Compression Socks for POTS: What the Studies Tested",
+  "keyword": "compression socks for pots",
+  "sv": 22200,
+  "sd": 12,
+  "supporting": [
+   [
+    "pots compression socks",
+    27100,
+    18
+   ],
+   [
+    "compression socks orthostatic hypotension",
+    22200,
+    12
+   ],
+   [
+    "compression socks pots",
+    18100,
+    24
+   ],
+   [
+    "low blood pressure compression socks",
+    14800,
+    18
+   ],
+   [
+    "compression socks for low blood pressure",
+    18100,
+    29
+   ],
+   [
+    "compression socks for vasovagal syncope",
+    33100,
+    21
+   ]
+  ],
+  "serp": "stoxenergy 41, trueenergysocks 20, pots.support 12, reddit 92, etsy 93. Shops and community pages, no major health site.",
+  "category": "foot-massagers-and-spas",
+  "cluster": "compression",
+  "kicker": "Dataset",
+  "tool": "datatable",
+  "slot": "2027-01-22T18:52:04+00:00",
+  "notes": "Table: one row per study or society statement: garment (sock, thigh, waist, abdomen), pressure, people, effect on heart rate or symptoms, source (for example the 2021 JACC trial of Bourne et al.). Key honest point: waist-high and abdominal compression did better than calf socks, if the sources say so. Includes orthostatic hypotension 22,200 SD 12. Ask the treating clinician."
+ },
+ {
+  "slug": "foot-nerves",
+  "builder": "b3",
+  "title": "Foot Nerves Map: Where Nerve Pain in the Foot Comes From",
+  "keyword": "foot nerves",
+  "sv": 6600,
+  "sd": 18,
+  "supporting": [
+   [
+    "pain in foot nerves",
+    5400,
+    18
+   ],
+   [
+    "foot nerves diagram",
+    880,
+    31
+   ],
+   [
+    "anatomy of the foot nerves",
+    880,
+    38
+   ],
+   [
+    "leg and foot nerves",
+    480,
+    14
+   ],
+   [
+    "ankle foot nerves",
+    480,
+    20
+   ]
+  ],
+  "serp": "fremonttherapygroup DA24, youtube, podiatryofhouston DA20, sciencedirect DA93, seattlefootdoctor DA26; generic library and clinic posts",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-pain-areas",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-01-23T15:50:08+00:00",
+  "notes": "Canonical foot nerves; also target nerve foot pain (5,400, SD 12). Views sole, top (and outer). Zones: medial plantar, lateral plantar, medial calcaneal, superficial peroneal, deep peroneal, sural, saphenous, interdigital. Chips burning / numb / tingling / shooting only if sources support them. Links: mortons-neuroma, tarsal-tunnel-syndrome, why-do-feet-burn-at-night-causes-and-relief, foot-dermatome-map."
+ },
+ {
+  "slug": "toenail-fungus-laser-treatment",
+  "builder": "b9",
+  "title": "Toenail Fungus Laser Treatment: Cost Calculator and Evidence",
+  "keyword": "toenail fungus cure laser",
+  "sv": 22200,
+  "sd": 11,
+  "supporting": [
+   [
+    "laser toenail fungus",
+    12100,
+    13
+   ],
+   [
+    "toenail fungus treatment laser treatment",
+    14800,
+    30
+   ]
+  ],
+  "serp": "Checked 'laser toenail fungus': local pack, PMC DA95, UCLA 72, brownhealth 64, lasernailtherapy 29, gtxfoot 6, bellinghamfoot 8",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Calculator",
+  "tool": "calc",
+  "slot": "2027-01-23T19:06:14+00:00",
+  "notes": "Calculator: reader enters price per session, sessions, nails or repeat courses; output total and cost per month of regrowth, next to a reader-entered price for another option. No price claims of ours unless a dated source gives a range. Evidence H2: what FDA clearance says (\"temporary increase in clear nail\") and what reviews found."
+ },
+ {
+  "slug": "pressure-points-in-feet",
+  "builder": "b3",
+  "title": "Pressure Points in Feet: Tap Map With What Studies Say",
+  "keyword": "pressure points foot",
+  "sv": 18100,
+  "sd": 22,
+  "supporting": [
+   [
+    "headache pressure points foot",
+    1600,
+    29
+   ],
+   [
+    "labor pressure points foot",
+    720,
+    30
+   ],
+   [
+    "foot massage and pressure points",
+    1900,
+    27
+   ],
+   [
+    "migraine pressure points foot",
+    320,
+    38
+   ]
+  ],
+  "serp": "AI overview, images; only organic results shown are two Pinterest pins DA94. Weak: no article matches the intent (2027-01-01).",
+  "category": "foot-massagers-and-spas",
+  "cluster": "foot-massagers",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-01-24T14:24:38+00:00",
+  "notes": "Named acupressure points on the foot and ankle (for example KI1, LR3, SP4, BL60, KI3, SP6 area, GB41, ST44) with location from a published point reference, the traditional use, and what trials or reviews say, plainly weak where weak. Chips by goal. Pregnancy caution on the points traditional sources avoid. Not a reflexology chart: link foot-reflexology-chart for that. Products: foot massagers fit here."
+ },
+ {
+  "slug": "insect-bites-on-feet",
+  "builder": "b6",
+  "title": "Insect Bites on Feet: Find What Bit You",
+  "keyword": "insect bites on feet",
+  "sv": 1900,
+  "sd": 7,
+  "supporting": [
+   [
+    "spider bites on feet",
+    1900,
+    13
+   ],
+   [
+    "bug bites on feet and ankles",
+    260,
+    25
+   ],
+   [
+    "mosquito bites on feet and ankles",
+    70,
+    25
+   ],
+   [
+    "bug bites on feet while sleeping",
+    20,
+    12
+   ]
+  ],
+  "serp": "only one organic result shown (bredapest 33) plus AI overview, forums and perspectives",
+  "category": "foot-creams-and-lotions",
+  "cluster": "skin-conditions",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-24T20:41:38+00:00",
+  "notes": "Checker: pattern (line, cluster, single), where (ankles, sock line, top), when noticed, place. Results: fleas, bed bugs, chiggers, mosquitoes, fire ants, ticks, spider (say that most suspected spider bites are something else, sourced). Stops: trouble breathing, face swelling, spreading redness, ring rash, black center. Also target spider bites on feet 1,900 SD 13."
+ },
+ {
+  "slug": "sudden-foot-pain-no-injury",
+  "builder": "b3",
+  "title": "Sudden Foot Pain With No Injury: Find the Likely Cause",
+  "keyword": "sudden foot pain no injury",
+  "sv": 4400,
+  "sd": 12,
+  "supporting": [],
+  "serp": "clevelandclinic 89, wisconsinfootandankleclinic 6, certifiedfoot 32, danielcameronmd 46, grandrapidspain 13",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-pain-areas",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-25T14:24:37+00:00",
+  "notes": "Checker: place on the foot, how fast it came, redness and heat, numbness, new activity or shoes. Results such as gout, plantar fasciitis, stress fracture, tendon irritation, nerve. Stops: hot red joint with fever, cold or pale foot, diabetes with a warm swollen foot (possible Charcot), calf swelling. Links to our guides."
+ },
+ {
+  "slug": "mens-to-womens-shoe-size",
+  "builder": "b12",
+  "title": "Men's to Women's Shoe Size: Converter by Brand",
+  "keyword": "convert mens to womens shoe size",
+  "sv": 9900,
+  "sd": 11,
+  "supporting": [
+   [
+    "mens to womens shoe size",
+    18100,
+    28
+   ],
+   [
+    "mens to womens shoe size conversion",
+    9900,
+    27
+   ],
+   [
+    "conversion of mens to womens shoe size",
+    6600,
+    10
+   ],
+   [
+    "mens to womens shoe size chart",
+    3600,
+    22
+   ],
+   [
+    "mens to womens shoe size comparison",
+    1600,
+    20
+   ],
+   [
+    "9.5 mens to womens shoe size",
+    480,
+    6
+   ]
+  ],
+  "serp": "Head term 'mens to womens shoe size': roadrunnersports 64, flowfeet 37, reddit 92, brooksrunning 72, nicksboots 35. Small calculator and blog pages rank.",
+  "category": "orthotics-and-insoles",
+  "cluster": "shoe-fit",
+  "kicker": "Size matcher",
+  "tool": "sizer",
+  "slot": "2027-01-25T21:18:47+00:00",
+  "notes": "Groups = brands (Nike, adidas, New Balance, Brooks, Converse, Crocs and so on, from each maker's own chart) because the offset is not always 1.5. Columns: men US, women US, EU, cm. Figure 1: bar chart or table of the offset per brand. Youth to women in a short table if sourced."
+ },
+ {
+  "slug": "toenail-fungus-home-remedies",
+  "builder": "b9",
+  "title": "Toenail Fungus Home Remedies: What the Trials Found",
+  "keyword": "vicks vapor rub on toenail fungus",
+  "sv": 6600,
+  "sd": 12,
+  "supporting": [
+   [
+    "apple vinegar toenail fungus",
+    6600,
+    13
+   ],
+   [
+    "cure for toenail fungus natural",
+    5400,
+    11
+   ],
+   [
+    "toenail fungus apple cider vinegar",
+    4400,
+    13
+   ],
+   [
+    "what kills toenail fungus instantly home remedies",
+    4400,
+    11
+   ],
+   [
+    "natural cures for toenail fungus remedies",
+    4400,
+    15
+   ],
+   [
+    "tea tree for toenail fungus",
+    22200,
+    24
+   ]
+  ],
+  "serp": "NOT VERIFIED: SERP not cached for vicks, natural cure or vinegar queries",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Dataset",
+  "tool": "datatable",
+  "slot": "2027-01-26T12:31:48+00:00",
+  "notes": "Canonical vicks vapor rub on toenail fungus 6,600 SD 12, tea tree, apple cider vinegar. One row per remedy per study: remedy, study design, people, weeks, result in the study words, source (PubMed or PMC). Add comparison rows for OTC and prescription treatments. Where no human trial exists, say \"No human trial found\" with the search date. No cure claims."
+ },
+ {
+  "slug": "bunion-surgery-recovery-timeline",
+  "builder": "b4",
+  "title": "Bunion Surgery Recovery: Week-by-Week Date Planner",
+  "keyword": "after bunion surgery recovery",
+  "sv": 8100,
+  "sd": 19,
+  "supporting": [
+   [
+    "how long for bunion surgery recovery",
+    1900,
+    19
+   ],
+   [
+    "bunion surgery recovery week by week",
+    720,
+    10
+   ],
+   [
+    "what is bunion surgery recovery time",
+    390,
+    16
+   ],
+   [
+    "minimally invasive bunion surgery recovery week by week",
+    140,
+    11
+   ]
+  ],
+  "serp": "clevelandclinic DA89, hss DA67, forums block, allianceortho DA28, valepodiatry DA12; week-by-week results are small clinics",
+  "category": "orthotics-and-insoles",
+  "cluster": "toe-problems",
+  "kicker": "Date planner",
+  "tool": "planner",
+  "slot": "2027-01-26T20:52:24+00:00",
+  "notes": "Variants by procedure family only if sources give different ranges (osteotomy, fusion / Lapidus, minimally invasive). Phases: dressing, stitches, surgical shoe or boot, driving, wide shoes, sport, final swelling. Surgeon instructions always win. Shop: surgical shoe cover for showers, wide shoes, leg elevation pillow."
+ },
+ {
+  "slug": "diabetic-blister-on-foot",
+  "builder": "b7",
+  "title": "Blister on Foot With Diabetes: How Soon to Call",
+  "keyword": "blister on foot diabetes",
+  "sv": 2900,
+  "sd": 14,
+  "supporting": [
+   [
+    "diabetic blister on foot treatment",
+    70,
+    12
+   ],
+   [
+    "signs of infected blister on foot",
+    210,
+    22
+   ],
+   [
+    "blister on foot that won't heal",
+    90,
+    23
+   ],
+   [
+    "pus blister on foot",
+    320,
+    24
+   ]
+  ],
+  "serp": "healthline 91, podimetrics 41, persaudfootandankle 6, myfootandanklespecialistnm 13, advancedderm 22: one giant then tiny clinics",
+  "category": "foot-creams-and-lotions",
+  "cluster": "skin-conditions",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-27T15:00:35+00:00",
+  "notes": "Checker that returns urgency only: emergency, call today, call this week. Never returns home treatment as the only answer. Include bullosis diabeticorum facts. Sources ADA, NIDDK, CDC, IWGDF. No product boxes next to wounds; shop: seamless diabetic socks and a foot mirror are fine in the prevention part."
+ },
+ {
+  "slug": "kids-shoe-size-chart",
+  "builder": "b12",
+  "title": "Kids Shoe Size Chart: Foot Length to US and EU Size",
+  "keyword": "childrens shoe size guide",
+  "sv": 49500,
+  "sd": 22,
+  "supporting": [
+   [
+    "childs shoe size chart",
+    60500,
+    37
+   ],
+   [
+    "how to measure kids shoe size",
+    null,
+    null
+   ]
+  ],
+  "serp": "junior-kids.com DA7 leads with most of the clicks, then Kohls chart page, pediped DA49, Champion, Target, Reddit: weak (cached 2026-11-07)",
+  "category": "orthotics-and-insoles",
+  "cluster": "shoe-fit",
+  "kicker": "Size matcher",
+  "tool": "sizer",
+  "slot": "2027-01-27T18:39:47+00:00",
+  "notes": "Canonical childrens shoe size guide 49,500 SD 22 (weak SERP: a DA 7 shop leads), childs shoe size chart. Groups: baby and toddler, little kid, big kid. Columns: foot length cm / in (input), US, EU, UK, and typical age only if the source gives it, labeled as a rough guide. Use one maker chart and say how 2 others differ. Toe room and how often to measure from a pediatric source (AAP, APMA)."
+ },
+ {
+  "slug": "stress-fracture-foot-signs",
+  "builder": "b4",
+  "title": "Signs of a Stress Fracture in the Foot: Symptom Checker",
+  "keyword": "signs of a stress fracture foot",
+  "sv": 5400,
+  "sd": 15,
+  "supporting": [
+   [
+    "stress fracture foot",
+    27100,
+    29
+   ],
+   [
+    "stress fracture foot healing",
+    1600,
+    6
+   ],
+   [
+    "stress fracture foot recovery",
+    1300,
+    13
+   ],
+   [
+    "what does stress fracture foot feel like",
+    1900,
+    15
+   ]
+  ],
+  "serp": "SERP checked for 'stress fracture foot': clevelandclinic 89, PMC 95, bonedrs 24, achillesfootandankle 24, mayoclinic 92",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-injuries",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-28T16:08:04+00:00",
+  "notes": "Checker: pinpoint bone pain, worse with load, recent jump in training, swelling, pain at rest or at night, risk factors. Results: stress fracture is possible, tendon or soft tissue more likely, get seen now (navicular, 5th metatarsal base = high-risk sites). Explain why early X-rays can miss it (sourced)."
+ },
+ {
+  "slug": "yellow-toenails",
+  "builder": "b9",
+  "title": "Yellow Toenails: Cause Check and Grow-Out Time",
+  "keyword": "how to get rid of yellow toenails quickly",
+  "sv": 2400,
+  "sd": 14,
+  "supporting": [
+   [
+    "thick yellow toenails",
+    1900,
+    9
+   ],
+   [
+    "reasons for yellow toenails",
+    720,
+    9
+   ],
+   [
+    "tea tree oil for yellow toenails",
+    590,
+    10
+   ],
+   [
+    "yellow toenails treatment",
+    1600,
+    20
+   ],
+   [
+    "yellow toenails",
+    18100,
+    31
+   ]
+  ],
+  "serp": "sofootankle DA21, balancehealth 40, cotebeauty 47, youtube, facstl 19, WebMD #10; weak",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Calculator",
+  "tool": "calc",
+  "slot": "2027-01-28T21:54:31+00:00",
+  "notes": "Calculator: length of yellow nail left to grow out in mm, toe (big or small), to months at the sourced toenail growth rate (about 1.6 mm a month in the published study; read it). Bands by months. Table of causes: polish stain, fungus, injury, psoriasis, yellow nail syndrome, with signs. Link toenail-color and podiatrist-for-toenail-fungus."
+ },
+ {
+  "slug": "compression-socks-during-pregnancy",
+  "builder": "b10",
+  "title": "Compression Socks During Pregnancy: Week-by-Week Planner",
+  "keyword": "compression socks edema pregnancy",
+  "sv": 8100,
+  "sd": 12,
+  "supporting": [
+   [
+    "pregnant and restless legs",
+    9900,
+    28
+   ]
+  ],
+  "serp": "lrselfcare.co.uk DA17, sigvaris DA51, mpa-web.com DA23, thebump DA76, feetures DA52; Mayo only at 14. Weak.",
+  "category": "foot-massagers-and-spas",
+  "cluster": "compression",
+  "kicker": "Date planner",
+  "tool": "planner",
+  "slot": "2027-01-29T13:15:11+00:00",
+  "notes": "date_label \"Due date\" does not work with day numbers from a start, so use \"First day of your last period\" and phases by pregnancy week, plus the postpartum phase. Content: when swelling tends to rise, when to ask, flights, labor and after. Stops: sudden face or hand swelling, headache, vision change (preeclampsia), one-sided calf pain (clot). Link swollen-feet-during-pregnancy."
+ },
+ {
+  "slug": "eu-to-us-shoe-size",
+  "builder": "b12",
+  "title": "EU to US Shoe Size: Converter With Foot Length",
+  "keyword": "eu to us shoe size",
+  "sv": 33100,
+  "sd": 24,
+  "supporting": [
+   [
+    "40 eu to us shoe size",
+    4400,
+    10
+   ],
+   [
+    "39 eu to us shoe size",
+    4400,
+    27
+   ],
+   [
+    "conversion eu to us shoe size",
+    2900,
+    22
+   ],
+   [
+    "mens eu to us shoe size",
+    1300,
+    21
+   ],
+   [
+    "38 eu to us shoe size",
+    1300,
+    11
+   ],
+   [
+    "eu to us shoe size conversion chart",
+    320,
+    21
+   ]
+  ],
+  "serp": "legsource 25, snow-boots 25, greek-sandals 26, runrepeat 65, morganshoes 28; dated static tables with low DA. SD 24 is just over the 22 ceiling.",
+  "category": "orthotics-and-insoles",
+  "cluster": "shoe-fit",
+  "kicker": "Size matcher",
+  "tool": "sizer",
+  "slot": "2027-01-29T22:30:10+00:00",
+  "notes": "Groups men / women. Columns EU (select), US, UK, cm. Pick one standard chart and add a second table that shows how 5 or 6 makers convert the same EU 38, 40, 42, 44 (from their own pages). Answer the exact queries 39 eu to us, 40 eu to us, 41 and 42 in the FAQ."
+ },
+ {
+  "slug": "toenail-falling-off",
+  "builder": "b11",
+  "title": "Toenail Falling Off: Regrowth Date Planner and Care",
+  "keyword": "antibiotic ointment for toenail falling off",
+  "sv": 3600,
+  "sd": 16,
+  "supporting": [
+   [
+    "what to do toenail falling off",
+    1900,
+    12
+   ],
+   [
+    "why is my toenail falling off",
+    1600,
+    14
+   ],
+   [
+    "toenail falling off from fungus",
+    1300,
+    12
+   ],
+   [
+    "how long toenail grow back",
+    1000,
+    17
+   ],
+   [
+    "toenail falling off after injury",
+    320,
+    13
+   ]
+  ],
+  "serp": "Checked 'why is my toenail falling off': footankleinstitute DA43, Healthline 91, applepodiatry 18, healthgrades 75, beyond-podiatry 19. Regrowth query: asgfoot DA17 with a calculator",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Date planner",
+  "tool": "planner",
+  "slot": "2027-01-30T13:00:38+00:00",
+  "notes": "Variants: big toe, smaller toe (sources: regrowth up to 18 months for a big toenail and so on). Phases: first 2 days, first week, skin hardening, new nail visible, full nail. Causes table. Stops: pus, spreading redness, diabetes, nail bed cut, crush injury. Shop: toe protector, non-stick dressing, straight-edge clippers."
+ },
+ {
+  "slug": "toe-walking",
+  "builder": "b5",
+  "title": "Toe Walking: When It Is Normal by Age and When to Ask",
+  "keyword": "toe walking",
+  "sv": 6600,
+  "sd": 18,
+  "supporting": [
+   [
+    "cause of toe walking",
+    170,
+    6
+   ],
+   [
+    "18 month old tip toe walking",
+    170,
+    23
+   ],
+   [
+    "toe walking adult",
+    1300,
+    24
+   ],
+   [
+    "idiopathic toe walking",
+    1000,
+    31
+   ],
+   [
+    "toe walking and autism",
+    3600,
+    40
+   ]
+  ],
+  "serp": "orthochildren DA8, rainbowpeds DA28, rch.org.au PDF DA67, pubmed old abstract, funandfunction DA53; Mayo only at position 11",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-pain-areas",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-01-30T21:33:08+00:00",
+  "notes": "Checker for parents: age band, one or both legs, can the heel touch down, since when, other signs. Results: common at this age and watch, raise at next visit, book soon. Stops: one leg only, sudden start, loss of skills, weakness. Careful, calm wording; no autism claims beyond what the source says. Add a short section on adults."
+ },
+ {
+  "slug": "foot-powder-comparison",
+  "builder": "b7",
+  "title": "Foot Powder: Gold Bond vs Antifungal Powders, Label by Label",
+  "keyword": "gold bond foot powder",
+  "sv": 2900,
+  "sd": 18,
+  "supporting": [
+   [
+    "antifungal foot powder",
+    1600,
+    20
+   ],
+   [
+    "medicated foot powder",
+    880,
+    19
+   ],
+   [
+    "foot powder for sweaty feet",
+    1000,
+    21
+   ],
+   [
+    "foot powder for trench foot",
+    880,
+    6
+   ],
+   [
+    "talc free foot powder",
+    1000,
+    23
+   ],
+   [
+    "foot powder for odor",
+    1600,
+    24
+   ]
+  ],
+  "serp": "antifungal variant: lotrimin 38, amazon 95, tinactin 39, walgreens 87, zeasorb 20; sweaty variant: drscholls 60 and brand/retail listings, no independent comparison",
+  "category": "foot-creams-and-lotions",
+  "cluster": "skin-conditions",
+  "kicker": "Dataset",
+  "tool": "datatable",
+  "slot": "2027-01-31T15:45:05+00:00",
+  "notes": "Canonical gold bond foot powder 2,900 SD 18, antifungal foot powder, medicated foot powder. 8 to 14 US powders from DailyMed or maker pages: active ingredient and percent, purpose on the label (itch, antifungal), base (cornstarch, zeolite, talc or talc free), directions, age line. Chips antifungal / itch / talc free. Say powders for moisture are not antifungals."
+ },
+ {
+  "slug": "sock-size-chart",
+  "builder": "b11",
+  "title": "Sock Size Chart: Shoe Size to Sock Size by Brand",
+  "keyword": "men's sock size chart",
+  "sv": 3600,
+  "sd": 14,
+  "supporting": [
+   [
+    "sock size",
+    4400,
+    21
+   ],
+   [
+    "sock size chart",
+    2900,
+    27
+   ],
+   [
+    "women sock size chart",
+    1900,
+    14
+   ],
+   [
+    "youth sock size chart",
+    480,
+    15
+   ],
+   [
+    "infant sock size chart",
+    480,
+    18
+   ],
+   [
+    "european sock size to us",
+    260,
+    15
+   ],
+   [
+    "uk sock size to us",
+    210,
+    12
+   ]
+  ],
+  "serp": "Men's: purraperformance 12, elitesportsocks 26, sockologie 24, hurley 59, wearfigs 55. Women's: armadillomerino 34, reddit 92, hurley 59. Brand size pages only.",
+  "category": "orthotics-and-insoles",
+  "cluster": "shoe-fit",
+  "kicker": "Size matcher",
+  "tool": "sizer",
+  "slot": "2027-01-31T21:55:35+00:00",
+  "notes": "Canonical men's sock size chart 3,600 SD 14, sock size 4,400. Groups men / women / kids or by maker. Rows from 6 to 10 makers' own size pages (Darn Tough, Smartwool, Bombas, Gold Toe, Hanes, Nike and so on). Explain that sock size is not shoe size. If a maker gives ranges, use mode ranges on US shoe size."
+ },
+ {
+  "slug": "diabetic-foot-cream",
+  "builder": "b7",
+  "title": "Diabetic Foot Cream: Ingredient Table of What Is Inside",
+  "keyword": "foot cream diabetes",
+  "sv": 2400,
+  "sd": 20,
+  "supporting": [
+   [
+    "foot cream for diabetic",
+    2900,
+    36
+   ],
+   [
+    "gold bond diabetic foot cream",
+    880,
+    23
+   ],
+   [
+    "gold bond foot cream diabetic",
+    720,
+    22
+   ],
+   [
+    "cracked heels diabetes",
+    720,
+    22
+   ],
+   [
+    "diabetes cracked heels",
+    590,
+    24
+   ]
+  ],
+  "serp": "tanglewoodfootspecialists 35, footankleaz 23, cerave Africa page 68, amazon 95, siren.care 44: thin and off-target",
+  "category": "foot-creams-and-lotions",
+  "cluster": "skin-conditions",
+  "kicker": "Dataset",
+  "tool": "datatable",
+  "slot": "2027-02-01T15:11:30+00:00",
+  "notes": "10 to 16 creams sold for diabetic or very dry feet in the US. Columns: urea percent (or not stated), other key moisturizers, active drug ingredient if any, fragrance, size, maker warning. Each row from the maker page or DailyMed label. Chips: fragrance free, no acids, urea. Guidance H2: ADA / NIDDK advice, no cream between toes. Catalog creams may be boxed if their maker does not warn against diabetes use."
+ },
+ {
+  "slug": "pigeon-toed",
+  "builder": "b5",
+  "title": "Pigeon Toed: Causes by Age and a Parent Checker",
+  "keyword": "what is pigeon toed",
+  "sv": 2900,
+  "sd": 17,
+  "supporting": [
+   [
+    "pigeon toed",
+    33100,
+    27
+   ],
+   [
+    "pigeon toed walk",
+    2400,
+    15
+   ],
+   [
+    "pigeon toed adult",
+    880,
+    16
+   ],
+   [
+    "how to fix pigeon toed in adults",
+    720,
+    17
+   ],
+   [
+    "opposite of pigeon toed",
+    1900,
+    16
+   ],
+   [
+    "pigeon toed treatment",
+    320,
+    19
+   ]
+  ],
+  "serp": "youtube, NHS healthiertogether DA48, baptisthealth DA74, drcaseypyle DA7, healthcare.utah DA89; thin text, no tool",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-pain-areas",
+  "kicker": "Checker",
+  "tool": "checker",
+  "slot": "2027-02-01T18:08:09+00:00",
+  "notes": "Canonical what is pigeon toed 2,900 SD 17, pigeon toed 33,100. Checker: age, where the turn starts (foot, shin, thigh), one or both sides, pain, tripping. Results: metatarsus adductus, tibial torsion, femoral anteversion, with the typical age it straightens (AAOS). Stops: pain, limp, one side, getting worse. Say that special shoes and braces are not needed in most cases if sources say so."
+ },
+ {
+  "slug": "ingrown-toenail-removal-healing-time",
+  "builder": "b8",
+  "title": "Ingrown Toenail Removal Healing Time: Date Planner",
+  "keyword": "nail surgery for ingrown toenail",
+  "sv": 5400,
+  "sd": 9,
+  "supporting": [
+   [
+    "partial nail removal for ingrown toenail",
+    1900,
+    6
+   ],
+   [
+    "cost for ingrown toenail surgery",
+    1900,
+    13
+   ],
+   [
+    "surgery ingrown toenail",
+    4400,
+    31
+   ]
+  ],
+  "serp": "NOT VERIFIED: SERP not cached. Related fix-query SERP shows patrickhalldpm DA11 surgery page at #4",
+  "category": "callus-removers-and-tools",
+  "cluster": "toenails",
+  "kicker": "Date planner",
+  "tool": "planner",
+  "slot": "2027-02-02T11:21:43+00:00",
+  "notes": "Variants: partial removal, partial with phenol (matrixectomy), full removal. Phases: dressing, soaks, drainage, shoes, sport, regrowth. Sources: NHS trust leaflets, AAFP, podiatry hospital leaflets. Clinic instructions win. Shop: non-stick dressings, toe protector, open-toe surgical shoe."
+ },
+ {
+  "slug": "shoe-width-chart",
+  "builder": "b12",
+  "title": "Shoe Width Chart: Ball Width to AA, B, D, 2E, 4E",
+  "keyword": "shoe width chart",
+  "sv": 6600,
+  "sd": 25,
+  "supporting": [
+   [
+    "how to measure for shoe width",
+    3600,
+    17
+   ],
+   [
+    "how do i know if i have wide feet",
+    3600,
+    17
+   ],
+   [
+    "wide feet",
+    9900,
+    18
+   ],
+   [
+    "chart for shoe width",
+    2900,
+    15
+   ],
+   [
+    "mens shoe width chart",
+    1600,
+    12
+   ],
+   [
+    "ladies shoe width chart",
+    720,
+    25
+   ],
+   [
+    "new balance shoe width guide",
+    590,
+    13
+   ]
+  ],
+  "serp": "flowfeet 37, bigshoes 35, reddit 92, naturalizer PDF 58, softstar 50. 'Wide feet' check: docsfootankle 13, thefitville 30, orangeinsoles 16, reddit.",
+  "category": "orthotics-and-insoles",
+  "cluster": "shoe-fit",
+  "kicker": "Size matcher",
+  "tool": "sizer",
+  "slot": "2027-02-02T22:56:52+00:00",
+  "notes": "Canonical how to measure for shoe width 3,600 SD 17, wide feet 9,900 SD 18, what does shoe width D mean 3,600 SD 16. Groups men / women. Columns: US size, and ball width per letter in inches or cm from a maker chart (for example New Balance or Naturalizer). Choose mode ranges or lookup so that length plus width returns a letter. Explain why D is medium for men and wide for women. Products: none or insoles that take room."
+ },
+ {
+  "slug": "compression-sock-size-chart",
+  "builder": "b10",
+  "title": "Compression Sock Size Chart: Match Your Ankle and Calf",
+  "keyword": "compression sock size chart",
+  "sv": 4400,
+  "sd": 21,
+  "supporting": [
+   [
+    "compression sock size guide",
+    320,
+    17
+   ],
+   [
+    "cep compression sock size chart",
+    70,
+    14
+   ],
+   [
+    "how to determine compression sock size",
+    50,
+    28
+   ]
+  ],
+  "serp": "store.mayoclinic 77, tonuselast 28, sigvariscanada 7, stoxenergy 41, plusock 37, doctorbrace 11. One strong page, rest weak.",
+  "category": "foot-massagers-and-spas",
+  "cluster": "compression",
+  "kicker": "Size matcher",
+  "tool": "sizer",
+  "slot": "2027-02-03T12:50:14+00:00",
+  "notes": "Mode ranges: ankle and calf circumference (and calf length if given), groups = 4 to 6 makers whose own size pages you opened (for example Sigvaris, medi, Jobst, CEP, Sockwell, Physix Gear). Exact maker values. How to measure (morning, before swelling). What to do between sizes, per maker."
+ },
+ {
+  "slug": "foot-dermatome-map",
+  "builder": "b3",
+  "title": "Foot Dermatome Map: L4, L5 and S1 on the Foot",
+  "keyword": "dermatome foot",
+  "sv": 2900,
+  "sd": 16,
+  "supporting": [
+   [
+    "dermatome foot map",
+    260,
+    34
+   ],
+   [
+    "l5 dermatome foot",
+    50,
+    30
+   ],
+   [
+    "s1 dermatome foot",
+    30,
+    36
+   ]
+  ],
+  "serp": "achievable.me DA55 (exam prep), medium, shimspine DA23, ummhealth DA60, pinterest and a DA1 spam page",
+  "category": "orthotics-and-insoles",
+  "cluster": "foot-pain-areas",
+  "kicker": "Interactive map",
+  "tool": "hotmap",
+  "slot": "2027-02-03T18:34:26+00:00",
+  "notes": "Views top, sole, inner, outer with L4, L5, S1 zones. State that published dermatome maps differ and name which one you follow (for example ASIA key sensory points). Include a table: root, skin area, muscle test, reflex. Red flags: new leg weakness, bladder or bowel trouble, saddle numbness = emergency. Link foot-nerves and say how a dermatome differs from a nerve territory."
+ },
+ {
+  "slug": "flat-foot-exercises",
+  "builder": "b4",
+  "title": "Flat Foot Exercises: Build Your Own Arch Plan",
+  "keyword": "flat foot exercises",
+  "sv": 2400,
+  "sd": 11,
+  "supporting": [
+   [
+    "foot exercises for high arches",
+    210,
+    14
+   ],
+   [
+    "foot exercises",
+    4400,
+    25
+   ],
+   [
+    "intrinsic foot exercises",
+    720,
+    17
+   ],
+   [
+    "pronation foot exercises",
+    1600,
+    18
+   ]
+  ],
+  "serp": "youtube 100, peakephysicaltherapy 14, napacenter (children) 41, diablofootankle 8, mayoclinic 92",
+  "category": "orthotics-and-insoles",
+  "cluster": "arch-pain",
+  "kicker": "Plan builder",
+  "tool": "builder",
+  "slot": "2027-02-04T16:47:56+00:00",
+  "notes": "Groups: goal (stronger arch, less ache, calf flexibility), where (sitting, standing, outdoors), gear (none, towel, band, ball). 10 to 14 exercises with doses from trials or orthopedic handouts, source named per item. Evidence H2: what trials of short-foot exercise found. Painful or one-sided new flat foot = see a clinician (posterior tibial tendon). Products: insoles."
+ },
+ {
+  "slug": "diabetic-shoes-medicare",
+  "builder": "b7",
+  "title": "Diabetic Shoes and Medicare: Who Qualifies and What You Pay",
+  "keyword": "diabetic shoes for women",
+  "sv": 5400,
+  "sd": 15,
+  "supporting": [
+   [
+    "diabetic shoes women",
+    8100,
+    23
+   ],
+   [
+    "men's diabetic shoes",
+    6600,
+    20
+   ],
+   [
+    "diabetic shoes for woman",
+    6600,
+    19
+   ],
+   [
+    "diabetic shoes medicare approved",
+    260,
+    20
+   ],
+   [
+    "does medicare cover diabetic shoes",
+    140,
+    26
+   ],
+   [
+    "how much do diabetic shoes cost",
+    70,
+    14
+   ]
+  ],
+  "serp": "orthorestshoes DA8, propetfootwear DA21, drcomfort DA41, local pack, apexfoot DA33; weak domains but shopping intent, so the page needs a product section",
+  "category": "orthotics-and-insoles",
+  "cluster": "shoe-fit",
+  "kicker": "Calculator",
+  "tool": "calc",
+  "slot": "2027-02-04T21:04:34+00:00",
+  "notes": "Calculator: pairs and inserts, approved amount entered by the reader, deductible left, and the 20% coinsurance, from Medicare.gov. Include the qualifying conditions list exactly from Medicare / CMS and the paperwork steps (certifying doctor, prescriber, supplier). Give the current Part B deductible only from a CMS or Medicare.gov page you open, with its year in the text next to the number. This is coverage information, not advice on the plan to buy."
+ }
+]

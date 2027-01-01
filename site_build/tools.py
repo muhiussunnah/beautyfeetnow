@@ -11,12 +11,19 @@ Types:
            with filter chips (or stop chips), sortable columns, Amazon search links, CSV download
            and a "last checked" + cite line
 
+  sizer, calc, checker, planner, hotmap, builder: see toolkit.py and TOOLKIT.md
+
 All result text is rendered into the HTML (crawlable, works without JS); the script only
 shows and hides it. Text may hold {{link:slug|anchor}} markers, which render.py resolves.
 """
 import datetime
 import html as html_lib
+import os
+import sys
 from urllib.parse import quote_plus
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import toolkit  # noqa: E402
 
 try:
     from common import AMAZON_TAG
@@ -322,7 +329,7 @@ def datatable(t, slug):
                        f'class="bf-dt-sort">{esc(c["label"])}<span class="bf-dt-ar" aria-hidden="true"></span></button></th>')
         else:
             ths.append(f'<th scope="col">{esc(c["label"])}</th>')
-    ths.append('<th scope="col">Label</th>')
+    ths.append(f'<th scope="col">{esc(t.get("source_head", "Label"))}</th>')
     if has_amz:
         ths.append('<th scope="col" class="bf-dt-shop">Shop</th>')
 
@@ -356,17 +363,22 @@ def datatable(t, slug):
                             f'<strong>{esc(c["label"])}:</strong></p>{c["stop"]}</div>' for c in chips if c.get('stop'))
     when = _long_date(t['checked'])
     heading = t['heading']
+    each = t.get('row_note', 'Each row links to the label we read.')
+    find = ''
+    if t.get('search'):
+        find = (f'<div class="bf-t-f"><label class="bf-pm-lh" for="bf-find-{esc(slug)}">{esc(t["search"])}</label>'
+                f'<input id="bf-find-{esc(slug)}" class="bf-sc-v bf-dt-find" type="search" autocomplete="off"></div>')
     total = len(rows)
-    return f"""<section class="bf-tool bf-dt" aria-label="{esc(heading)}" data-file="{esc(slug)}-label-data">
+    return f"""<section class="bf-tool bf-dt" aria-label="{esc(heading)}" data-file="{esc(slug)}-data">
 <p class="bf-tool-h">{esc(heading)}</p>
 <p class="bf-tool-lead">{t['lead']}</p>
 {chip_html}
 {stop_html}
-<p class="bf-dt-count" aria-live="polite">Showing all {total} rows</p>
+{find}<p class="bf-dt-count" aria-live="polite">Showing all {total} rows</p>
 <p class="bf-dt-hint" hidden>Scroll the table sideways to see every column &rarr;</p>
 <div class="bf-table bf-dt-wrap" tabindex="0" role="region" aria-label="{esc(heading)}, scrollable table"><table><thead><tr>{''.join(ths)}</tr></thead><tbody>{''.join(trs)}</tbody></table></div>
 <p class="bf-dt-empty" hidden>No row has every chip you picked. Turn one chip off.</p>
-<p class="bf-dt-meta"><strong>Last checked:</strong> {when}. Compiled by the Beauty Feet Now team from {esc(t['compiled_from'])}. Each row links to the label we read. <button type="button" class="bf-dt-csv">Download CSV</button></p>
+<p class="bf-dt-meta"><strong>Last checked:</strong> {when}. Compiled by the Beauty Feet Now team from {esc(t['compiled_from'])}. {each} <button type="button" class="bf-dt-csv">Download CSV</button></p>
 <p class="bf-dt-cite">Cite this table: Beauty Feet Now, "{esc(heading)}", last checked {when}, {SITE}/{esc(slug)}/</p>
 {t.get('note', '')}
 </section>"""
@@ -387,7 +399,33 @@ def render_tool(a):
         return soakcalc(t, a['slug'])
     if t['type'] == 'datatable':
         return datatable(t, a['slug'])
+    if t['type'] in toolkit.TYPES:
+        return toolkit.TYPES[t['type']](t, a['slug'])
     raise KeyError(f'{a["slug"]}: unknown tool type {t["type"]}')
+
+
+def shop_box(a):
+    """{{shop}}: product types the page talks about, each with an Amazon search link (no brand, no price)."""
+    s = a.get('shop') or {}
+    if not s.get('items'):
+        raise KeyError(f'{a["slug"]}: {{{{shop}}}} needs "shop": {{"heading": ..., "items": [{{name, why, q}}]}}')
+    lis = ''.join(
+        f'<li><div><strong>{esc(i["name"])}</strong><p>{i["why"]}</p></div>'
+        f'<a class="bf-btn" href="{esc(f"https://www.amazon.com/s?k={quote_plus(i["q"])}&tag={AMAZON_TAG}")}" '
+        f'target="_blank" rel="{REL}" aria-label="See {esc(i["name"])} on Amazon">See options</a></li>'
+        for i in s['items'])
+    return (f'<div class="bf-shop"><p class="bf-shop-h">{esc(s.get("heading", "What to look for on Amazon"))}</p><ul>{lis}</ul>'
+            f'<p class="bf-shop-n">Links open an Amazon search for that type of product. We have not tested these products.</p></div>')
+
+
+def scripts(a):
+    """Script tags an article page needs for its tool."""
+    t = (a.get('tools') or {}).get(a.get('centerpiece') or '')
+    if not t:
+        return ''
+    if t['type'] in toolkit.TYPES:
+        return toolkit.script_tag()
+    return TOOL_JS + (toolkit.script_tag() if t.get('search') else '')
 
 
 TOOL_JS = """<script>

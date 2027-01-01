@@ -16,6 +16,7 @@ infographic, FAQ, sources.
 
 Body markers:  {{product:key}}  {{product:key|text}}  {{figure:name}}  {{top3}}
                {{link:slug|anchor}}  (a link once the target page is live, plain text before)
+               {{shop}}  (product types with an Amazon search link, from a["shop"]; see TOOLKIT.md)
 Interactive tools: "centerpiece": name + "tools": {name: {...}}, see site_build/tools.py
 """
 import html as html_lib
@@ -30,7 +31,7 @@ from common import (ROOT, SITE_URL, BRAND, CATEGORIES, esc, strip_tags, slugify,
                     amazon_url, load_products, load_articles)
 import tools as site_tools  # noqa: E402
 
-CSS_VERSION = '5'
+CSS_VERSION = '6'
 REL = 'nofollow sponsored noopener'
 
 
@@ -414,6 +415,7 @@ def expand_markers(h, a, P, picks):
         return figure(f)
 
     h = re.sub(r'(?:<p>\s*)?\{\{figure:([a-z0-9\-_]+)\}\}(?:\s*</p>)?', fig, h)
+    h = re.sub(r'(?:<p>\s*)?\{\{shop\}\}(?:\s*</p>)?', lambda m: site_tools.shop_box(a), h)
     if picks:
         h = re.sub(r'(?:<p>\s*)?\{\{top3\}\}(?:\s*</p>)?', lambda m: glance(picks, P, 'Our top 3 picks at a glance', True, 'top3'), h)
     return h
@@ -422,12 +424,29 @@ def expand_markers(h, a, P, picks):
 LINK_RE = re.compile(r'\{\{link:([a-z0-9\-]+)\|([^}]*)\}\}')
 
 
+_PLANNED = None
+
+
+def planned_slugs():
+    """Slugs from content/graphics/plan-*.json: pages still being written may already be linked."""
+    global _PLANNED
+    if _PLANNED is None:
+        import glob
+        _PLANNED = set()
+        for f in glob.glob(os.path.join(ROOT, 'content', 'graphics', 'plan-*.json')):
+            with open(f, encoding='utf-8') as fh:
+                _PLANNED |= {x['slug'] for x in json.load(fh)}
+    return _PLANNED
+
+
 def expand_links(h, A, slug):
     """{{link:target|anchor}} -> <a> when the target is live, else the bare anchor (it switches on
     by itself when the publisher re-renders pages after the target goes live)."""
     def f(m):
         t, text = m.group(1), m.group(2)
         if t not in A:
+            if t in planned_slugs():
+                return text
             raise KeyError(f'{slug}: link to unknown article {t}')
         x = A[t]
         if x.get('status', 'published') == 'published' and not x.get('noindex'):
@@ -602,7 +621,7 @@ def render(a, P, A):
 </div>
 {mobile_bar(a, P, picks)}
 {FOOTER}
-{SCRIPT}{site_tools.TOOL_JS if a.get('centerpiece') else ''}
+{SCRIPT}{site_tools.scripts(a)}
 </body>
 </html>
 """
@@ -635,7 +654,11 @@ def check(slugs, out_dir=None):
         h = render(A[s], P, A)
         figs = h.count('<figure class="bf-fig')
         boxes = h.count('class="bf-pbox"')
-        print(f'ok {s}: {len(h)} bytes, {figs} figures, {boxes} product boxes')
+        t = (A[s].get('tools') or {}).get(A[s].get('centerpiece') or '') or {}
+        extra = f", tool {t['type']}" if t else ''
+        if t.get('type') == 'calc':
+            extra += f' ({site_tools.toolkit.run_calc_tests(t, s)} calc tests passed)'
+        print(f'ok {s}: {len(h)} bytes, {figs} figures, {boxes} product boxes{extra}')
         if out_dir:
             d = os.path.join(out_dir, s)
             os.makedirs(d, exist_ok=True)
