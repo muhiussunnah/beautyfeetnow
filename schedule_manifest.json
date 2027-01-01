@@ -2474,5 +2474,60 @@
     "archetype": "tool",
     "scheduled_publish_utc": "2027-02-01T18:08:09Z",
     "status": "scheduled"
+  },
+  {
+    "id": 211,
+    "keyword": "podiatrist and toenail fungus",
+    "title": "Podiatrist for Toenail Fungus: Do You Need One Yet?",
+    "slug": "podiatrist-for-toenail-fungus",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Checker for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-12T19:06:42Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 212,
+    "keyword": "toenail and health",
+    "title": "Toenail Color and Health: What Each Color Can Mean",
+    "slug": "toenail-color",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Checker for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-14T23:20:41Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 213,
+    "keyword": "toenail fungus cure laser",
+    "title": "Toenail Fungus Laser Treatment: Cost Calculator and Evidence",
+    "slug": "toenail-fungus-laser-treatment",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Calculator for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-23T19:06:14Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 214,
+    "keyword": "vicks vapor rub on toenail fungus",
+    "title": "Toenail Fungus Home Remedies: What the Trials Found",
+    "slug": "toenail-fungus-home-remedies",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Dataset for the toenails cluster (non-commodity page)",
+    "archetype": "data",
+    "scheduled_publish_utc": "2027-01-26T12:31:48Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 215,
+    "keyword": "how to get rid of yellow toenails quickly",
+    "title": "Yellow Toenails: Cause Check and Grow-Out Time",
+    "slug": "yellow-toenails",
+    "category_slug": "callus-removers-and-tools",
+    "macro_context": "Calculator for the toenails cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-28T21:54:31Z",
+    "status": "scheduled"
   }
 ]

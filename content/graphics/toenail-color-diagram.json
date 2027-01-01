@@ -1,0 +1,17 @@
+{
+ "slug": "toenail-color",
+ "made_with": "custom HTML drawing in the bar_chart.py page style (10 nail swatches)",
+ "items": [
+  "Pink, even",
+  "Small white dots",
+  "Chalky white",
+  "Yellow",
+  "Brown",
+  "Black or purple patch",
+  "Dark stripe",
+  "Green",
+  "Blue",
+  "Half white, half pink"
+ ],
+ "source": "AAD, Merck Manual, DermNet, Cleveland Clinic Journal of Medicine 2016, Am J Clin Dermatol 2022"
+}

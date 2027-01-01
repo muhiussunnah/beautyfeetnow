@@ -1,0 +1,498 @@
+{
+ "slug": "yellow-toenails",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Yellow Toenails: Cause Check and Grow-Out Time",
+ "card_title": "Yellow Toenails: Cause Check and Grow-Out Time",
+ "meta_description": "Yellow toenails: our calculator turns the length of the yellow part into months to grow out, and shows if it looks like a stain, fungus or something else.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Calculator",
+ "centerpiece": "growout",
+ "date_published": "2027-01-28T21:54:31+00:00",
+ "date_modified": "2027-01-28T21:54:31+00:00",
+ "tools": {
+  "growout": {
+   "type": "calc",
+   "heading": "When will the yellow part be gone?",
+   "lead": "Measure the yellow part, pick what the nail looks like, and get the months until it has grown out. You also see what the look points to.",
+   "made_from": "two published toenail growth rates, 1.62 mm a month (Yaemsiri 2010) and 1 mm a month (Cleveland Clinic Journal of Medicine 2016), and the nail pages of the AAD, Merck Manual and DermNet",
+   "inputs": [
+    {
+     "key": "mm",
+     "label": "Length of the yellow part",
+     "default": 10,
+     "min": 1,
+     "max": 300,
+     "units": [
+      {
+       "label": "mm",
+       "factor": 1
+      },
+      {
+       "label": "inches",
+       "factor": 25.4
+      }
+     ],
+     "help": "Measure along the nail, from the edge nearest the cuticle to the tip."
+    },
+    {
+     "key": "toe",
+     "label": "Which toe?",
+     "kind": "select",
+     "default": "big",
+     "options": [
+      {
+       "id": "big",
+       "label": "Big toe",
+       "v": 1
+      },
+      {
+       "id": "small",
+       "label": "One of the smaller toes",
+       "v": 2
+      }
+     ]
+    },
+    {
+     "key": "look",
+     "label": "What does the nail look like?",
+     "kind": "select",
+     "default": "smooth",
+     "options": [
+      {
+       "id": "smooth",
+       "label": "Smooth, after polish or smoking",
+       "v": 1
+      },
+      {
+       "id": "thick",
+       "label": "Thick, crumbly or debris under it",
+       "v": 2
+      },
+      {
+       "id": "knock",
+       "label": "Lifted after a knock or tight shoe",
+       "v": 3
+      },
+      {
+       "id": "pits",
+       "label": "Small pits, or I have psoriasis",
+       "v": 4
+      },
+      {
+       "id": "all",
+       "label": "All nails thick, hardly growing",
+       "v": 5
+      }
+     ]
+    },
+    {
+     "key": "age",
+     "label": "Your age",
+     "kind": "select",
+     "default": "mid",
+     "options": [
+      {
+       "id": "young",
+       "label": "Under 40",
+       "v": 1
+      },
+      {
+       "id": "mid",
+       "label": "40 to 64",
+       "v": 2
+      },
+      {
+       "id": "old",
+       "label": "65 or older",
+       "v": 3
+      }
+     ]
+    }
+   ],
+   "formulas": {
+    "fast": "mm/1.62",
+    "slow": "mm/1",
+    "leftlo": "Math.max(0, mm-6*1.62)",
+    "lefthi": "Math.max(0, mm-6)",
+    "newlo": "3*1",
+    "newhi": "3*1.62",
+    "plan": "Math.abs(look-5) < 0.5 ? 9999 : mm/1"
+   },
+   "outputs": [
+    {
+     "key": "fast",
+     "to": "slow",
+     "label": "Time for the yellow part to grow out",
+     "unit": "months",
+     "decimals": 0,
+     "main": true
+    },
+    {
+     "key": "leftlo",
+     "to": "lefthi",
+     "label": "Yellow left after 6 months",
+     "unit": "mm",
+     "decimals": 0
+    },
+    {
+     "key": "newlo",
+     "to": "newhi",
+     "label": "New nail you should see after 3 months",
+     "unit": "mm",
+     "decimals": 0
+    }
+   ],
+   "bands": [
+    {
+     "on": "plan",
+     "rows": [
+      {
+       "max": 6,
+       "title": "Gone within about half a year",
+       "html": "<p>Trim a little every few weeks. The yellow edge should move closer to the tip each time.</p>",
+       "level": "ok"
+      },
+      {
+       "max": 12,
+       "title": "Plan for up to a year",
+       "html": "<p>Take a photo each month. If the yellow edge has not moved after three months, the nail is not just growing out.</p>",
+       "level": "ok"
+      },
+      {
+       "max": 18,
+       "title": "A long wait, and normal for a toenail",
+       "html": "<p>The Merck Manual gives 12 to 18 months for a toenail to be replaced. Have the cause checked now, so you do not wait a year for nothing.</p>",
+       "level": "caution"
+      },
+      {
+       "title": "Check your measurement",
+       "html": "<p>Few toenails are this long from cuticle to tip. Measure along the nail in millimeters. If the nail really is this long or curved, a podiatrist can shorten and thin it.</p>",
+       "level": "caution",
+       "max": 999
+      },
+      {
+       "title": "Do not count on these months",
+       "html": "<p>A nail that is hardly growing does not follow this sum. See a doctor about the cause first, above all if you also have a cough, short breath or swollen legs.</p>",
+       "level": "stop"
+      }
+     ]
+    }
+   ],
+   "when": [
+    {
+     "if": "Math.abs(look-1) < 0.5",
+     "html": "<p><strong>Points to a stain.</strong> The AAD names red polish without a base coat, and smoking. Leave the nail bare. New nail should come in clear.</p>",
+     "level": "ok"
+    },
+    {
+     "if": "Math.abs(look-2) < 0.5",
+     "html": "<p><strong>Points to a fungus.</strong> The time above only counts if the fungus is treated. Ask for a nail sample first.</p>",
+     "level": "caution"
+    },
+    {
+     "if": "Math.abs(look-3) < 0.5",
+     "html": "<p><strong>Points to an injury.</strong> A nail that has lifted from its bed can look yellowish (DermNet). Keep it short, and change the shoe that rubs.</p>",
+     "level": "ok"
+    },
+    {
+     "if": "Math.abs(look-4) < 0.5",
+     "html": "<p><strong>Points to nail psoriasis.</strong> It can look like a fungus, so ask a dermatologist before you treat it.</p>",
+     "level": "caution"
+    },
+    {
+     "if": "Math.abs(look-5) < 0.5",
+     "html": "<p><strong>See a doctor about this one.</strong> Thick yellow nails that seem to stop growing can go with lung disease or yellow nail syndrome (AAD, DermNet). The months above do not apply to a nail that is hardly growing.</p>",
+     "level": "stop"
+    },
+    {
+     "if": "Math.abs(toe-2) < 0.5",
+     "html": "<p>In the 2010 study the big toenail grew faster than the other toenails, so plan for the longer time.</p>",
+     "level": "caution"
+    },
+    {
+     "if": "Math.abs(age-3) < 0.5",
+     "html": "<p>Nails grow more slowly with age (Orentreich, 1979). Plan for the longer time, or more.</p>",
+     "level": "caution"
+    }
+   ],
+   "stops": [
+    {
+     "id": "lung",
+     "label": "I also have a long-lasting cough, short breath or swollen legs",
+     "title": "See a doctor this week",
+     "html": "<p>Yellow nails with lung trouble or swollen legs can be yellow nail syndrome. It is rare, but it needs a doctor, not a nail product. Call 911 for sudden short breath or chest pain. If only one leg is swollen and sore, get care today, because that can be a blood clot.</p>"
+    },
+    {
+     "id": "red",
+     "label": "The toe is red, hot, swollen or has pus",
+     "title": "Get the toe seen today",
+     "html": "<p>These are signs of a skin infection that can spread.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "level": "caution",
+     "title": "Let a foot doctor handle the nail",
+     "html": "<p>NIDDK advises people with diabetes to have a foot doctor trim toenails that are thick or yellowed. Do not cut, file or treat them yourself.</p>"
+    },
+    {
+     "id": "streak",
+     "label": "There is a new dark streak too",
+     "title": "Show a dermatologist first",
+     "html": "<p>A new or changing dark streak needs a skin cancer check (AAD).</p>"
+    }
+   ],
+   "stops_label": "Tap any of these that are true:",
+   "method": "Months = length of the yellow part divided by 1.62 mm (faster rate) and by 1 mm (slower rate). Yellow left after 6 months = length minus 6 months of growth at each rate.",
+   "examples": {
+    "caption": "Worked examples",
+    "cols": [
+     "Yellow part",
+     "Faster growth",
+     "Slower growth"
+    ],
+    "rows": [
+     [
+      "3 mm, just the tip",
+      "about 2 months",
+      "3 months"
+     ],
+     [
+      "8 mm",
+      "about 5 months",
+      "8 months"
+     ],
+     [
+      "16 mm",
+      "about 10 months",
+      "16 months"
+     ]
+    ]
+   },
+   "note": "<p>The sum assumes that the new nail comes in clear and that you trim the tip. The cause hints are our own match to published signs, not a diagnosis.</p>",
+   "tests": [
+    {
+     "in": {},
+     "out": {
+      "fast": 6.173,
+      "slow": 10,
+      "leftlo": 0.28,
+      "lefthi": 4,
+      "newlo": 3,
+      "newhi": 4.86,
+      "plan": 10
+     }
+    },
+    {
+     "in": {
+      "mm": 16,
+      "toe": "small",
+      "look": "thick",
+      "age": "old"
+     },
+     "out": {
+      "fast": 9.877,
+      "slow": 16,
+      "leftlo": 6.28,
+      "lefthi": 10
+     }
+    },
+    {
+     "in": {
+      "mm": 3,
+      "look": "knock"
+     },
+     "out": {
+      "fast": 1.852,
+      "slow": 3,
+      "leftlo": 0,
+      "lefthi": 0
+     }
+    },
+    {
+     "in": {
+      "mm": 20,
+      "look": "all"
+     },
+     "out": {
+      "fast": 12.346,
+      "slow": 20,
+      "leftlo": 10.28,
+      "lefthi": 14,
+      "plan": 9999
+     }
+    }
+   ]
+  }
+ },
+ "answer": "<p><strong>Yellow toenails do not clear quickly. Stop the cause, and a 10 mm yellow part grows out in about 6 to 10 months.</strong> A smooth yellow nail is often a polish stain. A thick, crumbly one is more likely a fungus and needs a nail test. With diabetes or poor circulation, let a foot doctor treat and trim the nail.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Toenails grow about 1 to 1.62 mm a month in published sources.</li><li>A whole toenail takes 12 to 18 months to be replaced (Merck Manual).</li><li>Red polish without a base coat and smoking can turn nails yellow (AAD).</li><li>About half of misshapen or discolored nails are caused by a fungus (Merck Manual).</li><li>Yellow nails with a cough or swollen legs need a doctor soon.</li></ul>",
+ "body": "<h2>How do you get rid of yellow toenails quickly?</h2>\n<p>You cannot bleach a yellow toenail back to clear overnight, but you can stop the cause today and let clear nail grow in. Trimming is the only part that is quick.</p>\n<p>What to do depends on how the nail feels. A smooth yellow nail needs a break from polish. A thick or crumbly one needs a nail test, because creams from the store do not treat a fungus in the nail. The FDA rule for athlete's foot products makes the label say they are not effective on nails.</p>\n\n<h2>How long do yellow toenails take to grow out?</h2>\n<p>A yellow part of 10 mm takes about 6 to 10 months to grow out, and a whole toenail takes 12 to 18 months (Merck Manual).</p>\n{{figure:diagram}}\n<p>Two sources give two growth rates. A 2010 study of 22 healthy young adults measured 1.62 mm a month. The Cleveland Clinic Journal of Medicine uses about 1 mm a month. We show both, since the truth for your toe is often in between.</p>\n<p>Some nails are slower. The big toenail grew faster than the other toenails in the 2010 study. Nail growth also falls by about half over a lifetime (Orentreich, 1979). In a 2004 study, a big toenail with fungus in more than half of the nail grew more slowly than the healthy one on the other foot, and caught up once it looked normal.</p>\n\n<h2>What are the reasons for yellow toenails?</h2>\n<p>The common reasons are polish stain, smoking, a fungus, an injury and psoriasis. A disease inside the body is a rare one.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Cause</th><th scope=\"col\">Signs</th><th scope=\"col\">First step</th><th scope=\"col\">Source</th></tr></thead><tbody>\n<tr><td>Polish stain or smoking</td><td>Smooth nail, normal thickness, flat yellow color</td><td>Leave the nail bare</td><td>AAD, NHS, Merck Manual</td></tr>\n<tr><td>Fungus</td><td>Thick, crumbly, debris under the nail, often starts at the tip</td><td>Nail sample</td><td>AAD, MedlinePlus</td></tr>\n<tr><td>Injury</td><td>One nail, lifted after a knock or a tight shoe</td><td>Keep it short, change the shoe</td><td>DermNet</td></tr>\n<tr><td>Psoriasis</td><td>Small pits, yellow-brown spots, lifting</td><td>See a dermatologist</td><td>Merck Manual</td></tr>\n<tr><td>Yellow nail syndrome</td><td>Nails thick, curved and hardly growing, with cough or swollen legs</td><td>See a doctor soon</td><td>DermNet, 2017 review</td></tr></tbody></table></div>\n<p>Yellow nail syndrome is very rare. A 2017 review counted fewer than 400 published cases and put it at under 1 in 1,000,000 people, mostly over age 50. The nail changes went away in up to 30% of them, more often on the fingers than on the toes. A 2025 study of 111 people names the pattern to look for: yellow, thick nails that curve more from side to side and stop growing, in someone with lung trouble or swollen legs.</p>\n<p>A quick way to sort a stain from a fungus is to look at the base. With a stain, the new nail by the cuticle is clear and smooth. With a fungus, the change usually starts at the tip and creeps back toward the cuticle (AAD). Other colors have other causes, and our {{link:toenail-color|toenail color checker}} covers white, brown, black, green and blue nails as well.</p>\n\n<h2>What causes thick yellow toenails?</h2>\n<p>Thick and yellow together most often means a nail fungus, but psoriasis and repeated pressure can look the same. The Merck Manual says about half of misshapen or discolored nails are caused by a fungus, so looks alone are a coin toss.</p>\n<p>Ask for a nail sample before you pay for a treatment. A confirmed fungus may be treated with a prescription liquid or tablets. Our checker shows {{link:podiatrist-for-toenail-fungus|when to see a podiatrist for toenail fungus}}. Thinking about a device instead? Read what {{link:toenail-fungus-laser-treatment|laser treatment studies}} found.</p>\n\n<h2>Does tea tree oil work for yellow toenails?</h2>\n<p>Only if the yellow comes from a fungus, and even then the proof is modest. In a 1994 trial of 117 people, the nail culture was clear in 18% after 6 months of pure tea tree oil, and in 11% with clotrimazole.</p>\n<p>It will not lift a polish stain, and we found no study that says it does. It can also cause an allergic rash on the toes. See our table of {{link:toenail-fungus-home-remedies|toenail fungus home remedy studies}} for the other oils and rubs.</p>\n\n<h2>How do you care for a yellow toenail while it grows out?</h2>\n<p>Keep it bare, short and dry, and check every month that the clear part is getting longer.</p>\n<ol>\n<li>Remove all polish. APMA advises against polish on a nail that may be infected.</li>\n<li>Measure the clear nail at the base and take a photo with a ruler beside it.</li>\n<li>Soak a thick nail in warm salt water for 5 to 10 minutes before you cut it, with 1 teaspoon of salt per pint of water (AAD). Skip the soak if you have diabetes: NIDDK says not to soak your feet.</li>\n<li>Cut straight across. Our guide to {{link:how-to-cut-toenails|cutting thick toenails}} has the steps.</li>\n<li>Do not scrape or sand the yellow away. It thins the nail, and the AAD says filing cannot remove all of a fungus.</li>\n<li>Dry between your toes, change damp socks, and wear shower sandals in public wet areas (APMA).</li>\n<li>After three months, look for 3 to 5 mm of new nail. If it is yellow too, have it checked.</li>\n</ol>\n<p>When the nail is clear again, use a base coat under colored polish.</p>\n{{shop}}\n\n<h2>How we built the grow-out calculator</h2>\n<p>The calculator divides the length of the yellow part by two published growth rates. Nothing else goes into the months. The hints about the cause come from the signs that the AAD, Merck Manual, MedlinePlus and DermNet describe.</p>\n<p>It cannot see the nail, and it cannot tell a fungus from psoriasis. The studies give no separate rate for smaller toes or for your age, so we tell you to plan for the longer time instead of making up a number.</p>\n\n<h2>When should you see a doctor about yellow toenails?</h2>\n<p>See a doctor if the nails are thick and seem to stop growing, if they hurt, if the yellow spreads, or if you do not know why they changed. Go this week if you also have a long-lasting cough, short breath or swollen legs.</p>\n<p>With diabetes, numb feet or poor circulation, let a foot doctor trim thick or yellow nails (NIDDK). In pregnancy, ask your midwife or doctor before you use any nail treatment, and ask the pediatrician about a child's nails. Redness, heat, swelling or pus needs care the same day.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "Nail care items to look for on Amazon",
+  "items": [
+   {
+    "name": "Clear nail base coat",
+    "why": "The AAD links yellow nails to red polish worn without one.",
+    "q": "clear nail base coat stain prevention"
+   },
+   {
+    "name": "Toenail clippers for thick nails",
+    "why": "A wider jaw makes it easier to cut a thick nail straight across.",
+    "q": "toenail clippers for thick nails"
+   },
+   {
+    "name": "Moisture-wicking socks",
+    "why": "APMA suggests synthetic fibers that wick sweat, to help keep fungus away.",
+    "q": "moisture wicking socks"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/yellow-toenails-diagram.webp",
+   "alt": "Bar chart of months needed for a yellow toenail to grow out at 1.62 mm and 1 mm a month: 3 mm takes 1.9 to 3 months, 5 mm 3.1 to 5, 8 mm 4.9 to 8, 10 mm 6.2 to 10, 12 mm 7.4 to 12, 15 mm 9.3 to 15, and 18 mm 11.1 to 18 months",
+   "caption": "Figure 1: Months until a yellow part has grown out, by length. Sources: our sums from Yaemsiri et al. 2010 and the Cleveland Clinic Journal of Medicine, 2016.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/yellow-toenails-infographic.webp",
+   "alt": "Infographic: why is my toenail yellow. Toenails grew 1.62 mm a month in healthy young adults, fingernails 3.47. Five causes: polish stain or smoking on a smooth nail; fungus with a thick, crumbly nail; injury on one lifted nail; psoriasis with small pits; yellow nail syndrome, rare, with all nails thick and hardly growing. How to measure your own growth over three months, expecting 3 to 5 mm. Yellow nails plus a cough or swollen legs means see a doctor soon.",
+   "caption": "Infographic: five causes of yellow toenails, stain or fungus, and how to measure nail growth. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3102
+  }
+ },
+ "rail": [],
+ "related": [
+  "toenail-color",
+  "podiatrist-for-toenail-fungus",
+  "toenail-fungus-home-remedies",
+  "how-to-cut-toenails"
+ ],
+ "faqs": [
+  {
+   "q": "What is the fastest way to fix yellow toenails?",
+   "a": "Trim the yellow tip, leave the nail bare, and treat the cause. No method turns the old nail clear. At 1 to 1.62 mm of growth a month, a 5 mm yellow tip takes about 3 to 5 months to grow out."
+  },
+  {
+   "q": "Do yellow toenails mean I have a fungus?",
+   "a": "Not always. About half of misshapen or discolored nails are caused by a fungus, according to the Merck Manual. A smooth yellow nail after months of polish is more likely a stain. A nail sample is the way to know."
+  },
+  {
+   "q": "Can nail polish turn toenails yellow?",
+   "a": "Yes. The AAD says red polish without a base coat can do it, and the Merck Manual says long-term polish can leave nails yellow or brown. Go without polish and check that the new nail at the base grows in clear."
+  },
+  {
+   "q": "Will yellow toenails go back to normal?",
+   "a": "The yellow part does not change back, but new clear nail can replace it. That takes 12 to 18 months for a whole toenail. If the cause is a fungus or psoriasis, it has to be treated first."
+  },
+  {
+   "q": "What vitamin deficiency causes yellow toenails?",
+   "a": "We found no source that ties yellow toenails to one missing vitamin. Doctors sometimes give vitamin E for yellow nail syndrome, a rare condition, but that is a treatment and not proof of a shortage. Ask your doctor for a blood test if you are worried."
+  },
+  {
+   "q": "Are yellow toenails a sign of diabetes?",
+   "a": "Not by themselves. But NIDDK asks people with diabetes to have a foot doctor trim nails that are thick or yellowed. If you have thirst, tiredness or slow-healing sores as well, ask your doctor about a blood sugar test."
+  }
+ ],
+ "sources": [
+  {
+   "title": "PubMed: Yaemsiri et al., Growth rate of human fingernails and toenails (2010)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+  },
+  {
+   "title": "Cleveland Clinic Journal of Medicine: Evaluation of nail lines (2016)",
+   "url": "https://www.ccjm.org/content/83/5/385"
+  },
+  {
+   "title": "PubMed: Orentreich et al., The effect of aging on the rate of linear nail growth (1979)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/448171/"
+  },
+  {
+   "title": "PubMed: Yu et al., Is slow nail growth a risk factor for onychomycosis? (2004)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15245545/"
+  },
+  {
+   "title": "American Academy of Dermatology: 12 nail changes a dermatologist should examine",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail fungus, signs and symptoms",
+   "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-symptoms"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail fungus FAQs",
+   "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-overview"
+  },
+  {
+   "title": "American Academy of Dermatology: Tips for healthy nails",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nail-tips"
+  },
+  {
+   "title": "Merck Manual Consumer: Onychomycosis",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/nail-disorders/onychomycosis"
+  },
+  {
+   "title": "Merck Manual Consumer: Deformities, dystrophies and discoloration of the nails",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/nail-disorders/deformities-dystrophies-and-discoloration-of-the-nails"
+  },
+  {
+   "title": "DermNet: Yellow nail syndrome",
+   "url": "https://dermnetnz.org/topics/yellow-nail-syndrome"
+  },
+  {
+   "title": "DermNet: Subungual haemorrhage",
+   "url": "https://dermnetnz.org/topics/subungual-haemorrhage"
+  },
+  {
+   "title": "PubMed Central: Yellow nail syndrome, a review (2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5327582/"
+  },
+  {
+   "title": "PubMed: Curtis et al., Yellow nail syndrome, 111 cases (2025)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40692045/"
+  },
+  {
+   "title": "PubMed: Buck et al., Tea tree oil and clotrimazole (1994)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8195735/"
+  },
+  {
+   "title": "PubMed: Lauriola et al., Allergic contact dermatitis due to tea tree oil (2021)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33332860/"
+  },
+  {
+   "title": "MedlinePlus: Fungal nail infection",
+   "url": "https://medlineplus.gov/ency/article/001330.htm"
+  },
+  {
+   "title": "NHS: Nail problems",
+   "url": "https://www.nhs.uk/conditions/nail-problems/"
+  },
+  {
+   "title": "MedlinePlus: Deep vein thrombosis",
+   "url": "https://medlineplus.gov/deepveinthrombosis.html"
+  },
+  {
+   "title": "NIDDK: Diabetes and foot problems",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  },
+  {
+   "title": "American Podiatric Medical Association: Toenail Fungus",
+   "url": "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/toenail-fungus/"
+  },
+  {
+   "title": "Cornell LII: 21 CFR 333.250, labeling of antifungal drug products",
+   "url": "https://www.law.cornell.edu/cfr/text/21/333.250"
+  }
+ ],
+ "about": "This page summarizes published guidance from the AAD, the Merck Manual, DermNet, NIDDK and the NHS, and four nail studies on PubMed. The calculator was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

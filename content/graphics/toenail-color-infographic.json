@@ -1,0 +1,121 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/toenail-color-infographic.webp",
+ "slug": "toenail-color",
+ "kicker": "Toenail color",
+ "title": "Is that nail color bruise, stain or warning?",
+ "subtitle": "A five-step home check, how a bruise differs from a dark stripe, and what nails cannot tell you.",
+ "hero": {
+  "value": "50%",
+  "label": "of changed nails have a fungus. The other half have another cause.",
+  "note": "Merck Manual (Nov 2025). Color alone cannot name the cause."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Check a changed nail in five steps",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Take off the polish",
+     "text": "Polish can hide a change. Look at all ten toenails.",
+     "icon": "drop"
+    },
+    {
+     "title": "Press the nail",
+     "text": "White that fades with pressure sits in the nail bed, not the nail.",
+     "icon": "info"
+    },
+    {
+     "title": "Feel the texture",
+     "text": "Thick and crumbly fits fungus. Smooth fits stain.",
+     "icon": "layers"
+    },
+    {
+     "title": "Photo with a ruler",
+     "text": "Measure from the cuticle to the mark.",
+     "icon": "tool"
+    },
+    {
+     "title": "Repeat in a month",
+     "text": "A bruise or dot moves to the tip. A stripe stays.",
+     "icon": "clock"
+    }
+   ],
+   "note": "Cleveland Clinic Journal of Medicine, Merck Manual, Am J Clin Dermatol."
+  },
+  {
+   "type": "compare",
+   "title": "Bruise or dark stripe?",
+   "icon": "alert",
+   "left": {
+    "title": "More like a bruise",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Followed a knock or a long run",
+     "A patch, not a line",
+     "Moves to the tip as the nail grows"
+    ]
+   },
+   "right": {
+    "title": "Get it checked",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "A new or changing dark line",
+     "Wider near the cuticle, or blurred edges",
+     "Color on the skin next to the nail"
+    ]
+   },
+   "note": "AAD; Cleveland Clinic Journal of Medicine; DermNet."
+  },
+  {
+   "type": "table",
+   "title": "Colors linked to the whole body",
+   "icon": "info",
+   "columns": [
+    "Nail color",
+    "What the AAD lists"
+   ],
+   "rows": [
+    [
+     "Blue",
+     "Not enough oxygen in the blood"
+    ],
+    [
+     "White",
+     "Liver disease, diabetes"
+    ],
+    [
+     "Half pink, half white",
+     "Kidney disease"
+    ],
+    [
+     "Pale",
+     "Anemia"
+    ],
+    [
+     "Yellow",
+     "Lung disease, nail infection"
+    ]
+   ],
+   "note": "AAD: a change does not always mean disease. Half-and-half nails also occur in healthy people (Merck Manual)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "White dots are not a calcium problem",
+   "text": "A 2022 dermatology review says white dots are usually old knocks to the nail, not low calcium or iron."
+  }
+ ],
+ "sources": [
+  "AAD: 12 nail changes a dermatologist should examine",
+  "Merck Manual: Nail deformities, dystrophies and discoloration",
+  "Cleveland Clinic Journal of Medicine 2016: nail lines",
+  "Am J Clin Dermatol 2022: Leukonychia",
+  "DermNet: Melanoma of the nail unit",
+  "MedlinePlus: Nail abnormalities"
+ ]
+}

@@ -1,0 +1,563 @@
+{
+ "slug": "toenail-color",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Toenail Color and Health: What Each Color Can Mean",
+ "card_title": "Toenail Color and Health: What Each Color Can Mean",
+ "meta_description": "Toenail color and health: match white, yellow, brown, black, green or blue nails to likely causes with our color checker, plus the signs that need a doctor.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "colorcheck",
+ "date_published": "2027-01-14T23:20:41+00:00",
+ "date_modified": "2027-01-14T23:20:41+00:00",
+ "tools": {
+  "colorcheck": {
+   "type": "checker",
+   "heading": "What does your toenail color point to?",
+   "lead": "Pick the color, then answer 4 questions about the nail. You get the causes that fit your answers most closely, and the signs that need a doctor first.",
+   "made_from": "the nail color and nail change pages of the AAD, Merck Manual, DermNet and MedlinePlus, and two medical reviews of nail lines and white nails (2016 and 2022)",
+   "top": 2,
+   "min": 5,
+   "result_label": "What your answers point to",
+   "questions": [
+    {
+     "id": "color",
+     "q": "Which color is closest?",
+     "help": "Take off any polish and look in daylight.",
+     "options": [
+      {
+       "id": "pink",
+       "label": "Pink or skin-toned, even",
+       "points": {
+        "healthy": 16
+       },
+       "swatch": "#F0B9AC"
+      },
+      {
+       "id": "dots",
+       "label": "Pink with small white dots or flecks",
+       "points": {
+        "dots": 14
+       },
+       "swatch": "#FBE3DB"
+      },
+      {
+       "id": "white",
+       "label": "White or chalky patches",
+       "points": {
+        "fungus": 5,
+        "body": 2,
+        "psoriasis": 2,
+        "stain": 2
+       },
+       "swatch": "#F7F5EC"
+      },
+      {
+       "id": "yellow",
+       "label": "Yellow",
+       "points": {
+        "fungus": 4,
+        "stain": 4,
+        "psoriasis": 2,
+        "body": 1
+       },
+       "swatch": "#E3C766"
+      },
+      {
+       "id": "brown",
+       "label": "Brown all over or in patches",
+       "points": {
+        "fungus": 4,
+        "stain": 4,
+        "bruise": 2,
+        "body": 1
+       },
+       "swatch": "#8A5C38"
+      },
+      {
+       "id": "black",
+       "label": "Black, purple or dark red patch",
+       "points": {
+        "bruise": 8,
+        "green": 1,
+        "stripe": 1,
+        "healthy": -40,
+        "dots": -40,
+        "stain": -40
+       },
+       "swatch": "#4A2338"
+      },
+      {
+       "id": "stripe",
+       "label": "Dark line from cuticle to tip",
+       "points": {
+        "stripe": 22,
+        "healthy": -40,
+        "dots": -40,
+        "stain": -40
+       },
+       "swatch": "#3F2A20",
+       "stop": "stripe"
+      },
+      {
+       "id": "green",
+       "label": "Green or greenish-black",
+       "points": {
+        "green": 20
+       },
+       "swatch": "#4E7F55"
+      },
+      {
+       "id": "blue",
+       "label": "Blue or blue-gray",
+       "points": {
+        "blue": 22,
+        "healthy": -40,
+        "dots": -40,
+        "stain": -40
+       },
+       "swatch": "#8FA3C4",
+       "stop": "blue"
+      },
+      {
+       "id": "half",
+       "label": "White near the cuticle, pink or brown near the tip",
+       "points": {
+        "body": 18
+       },
+       "swatch": "#E9CFC6"
+      }
+     ]
+    },
+    {
+     "id": "feel",
+     "q": "How does the nail feel?",
+     "options": [
+      {
+       "id": "smooth",
+       "label": "Smooth, normal thickness",
+       "points": {
+        "stain": 3,
+        "dots": 1,
+        "healthy": 1,
+        "bruise": 1
+       }
+      },
+      {
+       "id": "thick",
+       "label": "Thick, crumbly or ragged",
+       "points": {
+        "fungus": 5,
+        "psoriasis": 2
+       }
+      },
+      {
+       "id": "loose",
+       "label": "Lifting away from the skin",
+       "points": {
+        "fungus": 2,
+        "psoriasis": 2,
+        "green": 2,
+        "bruise": 2
+       }
+      },
+      {
+       "id": "pits",
+       "label": "Covered in small pits",
+       "points": {
+        "psoriasis": 8
+       }
+      }
+     ]
+    },
+    {
+     "id": "count",
+     "q": "How many toenails have this color?",
+     "options": [
+      {
+       "id": "one",
+       "label": "One",
+       "points": {
+        "bruise": 2,
+        "fungus": 1,
+        "green": 1
+       }
+      },
+      {
+       "id": "few",
+       "label": "Two to four",
+       "points": {
+        "fungus": 2,
+        "stain": 1,
+        "dots": 1
+       }
+      },
+      {
+       "id": "all",
+       "label": "Most or all of them",
+       "points": {
+        "body": 3,
+        "stain": 3,
+        "healthy": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "before",
+     "q": "What came before the change?",
+     "options": [
+      {
+       "id": "knock",
+       "label": "A stubbed toe, tight shoes or long runs",
+       "points": {
+        "bruise": 5,
+        "dots": 3
+       }
+      },
+      {
+       "id": "polish",
+       "label": "Colored polish for a long time, or smoking",
+       "points": {
+        "stain": 6
+       }
+      },
+      {
+       "id": "wet",
+       "label": "Sweaty shoes, wet feet or athlete's foot",
+       "points": {
+        "fungus": 4,
+        "green": 2
+       }
+      },
+      {
+       "id": "drug",
+       "label": "A new medicine or supplement",
+       "points": {
+        "body": 5,
+        "blue": 1
+       }
+      },
+      {
+       "id": "none",
+       "label": "Nothing I can think of",
+       "points": {
+        "fungus": 1,
+        "healthy": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "move",
+     "q": "What has the color done since you first saw it?",
+     "options": [
+      {
+       "id": "tip",
+       "label": "It is moving toward the tip",
+       "points": {
+        "bruise": 3,
+        "dots": 2
+       }
+      },
+      {
+       "id": "same",
+       "label": "It stays the same",
+       "points": {
+        "stain": 1,
+        "healthy": 1
+       }
+      },
+      {
+       "id": "spread",
+       "label": "It is slowly spreading over the nail",
+       "points": {
+        "fungus": 2,
+        "psoriasis": 1
+       }
+      },
+      {
+       "id": "skin",
+       "label": "A dark color is getting wider or has reached the skin",
+       "points": {
+        "stripe": 12,
+        "healthy": -40,
+        "dots": -40,
+        "stain": -40
+       },
+       "stop": "stripe"
+      },
+      {
+       "id": "new",
+       "label": "I only just noticed it",
+       "points": {}
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "healthy",
+     "title": "A normal nail color",
+     "level": "ok",
+     "html": "<p>An even pink or skin tone with a smooth surface is what a healthy nail looks like. Nothing to treat. Look again when you next trim your nails.</p>"
+    },
+    {
+     "id": "dots",
+     "title": "White dots from small knocks",
+     "level": "ok",
+     "html": "<p>Small white dots are very common, and a 2022 dermatology review says they usually come from minor injury. They are not a sign of low calcium or iron, it adds. They move to the tip as the nail grows.</p>"
+    },
+    {
+     "id": "fungus",
+     "title": "A nail fungus",
+     "level": "caution",
+     "html": "<p>The AAD says nail fungus can thicken a nail and turn it yellow, white, brown or another color, and the nail may lift or crumble. Looks are not proof, so a nail sample comes before tablets.</p>"
+    },
+    {
+     "id": "stain",
+     "title": "A surface stain",
+     "level": "ok",
+     "html": "<p>Colored polish, above all red polish without a base coat, and smoking can turn nails yellow (AAD). Long-term polish can also leave them brown (Merck Manual). A stain sits on a smooth nail of normal thickness. Leave the nail bare and watch the new nail at the base. It should come in clear.</p>"
+    },
+    {
+     "id": "bruise",
+     "title": "Blood under the nail",
+     "level": "caution",
+     "html": "<p>A knock or a shoe that rubs can leave a red, purple, brown or black patch. DermNet says clear nail shows at the base within a few weeks and the dark part grows outward. If you recall no knock, or no clear nail appears at the base, have it checked.</p>"
+    },
+    {
+     "id": "psoriasis",
+     "title": "Nail psoriasis",
+     "level": "caution",
+     "html": "<p>Psoriasis can cause small pits, yellow-brown spots, lifting and thick nails (Merck Manual). It can look like a fungus. Ask a dermatologist, and mention any scaly skin or joint pain.</p>"
+    },
+    {
+     "id": "green",
+     "title": "Bacteria under a loose nail",
+     "level": "caution",
+     "html": "<p>A green nail is usually a Pseudomonas infection under a nail that has lifted, often after a lot of contact with water (Merck Manual). The AAD says it tends to get worse without treatment. See a doctor.</p>"
+    },
+    {
+     "id": "stripe",
+     "title": "A pigment stripe that needs a look",
+     "level": "stop",
+     "html": "<p>A dark line can be normal pigment, and it is common in people with dark skin. It can also be an early nail melanoma. The AAD wants any new or changing dark streak examined. Book a dermatologist.</p>"
+    },
+    {
+     "id": "blue",
+     "title": "Low oxygen, cold or a medicine",
+     "level": "stop",
+     "html": "<p>The AAD links blue nails to not enough oxygen in the blood. Silver supplements and some medicines can also color nails blue or blue-gray (Merck Manual). Call your doctor, and call 911 if you are short of breath.</p>"
+    },
+    {
+     "id": "body",
+     "title": "A medicine or a general health cause",
+     "level": "caution",
+     "html": "<p>When many nails change alike, doctors look beyond the foot. The AAD links half pink, half white nails to kidney disease and white nails to liver disease and diabetes, but says a change does not always mean disease. Show your doctor the nails and a list of your medicines.</p>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "breath",
+     "label": "Blue nails or skin with short breath or chest pain",
+     "title": "Call 911",
+     "html": "<p>Bluish skin or nails with trouble breathing is an emergency. MedlinePlus says to call 911. Do not wait for the color to pass.</p>"
+    },
+    {
+     "id": "limb",
+     "label": "A foot that suddenly turned cold, pale or blue, with pain or numbness",
+     "title": "Call 911",
+     "html": "<p>A sudden loss of blood flow to a leg is an emergency. Cleveland Clinic says to call 911, because lasting damage can start within 4 to 6 hours. Do not try to warm the foot first.</p>"
+    },
+    {
+     "id": "infect",
+     "label": "Red, hot, swollen toe, pus, or fever",
+     "title": "Get seen today",
+     "html": "<p>These are signs of an infection that can spread, not of a color change. Get care today, and sooner if you have diabetes.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "level": "caution",
+     "title": "Have a clinician look first",
+     "html": "<p>The AAD advises people with diabetes or poor circulation to get care for any nail problem. Do not cut, scrape or treat the nail yourself first.</p>"
+    },
+    {
+     "id": "stripe",
+     "title": "Have this dark color examined before you treat it",
+     "html": "<p>A new or changing dark streak, or dark color on the skin beside the nail, can be a sign of melanoma. Book a dermatologist now and take a photo today. Do not wait for it to grow out.</p>"
+    },
+    {
+     "id": "blue",
+     "level": "caution",
+     "title": "Warm your feet, then look again",
+     "html": "<p>Cold feet can look bluish. Warm them with socks or a warm room, not with a heating pad. If the nails stay blue once your feet are warm, call your doctor the same day. Call 911 for short breath, or if the foot suddenly turned cold, pale or blue and hurts or feels numb.</p>"
+    }
+   ],
+   "stops_label": "Tap any of these that are true:",
+   "note": "<p>The points behind each answer are our own way to match your answers to the published descriptions. They are not a probability and not a diagnosis. Two causes can share one nail: a bruised nail can also catch a fungus.</p>"
+  }
+ },
+ "answer": "<p><strong>Healthy toenails are clear over a pink or skin-toned bed. White, yellow or brown often means fungus, a stain or a knock, green means bacteria, and a black patch is usually a bruise.</strong> Color alone is not proof. A new or changing dark stripe needs a dermatologist, and blue nails with short breath need 911.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>About half of misshapen or discolored nails are caused by a fungus (Merck Manual).</li><li>Small white dots usually come from minor injury, not from low calcium or iron (2022 review).</li><li>Yellow and thick fits a fungus. Yellow and smooth fits a polish stain.</li><li>A bruise moves toward the tip as the nail grows. A pigment stripe does not.</li><li>The AAD wants any new or changing dark streak in a nail examined.</li></ul>",
+ "body": "<h2>What do different toenail colors mean?</h2>\n<p>White, yellow and brown toenails most often point to a fungus, a stain or an old knock, while green points to bacteria and a dark stripe needs an exam. A color narrows the list, but it does not name the cause. The Merck Manual says about half of misshapen or discolored nails are caused by a fungus.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Color</th><th scope=\"col\">Common causes</th><th scope=\"col\">What to do</th><th scope=\"col\">Source</th></tr></thead><tbody>\n<tr><td>Small white dots</td><td>Minor injury to the nail</td><td>Let them grow out</td><td>Leukonychia review, 2022</td></tr>\n<tr><td>Chalky white patches</td><td>Surface fungus, or damage from nail cosmetics</td><td>Leave off polish, get a nail sample if it spreads</td><td>Leukonychia review, 2022</td></tr>\n<tr><td>Yellow</td><td>Polish stain, smoking, fungus; rarely lung disease</td><td>Check the thickness first</td><td>AAD</td></tr>\n<tr><td>Brown</td><td>Fungus, polish stain, some medicines</td><td>Have it checked if thick or spreading</td><td>AAD, Merck Manual, DermNet</td></tr>\n<tr><td>Black, purple or red patch</td><td>Blood under the nail</td><td>Watch it grow toward the tip</td><td>DermNet</td></tr>\n<tr><td>Dark stripe</td><td>Normal pigment, a mole, or melanoma</td><td>New or changing: see a dermatologist</td><td>AAD, DermNet</td></tr>\n<tr><td>Green</td><td>Pseudomonas bacteria</td><td>See a doctor</td><td>Merck Manual</td></tr>\n<tr><td>Blue</td><td>Low oxygen, silver, some medicines</td><td>Call your doctor; 911 with short breath</td><td>AAD, Merck Manual, MedlinePlus</td></tr></tbody></table></div>\n\n<h2>What color should healthy toenails be?</h2>\n<p>Healthy toenails are clear plates over a pink or skin-toned nail bed, with an even color and a smooth surface. Press the nail and it turns white. MedlinePlus says the pink color should return in less than 2 seconds when blood flow is good.</p>\n{{figure:diagram}}\n<p>Healthy does not mean one color for everyone. Dark lines in several nails are a normal finding in many people with dark skin. DermNet reports them in nearly all Afro-Caribbean people by age 50 and in up to 20% of Japanese people. What matters is a line that is new, sits on one nail, or changes.</p>\n\n<h2>What causes yellow, thick toenails?</h2>\n<p>Yellow and thick together most often means a fungus, while yellow and smooth fits a stain. The AAD adds that a yellow nail which thickens and seems to stop growing can be a sign of a disease inside the body, such as lung disease or rheumatoid arthritis.</p>\n<p>That last cause is rare. Yellow nail syndrome affects fewer than 1 in 1,000,000 people, according to a 2017 review. Our {{link:yellow-toenails|yellow toenail calculator}} works out how long the yellow part needs to grow out. If the nail is also crumbly or sore, see {{link:podiatrist-for-toenail-fungus|when a podiatrist should check it}}.</p>\n\n<h2>What do white spots on toenails and fingernails mean?</h2>\n<p>Small white spots usually mean the nail took a knock while it was forming. The 2022 review calls this the most common form of white nail and says it is not related to low calcium or iron, as many people believe.</p>\n<p>Larger white areas are different. A powdery white patch on a toenail can be a surface fungus. A nail that has lifted looks white because air sits under it. White across most nails on both hands and feet is worth a doctor's visit, because the AAD links white nails to liver disease and diabetes. Our page on {{link:white-spots-on-toenails|white spots on toenails}} goes through each pattern.</p>\n\n<h2>Is a black toenail a bruise or something serious?</h2>\n<p>A black toenail is usually blood under the nail from a knock or a tight shoe, and it grows out with the nail. Melanoma under a nail is rare, but the great toe and the thumb are its most common places (DermNet).</p>\n<ul>\n<li><strong>A bruise</strong> is a patch or a smudge. It shows up within hours of an injury, and clear nail follows behind it.</li>\n<li><strong>A warning stripe</strong> runs from the cuticle to the tip. It is new, or it changes in width or color. It may be wider than 3 mm, have blurred edges, or stain the skin beside the nail (DermNet, Merck Manual).</li>\n</ul>\n<p>Cleveland Clinic notes that nail melanoma can look like a bruise. So if you recall no injury, or no clear nail shows behind the mark within a few weeks, have it looked at. A badly bruised nail may also come loose. See {{link:toenail-falling-off|what to do when a toenail falls off}}.</p>\n\n<h2>How do you check a toenail color change at home?</h2>\n<p>Check it in daylight, without polish, and measure it, because movement tells you more than color does. This takes five minutes now and two minutes next month.</p>\n<ol>\n<li>Remove polish from all ten toenails and wash your feet.</li>\n<li>Press the nail. White that fades with pressure sits in the nail bed below, not in the nail (Cleveland Clinic Journal of Medicine).</li>\n<li>Run a finger over it. Note thickness, crumbling, pits or lifting.</li>\n<li>Take a photo next to a ruler. Measure from the cuticle to the near edge of the mark.</li>\n<li>Repeat in a month. A toenail grows about 1.6 mm a month in healthy young adults (2010 study), so a bruise or dot should have moved by about that much.</li>\n<li>Show a doctor any mark that has widened, spread to the skin or not moved.</li>\n</ol>\n<p>Do not scrape the color off or dig under the nail. Keep the nail short with our {{link:how-to-cut-toenails|toenail cutting steps}}.</p>\n{{shop}}\n\n<h2>How did we build the toenail color checker?</h2>\n<p>We listed every color, texture and trigger that the AAD, Merck Manual, DermNet and MedlinePlus describe for each cause. Each answer adds points to the causes it fits, and the highest scores show. Dark stripes and blue nails always show a warning, and they switch off the harmless results.</p>\n<p>The checker cannot see your nail. It cannot tell a fungus from psoriasis, because even doctors use a nail sample for that (AAD). Most of the disease links in the sources were described in fingernails, and toenails take more knocks, so treat those results as a prompt to ask.</p>\n\n<h2>When should you see a doctor about toenail color?</h2>\n<p>See a doctor for a new or changing dark stripe, a green nail, blue nails, or any color change with pain, swelling or pus. Blue nails with trouble breathing means call 911 (MedlinePlus). So does a foot that suddenly turns cold, pale or blue with pain or numbness (Cleveland Clinic).</p>\n<p>Book a routine visit if a color change has no clear cause, affects most nails, or keeps spreading. Go early if you have diabetes, numb feet or poor circulation. For a child, ask the pediatrician, and in pregnancy ask your midwife or doctor before you use any nail treatment.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "Simple nail checking tools to look for on Amazon",
+  "items": [
+   {
+    "name": "Toenail clippers with a straight edge",
+    "why": "A short, straight nail is easier to check and less likely to take knocks in a shoe.",
+    "q": "straight edge toenail clippers"
+   },
+   {
+    "name": "Clear base coat",
+    "why": "The AAD links yellow nails to red polish worn without a base coat. A base coat puts a layer between color and nail.",
+    "q": "clear nail base coat stain prevention"
+   },
+   {
+    "name": "Small metric ruler",
+    "why": "You need millimeters to see if a mark has moved in a month.",
+    "q": "small metric ruler mm stainless"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/toenail-color-diagram.webp",
+   "alt": "Toenail color chart with ten drawn nails: pink and even is healthy; small white dots, an old knock; chalky white, surface fungus or polish damage; yellow, stain, fungus or psoriasis; brown, fungus, stain or medicine; black or purple patch, blood under the nail; dark stripe, harmless pigment or melanoma; green, bacteria; blue, low oxygen or medicines; half white and half pink, linked to kidney disease but also seen in healthy people",
+   "caption": "Figure 1: Ten toenail colors and their common causes. Drawings, not photos. Sources: AAD, Merck Manual, DermNet, Cleveland Clinic Journal of Medicine 2016, Am J Clin Dermatol 2022.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/toenail-color-infographic.webp",
+   "alt": "Infographic: toenail color check. Half of changed nails have a fungus. Five steps: take off polish, press the nail, feel the texture, photo with a ruler, repeat in a month. A bruise follows a knock, is a patch and moves to the tip. Get a new or changing dark line, a line wider near the cuticle, or color on the skin checked. The AAD lists blue for low oxygen, white for liver disease or diabetes, half pink and half white for kidney disease, pale for anemia, yellow for lung disease or nail infection. White dots are not a calcium problem.",
+   "caption": "Infographic: how to check a toenail color at home and tell a bruise from a warning stripe. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3284
+  }
+ },
+ "rail": [],
+ "related": [
+  "yellow-toenails",
+  "white-spots-on-toenails",
+  "podiatrist-for-toenail-fungus",
+  "toenail-falling-off"
+ ],
+ "faqs": [
+  {
+   "q": "What does an unhealthy toenail look like?",
+   "a": "Look for a color that is new, a nail that is thick, crumbly or lifting, or pits in the surface. About half of misshapen or discolored nails are caused by a fungus, according to the Merck Manual. The rest come from injury, psoriasis and other causes, so a doctor may take a nail sample."
+  },
+  {
+   "q": "Can toenail color show a vitamin deficiency?",
+   "a": "Not reliably. A 2022 dermatology review says white spots are not related to low calcium or iron in the nail, as many people believe. If you think you lack a vitamin or iron, ask your doctor about a blood test."
+  },
+  {
+   "q": "What color are toenails with poor circulation?",
+   "a": "Blue or bluish nails can mean that too little oxygen reaches the area. Cold feet can look the same for a short time. If the color stays after your feet are warm, call your doctor the same day. If the foot suddenly turned cold, pale or blue and hurts or feels numb, call 911."
+  },
+  {
+   "q": "What does a toenail look like with diabetes?",
+   "a": "There is no single diabetic toenail color. NIDDK mentions thick or yellowed toenails as a reason to let a foot doctor do the trimming. The AAD advises people with diabetes to get care for any nail problem."
+  },
+  {
+   "q": "How long does it take for a discolored toenail to grow out?",
+   "a": "A whole toenail takes about 12 to 18 months to regrow, according to the Cleveland Clinic Journal of Medicine. A mark near the tip is gone much sooner. Measure from the cuticle side of the mark to the nail tip, and count about 1 to 1.6 mm of growth a month."
+  },
+  {
+   "q": "Should I be worried about a dark line on my toenail?",
+   "a": "Have it examined if it is new, changing, on one nail only, or stains the skin next to it. Many dark lines are harmless pigment, above all in people with dark skin. Only an exam, and sometimes a biopsy, can rule out melanoma."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Academy of Dermatology: 12 nail changes a dermatologist should examine",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail fungus, signs and symptoms",
+   "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-symptoms"
+  },
+  {
+   "title": "American Academy of Dermatology: Tips for healthy nails",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nail-tips"
+  },
+  {
+   "title": "Merck Manual Consumer: Deformities, dystrophies and discoloration of the nails",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/nail-disorders/deformities-dystrophies-and-discoloration-of-the-nails"
+  },
+  {
+   "title": "Merck Manual Professional: Nail deformities and dystrophies",
+   "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/nail-disorders/nail-deformities-and-dystrophies"
+  },
+  {
+   "title": "Merck Manual Consumer: Green nail syndrome",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/nail-disorders/green-nail-syndrome"
+  },
+  {
+   "title": "DermNet: Melanonychia",
+   "url": "https://dermnetnz.org/topics/melanonychia"
+  },
+  {
+   "title": "DermNet: Melanoma of the nail unit",
+   "url": "https://dermnetnz.org/topics/melanoma-of-the-nail-unit"
+  },
+  {
+   "title": "DermNet: Subungual haemorrhage",
+   "url": "https://dermnetnz.org/topics/subungual-haemorrhage"
+  },
+  {
+   "title": "DermNet: Nail terminology",
+   "url": "https://dermnetnz.org/topics/nail-terminology"
+  },
+  {
+   "title": "PubMed Central: Leukonychia, what can white nails tell us? (Am J Clin Dermatol, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8809498/"
+  },
+  {
+   "title": "Cleveland Clinic Journal of Medicine: Evaluation of nail lines (2016)",
+   "url": "https://www.ccjm.org/content/83/5/385"
+  },
+  {
+   "title": "Cleveland Clinic: Subungual melanoma",
+   "url": "https://my.clevelandclinic.org/health/diseases/subungual-melanoma"
+  },
+  {
+   "title": "MedlinePlus: Nail abnormalities",
+   "url": "https://medlineplus.gov/ency/article/003247.htm"
+  },
+  {
+   "title": "MedlinePlus: Capillary nail refill test",
+   "url": "https://medlineplus.gov/ency/article/003394.htm"
+  },
+  {
+   "title": "MedlinePlus: Blue discoloration of the skin",
+   "url": "https://medlineplus.gov/ency/article/003215.htm"
+  },
+  {
+   "title": "Cleveland Clinic: Acute limb ischemia",
+   "url": "https://my.clevelandclinic.org/health/diseases/acute-limb-ischemia"
+  },
+  {
+   "title": "PubMed Central: Yellow nail syndrome, a review (2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5327582/"
+  },
+  {
+   "title": "NIDDK: Diabetes and foot problems",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  },
+  {
+   "title": "PubMed: Yaemsiri et al., Growth rate of human fingernails and toenails (2010)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+  }
+ ],
+ "about": "This page summarizes published guidance from the American Academy of Dermatology, the Merck Manual, DermNet, MedlinePlus and two medical reviews. The checker and the color chart were built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

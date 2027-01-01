@@ -1,0 +1,118 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/yellow-toenails-infographic.webp",
+ "slug": "yellow-toenails",
+ "kicker": "Yellow toenails",
+ "title": "Why is my toenail yellow?",
+ "subtitle": "Five causes and their signs, stain or fungus at a glance, and how to measure your own nail growth.",
+ "hero": {
+  "value": "1.62",
+  "label": "millimeters is how much a toenail grew in a month in healthy young adults. Fingernails grew 3.47.",
+  "note": "Yaemsiri et al., J Eur Acad Dermatol Venereol 2010"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Five causes and their signs",
+   "icon": "eye",
+   "columns": [
+    "Cause",
+    "What you see"
+   ],
+   "rows": [
+    [
+     "Polish stain or smoking",
+     "Flat yellow on a smooth, normal nail"
+    ],
+    [
+     "Fungus",
+     "Thick, crumbly, lifting; starts at the tip"
+    ],
+    [
+     "Injury",
+     "One nail, lifted after a knock or tight shoe"
+    ],
+    [
+     "Psoriasis",
+     "Small pits, yellow-brown spots, scaly skin"
+    ],
+    [
+     "Yellow nail syndrome (rare)",
+     "All nails thick, curved, hardly growing"
+    ]
+   ],
+   "note": "AAD, Merck Manual, DermNet, NHS."
+  },
+  {
+   "type": "compare",
+   "title": "Stain or fungus?",
+   "icon": "info",
+   "left": {
+    "title": "More like a stain",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Colored polish worn for a long time",
+     "Smooth, normal thickness",
+     "New nail at the base is clear"
+    ]
+   },
+   "right": {
+    "title": "More like a fungus",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Thick, ragged or crumbly",
+     "Spreads back from the tip",
+     "Debris under the nail"
+    ]
+   },
+   "note": "AAD; Merck Manual; MedlinePlus."
+  },
+  {
+   "type": "steps",
+   "title": "Measure your own growth",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Take off all polish",
+     "text": "Wash and dry the foot.",
+     "icon": "drop"
+    },
+    {
+     "title": "Measure the clear nail",
+     "text": "From the cuticle to where the yellow starts.",
+     "icon": "tool"
+    },
+    {
+     "title": "Take a photo with a ruler",
+     "text": "Write down the date.",
+     "icon": "eye"
+    },
+    {
+     "title": "Repeat after three months",
+     "text": "Expect about 3 to 5 mm of new nail.",
+     "icon": "clock"
+    }
+   ],
+   "note": "3 months at 1 mm and at 1.62 mm a month."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Yellow nails plus a cough or swollen legs",
+   "text": "See a doctor soon. The mix can be yellow nail syndrome, which affects fewer than 1 in 1,000,000 people."
+  }
+ ],
+ "sources": [
+  "Yaemsiri et al. 2010 (PubMed 19744178)",
+  "Cleveland Clinic Journal of Medicine 2016",
+  "AAD: nail changes; nail fungus signs",
+  "Merck Manual: nail discoloration",
+  "DermNet: nail psoriasis, yellow nail syndrome",
+  "Orphanet J Rare Dis 2017 (PMC5327582)",
+  "NHS: nail problems",
+  "MedlinePlus: fungal nail infection"
+ ]
+}

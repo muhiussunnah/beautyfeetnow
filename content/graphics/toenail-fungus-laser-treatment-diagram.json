@@ -1,0 +1,84 @@
+{
+ "slug": "toenail-fungus-laser-treatment",
+ "kicker": "Laser evidence",
+ "title": "Laser against a sham laser: what one year showed",
+ "subtitle": "Top: 51 people, 3 sessions, neither side knew who got the real laser. Bottom: review of 22 trials, 18 with no control",
+ "source": "Sabbah et al. 2019 (PubMed 31296045); Yeung et al. 2019 (PubMed 31254131)",
+ "axis": "Percent of people",
+ "max": 100,
+ "step": 20,
+ "tag": "Trial results",
+ "series": [
+  {
+   "name": "Real laser",
+   "color": "#00866A"
+  },
+  {
+   "name": "Sham laser",
+   "color": "#D2691E"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Negative culture",
+   "sub": "sham trial, week 52",
+   "values": [
+    33,
+    50
+   ],
+   "texts": [
+    "33%",
+    "50%"
+   ]
+  },
+  {
+   "label": "Almost clear nail, no fungus",
+   "sub": "sham trial, week 52",
+   "values": [
+    4.8,
+    7.7
+   ],
+   "texts": [
+    "4.8%",
+    "7.7%"
+   ]
+  },
+  {
+   "label": "Fully clear nail, no fungus",
+   "sub": "sham trial, week 52",
+   "values": [
+    0,
+    7.7
+   ],
+   "texts": [
+    "0%",
+    "7.7%"
+   ]
+  },
+  {
+   "label": "No fungus found",
+   "sub": "pooled, review of 22 trials",
+   "values": [
+    70.4,
+    null
+   ],
+   "texts": [
+    "70.4%",
+    "18 of 22 trials had no control group"
+   ]
+  },
+  {
+   "label": "Fully clear nail, no fungus",
+   "sub": "pooled, review of 22 trials",
+   "values": [
+    7.2,
+    null
+   ],
+   "texts": [
+    "7.2%",
+    "range of uncertainty 1.9% to 23.5%"
+   ]
+  }
+ ],
+ "note": "No fungus found is not the same as a clear nail. Trials without a comparison group tend to look better than they are."
+}

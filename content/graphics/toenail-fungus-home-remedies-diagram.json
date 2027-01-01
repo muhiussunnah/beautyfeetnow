@@ -1,0 +1,84 @@
+{
+ "slug": "toenail-fungus-home-remedies",
+ "kicker": "Home remedy trials",
+ "title": "Natural remedies against a medicine: head to head",
+ "subtitle": "Five trials that compared a remedy with a medicine. The small text says what was counted and in how many people",
+ "source": "PubMed: Buck 1994, Romero-Cerecero 2008, Menéndez 2011, Auvinen 2015, Eertmans 2018",
+ "axis": "Percent of people",
+ "max": 100,
+ "step": 20,
+ "tag": "Study results",
+ "series": [
+  {
+   "name": "Remedy",
+   "color": "#00866A"
+  },
+  {
+   "name": "Medicine",
+   "color": "#D2691E"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Tea tree oil or clotrimazole",
+   "sub": "clear culture, 6 months, 117 people",
+   "values": [
+    18,
+    11
+   ],
+   "texts": [
+    "18%",
+    "11%"
+   ]
+  },
+  {
+   "label": "Snakeroot or ciclopirox",
+   "sub": "fungus gone, 6 months, 96 people",
+   "values": [
+    59.1,
+    63.8
+   ],
+   "texts": [
+    "59.1%",
+    "63.8%"
+   ]
+  },
+  {
+   "label": "Spruce resin or terbinafine pills",
+   "sub": "fungus gone, 10 months, 48 people",
+   "values": [
+    13,
+    56
+   ],
+   "texts": [
+    "13%",
+    "56%"
+   ]
+  },
+  {
+   "label": "Ozone-treated oil or ketoconazole",
+   "sub": "rated cured, 3 months, 400 people",
+   "values": [
+    90.5,
+    13.5
+   ],
+   "texts": [
+    "90.5%",
+    "13.5%"
+   ]
+  },
+  {
+   "label": "Acetic acid polish or amorolfine",
+   "sub": "improved or better, 180 days, 102 people",
+   "values": [
+    96,
+    79.6
+   ],
+   "texts": [
+    "96.0%",
+    "79.6%"
+   ]
+  }
+ ],
+ "note": "Each trial counted something different, so compare the two bars in a row, not the rows. In the spruce trial, amorolfine lacquer reached 8%."
+}

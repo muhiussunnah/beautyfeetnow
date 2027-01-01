@@ -1,0 +1,108 @@
+{
+ "slug": "yellow-toenails",
+ "kicker": "Yellow toenails",
+ "title": "How many months until the yellow part is gone?",
+ "subtitle": "Months of growth needed for each length of yellow nail, at two published toenail growth rates",
+ "source": "Our sums from Yaemsiri et al. 2010 (1.62 mm a month) and Cleveland Clinic Journal of Medicine 2016 (1 mm a month)",
+ "axis": "Months",
+ "max": 20,
+ "step": 4,
+ "tag": "Grow-out time",
+ "series": [
+  {
+   "name": "Faster growth, 1.62 mm a month",
+   "color": "#00866A"
+  },
+  {
+   "name": "Slower growth, 1 mm a month",
+   "color": "#D2691E"
+  }
+ ],
+ "rows": [
+  {
+   "label": "3 mm of yellow",
+   "sub": "just the tip",
+   "values": [
+    1.9,
+    3
+   ],
+   "texts": [
+    "1.9 months",
+    "3 months"
+   ]
+  },
+  {
+   "label": "5 mm of yellow",
+   "sub": "about 0.2 inch",
+   "values": [
+    3.1,
+    5
+   ],
+   "texts": [
+    "3.1 months",
+    "5 months"
+   ]
+  },
+  {
+   "label": "8 mm of yellow",
+   "sub": "about 0.3 inch",
+   "values": [
+    4.9,
+    8
+   ],
+   "texts": [
+    "4.9 months",
+    "8 months"
+   ]
+  },
+  {
+   "label": "10 mm of yellow",
+   "sub": "about 0.4 inch",
+   "values": [
+    6.2,
+    10
+   ],
+   "texts": [
+    "6.2 months",
+    "10 months"
+   ]
+  },
+  {
+   "label": "12 mm of yellow",
+   "sub": "about 0.5 inch",
+   "values": [
+    7.4,
+    12
+   ],
+   "texts": [
+    "7.4 months",
+    "12 months"
+   ]
+  },
+  {
+   "label": "15 mm of yellow",
+   "sub": "about 0.6 inch",
+   "values": [
+    9.3,
+    15
+   ],
+   "texts": [
+    "9.3 months",
+    "15 months"
+   ]
+  },
+  {
+   "label": "18 mm of yellow",
+   "sub": "about 0.7 inch",
+   "values": [
+    11.1,
+    18
+   ],
+   "texts": [
+    "11.1 months",
+    "18 months"
+   ]
+  }
+ ],
+ "note": "This only works if the new nail comes in clear. If the base stays yellow, the cause is still there."
+}

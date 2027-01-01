@@ -1,0 +1,412 @@
+{
+ "slug": "toenail-fungus-laser-treatment",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Toenail Fungus Laser Treatment: Cost Calculator and Evidence",
+ "card_title": "Toenail Fungus Laser Treatment: Cost Calculator and Evidence",
+ "meta_description": "Toenail fungus cure by laser? See what sham-controlled trials found, what FDA clearance covers, and use our calculator to work out your full course price.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Calculator",
+ "centerpiece": "lasercost",
+ "date_published": "2027-01-23T19:06:14+00:00",
+ "date_modified": "2027-01-23T19:06:14+00:00",
+ "tools": {
+  "lasercost": {
+   "type": "calc",
+   "heading": "What would your laser course really cost?",
+   "lead": "Type the numbers from your own quote. You get the full price, the price for each month until the nail has grown out, and the gap to another option.",
+   "made_from": "your own prices, and two published toenail growth rates: 1.62 mm a month (Yaemsiri 2010) and about 1 mm a month (Cleveland Clinic Journal of Medicine 2016)",
+   "inputs": [
+    {
+     "key": "price",
+     "label": "Price of one session (US dollars)",
+     "default": 200,
+     "min": 0,
+     "max": 5000,
+     "help": "200 is only an example. Type the price on your quote."
+    },
+    {
+     "key": "sessions",
+     "label": "Sessions in one course",
+     "default": 3,
+     "min": 1,
+     "max": 20,
+     "step": 1,
+     "help": "Two US clinic pages list a minimum of 2, or a typical 3."
+    },
+    {
+     "key": "courses",
+     "label": "Number of courses",
+     "default": 1,
+     "min": 1,
+     "max": 6,
+     "step": 1,
+     "help": "Use 2 if you want to see the price of a repeat course."
+    },
+    {
+     "key": "extra",
+     "label": "Exam, nail test and creams (US dollars)",
+     "default": 0,
+     "min": 0,
+     "max": 5000,
+     "help": "Ask if these are billed on top."
+    },
+    {
+     "key": "mm",
+     "label": "Length of changed nail",
+     "default": 15,
+     "min": 1,
+     "max": 300,
+     "units": [
+      {
+       "label": "mm",
+       "factor": 1
+      },
+      {
+       "label": "inches",
+       "factor": 25.4
+      }
+     ],
+     "help": "Measure from the edge of the change nearest the cuticle to the nail tip."
+    },
+    {
+     "key": "other",
+     "label": "Full price of another option (US dollars)",
+     "default": 100,
+     "min": 0,
+     "max": 10000,
+     "help": "For example the quote for a prescription plus the visits. Your number, not ours."
+    }
+   ],
+   "formulas": {
+    "total": "price*sessions*courses+extra",
+    "fast": "mm/1.62",
+    "slow": "mm/1",
+    "lowm": "(price*sessions*courses+extra)/(mm/1)",
+    "highm": "(price*sessions*courses+extra)/(mm/1.62)",
+    "diff": "price*sessions*courses+extra-other",
+    "visits": "sessions*courses"
+   },
+   "outputs": [
+    {
+     "key": "total",
+     "label": "Full price of the laser course",
+     "prefix": "$",
+     "decimals": 0,
+     "main": true
+    },
+    {
+     "key": "fast",
+     "to": "slow",
+     "label": "Time for the changed nail to grow out",
+     "unit": "months",
+     "decimals": 0
+    },
+    {
+     "key": "lowm",
+     "to": "highm",
+     "label": "Price for each month of regrowth",
+     "prefix": "$",
+     "decimals": 0
+    },
+    {
+     "key": "diff",
+     "label": "Laser minus the other option",
+     "unit": "dollars",
+     "decimals": 0
+    },
+    {
+     "key": "visits",
+     "label": "Sessions in total",
+     "decimals": 0
+    }
+   ],
+   "bands": [
+    {
+     "on": "diff",
+     "rows": [
+      {
+       "max": 0,
+       "title": "On your numbers, laser is not the dearer choice",
+       "html": "<p>Price is then not the deciding point. Look at the results: in a one-year trial against a sham laser, no one in the laser group had a fully clear nail with no fungus (Sabbah 2019).</p>",
+       "level": "caution"
+      },
+      {
+       "title": "On your numbers, laser costs more",
+       "html": "<p>Ask the clinic what you get for the gap. The FDA clearance covers a temporary increase in clear nail, and MedlinePlus says laser is less effective than medicines.</p>",
+       "level": "caution"
+      }
+     ]
+    }
+   ],
+   "when": [
+    {
+     "if": "courses > 1",
+     "html": "<p>You entered a repeat course. The study summaries we read do not report on a second course after a first one failed. Ask the clinic what its plan is based on.</p>",
+     "level": "caution"
+    },
+    {
+     "if": "sessions*courses > 4",
+     "html": "<p>That is more sessions than the two sham-controlled trials in our table used. They gave 3 and 4 sessions.</p>",
+     "level": "caution"
+    }
+   ],
+   "stops": [
+    {
+     "id": "untested",
+     "label": "Nobody has tested the nail for fungus",
+     "level": "caution",
+     "title": "Test the nail before you pay",
+     "html": "<p>About half of misshapen or discolored nails have a cause other than fungus (Merck Manual). Ask for a nail sample first. A laser for fungus makes no sense on psoriasis or an old injury.</p>"
+    },
+    {
+     "id": "dm",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "level": "caution",
+     "title": "Ask your foot doctor first",
+     "html": "<p>Laser heats the nail, and numb feet may not feel too much heat. In a trial in people with diabetes at risk of foot ulcers, four laser sessions did no better than a sham laser after one year (2019). See your own clinician before you book.</p>"
+    },
+    {
+     "id": "streak",
+     "label": "There is a dark streak in the nail",
+     "title": "See a dermatologist, not a laser clinic",
+     "html": "<p>A new or changing dark streak needs a skin cancer check before any laser or other treatment (AAD).</p>"
+    },
+    {
+     "id": "red",
+     "label": "The toe is red, hot, swollen or has pus",
+     "title": "Get the toe seen today",
+     "html": "<p>These are signs of an infection in the skin. It needs medical care now, not a cosmetic treatment.</p>"
+    }
+   ],
+   "stops_label": "Tap any of these that are true:",
+   "method": "Full price = price per session x sessions x courses + extras. Months = length of changed nail divided by 1.62 mm (faster rate) and by 1 mm (slower rate). Price per month = full price divided by those months.",
+   "note": "<p>All prices are yours. The growth time assumes that the new nail comes in clear, which no treatment can promise.</p>",
+   "tests": [
+    {
+     "in": {},
+     "out": {
+      "total": 600,
+      "fast": 9.259,
+      "slow": 15,
+      "lowm": 40,
+      "highm": 64.8,
+      "diff": 500,
+      "visits": 3
+     }
+    },
+    {
+     "in": {
+      "price": 350,
+      "sessions": 4,
+      "courses": 2,
+      "extra": 150,
+      "mm": 18,
+      "other": 500
+     },
+     "out": {
+      "total": 2950,
+      "fast": 11.111,
+      "slow": 18,
+      "lowm": 163.889,
+      "highm": 265.5,
+      "diff": 2450,
+      "visits": 8
+     }
+    },
+    {
+     "in": {
+      "price": 100,
+      "sessions": 2,
+      "courses": 1,
+      "extra": 0,
+      "mm": 8.1,
+      "other": 400
+     },
+     "out": {
+      "total": 200,
+      "fast": 5,
+      "slow": 8.1,
+      "lowm": 24.691,
+      "highm": 40,
+      "diff": -200,
+      "visits": 2
+     }
+    }
+   ]
+  }
+ },
+ "answer": "<p><strong>Laser can make a fungal toenail look clearer for a while, but it is not a proven cure. In a one-year trial against a sham laser, no one in the laser group got a fully clear, fungus-free nail.</strong> Tablets and nail liquids have better evidence. With diabetes or poor circulation, ask your foot doctor first.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>The FDA clears nail lasers for a \"temporary increase of clear nail\", not for clearing the infection.</li><li>A 2019 sham-controlled trial found a fully clear nail in 0% with laser and 7.7% with sham.</li><li>Of 22 laser trials in a 2019 review, 18 had no control group.</li><li>Laser plus a nail liquid or cream did better than the liquid or cream alone in a 2022 review.</li><li>Insurance does not normally pay for laser on a fungal nail (AAD).</li></ul>",
+ "body": "<h2>Can laser treatment cure toenail fungus?</h2>\n<p>No laser has been shown to reliably clear toenail fungus on its own. The FDA clears nail lasers for a \"temporary increase of clear nail\", and that is a promise about looks, not about the infection.</p>\n<p>The guidance agrees on the order. Cleveland Clinic says success rates for laser are lower than for tablets and nail liquids, and that providers do not usually start with it. MedlinePlus says laser may sometimes get rid of the fungus but is less effective than medicines. If you have not had the nail looked at yet, start with {{link:podiatrist-for-toenail-fungus|whether you need a podiatrist}}.</p>\n\n<h2>What do studies show about laser treatment for toenail fungus?</h2>\n<p>Studies with a sham laser show little or no effect, while studies without a comparison group look much better. That gap is the main thing to know before you pay.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">People and design</th><th scope=\"col\">Result</th></tr></thead><tbody>\n<tr><td>Sabbah, 2019</td><td>51 people, 3 laser sessions or sham, 52 weeks</td><td>Fully clear and fungus-free: 0% laser, 7.7% sham</td></tr>\n<tr><td>LASER-1, 2019</td><td>63 people with diabetes, 4 sessions or sham, 1 year</td><td>No difference between laser and sham</td></tr>\n<tr><td>Cochrane review, 2020</td><td>3 studies, 112 people, laser against sham or nothing</td><td>Little or no difference in fungus at 52 weeks, low-quality evidence</td></tr>\n<tr><td>Yeung review, 2019</td><td>22 trials, 755 people, 18 without a control group</td><td>No fungus found in 70.4%; fully clear nail in 7.2% (pooled from the trials that counted people, not nails)</td></tr>\n<tr><td>Zhang review, 2022</td><td>12 trials, 869 people, laser plus a nail liquid or cream</td><td>Better than the liquid or cream alone</td></tr>\n<tr><td>Dash, 2026</td><td>90 people, laser, itraconazole pulses, or both, 9 months, no sham</td><td>Clear nails in about 74% with laser and 74% with itraconazole</td></tr></tbody></table></div>\n<p>The results do not all point one way. The 2026 trial found laser as good as itraconazole, but it had no sham group. A small 2025 trial in Madrid combined laser with light therapy and beat a ciclopirox lacquer, yet the fungus came back in a third of the laser group. A 2026 review of devices still calls the overall quality of evidence low.</p>\n\n<h2>What does FDA clearance mean for a toenail laser?</h2>\n<p>It means the FDA cleared the device for a temporary increase of clear nail in people with nail fungus. The agency's guidance says all devices so far were cleared for visual improvement, and it treats \"treating the fungus\" as a separate claim that needs other trials.</p>\n<p>Clinic ads may say \"FDA approved\". The American Academy of Dermatology is blunt on this point: lasers are not FDA approved to treat nail fungus. Cleveland Clinic does use the word \"approved\", but only for the temporary increase of clear nail.</p>\n\n<h2>How much does laser toenail fungus treatment cost?</h2>\n<p>A 2024 dermatology review puts laser at 100 to 1,500 US dollars a month for the patient. The same review lists tablets at 100 dollars or less a month and nail liquids from under 100 to 500 dollars a month.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Patient cost per month (2024 review)</th><th scope=\"col\">Usual course</th><th scope=\"col\">Fully clear, no fungus</th></tr></thead><tbody>\n<tr><td>Laser</td><td>100 to 1,500 dollars</td><td>3 or 4 sessions in trials</td><td>0% (sham trial) and 7.2% (pooled trials)</td></tr>\n<tr><td>Terbinafine tablets</td><td>100 dollars or less</td><td>12 weeks</td><td>38% (DailyMed label)</td></tr>\n<tr><td>Prescription nail liquids</td><td>Under 100 to 500 dollars</td><td>48 weeks</td><td>5.5% to 17.8% (AAFP, 2021)</td></tr></tbody></table></div>\n<p>A monthly range that wide says little about your quote, so use the calculator with your own numbers. Insurance does not normally cover laser for nail fungus, because insurers see it as cosmetic (AAD). Ask about the exam and the nail test too. Those may be billed in a different way.</p>\n\n<h2>How many laser sessions do you need, and when do you see results?</h2>\n<p>Clinics commonly plan two or three sessions, and you will not see a change for months. Brown University Health lists three sessions at three-month intervals. USF Health lists at least two, 5 to 6 weeks apart.</p>\n<p>The laser does not repair the old nail. New nail has to replace it, and that takes 12 to 18 months for a toenail (Merck Manual). You can work out your own time with the {{link:yellow-toenails|toenail grow-out calculator}}. Side effects in the studies were mostly mild: redness, swelling, a burning feeling, some pain and now and then a blister (2024 review). Blood under the nail has also been reported.</p>\n\n<h2>What should you ask a clinic before you pay for laser?</h2>\n<p>Ask for a nail test, the full price and the clinic's own definition of success before you pay. Take these questions with you:</p>\n<ol>\n<li>Has my nail been tested, and was a fungus found?</li>\n<li>What is the price of the full course, with exam and creams?</li>\n<li>How many sessions will I have, and how far apart?</li>\n<li>Does success mean a clear nail, or a negative fungus test?</li>\n<li>What do you charge if the nail has not changed after a year?</li>\n<li>Will I also use a nail liquid? Combined treatment did better in the 2022 review.</li>\n<li>Why laser for me and not tablets or a liquid?</li>\n</ol>\n<p>Laser can still be a reasonable question when tablets are ruled out, for example by liver disease or drug interactions. Your doctor decides that with you. It should not be a way around the nail test.</p>\n<p>Whatever you choose, keep the fungus from coming back. The Merck Manual advises short nails, dry feet, absorbent socks, an antifungal foot powder or cream, and throwing out old shoes if you can. Compare the powders in our {{link:foot-powder-comparison|foot powder comparison}}, and see what trials say about {{link:toenail-fungus-home-remedies|home remedies for toenail fungus}}.</p>\n{{shop}}\n\n<h2>How we built the cost calculator</h2>\n<p>The calculator multiplies your session price by your sessions and courses, adds your extras, and divides by the months your nail needs to grow out. We use two growth rates. One is 1.62 mm a month, from 22 healthy young adults (Yaemsiri, 2010). The other is about 1 mm a month (Cleveland Clinic Journal of Medicine, 2016).</p>\n<p>It cannot tell you whether laser will work on your nail. It holds no clinic prices, because we found no reliable public price list. The 200 and 100 dollars in the boxes are placeholders.</p>\n\n<h2>When should you see a doctor instead of a laser clinic?</h2>\n<p>See a doctor first if you have diabetes, numb feet, poor circulation, a weak immune system, a dark streak in the nail, or a red, painful or swollen toe. Each of these needs a diagnosis, not a cosmetic session.</p>\n<p>In pregnancy, ask your midwife or doctor before any nail treatment. For a child, ask the pediatrician. Go the same day for pus, fever or spreading redness. If you are not sure the color is a fungus, start with our {{link:toenail-color|toenail color checker}}.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "Things that help keep nail fungus from coming back, on Amazon",
+  "items": [
+   {
+    "name": "Antifungal foot powder",
+    "why": "The Merck Manual lists antifungal powder or cream among the steps against a new infection. It is for skin and shoes, not for treating the nail.",
+    "q": "antifungal foot powder"
+   },
+   {
+    "name": "Moisture-wicking socks",
+    "why": "Dry feet give a fungus less to live on. Change them more than once a day if they get damp.",
+    "q": "moisture wicking socks"
+   },
+   {
+    "name": "Shower sandals",
+    "why": "Useful at pools, gyms and shared showers, where nail fungus is often picked up.",
+    "q": "shower sandals quick dry"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/toenail-fungus-laser-treatment-diagram.webp",
+   "alt": "Bar chart of laser results for toenail fungus. In a sham-controlled trial at week 52: negative culture 33% laser and 50% sham; almost clear nail with no fungus 4.8% and 7.7%; fully clear nail with no fungus 0% and 7.7%. Pooled from a review of 22 trials, 18 of them without a control group: no fungus found 70.4%, fully clear nail 7.2%",
+   "caption": "Figure 1: Laser against a sham laser, and pooled laser trials. Sources: Sabbah et al. 2019; Yeung et al. 2019 (PubMed).",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/toenail-fungus-laser-treatment-infographic.webp",
+   "alt": "Infographic: before you pay for toenail laser. Only 4 of 22 laser trials in a 2019 review had a control group. FDA clearance says temporary increase of clear nail; it does not say the laser clears the infection. Fully clear and fungus-free: laser 0% to 7.2%, terbinafine tablets 38%, efinaconazole liquid 15.2% to 17.8%, ciclopirox lacquer 5.5% to 8.5%, in different trials. Seven questions for the clinic cover the nail test, full price, number of sessions, what success means, repeat price, use of a liquid, and insurance. A toenail takes 12 to 18 months to grow out.",
+   "caption": "Infographic: what FDA clearance means for nail lasers, and seven questions to ask. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3364
+  }
+ },
+ "rail": [],
+ "related": [
+  "podiatrist-for-toenail-fungus",
+  "toenail-fungus-home-remedies",
+  "toenail-color",
+  "foot-powder-comparison"
+ ],
+ "faqs": [
+  {
+   "q": "Does laser treatment really work on toenail fungus?",
+   "a": "It may improve the look of the nail for a time, but the proof is weak. Two sham-controlled trials from 2019 found no benefit from laser alone after a year. Laser combined with a nail liquid or cream did better than the liquid or cream alone in a 2022 review."
+  },
+  {
+   "q": "Is laser better than terbinafine for toenail fungus?",
+   "a": "The guidance says no. Cleveland Clinic and MedlinePlus both rate laser below medicines. On its US label, terbinafine gave a fully clear, fungus-free nail to 38% of people at week 48. Terbinafine is not for everyone, so your doctor decides."
+  },
+  {
+   "q": "Is laser toenail treatment painful?",
+   "a": "Most people feel warmth. Studies report mild pain, a burning feeling, redness, and now and then a blister. Tell the clinic if you have numb feet, because you may not notice too much heat."
+  },
+  {
+   "q": "Will insurance or Medicare pay for laser toenail fungus treatment?",
+   "a": "Usually not. The AAD says insurance does not normally cover it, and two US clinic pages we read say the same. Ask your plan about the visit and the nail test, which may be handled differently."
+  },
+  {
+   "q": "How long does laser treatment take to clear a toenail?",
+   "a": "The session takes about 20 to 30 minutes, but the nail needs months. A toenail takes 12 to 18 months to grow out, according to the Merck Manual. The laser does not repair the nail you already have."
+  },
+  {
+   "q": "Can toenail fungus come back after laser treatment?",
+   "a": "Yes. In a 2025 trial of laser plus light therapy, the fungus came back in a third of the treated group within the 12-month study. Dry feet, clean shoes and treating athlete's foot lower the risk."
+  }
+ ],
+ "sources": [
+  {
+   "title": "FDA: Product classification PDZ, lasers for temporary increase of clear nail",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?id=PDZ"
+  },
+  {
+   "title": "FDA: Medical devices and clinical trial design for fungally infected nails",
+   "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/medical-devices-and-clinical-trial-design-treatment-or-improvement-appearance-fungally-infected"
+  },
+  {
+   "title": "PubMed: Sabbah et al., Nd:YAG short-pulse laser compared with placebo (2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31296045/"
+  },
+  {
+   "title": "PubMed: Nijenhuis-Rosien et al., LASER-1 sham-controlled trial in diabetes (2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30920059/"
+  },
+  {
+   "title": "Cochrane: Topical and device-based treatments for fungal infections of the toenails",
+   "url": "https://www.cochrane.org/CD012093"
+  },
+  {
+   "title": "PubMed: Yeung et al., Laser treatment for onychomycosis, a systematic review (2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31254131/"
+  },
+  {
+   "title": "PubMed: Zhang et al., Laser combined with topical antifungals, a meta-analysis (2022)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35484440/"
+  },
+  {
+   "title": "PubMed: Dash et al., Itraconazole pulse, laser or both, a randomized trial (2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41243308/"
+  },
+  {
+   "title": "PubMed: García-Oreja et al., Diode laser and photodynamic therapy or ciclopirox (2025)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41024682/"
+  },
+  {
+   "title": "PubMed: Gupta et al., Devices in onychomycosis, a status update (2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42303360/"
+  },
+  {
+   "title": "PubMed Central: Treatment options for onychomycosis, including financial considerations (2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10941855/"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail fungus, diagnosis and treatment",
+   "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-treatment"
+  },
+  {
+   "title": "American Academy of Dermatology: 12 nail changes a dermatologist should examine",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine"
+  },
+  {
+   "title": "Cleveland Clinic: Toenail Fungus",
+   "url": "https://my.clevelandclinic.org/health/diseases/11303-toenail-fungus"
+  },
+  {
+   "title": "MedlinePlus: Fungal nail infection",
+   "url": "https://medlineplus.gov/ency/article/001330.htm"
+  },
+  {
+   "title": "Merck Manual Professional: Onychomycosis",
+   "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/nail-disorders/onychomycosis"
+  },
+  {
+   "title": "Merck Manual Consumer: Onychomycosis",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/nail-disorders/onychomycosis"
+  },
+  {
+   "title": "Brown University Health: Laser treatment of fungal nail disease",
+   "url": "https://www.brownhealth.org/centers-services/podiatry/laser-treatment-fungal-nail-disease"
+  },
+  {
+   "title": "USF Health: Laser nail fungus treatment",
+   "url": "https://health.usf.edu/care/cosmetic/services-specialties/nail-fungus"
+  },
+  {
+   "title": "DailyMed: Terbinafine tablets prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ee1b667-0cf6-46e4-a740-4fc27904d577"
+  },
+  {
+   "title": "American Family Physician: Onychomycosis, Rapid Evidence Review (2021)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2021/1000/p359.html"
+  },
+  {
+   "title": "PubMed: Yaemsiri et al., Growth rate of human fingernails and toenails (2010)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+  },
+  {
+   "title": "Cleveland Clinic Journal of Medicine: Evaluation of nail lines (2016)",
+   "url": "https://www.ccjm.org/content/83/5/385"
+  }
+ ],
+ "about": "This page summarizes FDA documents, published trials and guidance from the AAD, Cochrane, the Merck Manual and MedlinePlus. The calculator was built by our team and uses only the prices you type in. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "podiatrist-for-toenail-fungus",
+ "kicker": "Toenail fungus treatment",
+ "title": "How often does treatment fully clear the nail?",
+ "subtitle": "Share of people with a fully clear nail and no fungus found (complete cure), by trial",
+ "source": "DailyMed: terbinafine tablets and Jublia labels; AAFP, Onychomycosis: Rapid Evidence Review (2021)",
+ "axis": "Percent of people with complete cure at the end of the trial",
+ "max": 50,
+ "step": 10,
+ "tag": "Trial results",
+ "series": [
+  {
+   "name": "Treatment",
+   "color": "#00866A"
+  },
+  {
+   "name": "Same liquid without the drug",
+   "color": "#D2691E"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Terbinafine tablets",
+   "sub": "12 weeks, checked at week 48",
+   "values": [
+    38,
+    null
+   ],
+   "texts": [
+    "38%",
+    "no placebo rate given on the label"
+   ]
+  },
+  {
+   "label": "Efinaconazole 10%, trial 1",
+   "sub": "daily for 48 weeks",
+   "values": [
+    17.8,
+    3.3
+   ],
+   "texts": [
+    "17.8%",
+    "3.3%"
+   ]
+  },
+  {
+   "label": "Efinaconazole 10%, trial 2",
+   "sub": "daily for 48 weeks",
+   "values": [
+    15.2,
+    5.5
+   ],
+   "texts": [
+    "15.2%",
+    "5.5%"
+   ]
+  },
+  {
+   "label": "Tavaborole 5%, trial 1",
+   "sub": "daily for 48 weeks",
+   "values": [
+    6.5,
+    0.5
+   ],
+   "texts": [
+    "6.5%",
+    "0.5%"
+   ]
+  },
+  {
+   "label": "Tavaborole 5%, trial 2",
+   "sub": "daily for 48 weeks",
+   "values": [
+    9.1,
+    1.5
+   ],
+   "texts": [
+    "9.1%",
+    "1.5%"
+   ]
+  },
+  {
+   "label": "Ciclopirox 8%, trial 1",
+   "sub": "daily for 48 weeks",
+   "values": [
+    5.5,
+    0.9
+   ],
+   "texts": [
+    "5.5%",
+    "0.9%"
+   ]
+  },
+  {
+   "label": "Ciclopirox 8%, trial 2",
+   "sub": "daily for 48 weeks",
+   "values": [
+    8.5,
+    0
+   ],
+   "texts": [
+    "8.5%",
+    "0%"
+   ]
+  }
+ ],
+ "note": "Separate trials with different patients, not a head-to-head race. Many more people lose the fungus than get a perfect nail: 70% on terbinafine."
+}

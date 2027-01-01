@@ -1,0 +1,133 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/toenail-fungus-laser-treatment-infographic.webp",
+ "slug": "toenail-fungus-laser-treatment",
+ "kicker": "Laser for nail fungus",
+ "title": "Before you pay for toenail laser",
+ "subtitle": "What the FDA clearance really says, how laser compares with medicine, and seven questions for the clinic.",
+ "hero": {
+  "value": "4/22",
+  "label": "laser trials in a 2019 review compared laser with a control group. The other 18 did not.",
+  "note": "Yeung et al., Lasers in Medical Science 2019"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "What FDA clearance means",
+   "icon": "law",
+   "left": {
+    "title": "It says",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Temporary increase of clear nail",
+     "In people with nail fungus",
+     "The device may be sold for that use"
+    ]
+   },
+   "right": {
+    "title": "It does not say",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "That the laser clears the infection",
+     "That the nail stays clear",
+     "That it works as well as medicine"
+    ]
+   },
+   "note": "FDA product code PDZ and FDA guidance on fungal nail devices."
+  },
+  {
+   "type": "table",
+   "title": "Laser next to medicine",
+   "icon": "layers",
+   "columns": [
+    "Option",
+    "Course",
+    "Fully clear, no fungus"
+   ],
+   "rows": [
+    [
+     "Laser",
+     "Often 3 or 4 sessions",
+     "0% to 7.2%"
+    ],
+    [
+     "Terbinafine tablets",
+     "12 weeks",
+     "38%"
+    ],
+    [
+     "Efinaconazole liquid",
+     "48 weeks",
+     "15.2% to 17.8%"
+    ],
+    [
+     "Ciclopirox lacquer",
+     "48 weeks",
+     "5.5% to 8.5%"
+    ]
+   ],
+   "note": "Different trials, not head to head. Sabbah 2019; Yeung 2019; DailyMed labels; AAFP 2021."
+  },
+  {
+   "type": "steps",
+   "title": "Seven questions for the clinic",
+   "icon": "info",
+   "items": [
+    {
+     "title": "Has my nail been tested for fungus?",
+     "text": "Half of changed nails have another cause.",
+     "icon": "check"
+    },
+    {
+     "title": "What is the price of the full course?",
+     "text": "Ask about all sessions, not one.",
+     "icon": "dollar"
+    },
+    {
+     "title": "How many sessions, and how far apart?",
+     "text": "Two US clinics list 2 or 3 sessions; trials used 3 or 4.",
+     "icon": "clock"
+    },
+    {
+     "title": "What counts as success?",
+     "text": "Clear nail, or a negative fungus test?",
+     "icon": "eye"
+    },
+    {
+     "title": "What if nothing changes?",
+     "text": "Get the repeat-session price in writing.",
+     "icon": "alert"
+    },
+    {
+     "title": "Will I use a liquid too?",
+     "text": "Laser plus a liquid did better than a liquid alone.",
+     "icon": "drop"
+    },
+    {
+     "title": "Does my plan pay for any of it?",
+     "text": "The AAD says insurers usually do not.",
+     "icon": "law"
+    }
+   ],
+   "note": "AAD; Merck Manual; Zhang et al. 2022; Brown University Health; USF Health."
+  },
+  {
+   "type": "fact",
+   "icon": "clock",
+   "tone": "amber",
+   "title": "No method gives a fast clear nail",
+   "text": "A toenail takes 12 to 18 months to grow out, whatever you pay for (Merck Manual)."
+  }
+ ],
+ "sources": [
+  "FDA: product classification PDZ and device guidance",
+  "Yeung et al., Lasers Med Sci 2019",
+  "Sabbah et al., J Cutan Med Surg 2019",
+  "Zhang et al., Lasers Med Sci 2022",
+  "AAD: Nail fungus treatment",
+  "AAFP 2021; DailyMed labels",
+  "Merck Manual: Onychomycosis"
+ ]
+}

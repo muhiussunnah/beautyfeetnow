@@ -1,0 +1,133 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/toenail-fungus-home-remedies-infographic.webp",
+ "slug": "toenail-fungus-home-remedies",
+ "kicker": "Toenail fungus",
+ "title": "Home remedies: who was studied?",
+ "subtitle": "How many people took part, which remedies have no human trial, and how to try one with less risk.",
+ "hero": {
+  "value": "17",
+  "label": "human studies of natural nail fungus remedies were found by a 2022 review. Most were small.",
+  "note": "Nickles et al., Skin Appendage Disorders 2022"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "How strong is the proof?",
+   "icon": "layers",
+   "columns": [
+    "Remedy",
+    "People in trials",
+    "Compared with a medicine?"
+   ],
+   "rows": [
+    [
+     "Menthol chest rub",
+     "18 and 20",
+     "No"
+    ],
+    [
+     "Pure tea tree oil",
+     "117 and 66",
+     "Yes, in one trial"
+    ],
+    [
+     "Snakeroot lacquer",
+     "96, 103 and 71",
+     "Yes, in two trials"
+    ],
+    [
+     "Propolis extract",
+     "16 and 3",
+     "No"
+    ],
+    [
+     "Apple cider vinegar",
+     "None found",
+     "No"
+    ],
+    [
+     "Baking soda",
+     "None found",
+     "No"
+    ],
+    [
+     "Hydrogen peroxide",
+     "None found",
+     "No"
+    ]
+   ],
+   "note": "PubMed searches on January 1, 2027, and the 2022 review."
+  },
+  {
+   "type": "steps",
+   "title": "If you still want to try one",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Get the nail tested first",
+     "text": "Half of changed nails are not a fungus.",
+     "icon": "info"
+    },
+    {
+     "title": "Try it on a small patch of skin",
+     "text": "Tea tree and oregano oil have caused rashes.",
+     "icon": "drop"
+    },
+    {
+     "title": "Take a photo each month",
+     "text": "Use the same light and a ruler.",
+     "icon": "eye"
+    },
+    {
+     "title": "Set a six-month limit",
+     "text": "No clear nail at the base by then? See a doctor.",
+     "icon": "clock"
+    }
+   ],
+   "note": "Merck Manual; Contact Dermatitis 2020; Dermatitis 2021; AAFP 2021."
+  },
+  {
+   "type": "compare",
+   "title": "Home care: do and do not",
+   "icon": "shield",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Keep nails short and feet dry",
+     "Treat athlete's foot on the skin",
+     "Throw away or treat old shoes"
+    ]
+   },
+   "right": {
+    "title": "Do not",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Put raw garlic on a toe",
+     "Scrape the nail down yourself",
+     "Treat at home with diabetes"
+    ]
+   },
+   "note": "Merck Manual; BMJ Case Reports 2018; AAD; NHS."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "A garlic burn on the big toe",
+   "text": "A 2018 report describes blisters and a burn after raw garlic was used on a fungal toenail for up to 4 hours a day."
+  }
+ ],
+ "sources": [
+  "Nickles et al. 2022 (PMC9274952)",
+  "PubMed searches, Jan 1, 2027",
+  "Merck Manual: Onychomycosis",
+  "AAFP: Onychomycosis 2021",
+  "BMJ Case Reports 2018 (PMC6040548)",
+  "Contact Dermatitis 2020; Dermatitis 2021",
+  "NHS: Fungal nail infection"
+ ]
+}

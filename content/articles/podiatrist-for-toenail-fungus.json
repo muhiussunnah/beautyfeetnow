@@ -1,0 +1,469 @@
+{
+ "slug": "podiatrist-for-toenail-fungus",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Podiatrist for Toenail Fungus: Do You Need One Yet?",
+ "card_title": "Podiatrist for Toenail Fungus: Do You Need One Yet?",
+ "meta_description": "Podiatrist and toenail fungus: answer 7 questions in our checker to see if you should go now, book this month or watch it, with sourced success rates.",
+ "category": "callus-removers-and-tools",
+ "cluster": "toenails",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "visitcheck",
+ "date_published": "2027-01-12T19:06:42+00:00",
+ "date_modified": "2027-01-12T19:06:42+00:00",
+ "tools": {
+  "visitcheck": {
+   "type": "checker",
+   "heading": "Do you need a podiatrist for this nail yet?",
+   "lead": "Answer 7 short questions about the nail and your health. You get one of three answers: get seen now, book a visit this month, or watch it with a deadline.",
+   "made_from": "the topical or oral treatment criteria in the AAFP review of toenail fungus (2021), the NHS list of who should see a doctor, and the AAD, APMA, Merck Manual and MedlinePlus pages",
+   "top": 1,
+   "min": 7,
+   "result_label": "Where your answers put you",
+   "questions": [
+    {
+     "id": "look",
+     "q": "What do you see on the nail?",
+     "multi": true,
+     "options": [
+      {
+       "id": "classic",
+       "label": "Yellow, white or brown color, thick or crumbly",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "chalk",
+       "label": "Chalky white patches on top",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "injury",
+       "label": "It changed after a stubbed toe or tight shoes",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "pits",
+       "label": "Small pits, or I have psoriasis",
+       "points": {
+        "month": 10
+       }
+      },
+      {
+       "id": "green",
+       "label": "Green or greenish-black color",
+       "points": {
+        "month": 10
+       }
+      },
+      {
+       "id": "streak",
+       "label": "A new or changing dark streak, or dark color on the skin next to the nail",
+       "points": {
+        "now": 300
+       },
+       "stop": "streak"
+      }
+     ]
+    },
+    {
+     "id": "nails",
+     "q": "How many toenails look changed?",
+     "options": [
+      {
+       "id": "one",
+       "label": "One",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "three",
+       "label": "Two or three",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "many",
+       "label": "Four or more",
+       "points": {
+        "month": 10
+       }
+      }
+     ]
+    },
+    {
+     "id": "share",
+     "q": "How much of the worst nail is changed?",
+     "options": [
+      {
+       "id": "less",
+       "label": "Less than half",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "half",
+       "label": "Half or more",
+       "points": {
+        "month": 10
+       }
+      }
+     ]
+    },
+    {
+     "id": "root",
+     "q": "Does the change reach the base of the nail, by the cuticle?",
+     "help": "The base is where new nail is made.",
+     "options": [
+      {
+       "id": "no",
+       "label": "No, only the tip or the sides",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "yes",
+       "label": "Yes, it has spread back to the base",
+       "points": {
+        "month": 10
+       }
+      },
+      {
+       "id": "began",
+       "label": "It started at the base",
+       "points": {
+        "month": 10
+       },
+       "stop": "base"
+      }
+     ]
+    },
+    {
+     "id": "feel",
+     "q": "How does the toe feel?",
+     "options": [
+      {
+       "id": "fine",
+       "label": "No pain",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "sore",
+       "label": "Hurts in shoes, or the nail is too thick to cut",
+       "points": {
+        "month": 10
+       }
+      },
+      {
+       "id": "hot",
+       "label": "The skin is red, swollen or warm, or there is pus",
+       "points": {
+        "now": 300
+       },
+       "stop": "infection"
+      }
+     ]
+    },
+    {
+     "id": "health",
+     "q": "Which of these fit you?",
+     "multi": true,
+     "options": [
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "dm",
+       "label": "Diabetes",
+       "points": {
+        "month": 10
+       },
+       "stop": "risk"
+      },
+      {
+       "id": "numb",
+       "label": "Numb feet or poor circulation",
+       "points": {
+        "month": 10
+       },
+       "stop": "risk"
+      },
+      {
+       "id": "immune",
+       "label": "Weak immune system (transplant, chemotherapy, HIV)",
+       "points": {
+        "month": 10
+       },
+       "stop": "risk"
+      },
+      {
+       "id": "preg",
+       "label": "Pregnant or breastfeeding, or the patient is under 18",
+       "points": {
+        "month": 10
+       }
+      }
+     ]
+    },
+    {
+     "id": "tried",
+     "q": "What have you tried so far?",
+     "options": [
+      {
+       "id": "nothing",
+       "label": "Nothing yet",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "short",
+       "label": "A store product for less than 6 months",
+       "points": {
+        "watch": 1
+       }
+      },
+      {
+       "id": "long",
+       "label": "A store product for 6 months or more, with no change",
+       "points": {
+        "month": 10
+       }
+      },
+      {
+       "id": "back",
+       "label": "Prescription treatment, and it came back",
+       "points": {
+        "month": 10
+       }
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "now",
+     "title": "Get seen now",
+     "level": "stop",
+     "html": "<p>One of your answers is a warning sign, not a routine nail fungus. Red, warm, swollen skin or pus needs care the same day or the next. A new or changing dark streak needs the first dermatology or podiatry visit you can get.</p><ul><li>Do not cut, file or dig at the nail before the visit.</li><li>Leave off nail polish, so the color can be seen.</li><li>Take a photo today, so a change can be measured.</li></ul>"
+    },
+    {
+     "id": "month",
+     "title": "Book a podiatrist visit this month",
+     "level": "caution",
+     "html": "<p>At least one of your answers is a sign that guidance links to a visit or to prescription care. It is not an emergency.</p><ul><li>Ask for the nail to be <strong>sampled</strong> before you start tablets.</li><li>Bring a list of your medicines. Terbinafine and itraconazole can interact with some of them.</li><li>Bring photos and the name of anything you have tried, and for how long.</li></ul>"
+    },
+    {
+     "id": "watch",
+     "title": "You can watch it, with a deadline",
+     "level": "ok",
+     "html": "<p>Your answers fit a small, painless change with no risk factor. A visit is still reasonable, because APMA suggests one at any discoloration or thickening, and the NHS when it has spread to other nails. If you wait, wait with a plan:</p><ul><li>Take a photo today and once a month.</li><li>Keep the nail short, dry and out of tight shoes. Treat athlete's foot if you have it.</li><li>A toenail grows about 1.6 mm a month, so after 3 months you should see about 5 mm of new nail at the base. If that new nail is also changed, book the visit.</li></ul>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "urgent",
+     "label": "Fever, red streaks or an open sore on the foot",
+     "title": "Get care today",
+     "html": "<p>Red streaks, pus, drainage or fever with a swollen, warm foot means you should call a clinician right away (MedlinePlus). Do not treat the nail at home first.</p>"
+    },
+    {
+     "id": "infection",
+     "title": "This looks like more than a nail fungus",
+     "html": "<p>Redness, swelling, warmth or pus around a nail can be a bacterial infection. Get it checked today or tomorrow, and sooner if you have diabetes, a fever or red streaks.</p>"
+    },
+    {
+     "id": "streak",
+     "title": "Show a new dark streak to a doctor first",
+     "html": "<p>The AAD says a new or changing dark streak in a nail needs a skin cancer check. Many dark streaks are harmless, but only an exam can tell. Do not start a fungus treatment on it.</p>"
+    },
+    {
+     "id": "risk",
+     "level": "caution",
+     "title": "Skip home treatment until someone has looked",
+     "html": "<p>The Merck Manual links nail fungus in people with diabetes or poor circulation to serious skin infections of the foot and leg. The NHS says to see a doctor if you have diabetes or a weak immune system. Have a clinician look before you cut, file or treat a thick nail yourself.</p>"
+    },
+    {
+     "id": "base",
+     "level": "caution",
+     "title": "A change that starts at the base needs a visit",
+     "html": "<p>The Merck Manual calls fungus that starts at the base of the nail a marker of a weak immune system. Ask for a nail test and mention it at the visit.</p>"
+    }
+   ],
+   "stops_label": "Tap this too if it is true:",
+   "note": "<p>One sign is enough to move you up a level. The points behind the answers are our own matching rules, built from the published criteria. They are not a medical score, and the checker cannot tell you whether the nail has a fungus. Only a nail test can.</p>"
+  }
+ },
+ "answer": "<p><strong>You need a podiatrist for toenail fungus if you have diabetes, poor circulation or a weak immune system, if the nail hurts, if four or more nails are changed, or if the base of the nail is involved.</strong> One small, painless patch can be watched for a few months. Redness, pus, fever or a new dark streak means get seen now.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Only about half of misshapen or discolored nails are caused by a fungus, so a nail test comes before tablets (Merck Manual, AAFP).</li><li>Terbinafine tablets gave 38% of people a fully clear, fungus-free toenail at week 48 (DailyMed label).</li><li>Prescription nail liquids used for 48 weeks did the same for 5.5% to 17.8% of people.</li><li>A new toenail needs 12 to 18 months to grow out (Merck Manual).</li><li>Fungus returns in about 20% to 25% of treated people (AAFP).</li></ul>",
+ "body": "<h2>When should you see a podiatrist for toenail fungus?</h2>\n<p>See a podiatrist for toenail fungus if you have diabetes or a weak immune system, if the nail hurts, if more than three nails or the root of a nail are involved, or if six months of treatment has done nothing. Each of those signs comes from published guidance.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Sign</th><th scope=\"col\">What it means for you</th><th scope=\"col\">Source</th></tr></thead><tbody>\n<tr><td>Red, swollen, painful toe or pus</td><td>Get seen now</td><td>MedlinePlus</td></tr>\n<tr><td>New or changing dark streak</td><td>Skin cancer check, first visit available</td><td>AAD</td></tr>\n<tr><td>Diabetes or a weak immune system</td><td>Book, even if it looks mild</td><td>NHS</td></tr>\n<tr><td>More than three nails, or half of the nail plus the root</td><td>Book: tablets are usually the better fit</td><td>AAFP, 2021</td></tr>\n<tr><td>Six months of a nail treatment without a response</td><td>Book: time to change the plan</td><td>AAFP, 2021</td></tr>\n<tr><td>One to three nails, less than half of the nail, no pain</td><td>You can watch it or ask about a prescription liquid</td><td>AAFP, Cleveland Clinic</td></tr></tbody></table></div>\n<p>The sources do not fully agree on mild cases. APMA says to visit a podiatrist at any discoloration, thickening or deformity, because early treatment gives a better chance of a clear nail. The NHS says to see a doctor once the infection has spread to other nails. Cleveland Clinic says a provider may suggest no treatment for a mild case that does not bother you. These are fair choices if you have no risk factor.</p>\n\n<h2>What treatment can a podiatrist give you, and how often does it work?</h2>\n<p>A podiatrist can prescribe a nail liquid or tablets, and tablets clear more nails. On the terbinafine tablet label, 38% of people had a fully clear, fungus-free toenail at week 48, and the fungus itself was gone in 70%.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Treatment</th><th scope=\"col\">Course for toenails</th><th scope=\"col\">Fully clear nail and no fungus</th><th scope=\"col\">Same product without the drug</th></tr></thead><tbody>\n<tr><td>Terbinafine tablets (prescription)</td><td>12 weeks</td><td>38%</td><td>Not given on the label</td></tr>\n<tr><td>Efinaconazole 10% liquid (prescription)</td><td>48 weeks</td><td>17.8% and 15.2%</td><td>3.3% and 5.5%</td></tr>\n<tr><td>Tavaborole 5% liquid (prescription)</td><td>48 weeks</td><td>6.5% and 9.1%</td><td>0.5% and 1.5%</td></tr>\n<tr><td>Ciclopirox 8% lacquer (prescription)</td><td>48 weeks</td><td>5.5% and 8.5%</td><td>0.9% and 0%</td></tr>\n<tr><td>Laser</td><td>Varies</td><td>Not measured in the trials Cochrane compared</td><td>Not measured</td></tr></tbody></table></div>\n<p>Two numbers mean two trials. The terbinafine and efinaconazole figures come from the DailyMed labels, and the other two from the AAFP review. These were separate trials with different patients, so treat the table as a guide and not a race.</p>\n<p>Terbinafine is not for everyone. The AAFP review lists chronic or active liver disease as the main reason not to take it, and the label asks for a liver blood test first. Your doctor decides which drug fits you. For the device option, see our page on {{link:toenail-fungus-laser-treatment|laser treatment for toenail fungus}}.</p>\n\n<h2>What happens at a podiatrist visit for toenail fungus?</h2>\n<p>A podiatrist looks at the nail, tests it, thins it if it is thick, and then agrees on a treatment with you. The sample matters because only about half of misshapen or discolored nails are caused by a fungus (Merck Manual).</p>\n<ol>\n<li><strong>Exam.</strong> All of your nails are checked, along with your health history and where you may have picked up a fungus (AAD).</li>\n<li><strong>Nail sample.</strong> A clipping or some debris from under the nail is checked under a microscope. A culture can take 4 to 6 weeks (MedlinePlus).</li>\n<li><strong>Trimming and debridement.</strong> The thick layers are filed or cut down. This makes shoes and walking easier, and it can help a nail liquid work (AAD).</li>\n<li><strong>A treatment choice.</strong> A liquid, tablets, both, or no treatment if the case is mild.</li>\n<li><strong>Nail removal, rarely.</strong> A badly infected or painful nail sometimes needs to come off under local anesthetic (NHS, APMA).</li>\n</ol>\n<p>The American Academy of Dermatology also advises doctors not to prescribe antifungal tablets for a suspected nail fungus until the fungus is confirmed. If you are offered tablets without a test, ask why. Medicare does not usually pay for routine nail trimming, so ask the office what your visit will cost.</p>\n\n<h2>Should you see a dermatologist or a podiatrist for toenail fungus?</h2>\n<p>Either one can test and treat toenail fungus. Cleveland Clinic names both as the specialists who can explain your options. Your other problems decide the better fit.</p>\n<ul>\n<li><strong>Podiatrist:</strong> thick nails that need trimming, pain in shoes, diabetes or numb feet, ingrown edges.</li>\n<li><strong>Dermatologist:</strong> a dark streak, changed fingernails as well, psoriasis, or a nail nobody can explain.</li>\n<li><strong>Primary care:</strong> a fair first stop for a nail sample, a liver test and a referral.</li>\n</ul>\n<p>Not sure the color means fungus at all? Our guide to {{link:toenail-color|toenail color changes}} sorts the common colors and their causes.</p>\n\n<h2>Can thick toenails be reversed?</h2>\n<p>A thick toenail does not turn normal again, but the new nail growing in behind it can. The Merck Manual says the damaged nail stays as it is while healthy nail replaces it, and that this can take 12 to 18 months.</p>\n<p>That only works if the cause is treated. Fungus, psoriasis and repeated pressure from shoes can all thicken a nail. In the meantime a podiatrist can thin the nail, and a doctor may suggest a 40% urea product to soften it (AAD). Fungus also returns in about 20% to 25% of treated people (AAFP), so the follow-up matters as much as the treatment.</p>\n\n<h2>What can you do while you watch a mild toenail fungus?</h2>\n<p>Keep the nail short, dry and protected, and treat any athlete's foot, because that is how the fungus often reaches the nail. Do not expect a store cream to clear it. MedlinePlus says over-the-counter creams usually do not help, and the FDA label rule for athlete's foot products says they are not effective on nails.</p>\n<ul>\n<li>Cut straight across, and do not share clippers. Our steps for {{link:how-to-cut-toenails|cutting toenails safely}} cover thick nails.</li>\n<li>Wear shower sandals in locker rooms and at pools (APMA).</li>\n<li>Check between your toes for peeling skin. An {{link:over-the-counter-athletes-foot-treatment|over-the-counter athlete's foot treatment}} is made for that skin.</li>\n<li>Thinking of tea tree oil or a menthol rub? See what the {{link:toenail-fungus-home-remedies|home remedy studies}} found first.</li>\n</ul>\n{{shop}}\n\n<h2>How we built this checker</h2>\n<p>We turned published criteria into questions. The number of nails, the share of the nail, the root and the six-month limit come from the AAFP review (2021). Diabetes, a weak immune system, pregnancy and age come from the NHS page. The warning signs come from MedlinePlus and the AAD.</p>\n<p>One referral sign outweighs every mild answer, so a small change with diabetes still leads to a visit. The checker does not see your nail. It cannot tell fungus from psoriasis or an old injury.</p>\n\n<h2>When is a toenail problem urgent?</h2>\n<p>A toenail problem is urgent when the skin around it is infected or when a dark streak appears or changes. Get care the same day for spreading redness, warmth, red streaks, pus, fever, or any open sore if you have diabetes, numb feet or poor circulation.</p>\n<p>The Merck Manual warns that people with diabetes or poor leg circulation and a nail fungus can develop cellulitis, a serious skin infection of the foot and leg. That is why a mild-looking nail still deserves a visit if you have either one.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "Nail care basics to look for on Amazon",
+  "items": [
+   {
+    "name": "Wide-jaw toenail clippers",
+    "why": "Thick nails are easier to cut straight across with a wider opening. Keep this pair for the changed nail only.",
+    "q": "wide jaw toenail clippers thick nails"
+   },
+   {
+    "name": "Disposable emery boards",
+    "why": "Use one on the changed nail and throw it away, so the fungus does not travel to other nails.",
+    "q": "disposable emery boards nail files"
+   },
+   {
+    "name": "Shower sandals",
+    "why": "APMA suggests shower shoes in public wet areas, where nail fungus is often picked up.",
+    "q": "shower sandals quick dry"
+   },
+   {
+    "name": "Moisture-wicking socks",
+    "why": "Dry feet are harder for a fungus to live on. APMA prefers synthetic fibers that wick sweat.",
+    "q": "moisture wicking socks"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/podiatrist-for-toenail-fungus-diagram.webp",
+   "alt": "Bar chart of complete cure of toenail fungus by trial: terbinafine tablets 38%; efinaconazole 10% 17.8% and 15.2% versus 3.3% and 5.5% without the drug; tavaborole 5% 6.5% and 9.1% versus 0.5% and 1.5%; ciclopirox 8% 5.5% and 8.5% versus 0.9% and 0%",
+   "caption": "Figure 1: Share of people with a fully clear toenail and no fungus at the end of each trial. Sources: DailyMed labels for terbinafine tablets and Jublia; AAFP review, 2021.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/podiatrist-for-toenail-fungus-infographic.webp",
+   "alt": "Infographic: podiatrist now, soon or watch it. Half of misshapen, discolored nails are caused by a fungus. Signs to book: diabetes or a weak immune system, more than 3 nails, half the nail plus the root, a change that started at the cuticle, 6 months of treatment with no change. Visit steps: look, test, trim and thin, pick a treatment, protect the new nail. A toenail takes 12 to 18 months to grow out, grows about 1.62 mm a month, and 20% to 25% of treated cases come back. Get seen now for red, swollen skin, pus, fever, an open sore or a new dark streak.",
+   "caption": "Infographic: when to see a podiatrist for toenail fungus, and what happens there. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3432
+  }
+ },
+ "rail": [],
+ "related": [
+  "toenail-color",
+  "toenail-fungus-home-remedies",
+  "toenail-fungus-laser-treatment",
+  "yellow-toenails"
+ ],
+ "faqs": [
+  {
+   "q": "Does a podiatrist treat toenail fungus?",
+   "a": "Yes. A podiatrist can test the nail, thin it, prescribe a nail liquid or tablets, and remove a painful nail if needed. APMA says to go at any discoloration, thickening or change in shape. People with diabetes or poor circulation should not wait."
+  },
+  {
+   "q": "Is it worth going to a podiatrist for toenail fungus?",
+   "a": "It is worth it if the nail hurts, several nails are changed, you have diabetes, or you want prescription treatment. Only about half of misshapen or discolored nails are caused by a fungus, so a test can save you months of the wrong treatment. A small, painless patch can also be watched."
+  },
+  {
+   "q": "What will a podiatrist do for toenail fungus on the first visit?",
+   "a": "Expect an exam, a nail clipping or scraping for a test, and often some trimming of the thick nail. A culture can take 4 to 6 weeks, according to MedlinePlus. Treatment usually starts once the fungus is confirmed."
+  },
+  {
+   "q": "Is a dermatologist or a podiatrist better for toenail fungus?",
+   "a": "Both can test and treat it. A podiatrist suits thick, painful nails and feet at risk from diabetes. A dermatologist suits dark streaks, psoriasis and changed fingernails."
+  },
+  {
+   "q": "How long does it take to get rid of toenail fungus with treatment?",
+   "a": "Terbinafine tablets are taken for 12 weeks, and prescription nail liquids are used for 48 weeks. The nail itself needs 12 to 18 months to grow out, according to the Merck Manual. That means the nail can look changed long after the fungus is gone."
+  },
+  {
+   "q": "Can you ignore toenail fungus?",
+   "a": "Some people do, and Cleveland Clinic says a provider may suggest no treatment for a mild case. But the AAD says nail fungus almost never goes away on its own and can spread. Do not ignore it if you have diabetes, poor circulation or pain."
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Family Physician: Onychomycosis, Rapid Evidence Review (2021)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2021/1000/p359.html"
+  },
+  {
+   "title": "DailyMed: Terbinafine tablets prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ee1b667-0cf6-46e4-a740-4fc27904d577"
+  },
+  {
+   "title": "DailyMed: Jublia (efinaconazole) 10% prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=922d4d25-c530-11e1-9b21-0800200c9a66"
+  },
+  {
+   "title": "Cochrane: Topical and device-based treatments for fungal infections of the toenails",
+   "url": "https://www.cochrane.org/CD012093"
+  },
+  {
+   "title": "NHS: Fungal nail infection",
+   "url": "https://www.nhs.uk/conditions/fungal-nail-infection/"
+  },
+  {
+   "title": "American Podiatric Medical Association: Toenail Fungus",
+   "url": "https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/toenail-fungus/"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail fungus, diagnosis and treatment",
+   "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-treatment"
+  },
+  {
+   "title": "American Academy of Dermatology: Nail fungus FAQs",
+   "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-overview"
+  },
+  {
+   "title": "American Academy of Dermatology: 12 nail changes a dermatologist should examine",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine"
+  },
+  {
+   "title": "Merck Manual Professional: Onychomycosis",
+   "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/nail-disorders/onychomycosis"
+  },
+  {
+   "title": "Merck Manual Consumer: Onychomycosis",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/nail-disorders/onychomycosis"
+  },
+  {
+   "title": "Merck Manual Consumer: Deformities, dystrophies and discoloration of the nails",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/nail-disorders/deformities-dystrophies-and-discoloration-of-the-nails"
+  },
+  {
+   "title": "Cleveland Clinic: Toenail Fungus",
+   "url": "https://my.clevelandclinic.org/health/diseases/11303-toenail-fungus"
+  },
+  {
+   "title": "MedlinePlus: Fungal nail infection",
+   "url": "https://medlineplus.gov/ency/article/001330.htm"
+  },
+  {
+   "title": "MedlinePlus: Athlete's foot",
+   "url": "https://medlineplus.gov/ency/article/000875.htm"
+  },
+  {
+   "title": "Cornell LII: 21 CFR 333.250, labeling of antifungal drug products",
+   "url": "https://www.law.cornell.edu/cfr/text/21/333.250"
+  },
+  {
+   "title": "Medicare.gov: Foot care (other)",
+   "url": "https://www.medicare.gov/coverage/foot-care-other"
+  },
+  {
+   "title": "PubMed: Yaemsiri et al., Growth rate of human fingernails and toenails (2010)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+  }
+ ],
+ "about": "This page summarizes published guidance from the American Academy of Family Physicians, the NHS, APMA, the AAD, the Merck Manual and MedlinePlus, plus the DailyMed drug labels. The checker was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/toenails.webp",
+ "rail_default": "tools"
+}

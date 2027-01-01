@@ -1,0 +1,141 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/podiatrist-for-toenail-fungus-infographic.webp",
+ "slug": "podiatrist-for-toenail-fungus",
+ "kicker": "Toenail fungus",
+ "title": "Podiatrist now, soon, or watch it?",
+ "subtitle": "The signs that mean it is time to book, what happens at the visit, and how long a clear nail takes.",
+ "hero": {
+  "value": "50%",
+  "label": "of misshapen, discolored nails are caused by a fungus. The rest have another cause.",
+  "note": "Merck Manual; AAFP 2021. This is why doctors test a nail before treatment."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "One yes is enough to book",
+   "icon": "alert",
+   "columns": [
+    "What you have",
+    "Why it matters"
+   ],
+   "rows": [
+    [
+     "Diabetes, or a weak immune system",
+     "Foot problems can be more serious (NHS)"
+    ],
+    [
+     "More than 3 nails changed",
+     "Points to tablets, not a liquid (AAFP)"
+    ],
+    [
+     "Half the nail or more, and the root",
+     "Points to tablets, not a liquid (AAFP)"
+    ],
+    [
+     "Change that started at the cuticle",
+     "Can be a sign of a weak immune system (Merck)"
+    ],
+    [
+     "6 months of a nail treatment, no change",
+     "Time for another plan (AAFP)"
+    ]
+   ],
+   "note": "NHS, AAFP 2021 and Merck Manual."
+  },
+  {
+   "type": "steps",
+   "title": "What happens at the visit",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Look",
+     "text": "All toenails and the skin between the toes.",
+     "icon": "eye"
+    },
+    {
+     "title": "Test",
+     "text": "A clipping or scraping, checked for fungus.",
+     "icon": "info"
+    },
+    {
+     "title": "Trim and thin",
+     "text": "Less thickness makes shoes and walking easier.",
+     "icon": "tool"
+    },
+    {
+     "title": "Pick a treatment",
+     "text": "Liquid, tablets, or no treatment if it is mild.",
+     "icon": "layers"
+    },
+    {
+     "title": "Protect the new nail",
+     "text": "Treat athlete's foot too, so it does not return.",
+     "icon": "shield"
+    }
+   ],
+   "note": "AAD, APMA, AAFP, Cleveland Clinic."
+  },
+  {
+   "type": "stats",
+   "title": "Plan for a slow finish",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "12-18",
+     "label": "months for a toenail to grow out normal (Merck Manual)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "1.62",
+     "label": "mm of toenail growth a month in healthy young adults (2010 study)",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "20-25%",
+     "label": "of treated cases come back (AAFP)",
+     "icon": "percent",
+     "tone": "amber"
+    }
+   ],
+   "note": "Merck Manual; Yaemsiri et al. 2010; AAFP 2021."
+  },
+  {
+   "type": "compare",
+   "title": "Watch at home, or get seen now?",
+   "icon": "alert",
+   "left": {
+    "title": "You can watch it",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "1 to 3 nails, under half of the nail",
+     "No pain, root not involved",
+     "No diabetes, healthy immune system"
+    ]
+   },
+   "right": {
+    "title": "Get seen now",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Red, swollen, warm skin or pus",
+     "Fever, red streaks or an open sore",
+     "A new or changing dark streak"
+    ]
+   },
+   "note": "AAFP, NHS, MedlinePlus, AAD."
+  }
+ ],
+ "sources": [
+  "AAFP: Onychomycosis, Rapid Evidence Review (2021)",
+  "Merck Manual: Onychomycosis",
+  "NHS: Fungal nail infection",
+  "AAD: Nail fungus, and 12 nail changes",
+  "APMA: Toenail fungus",
+  "MedlinePlus: Fungal nail infection",
+  "Yaemsiri et al., J Eur Acad Dermatol Venereol 2010"
+ ]
+}
