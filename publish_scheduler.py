@@ -85,6 +85,8 @@ def _short(text, limit=170):
     return text[:limit].rsplit(' ', 1)[0].rstrip(',.;:') + '…'
 
 def _card_img(a):
+    if a.get('thumb'):
+        return a['thumb']
     keys = [x['product'] for x in a.get('picks') or []] + list(a.get('rail') or [])
     for k in keys:
         if k in PRODUCTS:
