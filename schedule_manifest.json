@@ -1917,7 +1917,8 @@
     "macro_context": "Orthotics and Insoles",
     "archetype": "Condition Guide",
     "scheduled_publish_utc": "2026-12-31T20:45:33Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2027-01-01T00:34:31Z"
   },
   {
     "id": 161,
@@ -1928,7 +1929,8 @@
     "macro_context": "Foot Massagers and Spas",
     "archetype": "Evidence Explainer",
     "scheduled_publish_utc": "2026-12-31T23:09:02Z",
-    "status": "scheduled"
+    "status": "published",
+    "published_at_utc": "2027-01-01T00:34:31Z"
   },
   {
     "id": 162,
