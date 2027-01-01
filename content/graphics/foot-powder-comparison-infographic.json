@@ -1,0 +1,114 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/foot-powder-comparison-infographic.webp",
+ "slug": "foot-powder-comparison",
+ "kicker": "Foot powder",
+ "title": "Pick the powder by the problem",
+ "subtitle": "Powders look alike on the shelf. The Drug Facts box tells you which one treats fungus, which one calms itch and which one only keeps skin dry.",
+ "hero": {
+  "value": "0",
+  "label": "Gold Bond powders in our table with an antifungal active ingredient",
+  "note": "All 3 labels list menthol, from 0.15% to 1%"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Problem to label",
+   "icon": "search",
+   "columns": [
+    "Your problem",
+    "Look for on the label"
+   ],
+   "rows": [
+    [
+     "Peeling, itchy skin between the toes",
+     "Antifungal: miconazole nitrate 2%"
+    ],
+    [
+     "Athlete's foot that keeps returning",
+     "Tolnaftate 1%, labeled for prevention"
+    ],
+    [
+     "Itch from minor skin irritation",
+     "Menthol, an external analgesic"
+    ],
+    [
+     "Sweat and odor only",
+     "Cornstarch base, baking soda"
+    ],
+    [
+     "Heavy sweating",
+     "Antiperspirant first, then a doctor"
+    ]
+   ],
+   "note": "DailyMed labels, AAD, NHS."
+  },
+  {
+   "type": "stats",
+   "title": "What 14 labels show",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "9",
+     "label": "list an antifungal active ingredient",
+     "icon": "shield",
+     "tone": "cyan"
+    },
+    {
+     "value": "7",
+     "label": "say talc-free on the package text",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "0",
+     "label": "list talc as an ingredient",
+     "icon": "info",
+     "tone": "amber"
+    }
+   ],
+   "note": "Our count, January 1, 2027. Labels change, so read the box."
+  },
+  {
+   "type": "steps",
+   "title": "Use it like the label says",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Wash and dry",
+     "text": "Dry fully, above all between the toes.",
+     "icon": "drop"
+    },
+    {
+     "title": "Apply a thin layer",
+     "text": "On the feet and between the toes.",
+     "icon": "layers"
+    },
+    {
+     "title": "Change shoes and socks",
+     "text": "At least once a day, says the antifungal label.",
+     "icon": "check"
+    },
+    {
+     "title": "Finish the 4 weeks",
+     "text": "Antifungal course for athlete's foot.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Lotrimin AF, Zeasorb and Gold Bond labels."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "See a doctor first",
+   "text": "If you have diabetes, an open sore, a hot or swollen foot, or no improvement after 4 weeks of an antifungal powder or 7 days of a menthol powder."
+  }
+ ],
+ "sources": [
+  "DailyMed Drug Facts labels for 14 foot and body powders",
+  "American Academy of Dermatology: Hyperhidrosis treatment",
+  "NHS: Smelly feet",
+  "NIDDK: Diabetes and Foot Problems"
+ ]
+}

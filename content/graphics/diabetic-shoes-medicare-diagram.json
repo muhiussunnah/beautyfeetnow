@@ -1,0 +1,58 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/diabetic-shoes-medicare-diagram.webp",
+ "slug": "diabetic-shoes-medicare",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Medicare therapeutic shoes",
+ "title": "Your papers have an expiry date",
+ "subtitle": "How recent each step must be on the day you get the shoes",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": " mo",
+   "max": 12,
+   "items": [
+    {
+     "label": "Visit with the doctor who treats your diabetes",
+     "value": 6,
+     "text": "within 6 months",
+     "tone": "teal"
+    },
+    {
+     "label": "Visit with the person who orders the shoes",
+     "value": 6,
+     "text": "within 6 months",
+     "tone": "teal"
+    },
+    {
+     "label": "Signed certification statement",
+     "value": 3,
+     "text": "within 3 months",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "1 pair",
+     "label": "of shoes per calendar year",
+     "tone": "teal"
+    },
+    {
+     "value": "2 or 3",
+     "label": "extra pairs of inserts, by shoe type",
+     "tone": "teal"
+    },
+    {
+     "value": "20%",
+     "label": "your share after the Part B deductible",
+     "tone": "warn"
+    }
+   ]
+  }
+ ],
+ "source": "CMS Policy Article A52501 and Medicare.gov, checked January 1, 2027"
+}

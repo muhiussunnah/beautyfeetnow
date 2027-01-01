@@ -1,0 +1,116 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/diabetic-shoes-medicare-infographic.webp",
+ "slug": "diabetic-shoes-medicare",
+ "kicker": "Diabetic shoes and Medicare",
+ "title": "How to get diabetic shoes through Medicare",
+ "subtitle": "Part B covers therapeutic shoes and inserts when you have diabetes, a qualifying foot condition and the right paperwork.",
+ "hero": {
+  "value": "20%",
+  "label": "of the Medicare-approved amount is your share",
+  "note": "After the Part B deductible, $292 in 2027, if the supplier accepts assignment"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What one calendar year covers",
+   "icon": "layers",
+   "columns": [
+    "Shoe type",
+    "Inserts that come with it"
+   ],
+   "rows": [
+    [
+     "1 pair of extra-depth shoes",
+     "3 pairs of inserts"
+    ],
+    [
+     "1 pair of custom-molded shoes, for a foot deformity",
+     "The inserts in the shoes, plus 2 more pairs"
+    ]
+   ],
+   "note": "Medicare.gov and CMS Article A52501."
+  },
+  {
+   "type": "table",
+   "title": "One of these must be in your record",
+   "icon": "search",
+   "columns": [
+    "Condition",
+    "In which foot"
+   ],
+   "rows": [
+    [
+     "Past amputation",
+     "The other foot, or part of either foot"
+    ],
+    [
+     "Past foot ulcer",
+     "Either foot"
+    ],
+    [
+     "Pre-ulcerative calluses",
+     "Either foot"
+    ],
+    [
+     "Nerve damage with callus",
+     "Either foot"
+    ],
+    [
+     "Foot deformity",
+     "Either foot"
+    ],
+    [
+     "Poor circulation",
+     "Either foot"
+    ]
+   ],
+   "note": "CMS Article A52501. You must have diabetes too."
+  },
+  {
+   "type": "steps",
+   "title": "The paperwork, in order",
+   "icon": "check",
+   "items": [
+    {
+     "title": "See your diabetes doctor",
+     "text": "In person, within 6 months before delivery.",
+     "icon": "check"
+    },
+    {
+     "title": "Get the certification signed",
+     "text": "By that MD or DO, within 3 months before delivery.",
+     "icon": "shield"
+    },
+    {
+     "title": "Get the order",
+     "text": "From a podiatrist or other qualified prescriber.",
+     "icon": "check"
+    },
+    {
+     "title": "Use a Medicare-enrolled supplier",
+     "text": "Ask: do you accept assignment?",
+     "icon": "search"
+    },
+    {
+     "title": "Check the fit at pickup",
+     "text": "The supplier must check it with the shoes on your feet.",
+     "icon": "check"
+    }
+   ],
+   "note": "CMS Article A52501, Medicare.gov."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Pay first, and Medicare may not pay you back",
+   "text": "If the supplier or the doctor is not enrolled in Medicare, Medicare will not pay the claim. Ask before you buy, also online."
+  }
+ ],
+ "sources": [
+  "Medicare.gov: Therapeutic shoes and inserts",
+  "CMS Policy Article A52501",
+  "CMS fact sheet: 2027 Medicare Parts A and B premiums and deductibles"
+ ]
+}

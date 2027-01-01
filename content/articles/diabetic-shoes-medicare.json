@@ -1,0 +1,381 @@
+{
+ "slug": "diabetic-shoes-medicare",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Diabetic Shoes and Medicare: Who Qualifies and What You Pay",
+ "card_title": "Diabetic Shoes and Medicare: Who Qualifies and What You Pay",
+ "meta_description": "Diabetic shoes for women and men under Medicare: who qualifies, which papers you need, and a calculator for your 20% share and Part B deductible.",
+ "category": "orthotics-and-insoles",
+ "cluster": "shoe-fit",
+ "role": "support",
+ "kicker": "Calculator",
+ "centerpiece": "cost",
+ "date_published": "2027-02-04T21:04:34+00:00",
+ "date_modified": "2027-02-04T21:04:34+00:00",
+ "answer": "<p><strong>Medicare Part B covers one pair of diabetic shoes a year if you have diabetes and a qualifying foot condition, and a doctor certifies it.</strong> You pay 20% of the approved amount after the Part B deductible. Use the calculator to see your share. If you have an open sore or a hot, swollen foot, call your doctor today instead of waiting for shoes.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>Diabetes alone does not qualify you. One of six foot conditions on the CMS list must be in your record.</li><li>One calendar year covers one pair of extra-depth shoes with three pairs of inserts, or one custom-molded pair with two extra pairs.</li><li>The Part B deductible is $292 in 2027 (CMS). After that you pay 20%.</li><li>The doctor who treats your diabetes must sign within 3 months before you get the shoes. A podiatrist cannot sign that form.</li><li>Ask if the supplier accepts assignment. If not, there is no limit on the charge (Medicare.gov).</li></ul>",
+ "tools": {
+  "cost": {
+   "type": "calc",
+   "heading": "What would you pay for diabetic shoes with Medicare?",
+   "lead": "Enter the Medicare-approved amounts your supplier gives you and what is left of your Part B deductible. You get your share, Medicare's share and a warning if you order more than one year covers.",
+   "inputs": [
+    {
+     "key": "kind",
+     "label": "Type of shoe",
+     "kind": "select",
+     "default": "depth",
+     "options": [
+      {
+       "id": "depth",
+       "label": "Extra-depth shoes",
+       "v": 3
+      },
+      {
+       "id": "custom",
+       "label": "Custom-molded shoes",
+       "v": 2
+      }
+     ],
+     "help": "Yearly limit: 3 pairs of inserts with extra-depth shoes, 2 extra pairs with custom-molded shoes."
+    },
+    {
+     "key": "shoe",
+     "label": "Approved amount, one pair of shoes",
+     "default": 150,
+     "min": 0,
+     "max": 2000,
+     "unit": "$",
+     "help": "An example to replace. Ask the supplier for the Medicare-approved amount."
+    },
+    {
+     "key": "ins",
+     "label": "Approved amount, one pair of inserts",
+     "default": 60,
+     "min": 0,
+     "max": 1000,
+     "unit": "$",
+     "help": "Also an example. Amounts differ by insert type."
+    },
+    {
+     "key": "n",
+     "label": "Pairs of inserts you order",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1,
+     "help": "For custom-molded shoes, count only the pairs on top of the ones in the shoes."
+    },
+    {
+     "key": "ded",
+     "label": "Part B deductible you still have to pay",
+     "default": 292,
+     "min": 0,
+     "max": 1000,
+     "unit": "$",
+     "help": "The full deductible is $292 in 2027 (CMS). Enter 0 if you have met it."
+    },
+    {
+     "key": "asg",
+     "label": "Does the supplier accept assignment?",
+     "kind": "select",
+     "default": "yes",
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes",
+       "v": 1
+      },
+      {
+       "id": "no",
+       "label": "No, or I do not know",
+       "v": 0
+      }
+     ]
+    }
+   ],
+   "formulas": {
+    "pairs": "Math.min(n, kind)",
+    "approved": "shoe + pairs * ins",
+    "dedpart": "Math.min(ded, approved)",
+    "coins": "(approved - dedpart) * 0.2",
+    "over": "Math.max(0, n - kind) * ins",
+    "you": "dedpart + coins + over",
+    "medicare": "approved - dedpart - coins"
+   },
+   "outputs": [
+    {
+     "key": "you",
+     "label": "You pay",
+     "prefix": "$",
+     "decimals": 0,
+     "main": true
+    },
+    {
+     "key": "medicare",
+     "label": "Medicare pays",
+     "prefix": "$",
+     "decimals": 0
+    },
+    {
+     "key": "dedpart",
+     "label": "Of your share: deductible",
+     "prefix": "$",
+     "decimals": 0
+    },
+    {
+     "key": "coins",
+     "label": "Of your share: 20% coinsurance",
+     "prefix": "$",
+     "decimals": 0
+    },
+    {
+     "key": "over",
+     "label": "Of your share: inserts over the limit",
+     "prefix": "$",
+     "decimals": 0
+    }
+   ],
+   "when": [
+    {
+     "if": "n > kind",
+     "html": "<p>You ordered more inserts than one calendar year covers. CMS says extra pairs are denied as noncovered, so you pay for them in full. We used the amount you entered, but the supplier may charge more.</p>",
+     "level": "caution"
+    },
+    {
+     "if": "asg < 1",
+     "html": "<p>This result only holds if the supplier accepts assignment. Medicare.gov says there is no limit on what a supplier can charge you if it does not. Ask before you order.</p>",
+     "level": "caution"
+    },
+    {
+     "if": "ded > 0",
+     "html": "<p>Part of your share is the Part B deductible. You pay it once a year, and other Part B services count toward it too. If you have met it already, enter 0.</p>",
+     "level": "ok"
+    }
+   ],
+   "tests": [
+    {
+     "in": {
+      "kind": "depth",
+      "shoe": 150,
+      "ins": 60,
+      "n": 3,
+      "ded": 292,
+      "asg": "yes"
+     },
+     "out": {
+      "approved": 330,
+      "dedpart": 292,
+      "coins": 7.6,
+      "you": 299.6,
+      "medicare": 30.4
+     }
+    },
+    {
+     "in": {
+      "kind": "depth",
+      "shoe": 150,
+      "ins": 60,
+      "n": 3,
+      "ded": 0,
+      "asg": "yes"
+     },
+     "out": {
+      "you": 66,
+      "medicare": 264
+     }
+    },
+    {
+     "in": {
+      "kind": "custom",
+      "shoe": 300,
+      "ins": 70,
+      "n": 2,
+      "ded": 100,
+      "asg": "yes"
+     },
+     "out": {
+      "approved": 440,
+      "coins": 68,
+      "you": 168,
+      "medicare": 272
+     }
+    },
+    {
+     "in": {
+      "kind": "depth",
+      "shoe": 150,
+      "ins": 60,
+      "n": 4,
+      "ded": 0,
+      "asg": "no"
+     },
+     "out": {
+      "over": 60,
+      "you": 126,
+      "medicare": 264
+     }
+    }
+   ],
+   "examples": {
+    "caption": "Same order, different time of year (example amounts: $150 shoes, 3 pairs of inserts at $60)",
+    "cols": [
+     "Deductible left",
+     "You pay",
+     "Medicare pays"
+    ],
+    "rows": [
+     [
+      "$292 (none met)",
+      "$300",
+      "$30"
+     ],
+     [
+      "$100",
+      "$146",
+      "$184"
+     ],
+     [
+      "$0 (met)",
+      "$66",
+      "$264"
+     ]
+    ]
+   },
+   "method": "approved amounts for covered items, minus the deductible you have left, times 20% (Medicare.gov). Inserts above the yearly limit are added in full (CMS Article A52501). Results are rounded to whole dollars.",
+   "stops": [
+    {
+     "id": "sore",
+     "label": "I have an open sore, a blister or a hot, swollen foot now",
+     "title": "Get the foot seen first",
+     "html": "<p>Call your doctor or podiatrist today. Do not wait for new shoes, and keep weight off the foot. Go to an emergency room if you have a fever, black skin, redness that spreads or a foot that suddenly turns cold.</p>"
+    }
+   ],
+   "stops_label": "Tap this if it is true for you:",
+   "made_from": "Medicare.gov, CMS Policy Article A52501 and the CMS fact sheet on 2027 costs",
+   "note": "<p>This is for Original Medicare with no extra coverage. Medigap or other insurance can lower your share. A Medicare Advantage plan can have its own costs and supplier network, so call the plan. The $150 and $60 are our examples, not official amounts.</p>"
+  }
+ },
+ "body": "<h2>Does Medicare cover diabetic shoes?</h2>\n<p>Yes, Medicare Part B covers diabetic shoes and inserts if you have diabetes and a qualifying foot problem. Medicare calls them therapeutic shoes. Medicare.gov describes the group as people with \"diabetes and severe diabetes-related foot disease\". Diabetes alone is not enough.</p>\n<p>In each calendar year, you can get one pair of extra-depth shoes with three pairs of inserts. If a foot deformity means you cannot wear those, you can get one custom-molded pair instead, with its own inserts and two more pairs.</p>\n\n<h2>Who qualifies for diabetic shoes under Medicare?</h2>\n<p>You qualify if you have diabetes and your medical record shows one or more of six foot conditions. The list comes from CMS Policy Article A52501 and is printed below the chart.</p>\n{{figure:diagram}}\n<ul>\n<li>Previous amputation of the other foot, or part of either foot</li>\n<li>History of previous foot ulceration of either foot</li>\n<li>History of pre-ulcerative calluses of either foot</li>\n<li>Peripheral neuropathy with evidence of callus formation of either foot</li>\n<li>Foot deformity of either foot</li>\n<li>Poor circulation in either foot</li>\n</ul>\n<p>Nerve damage counts only together with a callus. A {{link:what-is-a-bunion|bunion}} or a {{link:hammer-toe|hammer toe}} changes the shape of the foot, so ask your doctor if yours is written down as a deformity. The signs of {{link:poor-circulation-in-feet|poor circulation in the feet}} are worth a visit of their own.</p>\n\n<h2>What paperwork do you need for diabetic shoes?</h2>\n<p>You need a recent visit, a signed certification, an order and a fit check, and two people have to sign. These steps and time limits come from the CMS article:</p>\n<ol>\n<li><strong>See the doctor who treats your diabetes, in person.</strong> The visit must deal with your diabetes and fall within 6 months before you get the shoes.</li>\n<li><strong>Get the certification statement signed.</strong> This certifying doctor must be an MD or DO. A podiatrist cannot sign it. The date must be on or after the visit, and within 3 months before delivery.</li>\n<li><strong>Get the order.</strong> A podiatrist, MD, DO, physician assistant, nurse practitioner or clinical nurse specialist can write it. You need a visit with that person within the 6 months, too.</li>\n<li><strong>Choose a supplier that is enrolled in Medicare.</strong> It can be a podiatrist, pedorthist, orthotist, prosthetist or another qualified person. They must examine and measure your feet.</li>\n<li><strong>Check the fit when you pick them up.</strong> The supplier must check the shoes on your feet. Saying \"they feel fine\" is not enough for the record.</li>\n</ol>\n<p>A nurse practitioner or physician assistant can complete the certification only when working under a supervising doctor who also signs. Watch the dates next time: every new shoe needs a new order, and a shoe you get more than one year after the last certification needs a new certification.</p>\n\n<h2>How much do diabetic shoes cost with Medicare?</h2>\n<p>With Original Medicare you pay 20% of the Medicare-approved amount, after you meet the Part B deductible. That deductible is $292 in 2027, according to CMS. The calculator above does the sum with your own numbers.</p>\n<p>We built it because the 20% is only half the story. Early in the year, the deductible can take most of a small order. In our example order you pay about $300 with the full deductible left, and $66 once it is met. If other Part B bills use up the deductible first, your share of the shoes is smaller.</p>\n<p>The calculator cannot tell you the approved amount or if your claim will be paid. CMS lists the amounts by billing code and area, and updates them. Ask the supplier two questions: \"What is the Medicare-approved amount?\" and \"Do you accept assignment?\" If the answer to the second is no, Medicare.gov says there is no limit on what they can charge.</p>\n\n<h2>Extra-depth or custom-molded: which shoe does Medicare cover?</h2>\n<p>Medicare covers either type, but custom-molded shoes only if a foot deformity means you cannot wear extra-depth ones. Most of the difference is in how the shoe is made.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Extra-depth shoe</th><th scope=\"col\">Custom-molded shoe</th></tr></thead><tbody>\n<tr><td>How it is made</td><td>Ready-made, with a filler you remove to gain at least 3/16 inch of depth</td><td>Built over a model of your foot</td></tr>\n<tr><td>Material and closure</td><td>Leather or equal quality, with a closure such as laces or straps</td><td>The same</td></tr>\n<tr><td>Sizes</td><td>Full and half sizes, at least three widths</td><td>Made for you</td></tr>\n<tr><td>Pairs per calendar year</td><td>1 pair</td><td>1 pair</td></tr>\n<tr><td>Inserts covered</td><td>3 pairs</td><td>Those in the shoe, plus 2 more pairs</td></tr>\n<tr><td>Not covered</td><td colspan=\"2\">Deluxe features, extra pairs, and inserts for shoes that are not covered themselves</td></tr>\n</tbody></table></div>\n<p>A change to the shoe, such as a rocker sole or a wedge, can be covered in place of an insert.</p>\n\n<h2>What should you look for in diabetic shoes for women and men?</h2>\n<p>Look for depth, width and a smooth inside, in women's and men's diabetic shoes alike. The CMS rules for a depth shoe make a good checklist, even if you pay for the shoes yourself.</p>\n<ul>\n<li><strong>Room in depth.</strong> A removable insole that leaves at least 3/16 inch for your own insert.</li>\n<li><strong>Real widths.</strong> At least three widths. NIDDK says bunions or hammertoes may need extra-wide or deep shoes. Use our {{link:shoe-width-chart|shoe width chart}} to read the letters for women and men.</li>\n<li><strong>The right length.</strong> The IWGDF guideline asks for 1 to 2 cm more inside length than your foot.</li>\n<li><strong>A closure you can adjust.</strong> Laces or straps. CMS asks for a closure on every covered shoe.</li>\n<li><strong>No rough seams.</strong> Feel the inside with your hand before you put the shoes on.</li>\n<li><strong>A slow start.</strong> NIDDK says to wear new shoes for only a few hours at first, then check your feet.</li>\n</ul>\n<p>\"Diabetic\" on a shoe box does not mean that Medicare pays for it. The claim is paid only if the doctors and the supplier are enrolled. If you buy shoes online yourself, plan to pay for them yourself.</p>\n{{shop}}\n\n<h2>When should you call a doctor instead of shopping for shoes?</h2>\n<p>Call your doctor or podiatrist today if you have an open sore, a blister, or a foot that is hot, red or swollen. New shoes do not treat a wound. Go to an emergency room for fever, black skin, redness that spreads or a foot that suddenly turns cold, pale or blue. Our {{link:diabetic-blister-on-foot|blister and diabetes checker}} helps you see how fast to act.</p>\n<p>If you have a wound or had one before, do not pick shoes on your own. The IWGDF guideline links the type of shoe to your risk. For questions about your coverage, call Medicare, your plan, or your local State Health Insurance Assistance Program (SHIP), which gives free counseling. This page explains the coverage. It does not recommend a plan.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "Shoe types to compare if you pay for them yourself",
+  "items": [
+   {
+    "name": "Women's extra-depth diabetic shoes",
+    "why": "Look for a removable insole, at least three widths and a strap or lace closure.",
+    "q": "womens diabetic shoes extra depth wide removable insole"
+   },
+   {
+    "name": "Men's extra-depth diabetic shoes",
+    "why": "The same checklist: depth for an insert, real widths and a smooth lining.",
+    "q": "mens diabetic shoes extra depth wide removable insole"
+   },
+   {
+    "name": "Seamless diabetic socks",
+    "why": "NIDDK says socks with no seams are best. They should not feel tight.",
+    "q": "seamless diabetic socks non binding"
+   },
+   {
+    "name": "Foot measuring device",
+    "why": "Measure both feet standing, late in the day, before you order a size or width.",
+    "q": "foot measuring device length width adults"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/diabetic-shoes-medicare-diagram.webp",
+   "alt": "Chart of Medicare time limits before diabetic shoes are delivered: visit with the doctor who treats your diabetes within 6 months, visit with the person who orders the shoes within 6 months, signed certification within 3 months. One pair of shoes per calendar year, 2 or 3 extra pairs of inserts, and 20% of the approved amount after the Part B deductible.",
+   "caption": "Figure 1: How recent each step must be when you get diabetic shoes, and what one year covers. Sources: CMS Policy Article A52501, Medicare.gov, checked January 1, 2027.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/diabetic-shoes-medicare-infographic.webp",
+   "alt": "Infographic: how to get diabetic shoes through Medicare. Your share is 20% after the Part B deductible, $292 in 2027. What one calendar year covers, the six qualifying foot conditions, five paperwork steps, and a note that Medicare does not pay if the supplier or doctor is not enrolled.",
+   "caption": "Infographic: who qualifies for diabetic shoes, what Medicare covers and the steps. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3288
+  }
+ },
+ "rail": [],
+ "related": [
+  "diabetic-blister-on-foot",
+  "diabetic-foot-cream",
+  "shoe-width-chart",
+  "poor-circulation-in-feet"
+ ],
+ "faqs": [
+  {
+   "q": "How often will Medicare pay for diabetic shoes?",
+   "a": "Once per calendar year, January to December. You can get one pair of extra-depth shoes with three pairs of inserts, or one pair of custom-molded shoes with two more pairs of inserts. Extra pairs are denied as noncovered."
+  },
+  {
+   "q": "Can a podiatrist sign the Medicare form for diabetic shoes?",
+   "a": "A podiatrist can write the order and supply the shoes, but cannot sign the certification statement. CMS says the certifying doctor must be the MD or DO who treats your diabetes."
+  },
+  {
+   "q": "Can I buy diabetic shoes online and get money back from Medicare?",
+   "a": "Do not count on it. Medicare pays only when your doctors and the supplier are enrolled in Medicare. The supplier also has to examine your feet and check the fit in person. Ask the seller before you pay."
+  },
+  {
+   "q": "Does Medicare Advantage cover diabetic shoes?",
+   "a": "These plans include Part B coverage, so the benefit is there. In many cases you can only use providers in the plan's network, and your costs depend on the plan. Call the plan before your visit and ask which suppliers it uses."
+  },
+  {
+   "q": "Do I qualify for diabetic shoes if I only have neuropathy?",
+   "a": "Not by nerve damage alone. The CMS list asks for peripheral neuropathy with evidence of callus formation. Another condition on the list, such as a past ulcer, a deformity or poor circulation, also counts."
+  },
+  {
+   "q": "What makes a shoe a diabetic shoe?",
+   "a": "For Medicare, an extra-depth shoe has a removable filler that gives at least 3/16 inch more depth, leather or equal material, a closure, and full and half sizes in at least three widths. An internally seamless toe is optional."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Medicare.gov: Therapeutic shoes and inserts",
+   "url": "https://www.medicare.gov/coverage/therapeutic-shoes-inserts"
+  },
+  {
+   "title": "CMS Policy Article A52501: Therapeutic Shoes for Persons with Diabetes",
+   "url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52501"
+  },
+  {
+   "title": "CMS fact sheet: 2027 Medicare Parts A and B Premiums and Deductibles",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles"
+  },
+  {
+   "title": "Medicare.gov: Medicare costs",
+   "url": "https://www.medicare.gov/basics/costs/medicare-costs"
+  },
+  {
+   "title": "Medicare.gov: Your coverage options",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options"
+  },
+  {
+   "title": "Medicare.gov: Medigap basics",
+   "url": "https://www.medicare.gov/health-drug-plans/medigap/basics"
+  },
+  {
+   "title": "CMS: DMEPOS fee schedule",
+   "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule"
+  },
+  {
+   "title": "NIDDK: Diabetes and Foot Problems",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  },
+  {
+   "title": "IWGDF: Guidelines on diabetes-related foot disease (2023, PDF)",
+   "url": "https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-Guidelines-2023.pdf"
+  },
+  {
+   "title": "American Diabetes Association: Foot complications",
+   "url": "https://diabetes.org/about-diabetes/complications/foot-complications"
+  }
+ ],
+ "about": "This page explains public coverage rules from Medicare.gov and CMS, with foot care guidance from NIDDK, the IWGDF and the American Diabetes Association. We are not affiliated with Medicare, and this is not insurance, medical or legal advice. Rules and amounts change, so confirm them with Medicare or your plan. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/shoe-fit.webp",
+ "rail_default": "tools"
+}

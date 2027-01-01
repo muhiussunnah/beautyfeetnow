@@ -1,0 +1,121 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/blister-on-foot-infographic.webp",
+ "slug": "blister-on-foot",
+ "kicker": "Skin blister on foot",
+ "title": "Read the spot, fix the shoe",
+ "subtitle": "The place where a foot blister forms points to the part of the shoe that causes it. A blister where nothing rubs points to something else.",
+ "hero": {
+  "value": "3/8\"",
+  "label": "The least space to leave between your longest toe and the end of the shoe, standing up",
+  "note": "FootCareMD says 3/8 to 1/2 inch, about the width of your finger"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Spot to shoe",
+   "icon": "search",
+   "columns": [
+    "Blister spot",
+    "Check the shoe for",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "Back of the heel",
+     "A heel that slips up and down",
+     "A shoe that holds the heel still"
+    ],
+    [
+     "Tops of the toes",
+     "A toe box that is too low",
+     "A deeper toe box"
+    ],
+    [
+     "Little toe, outer side",
+     "A shoe that is too narrow",
+     "Width that fits the ball of the foot"
+    ],
+    [
+     "Tips of the toes",
+     "A shoe that is too short",
+     "3/8 to 1/2 inch of space"
+    ],
+    [
+     "Ball of the foot",
+     "A foot that slides",
+     "A closer fit, plus a donut pad"
+    ]
+   ],
+   "note": "FootCareMD, AAD, Journal of Athletic Training review (2024)."
+  },
+  {
+   "type": "compare",
+   "title": "Is it from rubbing?",
+   "icon": "shield",
+   "left": {
+    "title": "Likely rubbing",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Sits where the shoe presses",
+     "Clear fluid, one or two blisters",
+     "Came after a walk or new shoes"
+    ]
+   },
+   "right": {
+    "title": "Likely something else",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Many blisters, or no clear reason",
+     "Very itchy, tiny blisters",
+     "A spot that no shoe touches"
+    ]
+   },
+   "note": "Harvard Health, NHS, AAD. This is a guide, not a diagnosis."
+  },
+  {
+   "type": "steps",
+   "title": "Care for an ordinary rub blister",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Change shoes",
+     "text": "Do not wear the pair that caused it until it heals.",
+     "icon": "check"
+    },
+    {
+     "title": "Wash and pat dry",
+     "text": "Use mild soap and water. Leave the blister closed.",
+     "icon": "drop"
+    },
+    {
+     "title": "Cover it loosely",
+     "text": "Keep the middle of the bandage slightly raised.",
+     "icon": "layers"
+    },
+    {
+     "title": "Look at it daily",
+     "text": "Change the bandage at least once a day.",
+     "icon": "search"
+    }
+   ],
+   "note": "NHS, AAD, Cleveland Clinic. With diabetes or numb feet, call your care team first."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Get medical help",
+   "text": "Hot skin, green or yellow pus, red streaks, spreading redness or a fever can mean infection. With diabetes, call the same day about any new foot blister."
+  }
+ ],
+ "sources": [
+  "FootCareMD: 10 Points of Proper Shoe Fit",
+  "American Academy of Dermatology: How to prevent and treat blisters",
+  "NHS: Blisters",
+  "Harvard Health: Friction blisters",
+  "Journal of Athletic Training review, 2024 (PMC10783476)"
+ ]
+}

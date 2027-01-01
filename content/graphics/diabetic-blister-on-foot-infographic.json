@@ -1,0 +1,121 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/diabetic-blister-on-foot-infographic.webp",
+ "slug": "diabetic-blister-on-foot",
+ "kicker": "Blister on foot with diabetes",
+ "title": "How soon to call about a foot blister",
+ "subtitle": "Diabetes can hide the pain and slow the healing. What you see around the blister decides how fast you need care.",
+ "hero": {
+  "value": "Today",
+  "label": "When to phone about a new foot blister if you have diabetes and the office is open",
+  "note": "CDC: do not wait for the next appointment. IWGDF: call at once in working hours"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Match what you see to the call",
+   "icon": "alert",
+   "columns": [
+    "What you see",
+    "How soon"
+   ],
+   "rows": [
+    [
+     "Fever or chills, black skin, redness past 2 cm or red streaks",
+     "Emergency room now"
+    ],
+    [
+     "A suddenly cold, pale or blue foot, or poor blood flow with an open or infected blister",
+     "Emergency room now"
+    ],
+    [
+     "Pus, warmth, redness, an open blister or a hot, swollen foot",
+     "Seen today"
+    ],
+    [
+     "Numb feet, poor blood flow or a past foot ulcer",
+     "Seen today"
+    ],
+    [
+     "Small, closed, clear blister and normal feeling",
+     "Call today, or when the office opens"
+    ]
+   ],
+   "note": "Our tiers, built from NICE NG19, IWGDF 2023, NIDDK, CDC and the Merck Manual."
+  },
+  {
+   "type": "compare",
+   "title": "Shoe blister or diabetic blister?",
+   "icon": "search",
+   "left": {
+    "title": "Friction blister",
+    "icon": "layers",
+    "tone": "blue",
+    "points": [
+     "Sits where the shoe rubs",
+     "Usually sore to touch",
+     "Heals in 1 to 2 weeks (AAD)"
+    ]
+   },
+   "right": {
+    "title": "Diabetic blister",
+    "icon": "drop",
+    "tone": "amber",
+    "points": [
+     "Appears with no rubbing",
+     "Painless, no redness around it",
+     "2 to 6 weeks (2025 review)"
+    ]
+   },
+   "note": "Harvard Health, American Diabetes Association. Only a clinician can tell them apart for sure."
+  },
+  {
+   "type": "steps",
+   "title": "Until you are seen",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Leave it closed",
+     "text": "Do not pop it, cut it or peel the roof.",
+     "icon": "shield"
+    },
+    {
+     "title": "Cover it",
+     "text": "Use a clean, dry bandage.",
+     "icon": "layers"
+    },
+    {
+     "title": "Take the weight off",
+     "text": "Stay off the foot and do not wear that shoe.",
+     "icon": "check"
+    },
+    {
+     "title": "No soaking, no bare feet",
+     "text": "Wear a roomy shoe indoors too, not just socks.",
+     "icon": "alert"
+    }
+   ],
+   "note": "Diabetes UK, NIDDK, NHS, ADA. These steps do not replace the call."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Why it matters",
+   "text": "The international diabetic foot guideline (IWGDF) says blisters appear to be strong predictors of a later foot ulcer."
+  }
+ ],
+ "sources": [
+  "CDC: Diabetes and Your Feet",
+  "NIDDK: Diabetes and Foot Problems",
+  "IWGDF Guidelines 2023",
+  "NICE guideline NG19",
+  "American Diabetes Association",
+  "Abate and others 2025: skin signs of diabetes, a review",
+  "Merck Manual: Peripheral Artery Disease",
+  "AAD: Blisters",
+  "Diabetes UK",
+  "NHS: Blisters",
+  "Harvard Health: Friction Blisters"
+ ]
+}

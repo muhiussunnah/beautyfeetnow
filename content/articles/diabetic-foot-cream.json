@@ -1,0 +1,540 @@
+{
+ "slug": "diabetic-foot-cream",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Diabetic Foot Cream: Ingredient Table of What Is Inside",
+ "card_title": "Diabetic Foot Cream: Ingredient Table of What Is Inside",
+ "meta_description": "Foot cream for diabetes, compared by what is inside. Filter 14 creams by urea percent, acids, fragrance and maker warning in our ingredient table.",
+ "category": "foot-creams-and-lotions",
+ "cluster": "skin-conditions",
+ "role": "support",
+ "kicker": "Dataset",
+ "centerpiece": "creams",
+ "date_published": "2027-02-01T15:11:30+00:00",
+ "date_modified": "2027-02-01T15:11:30+00:00",
+ "answer": "<p><strong>A good foot cream for diabetes is plain: petrolatum, dimethicone or glycerin, no fragrance and no peeling acid.</strong> Put a thin coat on the tops and bottoms of your feet, never between the toes. If you have a crack that is open or bleeding, a sore or redness, call your doctor or podiatrist before you use any cream.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>\"Diabetic\" on the tube describes the buyer. The active ingredients are ordinary skin protectants.</li><li>Six of the 14 creams list no lactic, glycolic or salicylic acid, and eight list no fragrance or scented oil.</li><li>Eight creams list urea or a close relative, but only three say how much.</li><li>In a trial of 167 people with diabetes, 6.4% still had a deep heel crack after 4 weeks of a urea cream, against 24.1% with placebo.</li><li>The CDC, NIDDK and the ADA all say to keep cream out of the spaces between your toes.</li></ul>",
+ "tools": {
+  "creams": {
+   "type": "datatable",
+   "heading": "What is inside 14 foot and dry skin creams",
+   "lead": "Tap a chip such as \"No acids listed\" or \"Has urea\" to keep only the creams that fit. Tap a column heading to sort. Each row links to the label or maker page we read.",
+   "checked": "2027-01-01",
+   "compiled_from": "Drug Facts labels on DailyMed (US National Library of Medicine) and the makers' own product pages",
+   "source_head": "Source",
+   "row_note": "Each row links to the page we read.",
+   "columns": [
+    {
+     "key": "name",
+     "label": "Cream",
+     "sort": "text"
+    },
+    {
+     "key": "urea",
+     "label": "Urea",
+     "sort": "num"
+    },
+    {
+     "key": "moist",
+     "label": "Other moisturizers"
+    },
+    {
+     "key": "acids",
+     "label": "Peeling acids",
+     "sort": "text"
+    },
+    {
+     "key": "active",
+     "label": "Active drug ingredient"
+    },
+    {
+     "key": "scent",
+     "label": "Fragrance or scented oils"
+    },
+    {
+     "key": "warn",
+     "label": "Maker's warning"
+    }
+   ],
+   "rows": [
+    {
+     "id": "gold-bond-diabetics",
+     "cells": {
+      "name": "Gold Bond Diabetics' Dry Skin Relief Foot Cream<br>(3.4 oz)",
+      "urea": {
+       "v": 0,
+       "t": "None listed"
+      },
+      "moist": "Glycerin, shea butter, aloe, a ceramide",
+      "acids": "None listed",
+      "active": "Dimethicone 3%, white petrolatum 30%",
+      "scent": "None listed",
+      "warn": "Not on deep wounds, bites or serious burns"
+     },
+     "tags": [
+      "diabetic",
+      "noscent",
+      "noacid"
+     ],
+     "source": {
+      "label": "Gold Bond diabetics' label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77b8c30b-d5ba-42ce-9313-4ce1b0bce873"
+     },
+     "amazon": "diabetics dry skin relief foot cream"
+    },
+    {
+     "id": "theracare",
+     "cells": {
+      "name": "TheraCare Diabetic Foot Cream<br>(113 g)",
+      "urea": {
+       "v": 0,
+       "t": "None listed"
+      },
+      "moist": "Glycerin, aloe, vitamin E",
+      "acids": "None listed",
+      "active": "Dimethicone 1%, petrolatum 30%",
+      "scent": "None listed",
+      "warn": "Not on deep wounds, bites or serious burns"
+     },
+     "tags": [
+      "diabetic",
+      "noscent",
+      "noacid"
+     ],
+     "source": {
+      "label": "TheraCare label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49132a75-4a16-cede-e063-6294a90a6217"
+     },
+     "amazon": "diabetic foot cream dimethicone petrolatum"
+    },
+    {
+     "id": "healthwise",
+     "cells": {
+      "name": "HealthWise Diabetic Foot Cream<br>(113 g)",
+      "urea": {
+       "v": 0,
+       "t": "None listed"
+      },
+      "moist": "Glycerin, shea butter, 3 ceramides, aloe",
+      "acids": "Lactic acid",
+      "active": "Dimethicone 3%, petrolatum 30%",
+      "scent": "None listed",
+      "warn": "Not on deep wounds, bites or serious burns"
+     },
+     "tags": [
+      "diabetic",
+      "noscent"
+     ],
+     "source": {
+      "label": "HealthWise label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ba0ac53-c78c-4a70-a977-a082f731919e"
+     },
+     "amazon": "diabetic foot cream ceramides"
+    },
+    {
+     "id": "lavior",
+     "cells": {
+      "name": "Lavior Diabetic Foot Cream Professional<br>(100 g)",
+      "urea": {
+       "v": 0,
+       "t": "None listed"
+      },
+      "moist": "Castor seed oil, glycerin, plant waxes",
+      "acids": "None listed",
+      "active": "Dimethicone 1%",
+      "scent": "Orange peel oil, limonene, linalool, citral",
+      "warn": "Not on deep wounds, bites or serious burns"
+     },
+     "tags": [
+      "diabetic",
+      "noacid"
+     ],
+     "source": {
+      "label": "Lavior label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c1ed4d4a-8761-6075-e053-2995a90ac679"
+     },
+     "amazon": "diabetic foot cream"
+    },
+    {
+     "id": "neoteric",
+     "cells": {
+      "name": "Neoteric Diabetic Healing Cream<br>(4 oz)",
+      "urea": {
+       "v": 1,
+       "t": "Hydroxyethyl urea, percent not stated"
+      },
+      "moist": "Oxidized corn oil, mineral oil, sodium PCA",
+      "acids": "Sodium lactate, a lactic acid salt",
+      "active": "Dimethicone 1%",
+      "scent": "Fragrance",
+      "warn": "Not on deep wounds or serious burns"
+     },
+     "tags": [
+      "diabetic",
+      "urea"
+     ],
+     "source": {
+      "label": "Neoteric label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46996845-9398-41d8-bf99-79f6a29bec28"
+     },
+     "amazon": "cream for dry diabetic skin"
+    },
+    {
+     "id": "cerave-diabetics",
+     "cells": {
+      "name": "CeraVe Diabetics' Dry Skin Relief Cream<br>(8 oz)",
+      "urea": {
+       "v": 1,
+       "t": "Hydroxyethyl urea, percent not stated"
+      },
+      "moist": "Glycerin, 3 ceramides, shea butter, dimethicone",
+      "acids": "Page warns of an alpha hydroxy acid (AHA)",
+      "active": "None listed",
+      "scent": "Fragrance-free, says the maker",
+      "warn": "Skin may burn more easily in the sun. Use sunscreen"
+     },
+     "tags": [
+      "diabetic",
+      "urea",
+      "noscent"
+     ],
+     "source": {
+      "label": "CeraVe product page",
+      "url": "https://www.cerave.com/skincare/diabetic-skin/diabetics-dry-skin-relief-moisturizing-cream"
+     },
+     "amazon": "diabetics dry skin cream fragrance free ceramides"
+    },
+    {
+     "id": "flexitol",
+     "cells": {
+      "name": "Flexitol Heel Balm<br>(2, 3 or 4 oz)",
+      "urea": {
+       "v": 25,
+       "t": "25%"
+      },
+      "moist": "Lanolin, mineral oil, shea butter, aloe",
+      "acids": "Glycolic acid",
+      "active": "None listed",
+      "scent": "Fragrance, tea tree oil",
+      "warn": "Maker says it suits daily skin care with diabetes"
+     },
+     "tags": [
+      "diabetic",
+      "urea"
+     ],
+     "source": {
+      "label": "Flexitol product page",
+      "url": "https://flexitol.com/product/heel-balm/"
+     },
+     "amazon": "heel balm 25% urea"
+    },
+    {
+     "id": "okeeffes-night",
+     "cells": {
+      "name": "O'Keeffe's Healthy Feet Night Treatment<br>(3 or 7 oz)",
+      "urea": {
+       "v": 0,
+       "t": "None listed"
+      },
+      "moist": "Glycerin, dimethicone, shea butter, almond oil",
+      "acids": "None listed",
+      "active": "None listed",
+      "scent": "Lavender and grapefruit peel oils",
+      "warn": "Maker answers \"Yes it is!\" to \"safe for diabetics?\""
+     },
+     "tags": [
+      "diabetic",
+      "noacid"
+     ],
+     "source": {
+      "label": "O'Keeffe's night page",
+      "url": "https://www.okeeffescompany.com/products/healthy-feet-night-treatment"
+     },
+     "amazon": "overnight foot cream dry cracked feet"
+    },
+    {
+     "id": "okeeffes-jar",
+     "cells": {
+      "name": "O'Keeffe's Healthy Feet, original jar<br>(2.7 or 3.2 oz)",
+      "urea": {
+       "v": 0,
+       "t": "None listed"
+      },
+      "moist": "Glycerin, allantoin, paraffin, mineral oil",
+      "acids": "None listed",
+      "active": "None listed",
+      "scent": "None listed",
+      "warn": "Maker tells people with diabetes to ask their healthcare provider first"
+     },
+     "tags": [
+      "noscent",
+      "noacid"
+     ],
+     "source": {
+      "label": "O'Keeffe's jar page",
+      "url": "https://www.okeeffescompany.com/products/healthy-feet"
+     },
+     "amazon": "unscented foot cream dry cracked feet"
+    },
+    {
+     "id": "okeeffes-renewal",
+     "cells": {
+      "name": "O'Keeffe's Healthy Feet Intense Renewal<br>(3 oz)",
+      "urea": {
+       "v": 1,
+       "t": "Listed, percent not stated"
+      },
+      "moist": "Glycerin, dimethicone, shea butter",
+      "acids": "Lactic acid",
+      "active": "None listed",
+      "scent": "Peppermint oil",
+      "warn": "Patch test if your skin is sensitive"
+     },
+     "tags": [
+      "urea"
+     ],
+     "source": {
+      "label": "O'Keeffe's renewal page",
+      "url": "https://www.okeeffescompany.com/products/healthy-feet-intense-renewal"
+     },
+     "amazon": "exfoliating foot cream urea lactic acid"
+    },
+    {
+     "id": "gold-bond-healing",
+     "cells": {
+      "name": "Gold Bond Healing Foot Cream<br>(4 oz)",
+      "urea": {
+       "v": 1,
+       "t": "Listed, percent not stated"
+      },
+      "moist": "Dimethicone, glycerin, petrolatum, aloe",
+      "acids": "Lactic acid",
+      "active": "None listed",
+      "scent": "Lists fragrance, yet its FAQ says fragrance free",
+      "warn": "External use only. Nothing about diabetes"
+     },
+     "tags": [
+      "urea"
+     ],
+     "source": {
+      "label": "Gold Bond healing page",
+      "url": "https://www.goldbond.com/skincare-products/healing-foot-cream/"
+     },
+     "amazon": "healing foot cream urea"
+    },
+    {
+     "id": "triderma",
+     "cells": {
+      "name": "TriDerma Foot Defense<br>(119 g)",
+      "urea": {
+       "v": 1,
+       "t": "Listed, percent not stated"
+      },
+      "moist": "Aloe, shea butter, beeswax, oat flour",
+      "acids": "Lactic acid",
+      "active": "Allantoin 1.5%",
+      "scent": "None listed",
+      "warn": "Not on deep puncture wounds, infections or lacerations"
+     },
+     "tags": [
+      "urea",
+      "noscent"
+     ],
+     "source": {
+      "label": "TriDerma label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49784015-9dd7-090d-e063-6294a90a88e4"
+     },
+     "amazon": "foot cream allantoin urea"
+    },
+    {
+     "id": "urea-40",
+     "cells": {
+      "name": "Global America Urea 40% Cream<br>(5.29 oz)",
+      "urea": {
+       "v": 40,
+       "t": "40%"
+      },
+      "moist": "Paraffin, propylene glycol",
+      "acids": "None listed",
+      "active": "Urea 40%",
+      "scent": "None listed",
+      "warn": "Keep off broken skin"
+     },
+     "tags": [
+      "urea",
+      "noscent",
+      "noacid"
+     ],
+     "source": {
+      "label": "Urea 40% cream label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ecf6454-e47a-4d3b-b2d4-8b0224c5a74c"
+     },
+     "amazon": "urea 40% foot cream"
+    },
+    {
+     "id": "healmusz",
+     "cells": {
+      "name": "Healmusz Healthy Feet<br>(60 g)",
+      "urea": {
+       "v": 40,
+       "t": "40%"
+      },
+      "moist": "Glycerin, shea butter, jojoba oil, coconut oil",
+      "acids": "Salicylic acid 2%",
+      "active": "Urea 40%, salicylic acid 2%, green tea leaf 1%, coconut oil 1%",
+      "scent": "None listed",
+      "warn": "Not in large amounts over raw or blistered skin"
+     },
+     "tags": [
+      "urea",
+      "noscent"
+     ],
+     "source": {
+      "label": "Healmusz label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a34b6de-03ec-3be4-e063-6294a90afb52"
+     },
+     "amazon": "urea 40% salicylic acid foot cream"
+    }
+   ],
+   "filters": {
+    "label": "Show me",
+    "mode": "all",
+    "chips": [
+     {
+      "tag": "diabetic",
+      "label": "Maker names diabetes"
+     },
+     {
+      "tag": "noscent",
+      "label": "No fragrance listed"
+     },
+     {
+      "tag": "noacid",
+      "label": "No acids listed"
+     },
+     {
+      "tag": "urea",
+      "label": "Has urea"
+     },
+     {
+      "tag": "open",
+      "label": "My skin is open or sore",
+      "stop": "<p>Do not put a cosmetic cream on an open crack, blister or sore. Cover it with a clean, dry bandage and call your doctor or podiatrist today. Go to an emergency room if you have a fever, black skin, redness that spreads or a foot that suddenly turns cold.</p>"
+     }
+    ]
+   },
+   "note": "<p>\"None listed\" means we did not find it in the ingredient list on that page. It is not a promise that the cream is free of it. \"Other moisturizers\" names the main ones, not all. The six labels with dimethicone or allantoin also say to ask a doctor if your skin gets worse or does not improve within 7 days. Formulas change, so read the tube you buy. We did not try these creams.</p>"
+  }
+ },
+ "body": "<h2>What is in a diabetic foot cream?</h2>\n<p>A diabetic foot cream is mostly a skin protectant and a moisturizer: petrolatum, dimethicone and glycerin. None of the 14 products in our table contains a drug that treats diabetes or nerve damage. All five Drug Facts labels with \"diabetic\" in the name use dimethicone as the active ingredient, three of them together with petrolatum. Their stated use is chapped or cracked skin.</p>\n<p>So the word \"diabetic\" on the tube tells you who the maker sells it to. The ingredient list tells you what it does.</p>\n\n<h2>Which foot cream for diabetes do the guidelines ask for?</h2>\n<p>The guidelines ask for a plain moisturizer, not for a brand or a special diabetic formula. The table puts each ingredient next to what the sources say about it.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Ingredient</th><th scope=\"col\">What it does</th><th scope=\"col\">With diabetes</th></tr></thead><tbody>\n<tr><td>Petrolatum (petroleum jelly), dimethicone</td><td>Cover the skin and hold water in</td><td>The ADA suggests a thin coat of plain petroleum jelly or an unscented hand cream after bathing</td></tr>\n<tr><td>Glycerin</td><td>Draws water into the skin</td><td>A 15% glycerol cream is one of two types a 2025 review found helpful for dry feet</td></tr>\n<tr><td>Urea, low strength (5% to 10%)</td><td>Holds water in the skin</td><td>Studied in people with diabetes, see below</td></tr>\n<tr><td>Urea, high strength (40%)</td><td>Loosens and sheds thick, scaly skin</td><td>Ask your doctor or podiatrist first, above all with numb feet</td></tr>\n<tr><td>Lactic, glycolic or salicylic acid</td><td>Peels rough skin</td><td>Ask first. The ADA warns that chemical callus removers can burn the skin</td></tr>\n</tbody></table></div>\n<p>Federal rules make the makers of corn and callus removers with salicylic acid print a clear line: do not use it \"if you are a diabetic, or if you have poor blood circulation\". That rule is for corn and callus removers, not for every cream with a little acid. The risk it points at is the same: numb skin may not feel a burn.</p>\n\n<h2>Does urea cream help dry, cracked feet with diabetes?</h2>\n<p>Yes, urea creams helped dry and cracked feet in several small trials of people with diabetes. They are still moisturizers, and they do not replace a foot check.</p>\n<ul>\n<li><strong>Heel cracks.</strong> In a 2017 trial, 167 people with diabetes and a deep heel crack used a cream with urea, glycerin and petrolatum, or a placebo cream. After 4 weeks, 6.4% still had a deep open crack with the urea cream, and 24.1% with placebo. Complete healing (46.3% against 33.3%) was not clearly different.</li>\n<li><strong>Dry skin.</strong> In a 2012 trial of 40 people with type 2 diabetes, a 5% urea cream with arginine and carnosine cut dryness more than a glycerol cream over 28 days.</li>\n<li><strong>Pharmacy or supermarket.</strong> A 2024 trial compared two 10% urea creams, one from a pharmacy and one from a supermarket, on 20 feet. Skin improved in 19 of the 20 feet, whichever cream was used.</li>\n</ul>\n<p>A 2025 review of seven studies reached a similar point: cream twice a day, for at least two weeks. Only three of the 14 creams in our table tell you the urea percent. Our guide to {{link:urea-cream-20-vs-40-percent-difference|20% and 40% urea cream}} explains what the numbers mean.</p>\n\n<h2>Is Gold Bond diabetic foot cream different from the regular one?</h2>\n<p>Yes, the two Gold Bond foot creams have different formulas. The Gold Bond diabetics' foot cream is an over-the-counter drug product with dimethicone 3% and white petrolatum 30%. Its ingredient list shows no urea, no peeling acid and no fragrance.</p>\n<p>The Gold Bond Healing Foot Cream page names no active drug ingredient. It lists urea and lactic acid, without percentages. Its ingredient list also names fragrance, while the questions on the same page call it fragrance free. If scent bothers your skin, check the tube.</p>\n\n<h2>How do you put on foot cream when you have diabetes?</h2>\n<p>Put a thin coat on the tops and bottoms of clean, dry feet, and keep it out of the spaces between your toes. The CDC, NIDDK and the ADA all warn about the toe spaces, because extra moisture there can lead to infection.</p>\n<ol>\n<li><strong>Look first.</strong> Check the soles, heels and toe spaces for cracks, blisters, redness or sores.</li>\n<li><strong>Wash, do not soak.</strong> The ADA says soaking can dry your skin.</li>\n<li><strong>Dry well,</strong> mainly between the toes. NIDDK suggests talcum powder or cornstarch there.</li>\n<li><strong>Rub in a thin coat</strong> on the tops and bottoms.</li>\n<li><strong>Put on clean socks</strong> before you walk, so you do not slip.</li>\n<li><strong>Repeat daily.</strong> In the 5% urea trial people used their cream twice a day for 28 days.</li>\n</ol>\n<p>For thick heels, ask your foot doctor before you use a pumice stone or a strong cream. Never cut a callus yourself.</p>\n\n<h2>Cracked heels and diabetes: when is cream not enough?</h2>\n<p>Cream is not enough when a heel crack is deep, bleeds, hurts or looks infected. The CDC lists dry, cracked skin on the feet among the signs to show a doctor right away when you have diabetes. An open crack lets bacteria in. Call the same day for:</p>\n<ul>\n<li>A crack that is open, bleeding or weeping</li>\n<li>Redness, warmth, swelling or pus</li>\n<li>Any new sore or blister, even a small one</li>\n<li>New numbness, or a foot that is hotter than the other</li>\n</ul>\n<p>Go to an emergency room for fever, black skin, redness that spreads or a foot that suddenly turns cold, pale or blue. Our {{link:diabetic-blister-on-foot|diabetic blister}} checker sorts these signs by urgency. For heels without diabetes, see {{link:cracked-heels|cracked heels}}.</p>\n\n<h2>Which creams in the table fit which need?</h2>\n<p>Match the cream to your skin and to what your care team allows. If you want the plainest option, tap \"No fragrance listed\" and \"No acids listed\" together. Four creams stay: Gold Bond Diabetics', TheraCare, the O'Keeffe's jar and a 40% urea cream. The 40% cream is sold for rough, thick skin, and its label says to keep it off broken skin. Ask your doctor or podiatrist before you use it.</p>\n<p>If your heels are thick and your doctor agrees to urea, a mid-strength balm is one choice. This one is in our catalog, and its maker says it suits the daily skin care of people with diabetes. It also contains glycolic acid and fragrance.</p>\n{{product:flexitol-heel-balm|A 25% urea heel balm}}\n<p>We left out several creams because we could not open a US maker page or label for them, including {{link:cerave-sa-renewing-foot-cream-vs-ebanel-urea-40-plus|CeraVe SA Renewing Foot Cream}}. The table cannot tell you how a cream feels or if it suits your skin. More choices are in our <a href=\"/foot-creams-and-lotions/\">foot creams and lotions</a> section, and the shoe side is covered in {{link:diabetic-shoes-medicare|diabetic shoes and Medicare}}.</p>\n{{figure:infographic}}",
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/diabetic-foot-cream-diagram.webp",
+   "alt": "Bar chart. People with diabetes who still had a deep open heel crack after using a urea, glycerin and petrolatum cream or a placebo cream. After 2 weeks: 24.7% and 42.7%. After 4 weeks: 6.4% and 24.1%. Complete healing at 4 weeks, 46.3% and 33.3%, was not statistically different.",
+   "caption": "Figure 1: Deep heel cracks still open after 2 and 4 weeks in a trial of 167 people with diabetes. Source: Gin et al., Diabetic Medicine, 2017.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/diabetic-foot-cream-infographic.webp",
+   "alt": "Infographic: read the ingredients of a diabetic foot cream. Of 14 creams, 6 list no peeling acid, 8 list urea or a relative, 3 state the urea percent and 8 list no fragrance. What each ingredient does, four steps to apply cream, never between the toes, and when to call a doctor instead.",
+   "caption": "Infographic: how to read a diabetic foot cream label and apply the cream. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3100
+  }
+ },
+ "rail": [
+  "flexitol-heel-balm"
+ ],
+ "related": [
+  "diabetic-blister-on-foot",
+  "diabetic-shoes-medicare",
+  "cracked-heels",
+  "urea-cream-20-vs-40-percent-difference"
+ ],
+ "faqs": [
+  {
+   "q": "Which foot cream should I use if I have diabetes?",
+   "a": "No guideline names one brand. The ADA suggests plain petroleum jelly or an unscented hand cream after bathing. Look for petrolatum, dimethicone or glycerin, no fragrance and no peeling acid. Ask your podiatrist about urea if your heels are thick or cracked."
+  },
+  {
+   "q": "Why should you not put cream between your toes if you have diabetes?",
+   "a": "Extra moisture between the toes can lead to infection, say the CDC and the American Diabetes Association. Keep the cream on the tops and bottoms of your feet. NIDDK suggests talcum powder or cornstarch between clean, dry toes."
+  },
+  {
+   "q": "Can people with diabetes use urea cream on their feet?",
+   "a": "Trials in people with diabetes used creams with 5% and 10% urea, and dry skin improved. Strong 40% creams loosen thick skin, so ask your doctor or podiatrist first. Do not put any of them on an open crack or sore."
+  },
+  {
+   "q": "Is salicylic acid safe for diabetic feet?",
+   "a": "Ask your doctor first. US rules require corn and callus removers with salicylic acid to warn people with diabetes or poor circulation not to use them. The ADA says chemical callus removers can burn the skin."
+  },
+  {
+   "q": "Is O'Keeffe's Healthy Feet safe for people with diabetes?",
+   "a": "The maker says many people with diabetes use its products, but it tells them to check with a healthcare provider before they start a new foot care routine. The original jar lists glycerin, allantoin and paraffin, and no urea or peeling acid."
+  },
+  {
+   "q": "Is petroleum jelly good for diabetic feet?",
+   "a": "Yes, on dry skin that is not broken. Both the ADA and NIDDK mention petroleum jelly. Use a thin coat on the tops and bottoms, not between the toes, and put on socks before you walk."
+  }
+ ],
+ "sources": [
+  {
+   "title": "DailyMed: Gold Bond Diabetics' Dry Skin Relief Foot Cream label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77b8c30b-d5ba-42ce-9313-4ce1b0bce873"
+  },
+  {
+   "title": "DailyMed: Urea 40% Cream label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ecf6454-e47a-4d3b-b2d4-8b0224c5a74c"
+  },
+  {
+   "title": "DailyMed: Urea Cream 40% prescription label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0920f780-b504-1fea-e063-6394a90ae5a9"
+  },
+  {
+   "title": "Gold Bond: Healing Foot Cream",
+   "url": "https://www.goldbond.com/skincare-products/healing-foot-cream/"
+  },
+  {
+   "title": "American Diabetes Association: Foot complications",
+   "url": "https://diabetes.org/about-diabetes/complications/foot-complications"
+  },
+  {
+   "title": "CDC: Diabetes and Your Feet",
+   "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+  },
+  {
+   "title": "NIDDK: Diabetes and Foot Problems",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  },
+  {
+   "title": "IWGDF: Guidelines on diabetes-related foot disease (2023, PDF)",
+   "url": "https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-Guidelines-2023.pdf"
+  },
+  {
+   "title": "21 CFR 358.550: Labeling of corn and callus remover drug products",
+   "url": "https://www.law.cornell.edu/cfr/text/21/358.550"
+  },
+  {
+   "title": "Gin et al. 2017, Diabetic Medicine: Moisturizer for xerosis and cracks of the feet in diabetes",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28627029/"
+  },
+  {
+   "title": "Federici et al. 2012: Urea 5%, arginine and carnosine cream in type 2 diabetes",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3506450/"
+  },
+  {
+   "title": "Tejeda Ramírez et al. 2024: Two 10% urea creams in diabetic foot syndrome",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38648245/"
+  },
+  {
+   "title": "Foot skin care for dry skin in diabetes: scoping review (2025)",
+   "url": "https://link.springer.com/article/10.1007/s13340-025-00814-0"
+  }
+ ],
+ "about": "This page compares labels and maker pages with guidance from the American Diabetes Association, the CDC, NIDDK and the IWGDF. We read labels. We did not use or test the creams. It is general information, not a diagnosis, and it does not replace your care team. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/skin-conditions.webp",
+ "rail_default": "tools"
+}

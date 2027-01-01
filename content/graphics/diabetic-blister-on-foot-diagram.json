@@ -1,0 +1,55 @@
+{
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/diagrams/diabetic-blister-on-foot-diagram.webp",
+ "slug": "diabetic-blister-on-foot",
+ "size": "wide",
+ "brand_name": "Beauty Feet Now",
+ "site": "beautyfeetnow.com",
+ "kicker": "Blister on foot with diabetes",
+ "title": "Diabetic blisters heal slowly: call, do not wait",
+ "subtitle": "Typical healing time in weeks, by source",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": " wk",
+   "min": 0,
+   "max": 8,
+   "items": [
+    {
+     "label": "Diabetic blister (2025 review)",
+     "lo": 2,
+     "hi": 6,
+     "tone": "warn",
+     "text": "2 to 6 weeks"
+    },
+    {
+     "label": "Diabetic blister (ADA)",
+     "lo": 3,
+     "hi": 3,
+     "tone": "warn",
+     "text": "about 3 weeks"
+    },
+    {
+     "label": "Diabetic blister (Diabetes UK)",
+     "lo": 0,
+     "hi": 5,
+     "tone": "warn",
+     "text": "up to 5 weeks"
+    },
+    {
+     "label": "Friction blister (AAD)",
+     "lo": 1,
+     "hi": 2,
+     "tone": "ok",
+     "text": "1 to 2 weeks"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "With diabetes:",
+   "text": "The CDC lists a foot blister among the signs to show a doctor right away, not at the next appointment.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Abate and others 2025 (PMC11908747), American Diabetes Association, Diabetes UK, American Academy of Dermatology, CDC"
+}

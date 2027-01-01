@@ -1,0 +1,110 @@
+{
+ "brand": "beautyfeetnow",
+ "file": "F:/ubersuggest/beautyfeetnow/assets/images/infographics/diabetic-foot-cream-infographic.webp",
+ "slug": "diabetic-foot-cream",
+ "kicker": "Diabetic foot cream",
+ "title": "Read the ingredients, not the word diabetic",
+ "subtitle": "What 14 foot and dry skin creams list on their labels, and how the ADA, CDC and NIDDK say to use them.",
+ "hero": {
+  "value": "6",
+  "label": "of 14 creams list no lactic, glycolic or salicylic acid",
+  "note": "Our count from DailyMed labels and maker pages, January 1, 2027"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "What the 14 labels show",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "8",
+     "label": "list urea or a urea relative",
+     "icon": "drop",
+     "tone": "cyan"
+    },
+    {
+     "value": "3",
+     "label": "tell you the urea percent",
+     "icon": "info",
+     "tone": "amber"
+    },
+    {
+     "value": "8",
+     "label": "list no fragrance or scented oil",
+     "icon": "check",
+     "tone": "blue"
+    }
+   ],
+   "note": "DailyMed and maker pages."
+  },
+  {
+   "type": "table",
+   "title": "What each ingredient does",
+   "icon": "search",
+   "columns": [
+    "On the label",
+    "What it is there for"
+   ],
+   "rows": [
+    [
+     "Petrolatum, dimethicone",
+     "Seal and protect chapped, cracked skin"
+    ],
+    [
+     "Glycerin",
+     "Draws water into the skin"
+    ],
+    [
+     "Urea",
+     "Holds water; softens thick skin at 40%"
+    ],
+    [
+     "Lactic, glycolic, salicylic acid",
+     "Peel rough skin. Ask your doctor first"
+    ]
+   ],
+   "note": "DailyMed labels, CeraVe and O'Keeffe's maker pages."
+  },
+  {
+   "type": "steps",
+   "title": "How to put it on",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Look first",
+     "text": "Check soles, heels and between toes for cracks or sores.",
+     "icon": "search"
+    },
+    {
+     "title": "Wash and dry",
+     "text": "Do not soak. Dry between the toes.",
+     "icon": "drop"
+    },
+    {
+     "title": "Thin coat, tops and bottoms",
+     "text": "CDC and NIDDK advice.",
+     "icon": "layers"
+    },
+    {
+     "title": "Never between the toes",
+     "text": "Extra moisture there can lead to infection.",
+     "icon": "alert"
+    }
+   ],
+   "note": "CDC, NIDDK, American Diabetes Association."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Cream is not for an open sore",
+   "text": "A crack that bleeds, a sore, redness, warmth or pus needs a doctor or podiatrist today, not a cream."
+  }
+ ],
+ "sources": [
+  "DailyMed labels and maker pages for 14 creams",
+  "CDC: Diabetes and Your Feet",
+  "NIDDK: Diabetes and Foot Problems",
+  "American Diabetes Association: Foot complications"
+ ]
+}

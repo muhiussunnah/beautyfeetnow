@@ -1,0 +1,519 @@
+{
+ "slug": "foot-powder-comparison",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Foot Powder: Gold Bond vs Antifungal Powders, Label by Label",
+ "card_title": "Foot Powder: Gold Bond vs Antifungal Powders, Label by Label",
+ "meta_description": "Gold Bond foot powder uses menthol for itch, not an antifungal. Sort 14 powders by active ingredient, purpose, base and age line in our label table.",
+ "category": "foot-creams-and-lotions",
+ "cluster": "skin-conditions",
+ "role": "support",
+ "kicker": "Dataset",
+ "centerpiece": "labels",
+ "date_published": "2027-01-31T15:45:05+00:00",
+ "date_modified": "2027-01-31T15:45:05+00:00",
+ "answer": "<p><strong>Gold Bond foot powder is for itch and dampness, not fungus: its active ingredient is menthol 1%.</strong> For athlete's foot you have now, choose miconazole nitrate 2%. Three of the four tolnaftate 1% labels here only claim to prevent it. The table below compares 14 labels. If you have diabetes, an open sore or spreading redness, see a doctor before you use any powder.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>All three Gold Bond powders we checked list menthol, from 0.15% to 1%, and none claims to work on athlete's foot.</li><li>Nine of the 14 labels are antifungal: five with miconazole nitrate 2% and four with tolnaftate 1%.</li><li>Every miconazole label gives the same athlete's foot course: twice a day for 4 weeks.</li><li>Powders for moisture absorb sweat. They do not stop sweating and they do not treat fungus.</li><li>None of the 14 labels lists talc, and seven say talc-free on the package.</li></ul>",
+ "tools": {
+  "labels": {
+   "type": "datatable",
+   "heading": "Foot powders compared, label by label",
+   "lead": "Tap what you need, such as antifungal, itch or talc-free, and the table keeps only the powders whose label fits. Each row links to the Drug Facts label we read.",
+   "checked": "2027-01-01",
+   "compiled_from": "the Drug Facts labels on DailyMed (US National Library of Medicine)",
+   "source_head": "Label",
+   "row_note": "Each row links to the label we read.",
+   "columns": [
+    {
+     "key": "name",
+     "label": "Powder",
+     "sort": "text"
+    },
+    {
+     "key": "active",
+     "label": "Active ingredient",
+     "sort": "text"
+    },
+    {
+     "key": "purpose",
+     "label": "Purpose on the label",
+     "sort": "text"
+    },
+    {
+     "key": "use",
+     "label": "What the label says it does"
+    },
+    {
+     "key": "base",
+     "label": "Base"
+    },
+    {
+     "key": "often",
+     "label": "How often"
+    },
+    {
+     "key": "age",
+     "label": "Age line"
+    }
+   ],
+   "rows": [
+    {
+     "id": "gold-bond-foot",
+     "cells": {
+      "name": "Gold Bond Foot, maximum strength<br>(shaker)",
+      "active": "Menthol 1%",
+      "purpose": "External analgesic (itch)",
+      "use": "Pain and itch of minor skin irritations on the foot",
+      "base": "Cornstarch, baking soda",
+      "often": "Up to 3 or 4 times a day",
+      "age": "2 and over. Under 2: ask a doctor"
+     },
+     "tags": [
+      "itch"
+     ],
+     "source": {
+      "label": "Gold Bond foot powder label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5460864-9b68-4838-b956-faed6565890b"
+     },
+     "amazon": "medicated foot powder menthol 1%"
+    },
+    {
+     "id": "gold-bond-original",
+     "cells": {
+      "name": "Gold Bond Body, original<br>(shaker)",
+      "active": "Menthol 0.15%",
+      "purpose": "External analgesic (itch)",
+      "use": "Pain and itch of minor cuts, burns, bites and irritations",
+      "base": "Cornstarch, zinc oxide",
+      "often": "Up to 3 or 4 times a day",
+      "age": "2 and over. Under 2: ask a doctor"
+     },
+     "tags": [
+      "itch"
+     ],
+     "source": {
+      "label": "Gold Bond original label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=355b217a-6ebc-4aab-97cd-ec9eab84eb65"
+     },
+     "amazon": "medicated body powder menthol"
+    },
+    {
+     "id": "gold-bond-extra",
+     "cells": {
+      "name": "Gold Bond Body, extra strength<br>(shaker)",
+      "active": "Menthol 0.8%",
+      "purpose": "External analgesic (itch)",
+      "use": "Pain and itch of minor cuts, burns, bites and irritations",
+      "base": "Cornstarch, zinc oxide",
+      "often": "Up to 3 or 4 times a day",
+      "age": "2 and over. Under 2: ask a doctor"
+     },
+     "tags": [
+      "itch"
+     ],
+     "source": {
+      "label": "Gold Bond extra strength label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b75b7de-9c0b-4edf-b923-320f7d2bb1e6"
+     },
+     "amazon": "medicated body powder menthol extra strength"
+    },
+    {
+     "id": "heb-foot",
+     "cells": {
+      "name": "H-E-B Corn Starch Foot<br>(shaker)",
+      "active": "Menthol 1%",
+      "purpose": "External analgesic (itch)",
+      "use": "Pain and itch of minor cuts, burns, bites and irritations",
+      "base": "Cornstarch, baking soda. Says talc-free",
+      "often": "Up to 3 or 4 times a day",
+      "age": "2 and over. Under 2: ask a doctor"
+     },
+     "tags": [
+      "itch",
+      "talcfree"
+     ],
+     "source": {
+      "label": "H-E-B foot powder label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6675e00-bc6b-4466-a283-4cece5f91970"
+     },
+     "amazon": "talc free medicated foot powder menthol"
+    },
+    {
+     "id": "zeasorb-af",
+     "cells": {
+      "name": "Zeasorb AF<br>(shaker)",
+      "active": "Miconazole nitrate 2%",
+      "purpose": "Antifungal",
+      "use": "Treats most athlete's foot",
+      "base": "Tapioca starch, cornstarch. Says talc-free",
+      "often": "Twice a day for 4 weeks",
+      "age": "Not under 2 unless a doctor directs"
+     },
+     "tags": [
+      "antifungal",
+      "talcfree"
+     ],
+     "source": {
+      "label": "Zeasorb athlete's foot label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09bb313e-90cb-5629-e063-6294a90ac268"
+     },
+     "amazon": "miconazole nitrate 2% antifungal powder talc free"
+    },
+    {
+     "id": "lotrimin-powder",
+     "cells": {
+      "name": "Lotrimin AF Powder<br>(shaker)",
+      "active": "Miconazole nitrate 2%",
+      "purpose": "Antifungal",
+      "use": "Treats most athlete's foot, jock itch and ringworm",
+      "base": "Cornstarch, kaolin, baking soda, zinc oxide",
+      "often": "Twice a day for 4 weeks",
+      "age": "Not under 2 unless a doctor directs"
+     },
+     "tags": [
+      "antifungal"
+     ],
+     "source": {
+      "label": "Lotrimin antifungal powder label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cebd222c-074f-443c-bd37-612114b27bbd"
+     },
+     "amazon": "miconazole nitrate 2% antifungal powder"
+    },
+    {
+     "id": "lotrimin-spray",
+     "cells": {
+      "name": "Lotrimin AF Spray<br>(spray)",
+      "active": "Miconazole nitrate 2%",
+      "purpose": "Antifungal",
+      "use": "Treats most athlete's foot, jock itch and ringworm",
+      "base": "Cornstarch, kaolin. Says talc-free",
+      "often": "Twice a day for 4 weeks",
+      "age": "Not under 2 unless a doctor directs"
+     },
+     "tags": [
+      "antifungal",
+      "talcfree"
+     ],
+     "source": {
+      "label": "Lotrimin AF powder spray label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=163996c6-af54-21ac-e063-6394a90ac05c"
+     },
+     "amazon": "miconazole nitrate 2% powder spray"
+    },
+    {
+     "id": "desenex",
+     "cells": {
+      "name": "Desenex<br>(shaker)",
+      "active": "Miconazole nitrate 2%",
+      "purpose": "Antifungal",
+      "use": "Treats most athlete's foot",
+      "base": "Tapioca starch, cornstarch",
+      "often": "Twice a day for 4 weeks",
+      "age": "Not under 2 unless a doctor directs"
+     },
+     "tags": [
+      "antifungal"
+     ],
+     "source": {
+      "label": "Desenex label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09964187-12f1-bbe6-e063-6394a90acba0"
+     },
+     "amazon": "miconazole nitrate 2% foot powder"
+    },
+    {
+     "id": "arm-hammer",
+     "cells": {
+      "name": "Arm & Hammer Athlete's Foot<br>(shaker)",
+      "active": "Miconazole nitrate 2%",
+      "purpose": "Antifungal",
+      "use": "Treats most athlete's foot, jock itch and ringworm",
+      "base": "Cornstarch, cellulose, baking soda. Says talc-free",
+      "often": "Twice a day for 4 weeks",
+      "age": "Not under 2 unless a doctor directs"
+     },
+     "tags": [
+      "antifungal",
+      "talcfree"
+     ],
+     "source": {
+      "label": "Arm & Hammer athlete's foot label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38cc0c66-82b5-bac4-e063-6294a90a23f0"
+     },
+     "amazon": "athletes foot powder miconazole baking soda"
+    },
+    {
+     "id": "lotrimin-daily",
+     "cells": {
+      "name": "Lotrimin AF Daily Prevention<br>(shaker)",
+      "active": "Tolnaftate 1%",
+      "purpose": "Antifungal",
+      "use": "Prevents most athlete's foot",
+      "base": "Cornstarch, kaolin, baking soda",
+      "often": "Once or twice a day",
+      "age": "Not under 2 unless a doctor directs"
+     },
+     "tags": [
+      "antifungal",
+      "prevent"
+     ],
+     "source": {
+      "label": "Lotrimin Daily Prevention label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e8f9211-e85d-725a-e053-2995a90a09b3"
+     },
+     "amazon": "tolnaftate 1% foot powder"
+    },
+    {
+     "id": "scholl",
+     "cells": {
+      "name": "Scholl's Wellness Tolnaftate<br>(shaker)",
+      "active": "Tolnaftate 1%",
+      "purpose": "Antifungal",
+      "use": "Prevents most athlete's foot",
+      "base": "Cornstarch, kaolin, baking soda, zinc oxide",
+      "often": "Once or twice a day",
+      "age": "Not under 2 unless a doctor directs"
+     },
+     "tags": [
+      "antifungal",
+      "prevent"
+     ],
+     "source": {
+      "label": "Scholl's Wellness powder label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a0e006b-60b1-41b9-a5d2-ff0e34b48ff5"
+     },
+     "amazon": "tolnaftate 1% antifungal powder"
+    },
+    {
+     "id": "tinactin",
+     "cells": {
+      "name": "Tinactin<br>(spray)",
+      "active": "Tolnaftate 1%",
+      "purpose": "Antifungal",
+      "use": "Treats and helps prevent most athlete's foot; treats ringworm",
+      "base": "Cornstarch, kaolin. Says talc-free",
+      "often": "Treat: twice a day for 4 weeks. Prevent: once or twice a day",
+      "age": "Not under 2 unless a doctor directs"
+     },
+     "tags": [
+      "antifungal",
+      "prevent",
+      "talcfree"
+     ],
+     "source": {
+      "label": "Tinactin powder spray label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0beda157-efd2-5245-e063-6394a90a6911"
+     },
+     "amazon": "tolnaftate 1% powder spray"
+    },
+    {
+     "id": "fungi-nail",
+     "cells": {
+      "name": "Fungi-Nail Everyday<br>(spray)",
+      "active": "Tolnaftate 1%",
+      "purpose": "Antifungal",
+      "use": "Helps prevent most athlete's foot. Not for nail fungus",
+      "base": "Cornstarch, kaolin. Says talc-free",
+      "often": "Once or twice a day",
+      "age": "Not under 2 unless a doctor directs"
+     },
+     "tags": [
+      "antifungal",
+      "prevent",
+      "talcfree"
+     ],
+     "source": {
+      "label": "Fungi-Nail powder spray label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ed1a08a-3019-4564-968f-154e659c05e1"
+     },
+     "amazon": "tolnaftate antifungal foot powder spray"
+    },
+    {
+     "id": "lotrimin-sweat",
+     "cells": {
+      "name": "Lotrimin Daily Sweat and Odor Control<br>(shaker)",
+      "active": "Topical starch 83.7%",
+      "purpose": "Skin protectant",
+      "use": "Protects, and helps relieve minor skin irritation",
+      "base": "Cornstarch is the active. Kaolin, zinc oxide. Says talc-free",
+      "often": "As needed. Not on broken skin",
+      "age": "Not stated"
+     },
+     "tags": [
+      "talcfree"
+     ],
+     "source": {
+      "label": "Lotrimin Sweat and Odor label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ec5c80d-b550-496f-e053-2a95a90a5489"
+     },
+     "amazon": "talc free foot powder sweat odor control"
+    }
+   ],
+   "filters": {
+    "label": "Show me",
+    "mode": "all",
+    "chips": [
+     {
+      "tag": "antifungal",
+      "label": "Antifungal"
+     },
+     {
+      "tag": "prevent",
+      "label": "Prevents athlete's foot"
+     },
+     {
+      "tag": "itch",
+      "label": "Itch relief"
+     },
+     {
+      "tag": "talcfree",
+      "label": "Says talc-free"
+     },
+     {
+      "tag": "diabetes",
+      "label": "I have diabetes",
+      "stop": "<p>Show a rash, crack or sore on your foot to your doctor or podiatrist before you treat it yourself. NIDDK does suggest talcum powder or cornstarch between clean, dry toes to keep them dry. That is for healthy skin, not for an open sore.</p>"
+     }
+    ]
+   },
+   "note": "<p>\"Base\" names the main powders in the inactive ingredient list, not every ingredient. \"Says talc-free\" means those words are in the package text on DailyMed. The other seven labels do not say it, but none of the 14 lists talc as an ingredient. Makers change formulas, so check the box in your hand.</p>"
+  }
+ },
+ "body": "<h2>Is Gold Bond foot powder antifungal?</h2>\n<p>No, Gold Bond foot powder is not an antifungal by its label. The Drug Facts box of the Maximum Strength Foot Powder lists one active ingredient, menthol 1%. Its purpose is \"external analgesic\", which means it eases itch and minor pain. The label says nothing about fungus or athlete's foot.</p>\n<p>The two Gold Bond body powders in our table also use menthol, at 0.15% (original) and 0.8% (extra strength). All three are built on cornstarch. The foot version adds baking soda, and the body versions add zinc oxide.</p>\n<p>So Gold Bond is a fair pick for damp, itchy feet with no infection. If the skin between your toes peels, cracks or burns, compare it with our guide to {{link:what-does-athletes-foot-look-like|what athlete's foot looks like}} first.</p>\n\n<h2>Which active ingredient does which job?</h2>\n<p>The active ingredient decides the job: miconazole treats fungus, tolnaftate mostly prevents it, menthol calms itch, and starch absorbs sweat. The words \"medicated foot powder\" on the front do not tell you which one you have.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Your problem</th><th scope=\"col\">Active ingredient to look for</th><th scope=\"col\">What it will not do</th></tr></thead><tbody>\n<tr><td>Athlete's foot you have now</td><td>Miconazole nitrate 2%, or a tolnaftate 1% label that says it treats</td><td>Nail fungus. These labels say the product is not effective on nails</td></tr>\n<tr><td>Athlete's foot that keeps coming back</td><td>Tolnaftate 1%, labeled for daily prevention</td><td>Three of the four tolnaftate labels here claim prevention only</td></tr>\n<tr><td>Itch from a minor skin irritation</td><td>Menthol 0.15% to 1%</td><td>Treat a fungus. Stop after 7 days without improvement</td></tr>\n<tr><td>Sweat, damp socks, odor</td><td>Any cornstarch-based powder; topical starch 83.7% in one product</td><td>Stop your feet from sweating</td></tr>\n</tbody></table></div>\n<p>Powders made for moisture are not antifungals. They can keep skin drier, which helps, but a dry fungus is still a fungus.</p>\n\n<h2>What is the right antifungal foot powder for athlete's foot?</h2>\n<p>An antifungal foot powder for athlete's foot should list miconazole nitrate 2% or tolnaftate 1% in the Drug Facts box, with athlete's foot under \"Uses\". Read the verb too: \"cures\" or \"treatment\" is for an infection you have, \"prevents\" is for daily use. All five miconazole labels in our table give the same course: a thin layer twice a day for 4 weeks.</p>\n<p>A cream can be quicker. The Lamisil AT cream label (terbinafine 1%) gives a 1 week course for athlete's foot between the toes. Our table of {{link:over-the-counter-athletes-foot-treatment|over-the-counter athlete's foot treatments}} lists the course for each type. Powder is still useful next to a cream. DermNet says to treat shoes with antifungal powder, and the Merck Manual lists antifungal powders among the ways to keep feet dry and prevent a return.</p>\n\n<h2>How do you use foot powder the right way?</h2>\n<p>Use foot powder on clean, fully dry skin, in a thin layer, with extra care between the toes. These steps come from the labels in our table:</p>\n<ol>\n<li><strong>Wash and dry.</strong> Dry each gap between the toes with a towel.</li>\n<li><strong>Apply a thin layer.</strong> Cover the soles and the spaces between the toes. Keep the powder away from your eyes, and do not breathe it in.</li>\n<li><strong>Spray cans: shake first.</strong> The labels say not to use them near heat or flame, or while smoking.</li>\n<li><strong>Treat the shoes too.</strong> The Gold Bond foot label says to sprinkle inside shoes.</li>\n<li><strong>Change shoes and socks</strong> at least once a day, as the miconazole labels ask.</li>\n<li><strong>Keep going.</strong> An antifungal course is 4 weeks, even if the itch stops sooner.</li>\n</ol>\n<p>Check the age line before you use it on a child. The antifungal labels say not under age 2 unless a doctor directs, and to supervise children. If you are pregnant, ask your midwife or doctor first.</p>\n\n<h2>Does foot powder help sweaty feet, odor or trench foot?</h2>\n<p>Foot powder can absorb sweat and cut odor, but it does not stop sweating or treat trench foot. The evidence is different for each one:</p>\n<ul>\n<li><strong>Sweaty feet.</strong> Powder soaks up moisture. An antiperspirant is the product that blocks sweat glands for a while. The American Academy of Dermatology (AAD) says the non-prescription ones work only for mild heavy sweating. More steps are in our guide to {{link:sweaty-feet|sweaty feet}}.</li>\n<li><strong>Foot odor.</strong> The NHS lists foot powder or an antiperspirant among its self-care steps for smelly feet, next to daily washing and not wearing the same shoes two days in a row. See {{link:smelly-feet|smelly feet}} for the causes.</li>\n<li><strong>Trench foot.</strong> Cleveland Clinic lists gentle rewarming, then a clean, dry, warm and raised foot. Powder is not part of its advice. Trench foot needs medical care, so read our {{link:trench-foot|trench foot}} page and do not rely on powder.</li>\n</ul>\n<p>Powder is not a blister shield either. A 2024 review in the Journal of Athletic Training found that talc gave no benefit, or led to more blisters.</p>\n\n<h2>Is a talc-free foot powder safer?</h2>\n<p>A talc-free foot powder avoids an open question, and it is easy to find, because none of the 14 labels lists talc. The American Cancer Society reports that the cancer agency IARC now rates talc as \"probably carcinogenic to humans\". It also says the human evidence, for ovarian cancer, is limited. Talc that contains asbestos is rated as carcinogenic.</p>\n<p>The FDA says studies of genital talc use have not conclusively shown a link with ovarian cancer and that more research is needed. Those studies are about genital use, not feet. If you want to avoid talc, look for \"talc-free\" on the front, then read the inactive ingredients. Whatever the base, avoid breathing in the dust.</p>\n\n<h2>When should a doctor look at your feet?</h2>\n<p>See a doctor if an antifungal powder has not helped after 4 weeks, or a menthol powder after 7 days. Those limits are printed on the labels. Go sooner for:</p>\n<ul>\n<li>Redness that spreads, warmth, swelling, pus or fever</li>\n<li>Open cracks, blisters or sores between the toes</li>\n<li>Thick, yellow or crumbly nails, which powder does not treat</li>\n<li>Any rash or sore if you have diabetes, numb feet, poor circulation or a weak immune system</li>\n</ul>\n<p>If you have diabetes and you get a fever, redness that spreads or black skin, go to an emergency room.</p>\n<h2>How was this foot powder table made?</h2>\n<p>We opened the Drug Facts label of 14 US powders on DailyMed and copied the active ingredient, purpose, use, directions and age line into one table. We picked products with a current label page that covered four types of active ingredient. We did not try the powders, and the table does not rank them. It cannot tell you what is causing your itch. More products for feet are in our <a href=\"/foot-creams-and-lotions/\">foot creams and lotions</a> section.</p>\n{{shop}}\n{{figure:infographic}}",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Miconazole nitrate 2% powder",
+    "why": "The antifungal type. Every miconazole label we read gives twice a day for 4 weeks for athlete's foot.",
+    "q": "miconazole nitrate 2% antifungal foot powder"
+   },
+   {
+    "name": "Tolnaftate 1% foot powder",
+    "why": "The type labeled for daily prevention if athlete's foot keeps coming back.",
+    "q": "tolnaftate 1% foot powder"
+   },
+   {
+    "name": "Talc-free menthol foot powder",
+    "why": "For itch and dampness without a fungal infection. Look for menthol in the Drug Facts box.",
+    "q": "talc free medicated foot powder menthol"
+   },
+   {
+    "name": "Moisture-wicking socks",
+    "why": "The antifungal labels ask for fresh socks at least once a day. A spare pair in your bag makes that easy.",
+    "q": "moisture wicking socks pack"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/foot-powder-comparison-diagram.webp",
+   "alt": "Table of four active ingredients in 14 US foot and body powders. Menthol 0.15% to 1%, 4 labels, for pain and itch. Miconazole nitrate 2%, 5 labels, treats most athlete's foot, twice a day for 4 weeks. Tolnaftate 1%, 4 labels, prevents most athlete's foot and 1 also treats it. Topical starch 83.7%, 1 label, skin protectant.",
+   "caption": "Figure 1: What each active ingredient in a foot powder is for, from 14 Drug Facts labels. Source: DailyMed, checked January 1, 2027.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/foot-powder-comparison-infographic.webp",
+   "alt": "Infographic: pick a foot powder by the problem. Antifungal miconazole for athlete's foot, tolnaftate for prevention, menthol for itch, a cornstarch base for sweat and odor. Nine of 14 labels are antifungal, seven say talc-free, none lists talc. Four steps for use and when to see a doctor.",
+   "caption": "Infographic: how to match a foot powder to the problem. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3130
+  }
+ },
+ "rail": [],
+ "related": [
+  "over-the-counter-athletes-foot-treatment",
+  "sweaty-feet",
+  "smelly-feet",
+  "trench-foot"
+ ],
+ "faqs": [
+  {
+   "q": "Can I use Gold Bond foot powder for athlete's foot?",
+   "a": "Its label does not list athlete's foot. Gold Bond Medicated Foot Powder contains menthol 1%, which eases itch. For athlete's foot you have now, look for miconazole nitrate 2%, or a tolnaftate 1% label that says it treats athlete's foot and does not only prevent it."
+  },
+  {
+   "q": "What is the difference between medicated and antifungal foot powder?",
+   "a": "\"Medicated\" only means the powder has an active drug ingredient, and that can be menthol for itch or plain starch. \"Antifungal\" under \"Purpose\" means the active ingredient works against fungus, such as miconazole or tolnaftate."
+  },
+  {
+   "q": "Does Gold Bond foot powder have talc?",
+   "a": "The label we read lists no talc. Its inactive ingredients are cornstarch, sodium bicarbonate, acacia gum, silica, tricalcium phosphate, two plant oils and benzethonium chloride. Older cans can differ, so read the box you have."
+  },
+  {
+   "q": "Can I put foot powder in my shoes every day?",
+   "a": "The Gold Bond foot label says to sprinkle it inside shoes, and DermNet advises antifungal powder in shoes for athlete's foot. Let the shoes dry out too. The NHS says not to wear the same pair two days in a row."
+  },
+  {
+   "q": "Can people with diabetes use foot powder?",
+   "a": "On healthy skin, usually yes. NIDDK suggests talcum powder or cornstarch between the toes after washing and drying. Do not put powder on a crack, blister or sore. Have a doctor or podiatrist look at it, and at any rash."
+  },
+  {
+   "q": "How long does antifungal foot powder take to work?",
+   "a": "The miconazole labels give a full course of 4 weeks, twice a day, for athlete's foot. If there is no improvement within 4 weeks, or the skin gets irritated, the labels say to stop and ask a doctor."
+  }
+ ],
+ "sources": [
+  {
+   "title": "DailyMed: Gold Bond Medicated Maximum Strength Foot Powder label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5460864-9b68-4838-b956-faed6565890b"
+  },
+  {
+   "title": "DailyMed: Zeasorb Athlete's Foot (miconazole nitrate 2%) label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09bb313e-90cb-5629-e063-6294a90ac268"
+  },
+  {
+   "title": "DailyMed: Lotrimin Daily Prevention (tolnaftate 1%) label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e8f9211-e85d-725a-e053-2995a90a09b3"
+  },
+  {
+   "title": "DailyMed: Lamisil AT cream (terbinafine 1%) label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1aa5e03a-432b-4154-ab6e-6dbce7a67109"
+  },
+  {
+   "title": "DermNet: Tinea pedis",
+   "url": "https://dermnetnz.org/topics/tinea-pedis"
+  },
+  {
+   "title": "Merck Manual Consumer Version: Athlete's Foot",
+   "url": "https://www.merckmanuals.com/home/skin-disorders/fungal-skin-infections/athlete-s-foot-tinea-pedis"
+  },
+  {
+   "title": "American Academy of Dermatology: Hyperhidrosis treatment",
+   "url": "https://www.aad.org/public/diseases/a-z/hyperhidrosis-treatment"
+  },
+  {
+   "title": "NHS: Smelly feet",
+   "url": "https://www.nhs.uk/symptoms/smelly-feet/"
+  },
+  {
+   "title": "NHS: Athlete's foot",
+   "url": "https://www.nhs.uk/conditions/athletes-foot/"
+  },
+  {
+   "title": "Cleveland Clinic: Trench Foot",
+   "url": "https://my.clevelandclinic.org/health/diseases/24392-trench-foot"
+  },
+  {
+   "title": "Journal of Athletic Training: Friction blister prevention review (2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10783476/"
+  },
+  {
+   "title": "American Cancer Society: Talcum Powder and Cancer",
+   "url": "https://www.cancer.org/cancer/risk-prevention/chemicals/talcum-powder-and-cancer.html"
+  },
+  {
+   "title": "FDA: Talc",
+   "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/talc"
+  },
+  {
+   "title": "NIDDK: Diabetes and Foot Problems",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  }
+ ],
+ "about": "This page compares the Drug Facts labels of 14 US powders with guidance from the AAD, DermNet, the NHS, NIDDK and the American Cancer Society. We read labels. We did not use or test the powders. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/skin-conditions.webp",
+ "rail_default": "tools"
+}

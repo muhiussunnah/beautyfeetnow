@@ -2749,5 +2749,60 @@
     "archetype": "tool",
     "scheduled_publish_utc": "2027-02-03T12:50:14Z",
     "status": "scheduled"
+  },
+  {
+    "id": 236,
+    "keyword": "skin blister on foot",
+    "title": "Blister on Foot: Match the Spot to the Cause",
+    "slug": "blister-on-foot",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Interactive map for the skin-conditions cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-15T19:18:12Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 237,
+    "keyword": "blister on foot diabetes",
+    "title": "Blister on Foot With Diabetes: How Soon to Call",
+    "slug": "diabetic-blister-on-foot",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Checker for the skin-conditions cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-01-27T15:00:35Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 238,
+    "keyword": "gold bond foot powder",
+    "title": "Foot Powder: Gold Bond vs Antifungal Powders, Label by Label",
+    "slug": "foot-powder-comparison",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Dataset for the skin-conditions cluster (non-commodity page)",
+    "archetype": "data",
+    "scheduled_publish_utc": "2027-01-31T15:45:05Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 239,
+    "keyword": "foot cream diabetes",
+    "title": "Diabetic Foot Cream: Ingredient Table of What Is Inside",
+    "slug": "diabetic-foot-cream",
+    "category_slug": "foot-creams-and-lotions",
+    "macro_context": "Dataset for the skin-conditions cluster (non-commodity page)",
+    "archetype": "data",
+    "scheduled_publish_utc": "2027-02-01T15:11:30Z",
+    "status": "scheduled"
+  },
+  {
+    "id": 240,
+    "keyword": "diabetic shoes for women",
+    "title": "Diabetic Shoes and Medicare: Who Qualifies and What You Pay",
+    "slug": "diabetic-shoes-medicare",
+    "category_slug": "orthotics-and-insoles",
+    "macro_context": "Calculator for the shoe-fit cluster (non-commodity page)",
+    "archetype": "tool",
+    "scheduled_publish_utc": "2027-02-04T21:04:34Z",
+    "status": "scheduled"
   }
 ]

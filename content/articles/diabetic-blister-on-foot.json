@@ -1,0 +1,443 @@
+{
+ "slug": "diabetic-blister-on-foot",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Blister on Foot With Diabetes: How Soon to Call",
+ "card_title": "Blister on Foot With Diabetes: How Soon to Call",
+ "meta_description": "Blister on foot with diabetes? Answer six questions to see how soon you need care: emergency room now, seen today or a call today. Lists infection signs.",
+ "category": "foot-creams-and-lotions",
+ "cluster": "skin-conditions",
+ "role": "support",
+ "kicker": "Checker",
+ "centerpiece": "urgency",
+ "date_published": "2027-01-27T15:00:35+00:00",
+ "date_modified": "2027-01-27T15:00:35+00:00",
+ "answer": "<p><strong>With diabetes, call your doctor or podiatrist about any new blister on your foot, the same day if you can, because it can turn into an ulcer.</strong> Go to an emergency room for fever, black skin, redness that spreads or a foot that suddenly turns cold. Do not pop it. Cover it with a clean, dry bandage and stay off the foot until you are seen.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>The CDC lists a foot blister among the signs to show a doctor right away when you have diabetes.</li><li>Redness that reaches 2 cm or more past the blister is at least a moderate infection in the IWGDF system and needs urgent care.</li><li>About half of people with diabetes have some nerve damage, so a blister may not hurt (CDC).</li><li>True diabetic blisters are rare, painless and heal in about three weeks, says the American Diabetes Association.</li><li>Only a trained professional should drain a blister on a diabetic foot (IWGDF 2023).</li></ul>",
+ "tools": {
+  "urgency": {
+   "type": "checker",
+   "heading": "How soon should you call about this blister?",
+   "lead": "Answer all six questions about your foot. You get one of three answers: emergency room now, be seen today, or call today to book a visit.",
+   "top": 1,
+   "min": 6,
+   "questions": [
+    {
+     "id": "body",
+     "q": "How do you feel right now?",
+     "options": [
+      {
+       "id": "ill",
+       "label": "Fever, chills, shaking, confusion, a racing heart or fast breathing",
+       "points": {
+        "er": 1000
+       },
+       "stop": "sepsis"
+      },
+      {
+       "id": "sugar",
+       "label": "Mostly fine, but my blood sugar is higher than usual",
+       "points": {
+        "today": 10
+       }
+      },
+      {
+       "id": "ok",
+       "label": "Well, as usual",
+       "points": {
+        "week": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "skin",
+     "q": "What do you see on or around the blister?",
+     "help": "Tap every one that fits. Use a mirror or a helper for the sole.",
+     "multi": true,
+     "options": [
+      {
+       "id": "black",
+       "label": "Black, blue or gray skin, or a bad smell",
+       "points": {
+        "er": 1000
+       },
+       "stop": "gangrene"
+      },
+      {
+       "id": "far",
+       "label": "Redness 2 cm (about 3/4 inch) or more past the edge, or red streaks",
+       "points": {
+        "er": 1000
+       },
+       "stop": "spread"
+      },
+      {
+       "id": "pus",
+       "label": "Pus or cloudy fluid, or skin that is red, warm, swollen or more painful",
+       "points": {
+        "today": 10
+       },
+       "stop": "infected"
+      },
+      {
+       "id": "open",
+       "label": "It is open, leaking or the top skin is gone",
+       "points": {
+        "today": 10
+       }
+      },
+      {
+       "id": "blood",
+       "label": "It is filled with blood or looks dark",
+       "points": {
+        "today": 10
+       }
+      },
+      {
+       "id": "clear",
+       "label": "Closed, clear fluid, normal skin around it",
+       "points": {
+        "week": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "foot",
+     "q": "How does the whole foot look and feel?",
+     "options": [
+      {
+       "id": "cold",
+       "label": "It suddenly turned cold, pale or blue",
+       "points": {
+        "er": 1000
+       },
+       "stop": "cold"
+      },
+      {
+       "id": "hot",
+       "label": "It is hot, red or swollen compared with the other foot",
+       "points": {
+        "today": 10
+       },
+       "stop": "charcot"
+      },
+      {
+       "id": "same",
+       "label": "Like the other foot",
+       "points": {
+        "week": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "risk",
+     "q": "Which of these are true for you?",
+     "help": "Tap every one that fits.",
+     "multi": true,
+     "options": [
+      {
+       "id": "numb",
+       "label": "My feet are numb, or I did not feel the blister",
+       "points": {
+        "today": 10
+       }
+      },
+      {
+       "id": "pad",
+       "label": "I have poor circulation (peripheral artery disease)",
+       "points": {
+        "today": 10
+       },
+       "stop": "ischemia"
+      },
+      {
+       "id": "past",
+       "label": "I had a foot ulcer or an amputation before",
+       "points": {
+        "today": 10
+       }
+      },
+      {
+       "id": "kidney",
+       "label": "I have kidney failure or I am on dialysis",
+       "points": {
+        "today": 10
+       }
+      },
+      {
+       "id": "unsure",
+       "label": "I am not sure about my feeling or circulation",
+       "points": {
+        "today": 10
+       }
+      },
+      {
+       "id": "none",
+       "label": "None of these",
+       "points": {
+        "week": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "time",
+     "q": "How long has it been there?",
+     "options": [
+      {
+       "id": "new",
+       "label": "I found it today or yesterday",
+       "points": {
+        "week": 1
+       }
+      },
+      {
+       "id": "days",
+       "label": "A few days, and it is not starting to heal",
+       "points": {
+        "today": 10
+       }
+      },
+      {
+       "id": "back",
+       "label": "It is growing, or blisters keep coming back",
+       "points": {
+        "today": 10
+       }
+      }
+     ]
+    },
+    {
+     "id": "cause",
+     "q": "What caused it?",
+     "options": [
+      {
+       "id": "shoe",
+       "label": "A shoe or sock that rubbed",
+       "points": {
+        "week": 1
+       }
+      },
+      {
+       "id": "heat",
+       "label": "Heat, hot water, a heating pad, sun or cold",
+       "points": {
+        "today": 10
+       }
+      },
+      {
+       "id": "idea",
+       "label": "No idea, it just appeared",
+       "points": {
+        "today": 10
+       }
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "id": "er",
+     "title": "Go to an emergency room now",
+     "level": "stop",
+     "html": "<p>Call 911 or have someone take you. At least one of your answers is a sign that can threaten the foot or your life. The UK guideline NICE NG19 sends people with a diabetic foot wound plus fever, signs of sepsis, poor blood supply or gangrene to hospital care at once.</p><p>Say these words first: \"I have diabetes and a foot wound.\" Keep weight off the foot. Do not cut, drain or soak it.</p>"
+    },
+    {
+     "id": "today",
+     "title": "Call now and ask to be seen today",
+     "level": "stop",
+     "html": "<p>Phone your diabetes doctor or podiatrist now. If they cannot see you today, ask where to go, or use urgent care. The CDC says not to wait for your next appointment when you have a foot blister and diabetes.</p><p>Until you are seen, leave the blister closed, cover it with a clean, dry bandage and stay off the foot. If you get a fever, or the redness spreads, go to an emergency room.</p>"
+    },
+    {
+     "id": "week",
+     "title": "Call today, or as soon as the office opens",
+     "level": "caution",
+     "html": "<p>None of your answers is a red flag, but a clinician still needs to look at the blister. The international guideline (IWGDF 2023) asks people with at-risk feet to call right when they find one during working hours, or at the first chance after that. Ask how soon they want to see you.</p><p>Until the visit, leave it closed, keep it covered, do not wear the shoe that rubbed and check it often, at least every day. Any pus, heat, redness, open skin or no healing after a few days moves you to \"be seen today\".</p>"
+    }
+   ],
+   "stops": [
+    {
+     "id": "sepsis",
+     "title": "Possible sepsis: call 911",
+     "html": "<p>Cleveland Clinic calls sepsis a medical emergency. Chills, confusion, a fast heart rate and fast breathing with any infected wound need an emergency room, not a phone message.</p>"
+    },
+    {
+     "id": "gangrene",
+     "title": "Dark or foul-smelling skin: emergency room now",
+     "html": "<p>NIDDK says a foot infection that turns black and smelly can be gangrene. NICE sends gangrene straight to hospital care.</p>"
+    },
+    {
+     "id": "spread",
+     "title": "Spreading redness: emergency room now",
+     "html": "<p>In the IWGDF classification, redness that reaches 2 cm or more past the wound is at least a moderate infection. The guideline calls moderate and severe infections potentially limb-threatening and asks for urgent evaluation.</p>"
+    },
+    {
+     "id": "cold",
+     "title": "A suddenly cold, pale or blue foot: emergency room now",
+     "html": "<p>The Merck Manual calls a sudden loss of blood flow to a leg a medical emergency. Call 911.</p>"
+    },
+    {
+     "id": "infected",
+     "title": "Possible infection: be seen today",
+     "html": "<p>NIDDK lists red, warm or painful skin as signs of a possible infection. Do not drain the blister and do not wait to see if it settles.</p>"
+    },
+    {
+     "id": "charcot",
+     "title": "A hot, swollen foot: stay off it and be seen today",
+     "html": "<p>It can be an infection or Charcot foot. NIDDK says Charcot foot may start with redness, warmth and swelling before bones shift. It may not hurt.</p>"
+    },
+    {
+     "id": "ischemia",
+     "title": "Poor circulation makes this more urgent",
+     "level": "caution",
+     "html": "<p>If the blister is open, or you see pus, warmth or redness, go to an emergency room. NICE sends people with a foot wound and poor blood supply to hospital care at once. If the blister is closed and the skin around it looks normal, be seen today.</p>"
+    }
+   ],
+   "made_from": "the CDC and NIDDK diabetes foot pages, the IWGDF 2023 guidelines, NICE guideline NG19, the American Diabetes Association and the Merck Manual",
+   "note": "<p>The three tiers and the way answers add up are ours. They always show the most urgent answer you gave. No published score exists for a foot blister in diabetes, so if you feel worried, call sooner than the tool says.</p>"
+  }
+ },
+ "body": "<h2>Why is a blister on the foot with diabetes different?</h2>\n<p>A blister on the foot with diabetes is different because you may not feel it, and it may heal slowly. NIDDK says nerve damage can hide a blister until it turns into a sore. Low blood flow makes that sore harder to heal. The CDC says about half of people with diabetes have some nerve damage.</p>\n<p>The international diabetic foot guideline (IWGDF 2023) groups blisters with the warning signs that come before an ulcer. It says they appear to be strong predictors of one. Treating a blister early is a chance to stop the ulcer.</p>\n\n<h2>How soon should you call a doctor?</h2>\n<p>Call the same day if you can, and go to an emergency room for the signs in the first row. The checker above sorts your own answers into one of these three tiers.</p>\n{{figure:diagram}}\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">What is going on</th><th scope=\"col\">How soon</th><th scope=\"col\">Where the rule comes from</th></tr></thead><tbody>\n<tr><td>Fever, chills or confusion; black skin; redness 2 cm or more past the edge; a suddenly cold, pale or blue foot; known poor circulation with an open or infected blister</td><td>Emergency room now</td><td>NICE NG19, IWGDF 2023, Cleveland Clinic, Merck Manual</td></tr>\n<tr><td>Pus, warmth, new redness or pain; an open blister; a hot, swollen foot</td><td>Seen today</td><td>NIDDK, CDC; NICE refers active foot problems within 1 working day</td></tr>\n<tr><td>Numb feet, poor circulation, kidney failure, a past ulcer, or no healing after a few days</td><td>Seen today</td><td>IWGDF risk groups, NIDDK</td></tr>\n<tr><td>Small, closed, clear blister from a shoe, with normal feeling and circulation</td><td>Call today, or as soon as the office opens</td><td>CDC, IWGDF 2023</td></tr>\n</tbody></table></div>\n<p>We built the checker by turning each of these rules into an answer you can tap. Sources do not agree on every detail. The CDC and Diabetes UK say to call right away about any new blister. NIDDK says to call right away when one has not started to heal after a few days. We chose the faster advice, so every answer in the checker asks you to call today at the latest, or when the office next opens.</p>\n<p>The tool cannot see your foot, measure its blood flow or test its feeling.</p>\n\n<h2>What are the signs of an infected blister on the foot?</h2>\n<p>An infected blister on the foot is usually red, warm, swollen or more painful, and the fluid turns cloudy, yellow or green. The IWGDF guideline calls a wound infected when at least two local signs are present:</p>\n<ul>\n<li>Swelling or firm skin around it</li>\n<li>Redness that reaches more than 0.5 cm around the wound</li>\n<li>Tenderness or pain</li>\n<li>Extra warmth</li>\n<li>Pus</li>\n</ul>\n<p>With diabetes, do not wait for two. Numb feet may not hurt even when they are infected. A rise in blood sugar can be a clue too: the IWGDF lists worsening high blood sugar among the signs of a new or growing infection. A pus blister on the foot needs care today.</p>\n\n<h2>What is a diabetic blister (bullosis diabeticorum)?</h2>\n<p>A diabetic blister is a rare, painless blister that appears without rubbing in people who have diabetes. Doctors call it bullosis diabeticorum. The American Diabetes Association (ADA) says it looks like a burn blister, has no redness around it and can show up on fingers, hands, toes, feet and sometimes legs.</p>\n<ul>\n<li><strong>Where.</strong> Mostly the feet, and also the hands (DermNet).</li>\n<li><strong>Size.</strong> From 0.5 to 17 cm, or about 1/4 inch to almost 7 inches (DermNet).</li>\n<li><strong>How common.</strong> Rare. A 2025 medical review gives 0.5% of people with diabetes in the US.</li>\n<li><strong>Who.</strong> Mostly people with long-standing diabetes and nerve damage, and about twice as many men as women (2025 review).</li>\n<li><strong>How long.</strong> About three weeks (ADA), two to six weeks (2025 review) or up to five weeks (Diabetes UK).</li>\n</ul>\n<p>The ADA says the only treatment is to bring blood sugar under control. The 2025 review says the cause is still unclear. Both agree that these blisters usually heal by themselves. They can still get infected, so a clinician should confirm what it is. Blisters with no clear cause in someone without diabetes also deserve a blood sugar check, because they can be an early sign.</p>\n\n<h2>What is the treatment for a diabetic blister on the foot?</h2>\n<p>The treatment for a blister on a diabetic foot is done by a clinician: protect it, drain it if needed, treat infection and take pressure off. The IWGDF says blisters should be protected, or drained when necessary, only by a trained professional. Here is what to do until you are seen.</p>\n<ol>\n<li><strong>Call first.</strong> Say that you have diabetes, where the blister is, when you found it, and if your feet are numb.</li>\n<li><strong>Leave it closed.</strong> Diabetes UK says not to burst it yourself.</li>\n<li><strong>Cover it</strong> with a clean, dry bandage (NIDDK). Ask your clinician before you use creams, ointments or special dressings.</li>\n<li><strong>Keep weight off it,</strong> and stop wearing the shoe that rubbed.</li>\n<li><strong>Do not soak it</strong> and do not walk barefoot (ADA).</li>\n<li><strong>Check it often,</strong> at least every day, and check your blood sugar as your care team told you.</li>\n</ol>\n<p>The clinician may check feeling and pulses, clean the spot, prescribe antibiotics or give you a shoe that takes pressure off. For a blister without diabetes, see our map of a {{link:blister-on-foot|blister on the foot by spot}}.</p>\n\n<h2>Why won't a blister on the foot heal with diabetes?</h2>\n<p>A foot blister that won't heal with diabetes usually has one of four problems: pressure on it, poor blood flow, infection or high blood sugar. NIDDK says low blood flow makes sores hard to heal. MedlinePlus says even a few minutes of pressure can undo healing in a foot ulcer.</p>\n<p>About 40% of diabetes-related foot ulcers become infected, according to American Family Physician. So a blister that has not started to heal after a few days is a reason to be seen today. Ask about your circulation, too. Our guide to {{link:poor-circulation-in-feet|poor circulation in the feet}} lists the signs.</p>\n\n<h2>How do you prevent foot blisters when you have diabetes?</h2>\n<p>You prevent foot blisters with diabetes by checking your feet every day and keeping friction out of your shoes. These habits come from NIDDK, the ADA and the IWGDF:</p>\n<ul>\n<li>Look at the tops, soles and between the toes every evening. Use a mirror or ask someone.</li>\n<li>Wear clean, lightly padded socks that fit. NIDDK says socks with no seams are best.</li>\n<li>Feel inside each shoe for stones or rough seams before you put it on.</li>\n<li>Wear new shoes for only a few hours at first, then check for sore areas.</li>\n<li>Never go barefoot, or in socks alone, even at home.</li>\n<li>Moisturize dry skin, but not between the toes. Our {{link:diabetic-foot-cream|diabetic foot cream}} table compares ingredients.</li>\n</ul>\n<p>If your feet have changed shape or you had an ulcer, ask about therapeutic shoes. See who qualifies for {{link:diabetic-shoes-medicare|diabetic shoes under Medicare}}.</p>\n{{shop}}\n\n<h2>When is a foot blister an emergency with diabetes?</h2>\n<p>A foot blister is an emergency with diabetes when you feel ill, the skin turns black, redness spreads or the foot suddenly goes cold. Go to an emergency room or call 911 for:</p>\n<ul>\n<li>Fever, chills, confusion, a racing heart or fast breathing</li>\n<li>Black, blue or gray skin, or a bad smell</li>\n<li>Redness 2 cm or more past the blister, or red streaks</li>\n<li>A foot that suddenly turns cold, pale or blue</li>\n<li>An open or infected blister when you have poor circulation</li>\n</ul>\n<p>A foot that is swollen on one side only has other causes as well. Our {{link:one-swollen-foot|one swollen foot}} checker covers those, including blood clots.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "Two things that help you catch a blister early",
+  "items": [
+   {
+    "name": "Seamless diabetic socks",
+    "why": "Lightly padded socks without toe seams. NIDDK says socks with no seams are best. They should not feel tight.",
+    "q": "seamless diabetic socks non binding"
+   },
+   {
+    "name": "Long-handled foot inspection mirror",
+    "why": "Lets you see your soles if you cannot bend that far. The CDC and NIDDK suggest a mirror for the daily check.",
+    "q": "foot inspection mirror long handle"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/diabetic-blister-on-foot-diagram.webp",
+   "alt": "Range chart of healing time. Diabetic blister: 2 to 6 weeks (2025 review), about 3 weeks (American Diabetes Association), up to 5 weeks (Diabetes UK). Friction blister: 1 to 2 weeks (AAD). Note: the CDC says to show a foot blister to a doctor right away with diabetes.",
+   "caption": "Figure 1: How long diabetic and friction blisters take to heal, by source. Sources: Abate and others (2025), American Diabetes Association, Diabetes UK, AAD, CDC.",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/diabetic-blister-on-foot-infographic.webp",
+   "alt": "Infographic: how soon to call about a foot blister with diabetes. Emergency room now for fever, black skin, redness past 2 cm, red streaks, a suddenly cold foot, or poor blood flow with an open blister. Seen today for pus, warmth, an open blister, a hot swollen foot, numb feet, poor blood flow or a past ulcer. Call today, or when the office opens, for a small closed blister. Also friction versus diabetic blister and four steps until you are seen.",
+   "caption": "Infographic: how soon to call about a foot blister when you have diabetes. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3174
+  }
+ },
+ "rail": [],
+ "related": [
+  "blister-on-foot",
+  "diabetic-foot-cream",
+  "diabetic-shoes-medicare",
+  "poor-circulation-in-feet"
+ ],
+ "faqs": [
+  {
+   "q": "What should a person with diabetes do about a blister on the foot?",
+   "a": "Call your doctor or podiatrist, the same day if you can. The CDC lists a foot blister as a reason not to wait for your next appointment. Until you are seen, leave it closed, cover it with a clean, dry bandage and stay off the foot."
+  },
+  {
+   "q": "Should you pop a blister if you have diabetes?",
+   "a": "No. Diabetes UK says not to burst it yourself, and the IWGDF guideline says draining should be done only by a trained professional. An open blister lets germs in, and a numb foot may not warn you about an infection."
+  },
+  {
+   "q": "What does a diabetic blister on the foot look like?",
+   "a": "It looks like a burn blister, but it is painless and has no redness around it, according to the American Diabetes Association. It can be small or several centimeters wide. It often appears on the feet without any rubbing."
+  },
+  {
+   "q": "How long does a diabetic blister take to heal?",
+   "a": "Sources give different times: about three weeks (American Diabetes Association), two to six weeks (a 2025 review) and up to five weeks (Diabetes UK). That is healing time, not waiting time. Have it checked first."
+  },
+  {
+   "q": "Are blisters on the feet a sign of diabetes?",
+   "a": "Usually not, because most foot blisters come from rubbing. Rarely, painless blisters that appear for no reason can be an early sign of diabetes, according to a 2025 review in Frontiers in Medicine. If that happens to you, ask a doctor for a blood sugar test."
+  },
+  {
+   "q": "Can I go to urgent care for a diabetic foot blister?",
+   "a": "Yes, if your own doctor or podiatrist cannot see you the same day. Go to an emergency room instead for fever, black skin, redness spreading 2 cm or more, or a suddenly cold, pale foot."
+  }
+ ],
+ "sources": [
+  {
+   "title": "CDC: Diabetes and Your Feet",
+   "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+  },
+  {
+   "title": "NIDDK: Diabetes and Foot Problems",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  },
+  {
+   "title": "IWGDF: Guidelines on the prevention and management of diabetes-related foot disease (2023, PDF)",
+   "url": "https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-Guidelines-2023.pdf"
+  },
+  {
+   "title": "NICE guideline NG19: Diabetic foot problems, recommendations",
+   "url": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations"
+  },
+  {
+   "title": "American Diabetes Association: Foot complications",
+   "url": "https://diabetes.org/about-diabetes/complications/foot-complications"
+  },
+  {
+   "title": "American Diabetes Association: Skin complications",
+   "url": "https://diabetes.org/about-diabetes/complications/skin-complications"
+  },
+  {
+   "title": "Abate and others (2025): Cutaneous manifestations of diabetes mellitus, a narrative review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11908747/"
+  },
+  {
+   "title": "DermNet: Diabetic skin disease",
+   "url": "https://dermnetnz.org/topics/skin-problems-associated-with-diabetes-mellitus"
+  },
+  {
+   "title": "Frontiers in Medicine: Skin manifestations in diabetes (2025)",
+   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1640144/full"
+  },
+  {
+   "title": "Diabetes UK: Diabetes and foot problems",
+   "url": "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/complications/feet"
+  },
+  {
+   "title": "American Family Physician: Diabetes-Related Foot Infections, Diagnosis and Treatment",
+   "url": "https://www.aafp.org/pubs/afp/issues/2021/1000/p386.html"
+  },
+  {
+   "title": "MedlinePlus: Diabetes, foot ulcers",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000077.htm"
+  },
+  {
+   "title": "Cleveland Clinic: Sepsis",
+   "url": "https://my.clevelandclinic.org/health/diseases/12361-sepsis"
+  },
+  {
+   "title": "Merck Manual Consumer Version: Peripheral Artery Disease",
+   "url": "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/peripheral-artery-disease"
+  },
+  {
+   "title": "American Academy of Dermatology: How to prevent and treat blisters",
+   "url": "https://www.aad.org/public/everyday-care/injured-skin/burns/prevent-treat-blisters"
+  },
+  {
+   "title": "NHS: Blisters",
+   "url": "https://www.nhs.uk/conditions/blisters/"
+  },
+  {
+   "title": "Harvard Health: Friction Blisters",
+   "url": "https://www.harvardhealth.org/skin-and-hair-health/friction-blisters-a-to-z"
+  }
+ ],
+ "about": "This page summarizes published guidance from the CDC, NIDDK, the American Diabetes Association, the IWGDF, NICE and Diabetes UK. The checker was built by our team from those sources. It is general information, not a diagnosis, and it does not replace a call to your care team. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/skin-conditions.webp",
+ "rail_default": "tools"
+}

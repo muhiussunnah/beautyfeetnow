@@ -1,0 +1,386 @@
+{
+ "slug": "blister-on-foot",
+ "type": "info",
+ "status": "scheduled",
+ "title": "Blister on Foot: Match the Spot to the Cause",
+ "card_title": "Blister on Foot: Match the Spot to the Cause",
+ "meta_description": "Skin blister on foot? Tap the spot on our foot map to see the likely shoe cause, other causes and what to change, plus signs that need a doctor.",
+ "category": "foot-creams-and-lotions",
+ "cluster": "skin-conditions",
+ "role": "support",
+ "kicker": "Interactive map",
+ "centerpiece": "blistermap",
+ "date_published": "2027-01-15T19:18:12+00:00",
+ "date_modified": "2027-01-15T19:18:12+00:00",
+ "answer": "<p><strong>A skin blister on the foot is usually caused by rubbing, and the spot shows which part of the shoe to fix: the heel grip, toe box, length or width.</strong> Leave it closed and covered. Blisters that itch, come in groups or sit where nothing rubs have another cause. With diabetes, numb feet or signs of infection, call a doctor the same day.</p>",
+ "intro": "<p class=\"bf-kt\"><strong>Key takeaways</strong></p><ul><li>In a study of 50 ultramarathon runners, 65% of foot blisters were on the toes and 14% on the heel.</li><li>FootCareMD says to leave 3/8 to 1/2 inch between your longest toe and the end of the shoe.</li><li>The AAD and the NHS say to leave a blister closed, because the top skin protects the raw skin below.</li><li>Harvard Health says widespread or itchy blisters, or blisters where nothing rubs, point to an illness and not friction.</li><li>A friction blister can last two weeks or longer if the same shoe keeps rubbing (Harvard Health).</li></ul>",
+ "tools": {
+  "blistermap": {
+   "type": "hotmap",
+   "heading": "Where is the blister on your foot?",
+   "lead": "Tap the spot on the drawing where your blister is. You get the likely shoe cause, other causes and what to change for that spot.",
+   "views": [
+    {
+     "view": "top"
+    },
+    {
+     "view": "sole"
+    },
+    {
+     "view": "inner"
+    }
+   ],
+   "chips_label": "Highlight the spots that fit",
+   "chips": [
+    {
+     "tag": "tight",
+     "label": "My shoes feel tight"
+    },
+    {
+     "tag": "loose",
+     "label": "My foot slides in the shoe"
+    },
+    {
+     "tag": "itch",
+     "label": "It itches or nothing rubs there"
+    }
+   ],
+   "points": [
+    {
+     "id": "toe-tops",
+     "view": "top",
+     "x": 124,
+     "y": 80,
+     "rx": 26,
+     "ry": 14,
+     "rot": 24,
+     "label": "Tops of the toes",
+     "tags": [
+      "tight"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> A toe box that is too shallow. FootCareMD says toes rub against the top of the shoe when the toe box is too small.</p><p><strong>Other causes.</strong> Toes that bend up, such as hammer toes and claw toes, press on the shoe. A 2024 review in the Journal of Athletic Training names the tops of claw toe joints as a high-pressure spot. Our {{link:hammer-toe|hammer toe}} page explains that shape.</p><p><strong>What to change.</strong> Pick a deeper, rounder toe box. Put a soft bandage or moleskin over the knuckle before a long walk (AAD).</p>"
+    },
+    {
+     "id": "between",
+     "view": "top",
+     "x": 146,
+     "y": 112,
+     "rx": 12,
+     "ry": 12,
+     "label": "Between the toes",
+     "tags": [
+      "tight",
+      "itch"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> A narrow front that squeezes the toes together, so skin rubs on skin. A 2024 paper on blister causes names the spaces between the toes as a common blister site.</p><p><strong>Other causes.</strong> Athlete's foot. Cleveland Clinic says the toe web type mostly sits between the fourth and fifth toes and makes skin crack, peel or flake. See {{link:peeling-skin-between-toes|peeling skin between the toes}}.</p><p><strong>What to change.</strong> Choose a wider front and dry well between the toes. A toe spacer or toe sock needs room in the shoe to help. The review says toe socks are not proven to prevent blisters.</p>"
+    },
+    {
+     "id": "little-toe",
+     "view": "top",
+     "x": 184,
+     "y": 136,
+     "rx": 10,
+     "ry": 20,
+     "rot": 12,
+     "label": "Outer side of the little toe",
+     "tags": [
+      "tight"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> A shoe that is too narrow. FootCareMD says the ball of your foot should sit comfortably in the widest part of the shoe.</p><p><strong>Other causes.</strong> A little toe that curls under, or a bump at its base. Pressure there can also build hard skin, as our {{link:corn-on-pinky-toe|corn on the pinky toe}} guide shows.</p><p><strong>What to change.</strong> Have both feet measured and fit the larger one (FootCareMD). Ask for a wide width, not a longer shoe.</p>"
+    },
+    {
+     "id": "laces",
+     "view": "top",
+     "x": 116,
+     "y": 222,
+     "rx": 36,
+     "ry": 30,
+     "label": "Top of the foot, under the laces",
+     "tags": [
+      "tight",
+      "itch"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> Laces, a strap or a seam pressing on the bones on top of the foot. The 2024 review says tight shoes raise the pressure over bony spots.</p><p><strong>Other causes.</strong> A shoe allergy. DermNet says it usually shows on the same areas of both feet, and often on the tops. Nickel in zips, buckles or hooks affects only the skin beside the metal.</p><p><strong>What to change.</strong> Loosen the laces over the sore spot and check the tongue for folds. If the patch itches and matches the shape of the shoe on both feet, ask a doctor about patch tests.</p>"
+    },
+    {
+     "id": "toe-tips",
+     "view": "sole",
+     "x": 116,
+     "y": 70,
+     "rx": 30,
+     "ry": 13,
+     "rot": -24,
+     "label": "Tips of the toes",
+     "tags": [
+      "tight",
+      "loose"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> A shoe that is too short, or so loose that the foot slides forward.</p><p><strong>Other causes.</strong> Claw toes. The 2024 review says they raise the shear force at the toe tips when you push off.</p><p><strong>What to change.</strong> Stand up and check the space in front of your longest toe. FootCareMD says it should be 3/8 to 1/2 inch. Trim long nails straight across (CDC).</p>"
+    },
+    {
+     "id": "ball",
+     "view": "sole",
+     "x": 120,
+     "y": 146,
+     "rx": 48,
+     "ry": 20,
+     "rot": -9,
+     "label": "Ball of the foot",
+     "tags": [
+      "loose"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> A foot that slides inside the shoe. A 2024 paper on blister causes says friction blisters are far more common under the front of the foot than under the heel, because shear is higher there.</p><p><strong>Other causes.</strong> Blister-type athlete's foot or dyshidrotic eczema, if the blisters are small, itchy and many.</p><p><strong>What to change.</strong> Close the fit with laces or a thicker sock. Cut padding into a donut shape and set the hole over the blister (AAD). Our guide to a {{link:blister-on-bottom-of-foot|blister on the bottom of the foot}} covers sole care in full.</p>"
+    },
+    {
+     "id": "arch",
+     "view": "sole",
+     "x": 158,
+     "y": 240,
+     "rx": 18,
+     "ry": 44,
+     "label": "Arch",
+     "tags": [
+      "itch"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> Less likely here. In a study of 50 ultramarathon runners, only 5% of blisters were on the sole away from the ball and heel. If it does rub, feel for the edge of an insole or arch support.</p><p><strong>Other causes.</strong> Athlete's foot. DermNet says the blister type usually affects the inner side of the foot. Dyshidrotic eczema also makes tiny, very itchy blisters on the feet (AAD).</p><p><strong>What to change.</strong> If nothing rubs there, do not blame the shoe. Get the skin checked, and compare the signs in {{link:what-does-athletes-foot-look-like|what athlete's foot looks like}}.</p>"
+    },
+    {
+     "id": "under-heel",
+     "view": "sole",
+     "x": 125,
+     "y": 385,
+     "rx": 32,
+     "ry": 28,
+     "label": "Underside of the heel",
+     "tags": [
+      "loose"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> A heel that slides on the insole, or a wrinkled sock. A 2024 paper on blister causes says blisters form here much less often than under the front of the foot.</p><p><strong>Other causes.</strong> Athlete's foot and eczema blisters can show on the heel too. A hard, sore patch without fluid is more likely a callus.</p><p><strong>What to change.</strong> Smooth the sock, replace a worn insole and use a donut pad (AAD). In the runner study, blisters on the sole and heel tended to hurt the most.</p>"
+    },
+    {
+     "id": "back-heel",
+     "view": "inner",
+     "x": 58,
+     "y": 196,
+     "rx": 18,
+     "ry": 30,
+     "rot": 18,
+     "label": "Back of the heel",
+     "tags": [
+      "loose",
+      "tight"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> A heel that slips up and down as you walk. Harvard Health and FootCareMD both say a shoe should not slide at the heel. A shoe that is loose at the back does this.</p><p><strong>Other causes.</strong> A bony bump at the back of the heel presses on the shoe. The 2024 review names this shape as a pressure spot. See {{link:haglunds-deformity|Haglund's deformity}}.</p><p><strong>What to change.</strong> Use laces that hold the heel, wear new shoes for short periods first (NHS) and put moleskin on the spot before you walk (AAD).</p>"
+    },
+    {
+     "id": "ankle-rim",
+     "view": "inner",
+     "x": 142,
+     "y": 166,
+     "rx": 30,
+     "ry": 13,
+     "rot": 8,
+     "label": "Ankle, where the shoe rim sits",
+     "tags": [
+      "tight"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> The collar of a boot or high shoe rubbing under the ankle bone. FootCareMD says a shoe should not chafe or rub anywhere when you walk in it.</p><p><strong>Other causes.</strong> An itchy band that follows the collar can be a shoe or sock allergy. An itchy bump with a blister on bare skin can be an insect bite (NHS).</p><p><strong>What to change.</strong> Wear socks that are taller than the collar, and walk in the shoes indoors before you keep them.</p>"
+    },
+    {
+     "id": "big-toe-side",
+     "view": "inner",
+     "x": 318,
+     "y": 230,
+     "rx": 34,
+     "ry": 15,
+     "rot": 14,
+     "label": "Inner side of the big toe and its joint",
+     "tags": [
+      "tight"
+     ],
+     "html": "<p><strong>Likely shoe cause.</strong> A front that is too narrow for your foot.</p><p><strong>Other causes.</strong> The way the foot twists as it pushes off. The 2024 review says that motion adds shear along the inner side of the big toe and the joint behind it. A bump there adds more pressure; see {{link:what-is-a-bunion|what a bunion is}}.</p><p><strong>What to change.</strong> Choose a wider front with no seam over the joint. If the blister keeps coming back, ask a podiatrist to look at how you walk.</p>"
+    }
+   ],
+   "stops_label": "Tap anything that applies to you first",
+   "stops": [
+    {
+     "id": "dm",
+     "label": "I have diabetes, numb feet or poor circulation",
+     "title": "Call your care team today",
+     "html": "<p>Do not pop, cut or treat this blister yourself. The CDC lists blisters among the foot problems to show a doctor right away when you have diabetes. Use our {{link:diabetic-blister-on-foot|blister and diabetes checker}} to see how soon to call.</p>"
+    },
+    {
+     "id": "inf",
+     "label": "Pus, heat, red streaks or spreading redness",
+     "title": "Get medical help today",
+     "html": "<p>These are signs of infection (NHS, Cleveland Clinic). Without treatment, an infected blister can lead to a skin or blood infection (NHS). A fever with any of them needs care right away.</p>"
+    },
+    {
+     "id": "many",
+     "label": "Many blisters, or no clear reason",
+     "title": "Have a doctor look",
+     "html": "<p>Harvard Health says widespread or itchy blisters, or blisters where nothing rubs, are signs of an illness and not of friction.</p>",
+     "level": "caution"
+    },
+    {
+     "id": "burn",
+     "label": "It came from a burn, sunburn or frostbite",
+     "title": "Get advice on the burn or cold injury",
+     "html": "<p>The NHS says to get help for a blister caused by a burn, scald or sunburn. Cleveland Clinic says the same for frostbite.</p>",
+     "level": "caution"
+    }
+   ],
+   "made_from": "shoe-fit advice from FootCareMD, blister guidance from the AAD, NHS, Harvard Health and Cleveland Clinic, DermNet pages on shoe allergy and athlete's foot, and two 2024 papers in the Journal of Athletic Training",
+   "note": "<p>The map names the usual suspects for each spot. It cannot see your skin, and two causes can share one spot.</p>"
+  }
+ },
+ "body": "<h2>What causes a skin blister on the foot?</h2>\n<p>Most skin blisters on the foot come from rubbing: the skin moves one way, the bone another, and a pocket of fluid forms in the upper skin. Harvard Health says tight or poorly fitting shoes are the usual reason on the toes and heels. Walking a lot in poor shoes or without socks does it too (Cleveland Clinic).</p>\n<p>Burns, skin reactions, infections and some skin diseases also cause blisters (NHS). The spot helps you tell them apart. A blister where the shoe presses is probably friction. A blister where nothing rubs needs another explanation.</p>\n\n<h2>Where do foot blisters form most often?</h2>\n<p>Foot blisters form most often on the toes, at least in long-distance runners. In a study of 50 runners in a 5-day, 219 km race, 65% of blisters were on the toes, 16% on the ball of the foot, 14% on the heel and 5% on the rest of the sole (Scheer and colleagues, 2014).</p>\n{{figure:diagram}}\n<p>A trial of 128 ultramarathon runners found a similar order. There, 50% of blisters were on the toes and 23% on the heel (Lipman and colleagues, 2016). These were runners in extreme races, so the shares on an ordinary walk may differ.</p>\n<p>We built the map above by matching each of 11 spots to shoe-fit advice and blister research. For each spot we also listed skin conditions that sources place there. We found no study that checks shoe fit spot by spot. The 2024 review in the Journal of Athletic Training says no scientific study has verified the role of shoe fit or lacing in blister prevention. Treat the shoe causes as sensible first checks, not proof.</p>\n\n<h2>What kind of blister is on your foot?</h2>\n<p>The fluid, the itch and the number of blisters tell you more than the size. This table sets a plain water blister next to the types that need other care.</p>\n<div class=\"bf-table\"><table><thead><tr><th scope=\"col\">Type</th><th scope=\"col\">What you see</th><th scope=\"col\">Clue</th><th scope=\"col\">First step</th></tr></thead><tbody>\n<tr><td>Friction or water blister</td><td>A soft pocket of clear fluid</td><td>Sits where the shoe rubs (Harvard Health)</td><td>Leave it closed and cover it</td></tr>\n<tr><td>Blood blister</td><td>Red or black fluid (NHS)</td><td>Followed a pinch, a knock or hard rubbing</td><td>Leave it closed; see {{link:blood-blister-on-foot|blood blister on the foot}}</td></tr>\n<tr><td>Infected blister</td><td>Hot, with green or yellow pus (NHS)</td><td>More pain, redness or red streaks</td><td>Medical help today</td></tr>\n<tr><td>Dyshidrotic eczema (pompholyx)</td><td>Tiny, intensely itchy blisters (AAD)</td><td>Comes and goes; lasts 2 to 3 weeks (NHS) or 3 to 4 weeks (AAD)</td><td>See a dermatologist</td></tr>\n<tr><td>Athlete's foot, blister type</td><td>Bumps or fluid-filled blisters, mostly on the sole (Cleveland Clinic)</td><td>Itch or sting; often the inner side of the foot (DermNet)</td><td>Antifungal from a pharmacy, or a doctor if unsure</td></tr>\n<tr><td>Shoe allergy</td><td>Itchy, red skin, sometimes with blisters (DermNet)</td><td>Same areas on both feet, often the tops</td><td>Stop wearing the shoe; ask about patch tests</td></tr>\n<tr><td>Hand, foot and mouth disease</td><td>Flat or slightly raised red spots, sometimes blistered (CDC)</td><td>Soles and palms, with fever; common under age 5</td><td>Call the pediatrician</td></tr>\n</tbody></table></div>\n<p>A water blister on the foot is simply the common name for a blister with clear fluid. It is not a separate disease. If tiny blisters itch a lot and keep returning, compare them with {{link:eczema-on-feet|eczema on the feet}}.</p>\n<h3>What is a callus blister?</h3>\n<p>A callus blister is a blister in or beside hard skin. Harvard Health says that when the rubbing is mild, a blister may heal anyway and a callus forms in its place. Do not cut into hard skin to reach fluid. If it is painful, dark or leaking, have a podiatrist open and check it.</p>\n\n<h2>How do you remove a blister on your foot?</h2>\n<p>You do not remove a foot blister; you leave it closed until new skin grows under it. The AAD, the NHS and Cleveland Clinic all say to keep the skin on top, because it protects the raw skin below. The AAD makes one exception, for a blister that is large and very painful.</p>\n<ol>\n<li><strong>Take off the shoe that did it.</strong> Do not wear that pair again until the blister heals (NHS).</li>\n<li><strong>Wash gently</strong> with mild soap and pat the skin dry (Cleveland Clinic, NHS).</li>\n<li><strong>Cover it loosely.</strong> Bring in the sides of the bandage so the middle sits slightly raised (AAD). A hydrocolloid dressing is another option and can ease pain (NHS).</li>\n<li><strong>Take the pressure off.</strong> On the sole, use donut-shaped padding around the blister (AAD).</li>\n<li><strong>Check it every day.</strong> Change the bandage at least once a day (Cleveland Clinic) and look for pus, heat or spreading redness.</li>\n</ol>\n<p>If you have diabetes, numb feet or poor circulation, skip the home steps. Call your care team and read about a {{link:diabetic-blister-on-foot|blister on the foot with diabetes}}.</p>\n\n<h2>How do you prevent a blister on the foot from walking?</h2>\n<p>You prevent walking blisters by fixing the fit first, then the socks, then the spot that rubs. FootCareMD says to leave 3/8 to 1/2 inch in front of your longest toe and to reject a shoe that slips at the heel. The AAD suggests nylon or moisture-wicking socks, two pairs if one is not enough, and moleskin on problem areas. Stop as soon as the skin hurts or turns red (AAD).</p>\n<p>The research is less tidy than the advice:</p>\n<ul>\n<li><strong>Paper tape.</strong> It cut blisters by 40% in the 2016 trial of 128 runners. The 2024 review still calls the evidence on tape equivocal, because studies disagree.</li>\n<li><strong>Powder and antiperspirant.</strong> The 2024 review found they do not protect feet. The AAD does suggest powder or petroleum jelly to cut friction.</li>\n<li><strong>Sock type.</strong> The 2014 runner study saw no drop in blisters from the type or fabric of socks. Older trials in the 2024 review favored thick, padded acrylic socks.</li>\n</ul>\n{{shop}}\n\n<h2>Why is the blister on my foot not healing?</h2>\n<p>A foot blister that does not heal is usually still being rubbed. Harvard Health says most blisters settle in a few days, but one under steady pressure can last two weeks or longer. The NHS says often within a week, and the AAD says one to two weeks.</p>\n<p>Other reasons are infection, a wrong guess about the cause, and slow healing from diabetes or poor blood flow. Cleveland Clinic says to see a provider if a blister has not improved after a few days. Take the shoes you wore to the visit.</p>\n\n<h2>When should you see a doctor about a blister on your foot?</h2>\n<p>See a doctor about a foot blister the same day if it looks infected or if you have diabetes. Make an appointment for the other signs here.</p>\n<ul>\n<li>Hot skin, green or yellow pus, red streaks or spreading redness (NHS, Cleveland Clinic)</li>\n<li>A fever with any blister (Harvard Health)</li>\n<li>Diabetes, numb feet or poor circulation, with any new blister</li>\n<li>Several blisters with no reason, or blisters where nothing rubs (NHS, Harvard Health)</li>\n<li>A blister from a burn, sunburn, frostbite or an allergic reaction (NHS, Cleveland Clinic)</li>\n<li>A blister that is very painful, makes walking hard or keeps coming back (NHS, Harvard Health)</li>\n</ul>\n<p>For more on skin problems of the foot, browse our <a href=\"/foot-creams-and-lotions/\">foot skin and cream guides</a>.</p>\n{{figure:infographic}}",
+ "shop": {
+  "heading": "What to look for on Amazon",
+  "items": [
+   {
+    "name": "Moleskin padding",
+    "why": "An adhesive pad for spots that rub, put on before a walk. The AAD suggests it for problem areas.",
+    "q": "moleskin padding for feet"
+   },
+   {
+    "name": "Hydrocolloid blister dressings",
+    "why": "A moist dressing for a closed friction blister. The NHS says it can protect the blister and ease pain.",
+    "q": "hydrocolloid blister bandages"
+   },
+   {
+    "name": "Moisture-wicking socks",
+    "why": "Nylon or wicking socks are the AAD's pick over cotton, which soaks up sweat.",
+    "q": "moisture wicking walking socks"
+   }
+  ]
+ },
+ "figures": {
+  "diagram": {
+   "src": "/assets/images/diagrams/blister-on-foot-diagram.webp",
+   "alt": "Bar chart of where foot blisters formed in 50 ultramarathon runners over a 5-day, 219 km race: toes 65%, ball of the foot 16%, heel 14%, rest of the sole 5%",
+   "caption": "Figure 1: Share of foot blisters by area in 50 ultramarathon runners. Source: Scheer and colleagues, 2014 (PubMed 25275735).",
+   "kind": "diagram",
+   "w": 1600,
+   "h": 900
+  },
+  "infographic": {
+   "src": "/assets/images/infographics/blister-on-foot-infographic.webp",
+   "alt": "Infographic: read the blister spot and fix the shoe. Back of the heel: shoe that slips. Tops of the toes: low toe box. Little toe: narrow shoe. Toe tips: short shoe, leave 3/8 to 1/2 inch. Ball of the foot: foot that slides. Signs of rubbing versus something else, four care steps, and signs that need medical help.",
+   "caption": "Infographic: what the spot of a foot blister says about the shoe. Free to share with credit and a link to this page.",
+   "kind": "infographic",
+   "w": 1200,
+   "h": 3076
+  }
+ },
+ "rail": [],
+ "related": [
+  "blister-on-bottom-of-foot",
+  "blood-blister-on-foot",
+  "diabetic-blister-on-foot",
+  "eczema-on-feet"
+ ],
+ "faqs": [
+  {
+   "q": "Should I pop a water blister on my foot?",
+   "a": "No, leave it closed. The NHS says not to burst a blister yourself, and the AAD warns that popping it can lead to infection. The AAD's one exception is a blister that is large and very painful. With diabetes, numbness or poor circulation, let a clinician decide."
+  },
+  {
+   "q": "How long does a skin blister on the foot take to heal?",
+   "a": "Sources differ. Harvard Health and Cleveland Clinic say a few days, the NHS says often within a week, and the AAD says one to two weeks. If the shoe keeps rubbing, it may take two weeks or longer (Harvard Health)."
+  },
+  {
+   "q": "Why do I have a blister on my foot when I have not been walking?",
+   "a": "Something other than friction may be the cause. Athlete's foot, dyshidrotic eczema, a shoe allergy and burns can all blister the foot. Harvard Health says blisters in a place with no rubbing or pressure should be checked by a doctor."
+  },
+  {
+   "q": "Why do I keep getting a blister in the same place?",
+   "a": "The same pressure is hitting the same spot. Check the shoe at that exact point: length for the toe tips, depth for the toe tops, width for the little toe and heel grip for the back of the heel. If a new shoe does not fix it, the NHS says to get a blister that keeps coming back checked."
+  },
+  {
+   "q": "Can I keep walking with a blister on my foot?",
+   "a": "It is better to rest it. The AAD says not to resume the activity that caused the blister until it has healed. If you have to walk, cover it, pad around it and wear different shoes. Get help if it is so painful that walking is difficult (Harvard Health)."
+  },
+  {
+   "q": "Are blisters on the feet a sign of diabetes?",
+   "a": "Usually not. Most foot blisters come from friction. People with diabetes can, rarely, get diabetic blisters that look like burn blisters but are painless, according to the American Diabetes Association. If you have diabetes, call your care team about any foot blister."
+  }
+ ],
+ "sources": [
+  {
+   "title": "PubMed: The enemy of the feet, blisters in ultraendurance runners (Scheer et al., 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25275735/"
+  },
+  {
+   "title": "PubMed: Paper Tape Prevents Foot Blisters, a randomized trial (Lipman et al., 2016)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27070112/"
+  },
+  {
+   "title": "Journal of Athletic Training: review of friction blister prevention strategies (2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10783476/"
+  },
+  {
+   "title": "Journal of Athletic Training: Friction Blisters of the Feet, a New Paradigm to Explain Causation (2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10783477/"
+  },
+  {
+   "title": "American Academy of Dermatology: How to prevent and treat blisters",
+   "url": "https://www.aad.org/public/everyday-care/injured-skin/burns/prevent-treat-blisters"
+  },
+  {
+   "title": "NHS: Blisters",
+   "url": "https://www.nhs.uk/conditions/blisters/"
+  },
+  {
+   "title": "Harvard Health: Friction Blisters",
+   "url": "https://www.harvardhealth.org/skin-and-hair-health/friction-blisters-a-to-z"
+  },
+  {
+   "title": "Cleveland Clinic: Blisters",
+   "url": "https://my.clevelandclinic.org/health/diseases/16787-blisters"
+  },
+  {
+   "title": "FootCareMD: 10 Points of Proper Shoe Fit",
+   "url": "https://www.footcaremd.org/resources/how-to-help/10-points-of-proper-shoe-fit"
+  },
+  {
+   "title": "DermNet: Shoe contact dermatitis",
+   "url": "https://dermnetnz.org/topics/shoe-contact-dermatitis"
+  },
+  {
+   "title": "DermNet: Athlete's foot (tinea pedis)",
+   "url": "https://dermnetnz.org/topics/tinea-pedis"
+  },
+  {
+   "title": "Cleveland Clinic: Athlete's Foot (Tinea Pedis)",
+   "url": "https://my.clevelandclinic.org/health/diseases/22139-athletes-foot-tinea-pedis"
+  },
+  {
+   "title": "American Academy of Dermatology: Dyshidrotic eczema",
+   "url": "https://www.aad.org/public/diseases/eczema/types/dyshidrotic-eczema"
+  },
+  {
+   "title": "NHS: Pompholyx (dyshidrotic eczema)",
+   "url": "https://www.nhs.uk/conditions/pompholyx/"
+  },
+  {
+   "title": "NHS: Insect bites and stings",
+   "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+  },
+  {
+   "title": "CDC: Hand, Foot, and Mouth Disease, signs and symptoms",
+   "url": "https://www.cdc.gov/hand-foot-mouth/signs-symptoms/index.html"
+  },
+  {
+   "title": "CDC: Diabetes and Your Feet",
+   "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+  },
+  {
+   "title": "American Diabetes Association: Skin complications",
+   "url": "https://diabetes.org/about-diabetes/complications/skin-complications"
+  }
+ ],
+ "about": "This page summarizes published guidance from the American Academy of Dermatology, the NHS, Harvard Health, Cleveland Clinic, FootCareMD, DermNet and the CDC, and studies listed on PubMed. The map was built by our team from those sources. It is general information, not a diagnosis. See <a href=\"/how-we-test/\">how we research</a>.",
+ "thumb": "/assets/images/thumbs/skin-conditions.webp",
+ "rail_default": "tools"
+}

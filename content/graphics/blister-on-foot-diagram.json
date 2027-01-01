@@ -1,0 +1,56 @@
+{
+ "slug": "blister-on-foot",
+ "kicker": "Skin blister on foot",
+ "title": "Where foot blisters form in long-distance runners",
+ "subtitle": "Share of foot blisters by area in 50 ultramarathon runners over a 5-day, 219 km race",
+ "source": "Scheer and colleagues, J Am Podiatr Med Assoc, 2014 (PubMed 25275735)",
+ "axis": "Share of blisters (%)",
+ "max": 80,
+ "step": 20,
+ "series": [
+  {
+   "name": "Share of blisters",
+   "color": "#00866A"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Toes",
+   "values": [
+    65
+   ],
+   "texts": [
+    "65%"
+   ]
+  },
+  {
+   "label": "Ball of the foot",
+   "values": [
+    16
+   ],
+   "texts": [
+    "16%"
+   ]
+  },
+  {
+   "label": "Heel",
+   "values": [
+    14
+   ],
+   "texts": [
+    "14%"
+   ]
+  },
+  {
+   "label": "Rest of the sole",
+   "values": [
+    5
+   ],
+   "texts": [
+    "5%"
+   ]
+  }
+ ],
+ "note": "In a 2016 trial of 128 ultramarathon runners, 50% of blisters were on the toes and 23% on the heel.",
+ "tag": "Published study"
+}

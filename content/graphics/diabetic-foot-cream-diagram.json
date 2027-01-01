@@ -1,0 +1,47 @@
+{
+ "slug": "diabetic-foot-cream",
+ "kicker": "Heel cracks and diabetes",
+ "title": "Fewer deep cracks stayed open with a urea cream",
+ "subtitle": "Share of 167 people with diabetes who still had a deep open heel crack",
+ "source": "Gin et al., Diabetic Medicine 2017 (randomized, double-blind trial)",
+ "axis": "People with a deep open heel crack (%)",
+ "max": 50,
+ "step": 10,
+ "series": [
+  {
+   "name": "Cream with urea, glycerin and petrolatum",
+   "color": "#00866A"
+  },
+  {
+   "name": "Placebo cream",
+   "color": "#D2691E"
+  }
+ ],
+ "rows": [
+  {
+   "label": "After 2 weeks",
+   "values": [
+    24.7,
+    42.7
+   ],
+   "texts": [
+    "24.7%",
+    "42.7%"
+   ]
+  },
+  {
+   "label": "After 4 weeks",
+   "values": [
+    6.4,
+    24.1
+   ],
+   "texts": [
+    "6.4%",
+    "24.1%"
+   ]
+  }
+ ],
+ "note": "Complete healing at 4 weeks was 46.3% vs 33.3%. That difference was not statistically significant.",
+ "tag": "Trial data",
+ "right_pad": 170
+}
